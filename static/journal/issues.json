@@ -1,5 +1,41 @@
 [
   {
+    "volume": 39,
+    "date": "2026-12-01",
+    "headline": "Publish templates and skills to a workspace",
+    "intro": "Figma 把模板和自定义 Skills 的发布范围加到了工作区，这一档先向 Enterprise 开放。pen.dev 2.0 给桌面控制加了默认关闭的开关，Vercel 的远程桌面则把旁观和接手做成显式的控制状态。三项更新正好串起一次交付：模板先发给哪批人，评审在哪里看，真要试操作时控制权交给谁。把这三步写进评审流程，比再加一个 agent 入口更实在。"
+  },
+  {
+    "volume": 38,
+    "date": "2026-11-30",
+    "headline": "Kite",
+    "intro": "Kite 的桌面画布能打开网页，也能把代码库组件带进设计稿，个人 Pro 月付每位编辑 20 美元，自带 agent 另计。Magic Patterns 开始从粘贴的 Figma frame 读取图层和素材，仍要通过自己的 Figma 账号授权。Re:Form 则把最高 1 亿三角面的雕刻能力给了免费用户，导出常用网格格式和商用权归 Pro。看这三款工具，演示时顺手只是第一关，真正要验的是一个旧页面带着组件、权限和源文件走一趟，回来还能不能接着改。"
+  },
+  {
+    "volume": 37,
+    "date": "2026-11-29",
+    "headline": "Spring",
+    "intro": "Spring 把设计改动送进现有 GitHub 分支和 PR，个人 Pro 月付每席 20 美元，评审者可以免费评论。Pierre 把同一个图标按三个尺寸重画，再让 Figma 和 React 从同一批 SVG 出货。另一头，Mat Marquis 用 CSS 给页边便笺一点随机倾斜，滚动时还能守住每张便笺原来的角度。交付时先定好哪些东西必须一致，再给视觉留出变化的空间：组件行为进 PR，图标轮廓随尺寸调，随机数留给页边。"
+  },
+  {
+    "volume": 36,
+    "date": "2026-11-28",
+    "headline": "Automations, Connectors, and Slack Agent",
+    "intro": "Framer 新增按部署、表单和定时触发的站点自动化，每次运行消耗工作区 AI credits。FigmaEval 把同一份需求、品牌资源和组件给不同模型，再同时检查画面和可编辑结构。Trizz 的旧作《Beautiful Machine》把工程数据里的撞击传导翻成一束蓝光，Stash 昨天重新收录了它。今天这几条都适合拿来问一个验收问题：改动能不能追溯到触发条件、设计约束或真实的产品行为。"
+  },
+  {
+    "volume": 35,
+    "date": "2026-11-27",
+    "headline": "Button Sounds",
+    "intro": "Button Sounds 把一次点击拆成按下和松开两组录音，50 多套免费音效可以在网页上直接试听。Lovable 的 Paper 连接器能读设计稿，也能写回画布，评审时要多问一句谁可以改原件。FOREAL 给三星拍的 33 秒短片只用一颗苹果，把镜头、折叠动作和机身侧面串起来。做原型时可以先验一件小事：用户看到状态变了，能不能马上说出自己刚做了什么，或者下一步该做什么。"
+  },
+  {
+    "volume": 34,
+    "date": "2026-11-26",
+    "headline": "NIVA",
+    "intro": "NIVA 把矢量、修图和排版放进一个浏览器画布，每天免费一小时，也给了 100 美元买断选项。Rive CLI 开始在验证和发布时指出动效文件里最重的资产，Vercel 则把既有 Pro 团队的标准构建转成按分钟计费。工具好不好用，交一次真实文件就能看出来，顺手把导出、加载和改稿的成本一起算上。今天的 Yelp 短片也留了个好例子，红色评价卡在观众最需要答案的时候出现，正好说明一个产品组件该什么时候抢镜。"
+  },
+  {
     "volume": 33,
     "date": "2026-11-25",
     "headline": "Pointer-driven Animations Module Level 1",

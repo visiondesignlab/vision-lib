@@ -40,6 +40,7 @@ jobs:
           python -m pip install playwright
           python -m playwright install --with-deps chromium
           python tests/browser_routes.py
+          python tests/browser_design_files.py
           python tests/browser_playground.py
           python tests/browser_product_ui.py
       - name: Build public site

@@ -27,5 +27,16 @@
     "icon": "/static/tools/ai-icons/0a0c93db86ea7fb01081.webp",
     "description": "浏览 AI 影像作品、创作配方与教程，学习广告、动画和叙事短片的制作方法。",
     "topics": ["AI 视频", "创作配方", "案例学习"]
+  },
+  {
+    "id": "seedance-2-5-prompt-guide",
+    "name": "Seedance 2.5 提示词指南",
+    "provider": "火山引擎 · 火山方舟",
+    "kind": "官方指南",
+    "action": "阅读官方指南",
+    "url": "https://docs.volcengine.com/docs/ark/seedance-2-5-prompt-guide?lang=zh",
+    "icon": "/static/tools/ranking-logos/providers/bytedance.svg",
+    "description": "面向 Seedance 2.5 与 2.5 flash，讲解如何组织参考素材、编写分镜与时间轴提示词，并用示例说明视频编辑、延长和声音控制的方法。",
+    "topics": ["视频提示词", "多模态参考", "镜头与时间控制", "视频编辑"]
   }
 ]

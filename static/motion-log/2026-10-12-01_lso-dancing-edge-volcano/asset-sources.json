@@ -1,0 +1,86 @@
+[
+  {
+    "sourcePath": "../contact_sheets/01_lso-dancing-edge-volcano_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/01_lso-dancing-edge-volcano_selected_keyframes.jpg",
+    "driveFileId": "1tjSoqwl7z6HcKZePTBkr3hRljVNHjB3b",
+    "size": 486019,
+    "sha256": "8366d9ed51e79af49781516b94ab63b2198854435bb855b8b9db7a8541de02e7"
+  },
+  {
+    "sourcePath": "../keyframes/01_lso-dancing-edge-volcano/K01_00-00-500.jpg",
+    "localPath": "assets/keyframes/K01_00-00-500.jpg",
+    "driveFileId": "19A_ZmS9VIBP422dmNI0gqRrJFWcSCEvn",
+    "size": 14531,
+    "sha256": "be517a6952be4dd9988fd7cefc1dcb9329d87935ce705932b4ce99c21479f049"
+  },
+  {
+    "sourcePath": "../keyframes/01_lso-dancing-edge-volcano/K02_00-09-000.jpg",
+    "localPath": "assets/keyframes/K02_00-09-000.jpg",
+    "driveFileId": "1vG1iL_D814x8Qi9kS1S3ZR5jr1i4F0u6",
+    "size": 54707,
+    "sha256": "5ee63c02a7e844bd3bf105afcb8cc54092fcf0d806ac04a32e539ad57989a2c6"
+  },
+  {
+    "sourcePath": "../keyframes/01_lso-dancing-edge-volcano/K03_00-17-000.jpg",
+    "localPath": "assets/keyframes/K03_00-17-000.jpg",
+    "driveFileId": "1Ee9qpgs9fLZHXQiD8ou2dSTOCR_mQipM",
+    "size": 33666,
+    "sha256": "3be3beeed0223bce18394f3950bea0405c7d39172fc28f9df278e1df4593ea57"
+  },
+  {
+    "sourcePath": "../keyframes/01_lso-dancing-edge-volcano/K04_00-25-000.jpg",
+    "localPath": "assets/keyframes/K04_00-25-000.jpg",
+    "driveFileId": "1FhJ_HGLC-9HYdeOHP3vxHRbdgE7LqAv0",
+    "size": 48033,
+    "sha256": "825928daba2980cdeb4ca6579946c22cbfe2963e393730b9e35f10197994affe"
+  },
+  {
+    "sourcePath": "../keyframes/01_lso-dancing-edge-volcano/K05_00-32-000.jpg",
+    "localPath": "assets/keyframes/K05_00-32-000.jpg",
+    "driveFileId": "1x7U2_aDET9NR96ZyL1h9x0ozjQjvPqtT",
+    "size": 57360,
+    "sha256": "81b6f0a3df8b84a7348a12f27ab74116c739dcb0bf9b1e266f65886f86140001"
+  },
+  {
+    "sourcePath": "../keyframes/01_lso-dancing-edge-volcano/K06_00-38-000.jpg",
+    "localPath": "assets/keyframes/K06_00-38-000.jpg",
+    "driveFileId": "1661Lx1m1k9PW8jfJSDTUm0Cin8xReZ_Z",
+    "size": 91368,
+    "sha256": "d64e2abc27e2d4833fb29e1dbf1b2aff71036815a91c1fb2b0bf3d8c46aaa707"
+  },
+  {
+    "sourcePath": "../keyframes/01_lso-dancing-edge-volcano/K07_00-47-500.jpg",
+    "localPath": "assets/keyframes/K07_00-47-500.jpg",
+    "driveFileId": "15MDHPfblJi9VGfUwUxx-h0KQLrau4MWR",
+    "size": 142755,
+    "sha256": "1adb59730fc5ee795ecfbc741796f4ebf99b77855309e7084b7124d84797e154"
+  },
+  {
+    "sourcePath": "../keyframes/01_lso-dancing-edge-volcano/K08_00-51-000.jpg",
+    "localPath": "assets/keyframes/K08_00-51-000.jpg",
+    "driveFileId": "1phihxmlMMGDKts91SltrJwZIJ4it_Xhb",
+    "size": 127211,
+    "sha256": "40930a3138a8fb22f59b63b63ce879bde5e4d74df8208d9321527fcac47bb9f5"
+  },
+  {
+    "sourcePath": "../keyframes/01_lso-dancing-edge-volcano/K09_00-56-000.jpg",
+    "localPath": "assets/keyframes/K09_00-56-000.jpg",
+    "driveFileId": "16N7OR1VXnjAvpgVCLQMFNYjt4OmjHKHX",
+    "size": 118800,
+    "sha256": "6f9253f74433dcf03677d5f7c68686d61ad428b1eb7ac27bf3cd933287063bdb"
+  },
+  {
+    "sourcePath": "../frames/01_140_19FOUND_LSO_397312079/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1gH9OJzTVhgjqHPpaV2ew3V7bErVmVRoy",
+    "size": 14404,
+    "sha256": "c7b6b7c7420af84dec90fa780ccc90906bc3eade991b728b51f3ef7876862833"
+  },
+  {
+    "sourcePath": "../frames/01_140_19FOUND_LSO_397312079/shot_002_00-00-39.230.jpg",
+    "localPath": "assets/frames/shot_002_00-00-39.230.jpg",
+    "driveFileId": "1tiJFwyHJVcIONz--Xxjo6U9XxdnXwuvQ",
+    "size": 134742,
+    "sha256": "88849aabea243dfe1d0f4c5413b5de2664df2c53024366bd249ba42969e76408"
+  }
+]

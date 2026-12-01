@@ -1,0 +1,65 @@
+
+<header>
+<h1>Vol.35 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-11-27 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Button Sounds 把一次点击拆成按下和松开两组录音，50 多套免费音效可以在网页上直接试听。Lovable 的 Paper 连接器能读设计稿，也能写回画布，评审时要多问一句谁可以改原件。FOREAL 给三星拍的 33 秒短片只用一颗苹果，把镜头、折叠动作和机身侧面串起来。做原型时可以先验一件小事：用户看到状态变了，能不能马上说出自己刚做了什么，或者下一步该做什么。</p>
+<h2>● Resources</h2>
+<h3>Button Sounds</h3>
+<figure><img alt="Button Sounds 试玩页可分别选择按下和松开的录音样本" decoding="async" height="940" loading="lazy" src="01.png" width="1440"/><figcaption>Button Sounds 试玩页可分别选择按下和松开的录音样本</figcaption></figure>
+<p class="mixed-script">Josh W. Comeau 录了 50 多种键盘、鼠标、手柄和开关的反馈声。每种声音有多条按下与松开的录音，触发时抽取样本，网站也允许锁定单条试听。项目用 MIT 许可，免费开放，提供 NPM 包与可选的 React 绑定，音频还能自托管。</p>
+<p>按下那一声适合表现机械感，真正完成保存的提示应该跟着保存结果走。用声音给高频操作做反馈，先把静音开关和音量一起做出来，界面上的完成状态照常显示。还没在自己的产品里实测，先不下结论。</p>
+<p class="mixed-script">试听与样本选择<a class="source-url" href="https://buttons.joshwcomeau.com/" rel="noopener noreferrer" target="_blank">https://buttons.joshwcomeau.com/</a> · GitHub 源码与许可<a class="source-url" href="https://github.com/joshwcomeau/button-sounds" rel="noopener noreferrer" target="_blank">https://github.com/joshwcomeau/button-sounds</a></p>
+<h2>● Products</h2>
+<h3>Chat connectors: Paper</h3>
+<figure><img alt="Paper 官网演示的画布，左侧图层树与右侧布局属性可见" decoding="async" height="940" loading="lazy" src="02.png" width="1440"/><figcaption>Paper 官网演示的画布，左侧图层树与右侧布局属性可见</figcaption></figure>
+<p class="mixed-script">Lovable 11 月 23 日的更新把 Paper 放进预置聊天连接器。接上后可以读取 Paper 文件里的设计上下文，也能创建或编辑画布上的设计。图例是 Paper 官网的编辑画布，连接器的具体授权范围和改稿保真度还没实测，先不下结论。</p>
+<p>双向接入最先要理顺的是评审稿和源稿的关系。一组需要翻译、暗色模式和交互变体的表单足够试出差别，改完用图层树查哪些内容被重建，哪些仍能沿用原组件。</p>
+<p class="mixed-script">Lovable 更新<a class="source-url" href="https://docs.lovable.dev/changelog#chat-connectors-paper" rel="noopener noreferrer" target="_blank">https://docs.lovable.dev/changelog#chat-connectors-paper</a> · Paper 官网<a class="source-url" href="https://paper.design/" rel="noopener noreferrer" target="_blank">https://paper.design/</a></p>
+<h2>● Design Systems</h2>
+<h3>DesignSpecs</h3>
+<p class="mixed-script">Jialiang Wei 与 Walid Maalej 从公开 GitHub 仓库筛出 36,906 份通过官方 linter 的设计规范文件，去重后是 17,240 份。记录带仓库、路径和 commit，可以追到当时的原文件。数据集页面限定学术用途，原文件也各自保留来源许可。</p>
+<p class="mixed-script">这些样本能帮研究者比较团队写了哪些 token、哪些规则留给了自然语言。通过校验只说明格式过关。自己写 <code>DESIGN.md</code> 时，还要拿生成结果对实际组件，尤其是主题切换和完整状态。</p>
+<p class="mixed-script">研究预印本<a class="source-url" href="https://arxiv.org/abs/2611.17713" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2611.17713</a> · 数据说明与使用条件<a class="source-url" href="https://huggingface.co/datasets/Jl-wei/DesignSpecs" rel="noopener noreferrer" target="_blank">https://huggingface.co/datasets/Jl-wei/DesignSpecs</a></p>
+<h3>Where the Disabled Button Got Its Rule</h3>
+<figure><img alt="1980 年 Lisa 标准第 26 节，允许用户尝试触发被调暗的菜单命令" decoding="async" height="390" loading="lazy" src="03.png" width="2160"/><figcaption>1980 年 Lisa 标准第 26 节，允许用户尝试触发被调暗的菜单命令</figcaption></figure>
+<p class="mixed-script">翻到 1980 年的 Lisa 规范，会看到一个反直觉的细节：菜单项变灰时，用户仍可尝试触发。hipuku 用这条历史线索对照了八套现代设计系统，再回到今天的 HTML 按钮，解释原生 <code>disabled</code> 会退出 Tab 顺序。</p>
+<p class="mixed-script">当用户需要知道「为什么提交不了」，把缺了什么写在表单旁边最直接。若设计系统明确要求保留按钮焦点，<code>aria-disabled</code> 只表达语义，仍需实现阻止触发和可读的原因。</p>
+<p class="mixed-script">hipuku 原文与历史截图<a class="source-url" href="https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule" rel="noopener noreferrer" target="_blank">https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule</a></p>
+<h2>● Articles</h2>
+<h3>Nudeps</h3>
+<p class="mixed-script">Lea Verou 的 Nudeps 仍用 NPM 管理依赖，再生成浏览器可读的 import map。自己的源码直接由浏览器加载，npm 包所需文件单独放到客户端。它仍有一次准备步骤，JSX、TypeScript 等需要按各自方式转换。</p>
+<p class="mixed-script">适合看一眼设计系统的独立 demo、无框架组件皮肤和轻量官网。若项目依赖大量构建期插件，先把原型和正式产线的差异写清楚。还没实测，先不下结论。</p>
+<p class="mixed-script">作者发布说明<a class="source-url" href="https://lea.verou.me/blog/2026/nudeps/" rel="noopener noreferrer" target="_blank">https://lea.verou.me/blog/2026/nudeps/</a> · GitHub<a class="source-url" href="https://github.com/nudeps/nudeps" rel="noopener noreferrer" target="_blank">https://github.com/nudeps/nudeps</a></p>
+<h3>WebMCP API updates</h3>
+<p class="mixed-script">Chrome 11 月 26 日公布了 WebMCP 跨版本变更记录。Chrome 159 的 <code>registerTool()</code> 可附可选的 <code>outputSchema</code>，Chrome 160 开始调整 <code>getTools()</code> 返回对象，原来的 <code>window</code> 字段改成 <code>source</code>。当前规范还没定义输出不匹配时是否由 <code>executeTool()</code> 报错。</p>
+<p class="mixed-script">要把站内检索或筛选开放给 agent，先按约定校验返回值，设计好「无结果」「缺字段」和「仍在加载」三种表现。API 能声明结构，错误出现时去哪里看依然是产品决定。</p>
+<p class="mixed-script">Chrome 官方变更与版本说明<a class="source-url" href="https://developer.chrome.com/docs/ai/webmcp/updates" rel="noopener noreferrer" target="_blank">https://developer.chrome.com/docs/ai/webmcp/updates</a></p>
+<h2>● Case Study</h2>
+<h3>Pennsylvania Horticultural Society</h3>
+<figure><img alt="PHS 品牌手册封面，三株植物从粗体字标上方长出" decoding="async" height="1707" loading="lazy" src="04.jpg" width="2560"/><figcaption>PHS 品牌手册封面，三株植物从粗体字标上方长出</figcaption></figure>
+<p class="mixed-script">Smith &amp; Diction 给临近两百周年的 PHS 做了一个由三株植物长出的字标。植物的排列照应费城街网，延展插画随着社区园圃、花展等项目变化。手册封面保留深绿色字标，再用一小块橙色压住花丛里的高密度画面。</p>
+<p>这一套在信息密度高的导览里也有落点。先把组织名、活动名和指路文字各留在稳定位置，植物插画就能随季节或项目替换。看字标裁到小尺寸时，先认字，再看植物。</p>
+<p class="mixed-script">PHS 官方发布<a class="source-url" href="https://phsonline.org/gardening-hub/resources/a-new-look-for-a-new-era/" rel="noopener noreferrer" target="_blank">https://phsonline.org/gardening-hub/resources/a-new-look-for-a-new-era/</a> · Smith &amp; Diction 制作拆解<a class="source-url" href="https://smith-diction.medium.com/a-brand-thats-built-to-bloom-016ea2f67959" rel="noopener noreferrer" target="_blank">https://smith-diction.medium.com/a-brand-thats-built-to-bloom-016ea2f67959</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Foldable Fun</h3>
+<figure data-film-source="https://vimeo.com/1250343877"><img alt="Vimeo 1280 × 720 播放海报，折叠机侧面立在两组苹果切片之间" decoding="async" height="720" loading="lazy" src="05.jpg" width="1280"/><figcaption>Vimeo 1280 × 720 播放海报，折叠机侧面立在两组苹果切片之间</figcaption></figure>
+<p class="mixed-script">FOREAL 为三星做的这支 33 秒短片，拿绿色苹果当厚度参照。前段用打开的手机把苹果框住，一合，切片让镜头有了往历史机型阵列走的理由。中段苹果被越削越薄，近结尾才把镜头停在机身侧面，让白字和薄薄的轮廓同时出现。淡蓝背景把绿色果皮和紫色屏幕托出来，画面只留一个主要比较对象。Stash 记录的制作周期从草图到渲染约两周。</p>
+<p>做产品页首屏，可以先用三帧复述同一个卖点：参照物入画、产品动作改变它、数字停在静帧上。然后关掉动画，检查这件事靠静帧、文字和尺寸图还能不能讲通。已抽帧核对原片。浏览器内嵌测试未能稳定起播，飞书保留高清海报和原片入口。</p>
+<p class="mixed-script">Vimeo 原片<a class="source-url" href="https://vimeo.com/1250343877" rel="noopener noreferrer" target="_blank">https://vimeo.com/1250343877</a> · Stash 制作记录与幕后<a class="source-url" href="https://www.stashmedia.tv/foldable-fun-foreal-launches-samsung-galaxy-z-fold8/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/foldable-fun-foreal-launches-samsung-galaxy-z-fold8/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li>Foldable Fun<a class="source-url" href="https://www.stashmedia.tv/foldable-fun-foreal-launches-samsung-galaxy-z-fold8/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/foldable-fun-foreal-launches-samsung-galaxy-z-fold8/</a>｜<strong>产品片 / 3D</strong>｜已升级为今日主卡。机身侧面与苹果薄片同框，适合对照产品页中尺寸数据的出现时机。</li>
+<li>The Stash x OFFF Montreal 2026 Panel Follow-Up Part 2<a class="source-url" href="https://www.stashmedia.tv/the-stash-x-offf-montreal-2026-panel-follow-up-part-2/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/the-stash-x-offf-montreal-2026-panel-follow-up-part-2/</a>｜<strong>动效制作 / 报价</strong>｜Moment Factory 和 Laundry 聊到预算下调时如何留住片子的核心。提案可以先划定必须保住的关键镜头，再给可替换的镜头和工艺单独报价。</li>
+<li>Iridescent Airlock: Antibody Opens Blade Runner 2099 Series<a class="source-url" href="https://www.stashmedia.tv/iridescent-airlock-antibody-opens-blade-runner-2099-series/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/iridescent-airlock-antibody-opens-blade-runner-2099-series/</a>｜<strong>片头 / 抽象动效</strong>｜昨日已记，这次只看 Antibody 如何用蛋白成像的微观尺度写气氛。可把材质的变化速度和字幕的驻留时间分别设定，减少为了卡点抢读文字。</li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Button Sounds 在键盘操作、静音和首击加载下的表现。</li>
+<li>Paper 连接器的授权范围、改稿历史和组件引用是否保留。</li>
+<li>WebMCP 的输出校验如何落到错误状态，Nudeps 怎么处理复杂组件依赖。</li>
+<li>FOREAL 是否公开更完整的镜头节奏表，以及可稳定嵌入的原片版本。</li>
+</ul>
+<h2>● 已覆盖 / 避免重复</h2>
+<p class="mixed-script">本期记录 Button Sounds、Lovable × Paper、DesignSpecs、禁用按钮沿革、Nudeps、WebMCP 变更和 PHS。视频是 FOREAL 的 Galaxy Z Fold8 短片。Stash 新记 OFFF 第二篇问答，Blade Runner 2099 仅以微观尺度作补充。三条动效信号明天有制作细节或播放状态变化再跟。</p>

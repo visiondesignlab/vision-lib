@@ -1,0 +1,62 @@
+
+<header>
+<h1>Vol.34 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-11-26 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">NIVA 把矢量、修图和排版放进一个浏览器画布，每天免费一小时，也给了 100 美元买断选项。Rive CLI 开始在验证和发布时指出动效文件里最重的资产，Vercel 则把既有 Pro 团队的标准构建转成按分钟计费。工具好不好用，交一次真实文件就能看出来，顺手把导出、加载和改稿的成本一起算上。今天的 Yelp 短片也留了个好例子，红色评价卡在观众最需要答案的时候出现，正好说明一个产品组件该什么时候抢镜。</p>
+<h2>● Products</h2>
+<h3>NIVA</h3>
+<figure><img alt="NIVA 官方编辑画面，照片、矢量与文字同处一张画布" decoding="async" height="900" loading="lazy" src="01.jpg" width="1600"/><figcaption>NIVA 官方编辑画面，照片、矢量与文字同处一张画布</figcaption></figure>
+<p class="mixed-script">Stuart Semple 的 NIVA 先以浏览器版上线。一张画布上能用钢笔和布尔运算，也有曲线、修复、图层、字距调整和画板，官方列出了 PDF、SVG 导出。每天免费用一小时，10 美元可买 24 小时日票，100 美元一次买断，买过的日票可抵扣。Mac 和 PC 桌面版仍列为即将推出。</p>
+<p class="mixed-script">很适合用免费时段重做一张真实交付稿。带字距调整、蒙版和照片的海报，比照着演示画几个形状更容易查出 PDF 与 SVG 到下游还能留住什么。还没实测，先不下结论。</p>
+<p class="mixed-script">NIVA 官网<a class="source-url" href="https://niva.design/" rel="noopener noreferrer" target="_blank">https://niva.design/</a> · 官方价格<a class="source-url" href="https://niva.design/pricing" rel="noopener noreferrer" target="_blank">https://niva.design/pricing</a></p>
+<h3>Rive CLI 1.11.0</h3>
+<p class="mixed-script">Rive 的 11 月 24 日更新在 <code>--verify</code> 和 <code>--publish</code> 加了文件体积提醒。构建出的 <code>.riv</code> 超过 10 MB 时，会列出最大的五个内嵌资产及各自大小。同时，状态机转场的两端现在必须属于同一层，AnimaScript 的导入也要留在项目内。</p>
+<p class="mixed-script">最省时间的是先知道该翻哪几张图。首屏小动效和整页互动场景可以用不同的体积预算，10 MB 是 CLI 的提醒阈值。已有复杂状态机的项目，升级后先构建一次旧稿，确认历史转场仍能编译。</p>
+<p class="mixed-script">Rive 官方更新<a class="source-url" href="https://community.rive.app/c/announcements/rive-cli-1-11-0" rel="noopener noreferrer" target="_blank">https://community.rive.app/c/announcements/rive-cli-1-11-0</a></p>
+<h2>● Design Systems</h2>
+<h3>Putting AI &amp; Design Systems to work</h3>
+<figure><img alt="Brad Frost 课程公开示例中，设计 token、组件和组合方案分别打包供产品项目引用" decoding="async" height="720" loading="lazy" src="02.jpg" width="1280"/><figcaption>Brad Frost 课程公开示例中，设计 token、组件和组合方案分别打包供产品项目引用</figcaption></figure>
+<p class="mixed-script">Brad Frost 放出了三段公开课示例，分别比较生成界面时是否使用设计系统、上线前要跑哪些检查，以及产品层怎么继续用 token。文章也列出把产品页面搬进 Storybook、再接回产品的两类工作流。</p>
+<p class="mixed-script">可以把里面的做法缩成一个小测试：让生成工具做同一个空状态，再查代码是否引用现有组件、语义 token 和键盘行为。截图相似度只能验到表面，组件用错通常要到下一次改版才暴露。公开示例可直接看，完整课程收费，所列组合课程在 12 月 1 日美东时间结束前标价 995 美元。</p>
+<p class="mixed-script">Brad Frost 原文与示例<a class="source-url" href="https://bradfrost.com/blog/post/making-better-products-with-design-systems/" rel="noopener noreferrer" target="_blank">https://bradfrost.com/blog/post/making-better-products-with-design-systems/</a></p>
+<h2>● Case Study</h2>
+<h3>Insomnia Cookies Rebrand</h3>
+<figure><img alt="&amp;Walsh 案例中的紫色饼干盒，用半块饼干的实拍照片构成月牙" decoding="async" height="1688" loading="lazy" src="03.png" width="3000"/><figcaption>&amp;Walsh 案例中的紫色饼干盒，用半块饼干的实拍照片构成月牙</figcaption></figure>
+<p class="mixed-script">&amp;Walsh 把 Insomnia Cookies 原来的月牙做成了实拍标志，一块咬掉半边的巧克力饼干。大盒子和数字物料可以保留融化的巧克力与碎屑，尺寸小或有印刷限制时有独立的矢量版。夜间配送的印象还在，盒子先把「刚出炉」讲出来了。两套资产各有指定用途，这尤其适合拿来对照只做一个主标志、上线后交给响应式缩放的流程。</p>
+<p class="mixed-script">&amp;Walsh 原始案例<a class="source-url" href="https://andwalsh.com/work/all/insomnia-cookies/" rel="noopener noreferrer" target="_blank">https://andwalsh.com/work/all/insomnia-cookies/</a></p>
+<h3>Impermanence</h3>
+<figure><img alt="Thiago Costa 的网页游戏首屏，文字和挡板共同构成关卡" decoding="async" height="960" loading="lazy" src="04.png" width="1440"/><figcaption>Thiago Costa 的网页游戏首屏，文字和挡板共同构成关卡</figcaption></figure>
+<p class="mixed-script">Thiago Costa 把文章做成了一局打砖块，页面上的字也是障碍。开发笔记里写到，五秒没撞到字会掉一个道具，九秒后会有字先碎掉。在作者最后 20 次自动试玩里，最长的无事件间隔是 11 秒。这是作者自己的试玩数据。网页里哪些等待真的让人无事可做，也可以用同样的办法找出来。上传和导入组件至少要给用户看见阶段变化，装饰动画很难替代具体反馈。</p>
+<p class="mixed-script">作者原文与网页游戏<a class="source-url" href="https://tcosta.com/impermanence/" rel="noopener noreferrer" target="_blank">https://tcosta.com/impermanence/</a></p>
+<h2>● AI Coding</h2>
+<h3>Workflow is 10x faster, again</h3>
+<figure><img alt="Vercel 官方测试里的步骤间开销对比，5.2.0 为 85 ms，5.8.0 为 7 ms" decoding="async" height="960" loading="lazy" src="05.png" width="1440"/><figcaption>Vercel 官方测试里的步骤间开销对比，5.2.0 为 85 ms，5.8.0 为 7 ms</figcaption></figure>
+<p class="mixed-script">Vercel 的 Workflow SDK 5.8 给新任务启用新引擎，已在运行的任务继续用启动时的版本。官方基准里，步骤间的 p75 开销从 85 ms 到 7 ms，比的是 5.2.0 与 5.8.0。还没实测，先不下结论。对批量出图、导出和发布，要把内部步骤耗时和用户等到成品的时间分开量。发通知或写文件的步骤先确认重复执行的后果，不能安全重试的步骤可用 <code>maxRetries = 0</code> 退出推测执行。</p>
+<p class="mixed-script">Vercel 更新与测试说明<a class="source-url" href="https://vercel.com/changelog/workflows-speculative-execution" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/workflows-speculative-execution</a></p>
+<h3>Standard builds for existing Pro teams have moved to usage-based billing</h3>
+<p class="mixed-script">11 月 18 日已经记录过新团队的规则。11 月 25 日这条扩大到了既有 Pro 团队：原先包含的 Standard 构建槽取消，标准构建现为每分钟 0.014 美元，月度用量额度可抵扣，覆盖该团队全部项目。看设计评审预览的开销时，可以先从 Usage 找构建最频繁的那个项目。大量小改动若各自触发构建，累计分钟数比单次构建的报价更容易被低估。</p>
+<p class="mixed-script">Vercel 变更公告<a class="source-url" href="https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Yelp — It Takes a Village</h3>
+<figure data-film-source="https://vimeo.com/1244245195"><img alt="Panic 发布在 Vimeo 的高清播放海报，画面是红白灰配色的积木浴室" decoding="async" height="720" loading="lazy" src="06.jpg" width="1280"/><figcaption>Panic 发布在 Vimeo 的高清播放海报，画面是红白灰配色的积木浴室</figcaption></figure>
+<p class="mixed-script">Panic 为 Yelp 更新后的插画系统做了这支 30 秒品牌片。品牌把社区评价放进一座由积木拼成的街区，导演 Gints Gutmanis 在制作说明里给了两个做法：主体以 12 fps 做出定格感，宠物另用逐帧绘制。公开画面里的房屋剖面让几个家庭共用一个构图，浴室漏水时，浅灰墙面和木纹托住少量鲜红道具。评价卡也用红色，在观众已经看见难题时把注意力引到邻居的建议。积木既是布景也是转场，场景变化仍沿用同一组轮廓、阴影和材质。</p>
+<p class="mixed-script">做服务型产品的首页动效，可以用同一张评价卡做一个六秒原型：先让场景交代问题，跨场景时只替换评价与人物，再检查静态和减弱动效版本能不能读到同一句推荐语。本次 Vimeo 播放器返回 401，节奏分析依据制作方公开说明与制作帧。飞书使用 Vimeo oEmbed 的 1280 × 720 播放海报，并保留原片链接。</p>
+<p class="mixed-script">Vimeo 原片<a class="source-url" href="https://vimeo.com/1244245195" rel="noopener noreferrer" target="_blank">https://vimeo.com/1244245195</a> · Stash 制作记录<a class="source-url" href="https://www.stashmedia.tv/been-there-hired-that-new-yelp-campaign-film-by-panic/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/been-there-hired-that-new-yelp-campaign-film-by-panic/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">本次首页与 API 交叉核对到两条新收录，另加一条近期片头作比较。</p>
+<ul>
+<li>It Takes a Village<a class="source-url" href="https://www.stashmedia.tv/been-there-hired-that-new-yelp-campaign-film-by-panic/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/been-there-hired-that-new-yelp-campaign-film-by-panic/</a>｜<strong>品牌片 / 2D 动效</strong>｜已升级为今日主卡。重点看评价卡在用户产生疑问之后才入场。</li>
+<li>Iridescent Airlock: Antibody Opens Blade Runner 2099 Series<a class="source-url" href="https://www.stashmedia.tv/iridescent-airlock-antibody-opens-blade-runner-2099-series/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/iridescent-airlock-antibody-opens-blade-runner-2099-series/</a>｜<strong>片头 / 抽象动效</strong>｜Antibody 用模拟画面的劣化感与光谱纹理建立世界观。做类似字幕时，给识读层留稳定的亮度和轮廓，把闪烁放到背景。</li>
+<li>HOOD Summit ’26: Engines of Creation<a class="source-url" href="https://www.stashmedia.tv/manvsmachine-opens-hood-summit-26-for-robinhood/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/manvsmachine-opens-hood-summit-26-for-robinhood/</a>｜<strong>活动片头 / CG</strong>｜11 月 24 日已拆过，这次只和 Antibody 的片头对照，看开场怎样给观众一个视觉参照。可以在分镜里给每次换场留一个可追踪的锚点，再决定文字是否一起动。</li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>NIVA 导出的 PDF 和 SVG 能否保住文字、蒙版与颜色，桌面版何时落地。</li>
+<li>Rive 新校验对现有状态机的影响，以及最大的内嵌资产能否换成按需加载。</li>
+<li>Workflow 5.8 在真实队列里的等待状态和重复执行边界，既有 Vercel Pro 的构建分钟数。</li>
+<li>Yelp 是否上线平台可嵌入的备用原片，Antibody 是否公开片头的材质或字体制作细节。</li>
+</ul>
+<h2>● 已覆盖 / 避免重复</h2>
+<p class="mixed-script">本期已覆盖 NIVA、Rive CLI 1.11.0、Brad Frost 的设计系统公开示例、Insomnia Cookies、Impermanence、Workflow SDK 5.8、既有 Pro 团队构建计费。视频主卡为 Yelp《It Takes a Village》，Stash 新记《Blade Runner 2099》片头，HOOD Summit 仅作对照。</p>

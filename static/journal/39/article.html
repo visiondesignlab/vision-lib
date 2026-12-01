@@ -1,0 +1,67 @@
+
+<header>
+<h1>Vol.39 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-01 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Figma 把模板和自定义 Skills 的发布范围加到了工作区，这一档先向 Enterprise 开放。pen.dev 2.0 给桌面控制加了默认关闭的开关，Vercel 的远程桌面则把旁观和接手做成显式的控制状态。三项更新正好串起一次交付：模板先发给哪批人，评审在哪里看，真要试操作时控制权交给谁。把这三步写进评审流程，比再加一个 agent 入口更实在。</p>
+<h2>● Design Systems</h2>
+<h3>Publish templates and skills to a workspace</h3>
+<p class="mixed-script">11 月 30 日起，Figma 的 Enterprise 工作区可作为发布目标，覆盖 FigJam、Slides、Make 的模板及自定义 Skills，现有团队和组织范围仍可选。Figma 帮助文档写得很具体：发布到团队或工作区时，源文件须位于那个范围内的团队。Slides 用户还需要模板所在文件的查看权限，文件夹设为仅邀请时，能进工作区也未必看得见模板。</p>
+<figure><img alt="Figma 帮助中心演示的 Skill 发布入口，分为内部与社区" decoding="async" height="1080" loading="lazy" src="01.png" width="1920"/><figcaption>Figma 帮助中心演示的 Skill 发布入口，分为内部与社区</figcaption></figure>
+<p class="mixed-script">做跨团队评审模板，可以先用一个普通成员账号验收「能发现、能使用、找得到维护人」。Enterprise 工作区的实际分发和越权边界还没实测，先不下结论。</p>
+<p class="mixed-script">Figma 发布记录<a class="source-url" href="https://www.figma.com/release-notes/" rel="noopener noreferrer" target="_blank">https://www.figma.com/release-notes/</a> · Skills 发布说明<a class="source-url" href="https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma</a> · Slides 模板权限<a class="source-url" href="https://help.figma.com/hc/en-us/articles/24290529512471" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/24290529512471</a></p>
+<h2>● Products</h2>
+<h3>pen.dev 2.0.0</h3>
+<p class="mixed-script">桌面版终于可以用 Pages 管同一份稿里的独立画布。11 月 30 日的更新还让 agent 读评论、回复和恢复讨论线程，桌面 App 的查看与控制要到设置里打开，默认关闭。价目页的免费档每月有 5 天可和 agent 一起设计，页面标明可接自有订阅或 API key。</p>
+<p class="mixed-script">做评审时先把 agent 的职责放在整理评论和标记需要拍板的图层。碰到必须离开画布才能复查的操作，再打开桌面控制，约定由谁在场。系统权限、评论回写和计费天数还没实测，先不下结论。</p>
+<p class="mixed-script">pen.dev 2.0 更新记录<a class="source-url" href="https://www.pen.design/changelog#release-2026-11-30" rel="noopener noreferrer" target="_blank">https://www.pen.design/changelog#release-2026-11-30</a> · pen.dev 价目<a class="source-url" href="https://www.pen.design/pricing" rel="noopener noreferrer" target="_blank">https://www.pen.design/pricing</a></p>
+<h3>Skiss</h3>
+<p class="mixed-script">收网页素材的时候，Skiss 会把手机和桌面截图、字体、色值和页面区块一起记下来。官网公开演示能从截图旁直接切到区块与样式，也提供给 agent 读取的 MCP。免费档可存 50 个站点，30 天有 30 次 agent 调用。Pro 月付 10 美元或年付 99 美元，可保存局部元素，并把一组参考合成一份 <code>DESIGN.md</code>。</p>
+<figure><img alt="Skiss 官网的单站点界面，包含捕获画面和页面检查面板" decoding="async" height="1200" loading="lazy" src="02.jpg" width="1920"/><figcaption>Skiss 官网的单站点界面，包含捕获画面和页面检查面板</figcaption></figure>
+<p>官网预置样本能回看一个页面的字体、布局和截图。自己的动态状态与字体识别还没实测，先不下结论。眼下最对路的用法是把改版前的价目页留档，等上线后再把两个版本放到一起看。</p>
+<p class="mixed-script">Skiss 产品演示与价格<a class="source-url" href="https://skiss.co/" rel="noopener noreferrer" target="_blank">https://skiss.co/</a> · Chrome 扩展说明<a class="source-url" href="https://chromewebstore.google.com/detail/skiss/jhmejkdbceolcancplpicakgljjkpfhh" rel="noopener noreferrer" target="_blank">https://chromewebstore.google.com/detail/skiss/jhmejkdbceolcancplpicakgljjkpfhh</a></p>
+<h2>● Design Engineering</h2>
+<h3>Stream a Vercel Sandbox desktop to your browser</h3>
+<p class="mixed-script">Vercel 的开源 <code>screen-relay</code> 把 Sandbox 的 Linux 桌面送进浏览器。可以看着 agent 操作，也能由人接手，同一时间只有一方掌握键鼠。完整观看链接带访问 token，持有者可以查看和控制。工具是 Apache 2.0，Sandbox 的计算、内存和流量按平台方案计费，Hobby 有月度额度。</p>
+<figure><img alt="Vercel 官方演示，顶部标示当前操作者，右侧是 agent 终端" decoding="async" height="720" loading="lazy" src="03.jpg" width="1280"/><figcaption>Vercel 官方演示，顶部标示当前操作者，右侧是 agent 终端</figcaption></figure>
+<p>拖拽吸附、媒体编辑器的键盘焦点，这些细节要在运行时看。把当时的状态交给评审者接手一次，就省掉从头复现那几分钟。真要放进例会，端到端延迟和单次费用还没实测，先不下结论。</p>
+<p class="mixed-script">Vercel 公告<a class="source-url" href="https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser</a> · screen-relay 源码<a class="source-url" href="https://github.com/vercel-labs/screen-relay" rel="noopener noreferrer" target="_blank">https://github.com/vercel-labs/screen-relay</a> · Sandbox 计费<a class="source-url" href="https://vercel.com/docs/sandbox/pricing" rel="noopener noreferrer" target="_blank">https://vercel.com/docs/sandbox/pricing</a></p>
+<h3>A11yDetectBench</h3>
+<p class="mixed-script">这份 11 月 26 日的预印本拿 686 个可执行任务定义测浏览器 agent 的无障碍报告。每个任务固定页面状态、检查范围和匹配规则。给出具体控件及检查项时，模型能找到部分问题。藏起目标、扩大检查范围，或要求它列全问题时，结果就开始漏报或多报。</p>
+<figure><img alt="论文图 1，页面状态、检查提示、浏览器操作和报告匹配的关系" decoding="async" height="605" loading="lazy" src="04.png" width="1348"/><figcaption>论文图 1，页面状态、检查提示、浏览器操作和报告匹配的关系</figcaption></figure>
+<p class="mixed-script">文章里有个很好抄的评审写法。固定侧栏已打开这个起点，让测试者只用 Tab 走到折叠按钮，再记录可见焦点和键序。这样交回来的报告有一条同行能重走的路径。</p>
+<p class="mixed-script">研究论文<a class="source-url" href="https://borowiecki.dev/pdf/2611.35506" rel="noopener noreferrer" target="_blank">https://borowiecki.dev/pdf/2611.35506</a> · 评测任务与代码<a class="source-url" href="https://github.com/cckkq/A11yDetectBench" rel="noopener noreferrer" target="_blank">https://github.com/cckkq/A11yDetectBench</a></p>
+<h2>● Case Study</h2>
+<h3>Ésika</h3>
+<p class="mixed-script">Marina Willer 团队用定制的 Relais Display 做 Ésika 全大写字标，搭配几何无衬线 Hellix。品牌原有的红色仍在，补上四种取自水果与浆果的颜色。同一套识别里，Colorfix 和 ÉsikaPro 也各自有识别设计，图标延伸到 App 和社媒。</p>
+<figure><img alt="Pentagram 为 Ésika 制作的人像主视觉与新字标" decoding="async" height="935" loading="lazy" src="05.jpg" width="1500"/><figcaption>Pentagram 为 Ésika 制作的人像主视觉与新字标</figcaption></figure>
+<p>这个案例适合看颜色和字标怎么分工：母品牌靠字标和摄影风格维持识别，系列色用来分辨产品线。同一店铺里并排放几款商品时，这两层都得经得住缩到小卡。</p>
+<p class="mixed-script">Pentagram 项目页<a class="source-url" href="https://www.pentagram.com/work/esika" rel="noopener noreferrer" target="_blank">https://www.pentagram.com/work/esika</a></p>
+<h2>● Resources</h2>
+<h3>Vendôme Nouveau</h3>
+<p class="mixed-script">Production Type 重画了 1950 年代的法国衬线 Vendôme。新家族有 Caption、Text、Display 三档光学尺寸，也有三档字宽，共 126 款。Display 的锐角和开口更显眼，Caption 的形体更结实。官网标单款 €90 起，整套页面显示 €800。结账时桌面、Web、App 等授权要按用途选。</p>
+<figure><img alt="Production Type 的 Vendôme Nouveau 发布视觉，以书封呈现标题字" decoding="async" height="3002" loading="lazy" src="06.jpg" width="2400"/><figcaption>Production Type 的 Vendôme Nouveau 发布视觉，以书封呈现标题字</figcaption></figure>
+<p>做编辑型产品可以先让标题和正文各用对用途的字形，再看卡片里那行细注释。只拿标题的同一款字缩到脚注，最先消失的是那些好看的细节。</p>
+<p class="mixed-script">Production Type 字体说明<a class="source-url" href="https://productiontype.com/font/vendome-nouveau/vendome-nouveau-text" rel="noopener noreferrer" target="_blank">https://productiontype.com/font/vendome-nouveau/vendome-nouveau-text</a> · 样式与授权选择<a class="source-url" href="https://productiontype.com/buy/vendome-nouveau?styles=vendomenouveautext-medium" rel="noopener noreferrer" target="_blank">https://productiontype.com/buy/vendome-nouveau?styles=vendomenouveautext-medium</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>All Better</h3>
+<p class="mixed-script">Jim Stoten 最初为波兰 Kinomural 的建筑投影做了一段 GIF，再用约 20 个 GIF 和转场串成 2 分 55 秒的短片，音乐也由他自己创作和演奏。作者发布的静帧里，粉色乐手伸向合成器，矩形分区、重复圆钮和小色块让密集面板依然有层次。另一张把角色藏进大块叶形，器材仍是画面的识别点；两张都用细线和平涂维持读图节奏。本次按作者访谈与静帧拆解，播放器未能载入。</p>
+<figure data-film-source="https://vimeo.com/1229090798"><img alt="Jim Stoten 原始静帧，粉色乐手与彩色合成器面板" decoding="async" height="1200" loading="lazy" src="07.png" width="1600"/><figcaption>Jim Stoten 原始静帧，粉色乐手与彩色合成器面板</figcaption></figure>
+<p>给产品引导做动效时，可以先画三段各自能循环的小场景。让角色的手或道具固定在同一个位置，再试一次硬切和一次形状接续。把每段单独缩到手机宽度看，先确认动作能读出来，再决定串成片时哪一幕要多停一拍。</p>
+<p class="mixed-script">原片｜Vimeo<a class="source-url" href="https://vimeo.com/1229090798" rel="noopener noreferrer" target="_blank">https://vimeo.com/1229090798</a> · Jim Stoten 作品页<a class="source-url" href="https://jim-stoten.com/all-better/" rel="noopener noreferrer" target="_blank">https://jim-stoten.com/all-better/</a> · Stash 访谈<a class="source-url" href="https://www.stashmedia.tv/jim-stoten-is-feeling-all-better-thanks-for-asking/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/jim-stoten-is-feeling-all-better-thanks-for-asking/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">首页和 WordPress 列表新增《All Better》，另回看两条近期案例的制作细节。</p>
+<ul>
+<li><strong>All Better</strong> · 2D 独立动画 · 已升级为今日主卡。Stash<a class="source-url" href="https://www.stashmedia.tv/jim-stoten-is-feeling-all-better-thanks-for-asking/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/jim-stoten-is-feeling-all-better-thanks-for-asking/</a></li>
+<li><strong>Foldable Fun</strong> · 3D 产品发布片 · FOREAL 透露从铅笔草图到最终渲染只有两周。赶类似档期，可以先锁定折叠动作、侧面角度和遮挡关系，再出其余镜头。Stash<a class="source-url" href="https://www.stashmedia.tv/foldable-fun-foreal-launches-samsung-galaxy-z-fold8/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/foldable-fun-foreal-launches-samsung-galaxy-z-fold8/</a> · 原片<a class="source-url" href="https://vimeo.com/1250343877" rel="noopener noreferrer" target="_blank">https://vimeo.com/1250343877</a></li>
+<li><strong>It Takes a Village</strong> · 2D 品牌片 · Panic 用积木接转场，宠物另用逐帧动画。移动端活动页可以让卡片沿用一种位移，只给角色的反应单独加细节。Stash<a class="source-url" href="https://www.stashmedia.tv/been-there-hired-that-new-yelp-campaign-film-by-panic/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/been-there-hired-that-new-yelp-campaign-film-by-panic/</a> · 原片<a class="source-url" href="https://vimeo.com/1244245195" rel="noopener noreferrer" target="_blank">https://vimeo.com/1244245195</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>用一个普通成员席位复核 Figma 工作区模板的可见性，再看源文件移动后发布关系怎么处理。</li>
+<li>关注 pen.dev 桌面控制撤销后的状态，以及 screen-relay 由旁观切到接手时的焦点保持。</li>
+<li>Stash 优先看有可播放原片和制作过程的短片，尤其是从循环素材扩展到多个版位的案例。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<p class="mixed-script">本期登记 Figma 工作区发布、pen.dev 2.0、Skiss、Vercel 桌面串流、A11yDetectBench、Ésika 和 Vendôme Nouveau。视频已覆盖 Jim Stoten《All Better》，Stash 另记 FOREAL 的两周制作周期和 Panic 的积木转场。等新制作资料、权限变化或实测结果再回访。</p>
