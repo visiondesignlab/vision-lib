@@ -1,0 +1,324 @@
+[
+  {
+    "sourcePath": "../contact_sheets/06_porsche-no-small-dreams_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/06_porsche-no-small-dreams_selected_keyframes.jpg",
+    "driveFileId": "1aTkM8Wle7oOTIdUzunin5kiPJsp5FmCx",
+    "size": 719862,
+    "sha256": "15675dd13c59d13f6cef863f83a934e9e86446777515790bc470983db848ffc6"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K01_00-00-500.jpg",
+    "localPath": "assets/keyframes/K01_00-00-500.jpg",
+    "driveFileId": "1eNF9BjQYojtUN_Wd36rygb9heAxo3adg",
+    "size": 124980,
+    "sha256": "2babc26f4822439035554e0a3a1928b3e7f968b4e552b1c86843eb51c8f6f231"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K02_00-03-000.jpg",
+    "localPath": "assets/keyframes/K02_00-03-000.jpg",
+    "driveFileId": "1TRzQpFQMO-ikzP66a48enMHwksQLZ5-m",
+    "size": 229963,
+    "sha256": "3471e6b37a2503305a9868de84a1cb2b38bfefef3752c6ea9bf35b050db38deb"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K03_00-07-000.jpg",
+    "localPath": "assets/keyframes/K03_00-07-000.jpg",
+    "driveFileId": "1CDV3kDPBWtDSMhWnXZMTty6XYHWG5Ebu",
+    "size": 176934,
+    "sha256": "2879396dd7c6fa5b00c08cbaad5c7f7a0a6a496f0f12812beabc471b85422430"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K04_00-10-000.jpg",
+    "localPath": "assets/keyframes/K04_00-10-000.jpg",
+    "driveFileId": "1_XUc0bXGknrMqf02MdW9mp6SoPqPI0jU",
+    "size": 180437,
+    "sha256": "88510c6350b9085b0cc0b88db78f0258f62fc30397aa074b3e4e2b133f5d8387"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K05_00-14-000.jpg",
+    "localPath": "assets/keyframes/K05_00-14-000.jpg",
+    "driveFileId": "1dDpRyrOj64bYjA78gvMNobhqmLfMT8V2",
+    "size": 193853,
+    "sha256": "87d5fd32edc7398e77e5213fa98ab6eaa9fd5bf9698059e7fd164adb41949dc4"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K06_00-17-000.jpg",
+    "localPath": "assets/keyframes/K06_00-17-000.jpg",
+    "driveFileId": "1w-0uqYvKcAsDuBsU7-oAdV0o4ET0M2mf",
+    "size": 150112,
+    "sha256": "a5f362603886a3d2a3ec12d313f016ccfa8cdb1351482b76e674808d89af1c16"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K07_00-21-000.jpg",
+    "localPath": "assets/keyframes/K07_00-21-000.jpg",
+    "driveFileId": "1glCiAGAWi5YEmxT5Oh9rXgXYzC9Hrzgj",
+    "size": 63700,
+    "sha256": "5d1a4d5dc99ace59cb2ab7aa3693fb014871308a199ddb78781c67d0fd7ac811"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K08_00-24-000.jpg",
+    "localPath": "assets/keyframes/K08_00-24-000.jpg",
+    "driveFileId": "1twt_DIP8O9scJY7mH_5PLlJjuTFjMuXj",
+    "size": 120342,
+    "sha256": "f2a58750adfeb09e128c15ec54569db9eba903c270d17737b22b3de247a258b2"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K09_00-26-000.jpg",
+    "localPath": "assets/keyframes/K09_00-26-000.jpg",
+    "driveFileId": "14STKAP2ijMNcBHxE90Ux_rWpitvvrIoA",
+    "size": 204757,
+    "sha256": "6ceb67cd595da3d3b88b8f1f0e588567fcac3b3135ae14568590a31590da4883"
+  },
+  {
+    "sourcePath": "../keyframes/06_porsche-no-small-dreams/K10_00-28-000.jpg",
+    "localPath": "assets/keyframes/K10_00-28-000.jpg",
+    "driveFileId": "17YlKMs9Xi6Or2N6R6smcdMC7S2SNBrXF",
+    "size": 55461,
+    "sha256": "5fe29df16e576a4524a8fca077414199b1d554bb61a307030800d624d5542f07"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_001_00-00-00.348.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.348.jpg",
+    "driveFileId": "1bP_aXOVgJC4LmJGmzhWfxrJHbtCce5Lx",
+    "size": 104904,
+    "sha256": "3dac415618da9d23dc47fbe59773ae3ceae5f3dd09811fee0ec860470c556054"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_002_00-00-01.360.jpg",
+    "localPath": "assets/frames/shot_002_00-00-01.360.jpg",
+    "driveFileId": "1r5vfcAvOm90zs22WJBgwJzW9UEQmVI7c",
+    "size": 99709,
+    "sha256": "96c91b69ac0917103aaa92d1b1c21abe580cc6eec8f9efcd2b86147c70d656ea"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_003_00-00-02.432.jpg",
+    "localPath": "assets/frames/shot_003_00-00-02.432.jpg",
+    "driveFileId": "1wHLjvJ8P2I8AxgMF9TfacVH_JUHLaE3B",
+    "size": 74829,
+    "sha256": "2906dc9159a88dd33859317b049223fb89b7a771af4fe9e2bdec0ecb378a0e02"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_004_00-00-03.190.jpg",
+    "localPath": "assets/frames/shot_004_00-00-03.190.jpg",
+    "driveFileId": "1NOVpn4-b9x007hwiIumlGNhOH2se-fcr",
+    "size": 90488,
+    "sha256": "e5be10d026c22bab8182c89f1061a103fce4cb9aa74120a58c074e21e0b36a83"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_005_00-00-03.848.jpg",
+    "localPath": "assets/frames/shot_005_00-00-03.848.jpg",
+    "driveFileId": "1a5E3FMd45daesSxK7Um8qlihY4tIOkiD",
+    "size": 97389,
+    "sha256": "533739f9894b89dcddb568bfdeef6092ef61768af2bacadee2a8eb2498dd7b84"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_006_00-00-04.575.jpg",
+    "localPath": "assets/frames/shot_006_00-00-04.575.jpg",
+    "driveFileId": "1h2UaanaTjR1lls3Bq_4WmHHtadq70Kib",
+    "size": 84204,
+    "sha256": "946c24296f44110f5fc3eb8fa05be8d169db34571b43cd7dd2911073c366967d"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_007_00-00-05.383.jpg",
+    "localPath": "assets/frames/shot_007_00-00-05.383.jpg",
+    "driveFileId": "1NWA9i_q1j443Lo0PnwvFhUBt-s-TCZAb",
+    "size": 106672,
+    "sha256": "ad366c65d3b14d73c59031ef70891dae748f8d28da9fcac2afe50b5f6237daa9"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_008_00-00-07.300.jpg",
+    "localPath": "assets/frames/shot_008_00-00-07.300.jpg",
+    "driveFileId": "1jDPue_w7pLQSSqO3TEl5CNPCLcb71egW",
+    "size": 161249,
+    "sha256": "011df16c1ea8c74af5c2eaa9cb20880e9cbd7a54729ea5ae8b6f25aa0b6b21cf"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_009_00-00-08.377.jpg",
+    "localPath": "assets/frames/shot_009_00-00-08.377.jpg",
+    "driveFileId": "1yuvDGg1mcC_oHLTb0isEDv2kg1mMr-4n",
+    "size": 143366,
+    "sha256": "bbef1734c200471edddd9ff8cb8192960b855a81a494afa829f044bcf5c4e0e3"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_010_00-00-08.742.jpg",
+    "localPath": "assets/frames/shot_010_00-00-08.742.jpg",
+    "driveFileId": "1nFUkvhqDC-rF3t4l6woJUIoiBc0x2YAK",
+    "size": 114267,
+    "sha256": "3a2e5ce6693a6b23a07edc73addccc22370c2494c994d017073b5d94e2835125"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_011_00-00-09.285.jpg",
+    "localPath": "assets/frames/shot_011_00-00-09.285.jpg",
+    "driveFileId": "1ofKqO_1Ie2jUPYM5XEYbKsHfC_apqWY6",
+    "size": 110991,
+    "sha256": "46c98697f64daca624642e9da5edfa942c6cc1cbbf35b0247bb9df2df28385a6"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_012_00-00-09.877.jpg",
+    "localPath": "assets/frames/shot_012_00-00-09.877.jpg",
+    "driveFileId": "1xRpCIHUR7c7zQrBFhQeiRsQGWcZdzQXL",
+    "size": 181645,
+    "sha256": "045df29d897d4a207558d7b3293fe20b1e3594513c845ca803c87356f1ef3d9e"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_013_00-00-10.242.jpg",
+    "localPath": "assets/frames/shot_013_00-00-10.242.jpg",
+    "driveFileId": "1BaeD51VgyX64fUebxkHy2cHgwvuPmHXk",
+    "size": 171018,
+    "sha256": "833fac3bbbaa8fd813867ba0f0a705aa97cf0a9a18f73c2500e673a294946667"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_014_00-00-10.753.jpg",
+    "localPath": "assets/frames/shot_014_00-00-10.753.jpg",
+    "driveFileId": "15vz6pPItE9CHofyaBLVwxwtJPoq72Zh_",
+    "size": 177080,
+    "sha256": "ca2bb42f537adedec71621ffbc90c6608a0154c1e9bcfa786e1bdd4fde0effe0"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_015_00-00-11.388.jpg",
+    "localPath": "assets/frames/shot_015_00-00-11.388.jpg",
+    "driveFileId": "1V1kb7WNOCLa_eOzNKHS_WfGa7x7wt2CK",
+    "size": 107481,
+    "sha256": "07de07e89442476c46bd59a737112513cd04121c9f210a0b6ba22631979bd438"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_016_00-00-11.940.jpg",
+    "localPath": "assets/frames/shot_016_00-00-11.940.jpg",
+    "driveFileId": "1pOsZxSYYf9EG5f5R5bamubN1M56Oq2uV",
+    "size": 152784,
+    "sha256": "311de21a0ba579ea9342b9818e2b5c0118ccb95ed197c75781a4f8551c2daaa4"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_017_00-00-12.472.jpg",
+    "localPath": "assets/frames/shot_017_00-00-12.472.jpg",
+    "driveFileId": "1iPkY-x5LOZIrrdfiImDynHUin3Lne-PR",
+    "size": 110901,
+    "sha256": "91122b3cd616100277afe0e3dd6adb29514145d2264ff656a80555dfa489680f"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_018_00-00-13.087.jpg",
+    "localPath": "assets/frames/shot_018_00-00-13.087.jpg",
+    "driveFileId": "1mqcMHhgDl6cYykp8_tfopt9_47XGyrdR",
+    "size": 154205,
+    "sha256": "6b6200185a3bc5631f1282192bb238438a8fd3172a65f6e469e2e8dd6c2c2fd8"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_019_00-00-13.627.jpg",
+    "localPath": "assets/frames/shot_019_00-00-13.627.jpg",
+    "driveFileId": "10zsd2Rs3bcw3LAPnZW1Im5n3i498-OBg",
+    "size": 131593,
+    "sha256": "d71a2175b40fedff809fe1f96ea1118f5a4bd04465821f7eb360084f149beb82"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_020_00-00-13.960.jpg",
+    "localPath": "assets/frames/shot_020_00-00-13.960.jpg",
+    "driveFileId": "1KG-tgQmC5ubRWaANxBTkio-bbQR3efEz",
+    "size": 181280,
+    "sha256": "61d5061c0bdf8a312979c749c5b6d6251cf630e4766ff8fdb954b9fe175b155b"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_021_00-00-14.293.jpg",
+    "localPath": "assets/frames/shot_021_00-00-14.293.jpg",
+    "driveFileId": "16z6tXI-Nd_Pd2LC_TraJA6A1U_lo7oE5",
+    "size": 115438,
+    "sha256": "aa1db05573663853cb4f7ec55eccf20604f7bf80cd1720dc5ba488aeaa98b987"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_022_00-00-14.658.jpg",
+    "localPath": "assets/frames/shot_022_00-00-14.658.jpg",
+    "driveFileId": "1UmOF3Ppyx7JulFSKUiYKZ2idyu0JD3td",
+    "size": 97187,
+    "sha256": "120ee48f9735517537af1635445f0349e6099f139c41e2b06e963d2523c62bca"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_023_00-00-15.075.jpg",
+    "localPath": "assets/frames/shot_023_00-00-15.075.jpg",
+    "driveFileId": "1t7U6LMzkFTZittvvIaTQKrvU67_ygwQW",
+    "size": 183196,
+    "sha256": "164be6fe2ad05969e9094cc4ec7a6a551f8ee6748aced1217119d5a4713357c4"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_024_00-00-15.492.jpg",
+    "localPath": "assets/frames/shot_024_00-00-15.492.jpg",
+    "driveFileId": "1QYyRlx8KEYoMJ5haX3W5k_y_BxZlJl4J",
+    "size": 105870,
+    "sha256": "a47c234a5c1a8976834d593f11eb6c1887083cef578e1dbb7845df2112c887ac"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_025_00-00-16.130.jpg",
+    "localPath": "assets/frames/shot_025_00-00-16.130.jpg",
+    "driveFileId": "1Haoo6sYdW9HrzlqjscBeXueczImKB1nj",
+    "size": 189572,
+    "sha256": "cdcc9153d20f748783c88b4769eeddadb61bc53b78a1e57baf234cc232457fe5"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_026_00-00-16.940.jpg",
+    "localPath": "assets/frames/shot_026_00-00-16.940.jpg",
+    "driveFileId": "1rxy_V-ZZyno7PjEkjHGSdlQE3T8ejIWr",
+    "size": 125606,
+    "sha256": "3d06d87e1a570bd4ca71d3e4e1ec0c090f89cf9ab3c574afb96b3861de7397ec"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_027_00-00-17.800.jpg",
+    "localPath": "assets/frames/shot_027_00-00-17.800.jpg",
+    "driveFileId": "1XQIq5xkQZOsyRBXkgPjCCLzITsNPAyU2",
+    "size": 115387,
+    "sha256": "56d09e155341421617bcc7c01fda00907027bc77ec2b8ccf17133d6ca5d8042c"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_028_00-00-20.610.jpg",
+    "localPath": "assets/frames/shot_028_00-00-20.610.jpg",
+    "driveFileId": "1u-2-5KKWd8YKctLbmOHAHfR-JsY4oNac",
+    "size": 63099,
+    "sha256": "51add533610e75d74d1a44bb78ad0f534686ed7f71477bc2c73cb5a58654365f"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_029_00-00-21.883.jpg",
+    "localPath": "assets/frames/shot_029_00-00-21.883.jpg",
+    "driveFileId": "18rPXWlUxHeYfiotez90A8stHs9S8a5SZ",
+    "size": 92490,
+    "sha256": "c298a01b699027874c400b55c1e6fb3e95dcc048e3e047c6a58d0a759f1a19d1"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_030_00-00-23.023.jpg",
+    "localPath": "assets/frames/shot_030_00-00-23.023.jpg",
+    "driveFileId": "1O9UxDiZeMjoUE56gcrxt0k3Zhl4TSWI5",
+    "size": 119882,
+    "sha256": "7b833c04149b143da2ad65e42892e1af3b4e4a86aa1e58eaad2f4ec4f8950299"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_031_00-00-23.492.jpg",
+    "localPath": "assets/frames/shot_031_00-00-23.492.jpg",
+    "driveFileId": "1Btt1nTNEo6C9bqP0qEFhwlNBNBMtaGWj",
+    "size": 125251,
+    "sha256": "d86686d83f47e9bd202a64f2ec70068220d77561061e4b7b62cfddcbfe31f394"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_032_00-00-24.067.jpg",
+    "localPath": "assets/frames/shot_032_00-00-24.067.jpg",
+    "driveFileId": "1_8fZ8FfUH0lzQr5jiQpFN55zbWFYXXGy",
+    "size": 102693,
+    "sha256": "67d166075bc357b50fbf624550e17552d7b9659a6dddf93a7653e507fb541c8d"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_033_00-00-24.900.jpg",
+    "localPath": "assets/frames/shot_033_00-00-24.900.jpg",
+    "driveFileId": "16pQ6rWJWbC23u3egZN7Fvmveb4IFc7vb",
+    "size": 90050,
+    "sha256": "aea04b057bfc3adeeffd854149094b49b237de2a082c76a4137b86a60932e990"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_034_00-00-25.967.jpg",
+    "localPath": "assets/frames/shot_034_00-00-25.967.jpg",
+    "driveFileId": "1qY0ZOTKq0bJ7IrD430yO7GRZ_phDeF2x",
+    "size": 185020,
+    "sha256": "854e4c53ce1035d34b01c5db8a27e56e9366026b533cc7a2a5aab6c4f9992994"
+  },
+  {
+    "sourcePath": "../frames/06_Porsche_-_No_Small_Dreams_-_Transform_The_Everyday_638833002/shot_035_00-00-27.717.jpg",
+    "localPath": "assets/frames/shot_035_00-00-27.717.jpg",
+    "driveFileId": "132-8TDkJceO2kF5kuVpve4VV8xWTIzVJ",
+    "size": 52692,
+    "sha256": "259a19adf589d683fecf650b9e6be7a4f27ed1ab232521794367ea78fb2a71de"
+  }
+]

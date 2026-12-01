@@ -1,0 +1,66 @@
+
+<header>
+<h1>Vol.38 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-11-30 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Kite 的桌面画布能打开网页，也能把代码库组件带进设计稿，个人 Pro 月付每位编辑 20 美元，自带 agent 另计。Magic Patterns 开始从粘贴的 Figma frame 读取图层和素材，仍要通过自己的 Figma 账号授权。Re:Form 则把最高 1 亿三角面的雕刻能力给了免费用户，导出常用网格格式和商用权归 Pro。看这三款工具，演示时顺手只是第一关，真正要验的是一个旧页面带着组件、权限和源文件走一趟，回来还能不能接着改。</p>
+<h2>● Products</h2>
+<h3>Kite</h3>
+<p class="mixed-script">Kite 11 月 26 日更新 Mac 和 Windows 版，画布可以直接打开页面，按桌面、平板和手机尺寸浏览，选区可以带回成可编辑图层或图片。登录状态由用户选取，官方称这些凭据保留在本机。另一个入口允许 agent 引入代码库组件，复制为 React 时引用项目里的组件及属性。</p>
+<figure><img alt="Kite 更新展示的桌面与手机网页画布" decoding="async" height="900" loading="lazy" src="01.png" width="1600"/><figcaption>Kite 更新展示的桌面与手机网页画布</figcaption></figure>
+<p class="mixed-script">免费版有 3 个文件、每天 100 次 agent actions。Pro 月付每位编辑 20 美元，Kite 不另售 AI credits，模型用量走自带 agent。判断能不能进团队流程时，先拿自己的表单试：检查 React 输出是否保留原组件的导入路径，再按 Tab 跑一遍焦点和校验状态。授权范围与实际导出还没实测，先不下结论。</p>
+<p class="mixed-script">Kite 更新记录<a class="source-url" href="https://kite.new/changelog" rel="noopener noreferrer" target="_blank">https://kite.new/changelog</a> · Kite 价目<a class="source-url" href="https://kite.new/pricing" rel="noopener noreferrer" target="_blank">https://kite.new/pricing</a></p>
+<h3>Paste a Figma frame into a project</h3>
+<p class="mixed-script">Magic Patterns 这次认得剪贴板里 Figma frame 的来源。粘进项目聊天后，它以 frame 名称显示在输入框里，再用已连接的 Figma 账号读取图片、图层、文字和样式。一次能带多个 frame。Starter 为每工作区每月 20 美元、共享 1,000 credits，Business 为每月 100 美元、共享 5,000 credits，两档可加不限量成员。</p>
+<figure><img alt="官方演示中 Figma frame 以名称标签出现在聊天输入框" decoding="async" height="1790" loading="lazy" src="02.jpg" width="2720"/><figcaption>官方演示中 Figma frame 以名称标签出现在聊天输入框</figcaption></figure>
+<p class="mixed-script">拿这功能做多屏原型时，可以同时给默认、空白、报错三张 frame。分别点开生成结果才能看出 agent 是沿用了三套状态，还是把它们拼成三张静态稿。失败重跑怎么扣、引用的组件能否完整保留，还没实测，先不下结论。</p>
+<p class="mixed-script">Magic Patterns 更新记录<a class="source-url" href="https://www.magicpatterns.com/docs/documentation/feature-releases/changelog#2026-11-25" rel="noopener noreferrer" target="_blank">https://www.magicpatterns.com/docs/documentation/feature-releases/changelog#2026-11-25</a> · Figma 接入说明<a class="source-url" href="https://www.magicpatterns.com/docs/documentation/importing/figma" rel="noopener noreferrer" target="_blank">https://www.magicpatterns.com/docs/documentation/importing/figma</a> · Magic Patterns 价目<a class="source-url" href="https://www.magicpatterns.com/pricing" rel="noopener noreferrer" target="_blank">https://www.magicpatterns.com/pricing</a></p>
+<h3>Re:Form Sculpt 0.9.4 Beta</h3>
+<p class="mixed-script">11 月 28 日的 0.9.4 放开了全部雕刻工具和最高 1 亿三角面的上限，免费版可存本地 .clay 项目，也可输出无水印渲染图。免费档只限个人非商用，公告还写明 Re:Form 可查看免费档作品，经署名后用于图库或社媒。Pro 每月 9.99 美元或每年 99 美元，包含私密项目、OBJ／STL／GLB／FBX 导出和商用许可。要交客户网格文件，这个成本从第一天就得算进去。</p>
+<figure><img alt="Re:Form 官方网格展示图，观察头部雕刻的拓扑密度" decoding="async" height="630" loading="lazy" src="03.png" width="1200"/><figcaption>Re:Form 官方网格展示图，观察头部雕刻的拓扑密度</figcaption></figure>
+<p class="mixed-script">上一个版本还有个可以借走的实现：为视口里不到几个像素的三角形降低绘制细分，画笔、存档和成片仍用原细节。官方在 GTX 1070 上测得全模入镜时 GPU 耗时由 13.1 ms 降至 0.26 ms，该模式有网格和显示模式限制。导入外部扫描件的表现还没实测，先不下结论。</p>
+<p class="mixed-script">0.9.4 发布说明<a class="source-url" href="https://reformsculpt.com/blog/whats-new-reform-0-9-4-beta" rel="noopener noreferrer" target="_blank">https://reformsculpt.com/blog/whats-new-reform-0-9-4-beta</a> · 0.9.3 视口细节<a class="source-url" href="https://reformsculpt.com/blog/whats-new-reform-0-9-3-beta" rel="noopener noreferrer" target="_blank">https://reformsculpt.com/blog/whats-new-reform-0-9-3-beta</a> · 现行价目<a class="source-url" href="https://reformsculpt.com/pricing" rel="noopener noreferrer" target="_blank">https://reformsculpt.com/pricing</a></p>
+<h2>● Case Study</h2>
+<h3>Denver Design District</h3>
+<p class="mixed-script">Denver Design District 的标记叠了三个 D，每层缩小三分之一，单独能当标志，铺开也能框住照片和材质。Wunder Werkz 与 Erin Anderson 为它做了 DDD Standard，字形从建筑和家具的轮廓取线索。这是既有更新的案例回看。</p>
+<figure><img alt="DDD Standard 官方字形表，展示 337 个 glyph" decoding="async" height="2160" loading="lazy" src="04.png" width="3840"/><figcaption>DDD Standard 官方字形表，展示 337 个 glyph</figcaption></figure>
+<p>有用的是规则足够少，做大楼导视和做网站的团队可以用同一个几何关系交接。落到目录图标这种小场景时，先留字形和轮廓，别把照片也塞进那三层里。</p>
+<p class="mixed-script">Denver Design District 品牌手册<a class="source-url" href="https://www.denverdesign.com/brand-refresh" rel="noopener noreferrer" target="_blank">https://www.denverdesign.com/brand-refresh</a> · Erin Anderson<a class="source-url" href="https://www.eandsn.com/" rel="noopener noreferrer" target="_blank">https://www.eandsn.com/</a></p>
+<h3>Further Together</h3>
+<p class="mixed-script">Propagande 在自己的工作室案例里拆过一次页面入场。遮罩约 1.6 秒退完，字标逐字升起用了约 2.3 秒。大色块负责露出内容，字标可以在页面已经露出来后继续走完。</p>
+<figure><img alt="Propagande 官网视觉中的颗粒纹理与字标" decoding="async" height="630" loading="lazy" src="05.jpg" width="1200"/><figcaption>Propagande 官网视觉中的颗粒纹理与字标</figcaption></figure>
+<p>这组时间差可以直接用来审首屏动效：先标出内容和链接在哪一帧可见、可聚焦，再给字标慢慢停稳。首次进入和二次访问可以用不同的时长。</p>
+<p class="mixed-script">Propagande 制作访谈<a class="source-url" href="https://tympanus.net/codrops/2026/11/20/further-together-inside-propagande/" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/2026/11/20/further-together-inside-propagande/</a> · 工作室官网<a class="source-url" href="https://www.propagande.studio/" rel="noopener noreferrer" target="_blank">https://www.propagande.studio/</a></p>
+<h2>● Articles</h2>
+<h3>The CSS caret-* properties and custom caret accessibility</h3>
+<p class="mixed-script">Sara Soueidan 把输入框里的插入光标和网页键盘浏览时的导航光标分开看。全局改 <code>caret-color</code>，部分浏览器会连网页导航光标一起改色，跑过链接和深底区块时对比度会变。</p>
+<figure><img alt="Sara Soueidan 原文的输入焦点示例，展示边框与插入光标的关系" decoding="async" height="628" loading="lazy" src="06.png" width="2316"/><figcaption>Sara Soueidan 原文的输入焦点示例，展示边框与插入光标的关系</figcaption></figure>
+<p>如果品牌色要用在编辑器里，样式先收进输入框和可编辑区域。系统的「停止光标闪烁」与网页的减少动态效果是两项偏好，做自定义闪烁时要能单独关掉。</p>
+<p class="mixed-script">Sara Soueidan 原文<a class="source-url" href="https://www.sarasoueidan.com/blog/caret-styling-accessibility/" rel="noopener noreferrer" target="_blank">https://www.sarasoueidan.com/blog/caret-styling-accessibility/</a> · CSS Basic User Interface 草案<a class="source-url" href="https://drafts.csswg.org/css-ui-4/#insertion-caret" rel="noopener noreferrer" target="_blank">https://drafts.csswg.org/css-ui-4/#insertion-caret</a></p>
+<h3>An Infinite Carousel of Cloth Posters with WebGPU</h3>
+<p class="mixed-script">Jesper Landberg 把海报当作布片来算。滚动带动中间固定点，边缘随后垂回去。展开详情时，被点击的位置先抬起，正文在运动中贴进布料纹理，停下时恢复平面排版，静止时停止绘制。</p>
+<figure><img alt="Jesper Landberg 公开演示中的布料海报轮播" decoding="async" height="1080" loading="lazy" src="07.jpg" width="1532"/><figcaption>Jesper Landberg 公开演示中的布料海报轮播</figcaption></figure>
+<p class="mixed-script">这套手感适合陈列页。原 demo 依赖 WebGPU、没有降级，还接管了滚动。产品页要试这条路，先让正常的海报列表和详情链接能独立走通，再把布料层接到支持的设备上。触屏与键盘一起用的表现还没实测，先不下结论。</p>
+<p class="mixed-script">作者制作拆解<a class="source-url" href="https://tympanus.net/codrops/2026/11/17/cloth-posters-webgpu/" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/2026/11/17/cloth-posters-webgpu/</a> · 作者演示<a class="source-url" href="https://on.design/community/7918eb82-3ec1-4413-abef-5c7be7c930d2" rel="noopener noreferrer" target="_blank">https://on.design/community/7918eb82-3ec1-4413-abef-5c7be7c930d2</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Mercedes-Benz — Club Black</h3>
+<p class="mixed-script">V3 Visuals 做概念与创意指导，Styleframe 做 CGI 和制作，拿 Mercedes-AMG ONE 与 Club Black 香水做了一支 31 秒概念片。片头低亮度，瓶身徽标只露一圈细边，几秒后同样的红光勾到车身上。中段拉高速度，用隧道灯带和轮毂近景切换远近。约第 28 秒，车和瓶终于同框，收紧运动，把白色衬线字留在上方暗区给人读完。制作方将它标为独立概念作品。</p>
+<figure data-film-source="https://vimeo.com/1251012529"><img alt="Stash 刊登的成片静帧，红色灯带把视线拉向汽车" decoding="async" height="1080" loading="lazy" src="08.jpg" width="1920"/><figcaption>Stash 刊登的成片静帧，红色灯带把视线拉向汽车</figcaption></figure>
+<p>最适合借的是换对象时保住一条线索。先拿两件手边的产品做一版六秒分镜，沿用相同的高光方向和明暗节拍，最后只换材质和标题。分别裁 16:9 与 9:16，看看轮廓、品名能否各自站住。</p>
+<p class="mixed-script">成片｜Vimeo<a class="source-url" href="https://vimeo.com/1251012529" rel="noopener noreferrer" target="_blank">https://vimeo.com/1251012529</a> · Styleframe 制作过程<a class="source-url" href="https://vimeo.com/1250646338" rel="noopener noreferrer" target="_blank">https://vimeo.com/1250646338</a> · Stash 制作记录<a class="source-url" href="https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">首页与 WordPress 列表新增一条，其余两条回看制作细节。</p>
+<ul>
+<li><strong>Mercedes-Benz — Club Black</strong> · CG 概念片 · 已升级为今日主卡。Stash<a class="source-url" href="https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/</a></li>
+<li><strong>The Stash x OFFF Montreal 2026 Panel Follow-Up Part 2</strong> · 动效制作 · PJ Richardson 提到会尽早用可测的记录追踪工作室进度和财务。小团队可以先记录每轮修改的往返时间，下一次报价就知道时间花在了哪里。Stash 圆桌后记<a class="source-url" href="https://www.stashmedia.tv/the-stash-x-offf-montreal-2026-panel-follow-up-part-2/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/the-stash-x-offf-montreal-2026-panel-follow-up-part-2/</a></li>
+<li><strong>Technological, Precise &amp; Open</strong> · 产品发布片 · Wix 用暗色界面接上亮色品牌系统，两种明度在同一支片里有清楚分工。产品页可以给 UI 实操镜头留足原色，把高饱和背景放在切场和片尾。Stash 制作记录与原片<a class="source-url" href="https://www.stashmedia.tv/technological-precise-open-wix-launches-studio-two/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/technological-precise-open-wix-launches-studio-two/</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Kite 的 React 输出能否稳定引用已有组件，Magic Patterns 从多个 Figma frame 生成的结果能否守住空状态和错误态。</li>
+<li>Re:Form 选一套自有测试网格，比较源项目、分享页和 GLB 导出的材质与许可边界。</li>
+<li>Stash 后续优先看能对照成片、过程和竖屏裁切的产品动态案例。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<p class="mixed-script">今天登记 Kite、Magic Patterns 的 Figma 粘贴、Re:Form 0.9.4、Denver Design District、Propagande、CSS 光标与 WebGPU 布料海报。视频主卡是 V3 Visuals 与 Styleframe 的《Club Black》。Stash 另外回看 OFFF Montreal 的进度记录和 Wix Studio Two 的明度分工，后续有新制作材料再更新。</p>

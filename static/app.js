@@ -558,6 +558,7 @@ async function renderPlayground() {
 }
 const isBrandAssetsRoute = () => /^\/assets\/brand\/?$/.test(routePath());
 const isDesignAssetsRoute = () => routePath() === '/assets/design';
+const isDesignFilesRoute = () => routePath() === '/assets/files';
 const isJournalRoute = () => routePath() === '/journal';
 let academyRequest = 0;
 async function renderAcademyPage() {
@@ -636,6 +637,28 @@ async function renderDesignAssetPage() {
     }
   }
 }
+let designFilesView, designFilesLoading;
+async function renderDesignFiles() {
+  app.dataset.view = 'assets:files';
+  setNav('design-files');
+  document.title = '设计文件 · Vision Lab';
+  try {
+    if (!designFilesView) {
+      app.innerHTML = emptyState({icon:'time', title:'正在读取设计目录', description:'请稍候，正在整理文件与页面。', busy:true});
+      designFilesLoading ||= import(sitePath('/static/assets/design-files.js')).then(module => module.createDesignFiles({copy:copyText, notify:toast}));
+      designFilesView = await designFilesLoading;
+    }
+    if (!isDesignFilesRoute()) return;
+    designFilesView.render(new URL(location.href));
+    app.replaceChildren(designFilesView.element);
+    designFilesView.activate();
+  } catch {
+    designFilesLoading = null;
+    if (!isDesignFilesRoute()) return;
+    app.innerHTML = emptyState({icon:'folder', title:'设计目录暂时无法加载', description:'请检查网络连接后重试。', actionsHTML:'<button type="button" class="pill-btn shadow">重新加载</button>'});
+    $('button', app).onclick = renderDesignFiles;
+  }
+}
 function renderBrandAssets() {
   app.dataset.view = "assets:brand";
   setNav("brand-assets");
@@ -697,6 +720,7 @@ async function renderDirectory() {
   }
 }
 function render() {
+  if (!isDesignFilesRoute()) designFilesView?.deactivate();
   playgroundView?.deactivate();
   journalController?.abort();
   motionLogController?.abort();
@@ -717,6 +741,7 @@ function render() {
   if (p === '/motion-log') { closeDetail(); return renderMotionLogPage(u.searchParams.get('id')); }
   if (p === '/academy') { closeDetail(); return renderAcademyPage(); }
   if (isDesignAssetsRoute()) { closeDetail(); return renderDesignAssetPage(); }
+  if (isDesignFilesRoute()) { closeDetail(); return renderDesignFiles(); }
   if (p === '/tools/ai-nav' && u.searchParams.get('category') === 'model-rankings') {
     u.searchParams.delete('category');
     return nav('/tools/ai-models' + u.search, true);
@@ -1184,9 +1209,9 @@ document.addEventListener("keydown", e => {
 
 
 if (staticMode) document.querySelectorAll('a[href$="/review"]').forEach(a => a.remove());
-if (routePath()==='/submit' || isCMSRoute() || isGuideRoute() || isDirectoryTool() || routePath() === '/static/README.html' || isSlicerRoute() || isBrandAssetsRoute() || isDesignAssetsRoute() || isJournalRoute()) render();
-Promise.all([load(), refreshAdminSession()]).then(() => { if (!isCMSRoute() && !isDirectoryTool() && !isDesignAssetsRoute() && !isJournalRoute()) render(); }).catch(e => {
-  if (isCMSRoute() || isDirectoryTool() || isJournalRoute()) return;
+if (routePath()==='/submit' || isCMSRoute() || isGuideRoute() || isDirectoryTool() || routePath() === '/static/README.html' || isSlicerRoute() || isBrandAssetsRoute() || isDesignAssetsRoute() || isDesignFilesRoute() || isJournalRoute()) render();
+Promise.all([load(), refreshAdminSession()]).then(() => { if (!isCMSRoute() && !isDirectoryTool() && !isDesignAssetsRoute() && !isDesignFilesRoute() && !isJournalRoute()) render(); }).catch(e => {
+  if (isCMSRoute() || isDirectoryTool() || isDesignFilesRoute() || isJournalRoute()) return;
   if (isGuideRoute() || isSlicerRoute() || isBrandAssetsRoute() || isDesignAssetsRoute()) return render();
   app.innerHTML = emptyState({icon:'folder', title:'内容暂时无法加载', description:'暂时无法获取内容，请检查网络连接后重试。', actionsHTML:'<button type="button">重新加载</button>'});
   $('button', app).onclick = () => location.reload();

@@ -1,0 +1,282 @@
+[
+  {
+    "sourcePath": "../contact_sheets/04_sickkids-bravery-beads_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/04_sickkids-bravery-beads_selected_keyframes.jpg",
+    "driveFileId": "1Em4-4qBeQoKsgcUJkgPa3JSb69qcXVM4",
+    "size": 715432,
+    "sha256": "fc6162f46b525ac0ca0bd682c34f4cc69287656554f03ed9736492e686aee4ae"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K01_00-03-000.jpg",
+    "localPath": "assets/keyframes/K01_00-03-000.jpg",
+    "driveFileId": "1W-W-X5nzwa5aveT4ZxTE-xwDurd3L0Fq",
+    "size": 132366,
+    "sha256": "fe81849873f9c70e51717a159c0b29647ae03a529281fd3c7277961a17e8e749"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K02_00-11-000.jpg",
+    "localPath": "assets/keyframes/K02_00-11-000.jpg",
+    "driveFileId": "1j4j1fzAMZPeNH60PJDHV-9Zv3Dk6J0J3",
+    "size": 113965,
+    "sha256": "4365acd47865ab1b6e4df889ba23c869f94320b2085d043a1db837e6dc4758c2"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K03_00-22-000.jpg",
+    "localPath": "assets/keyframes/K03_00-22-000.jpg",
+    "driveFileId": "122Fdoi8jNTeun_FsIVmzk96ZDGYAk6bS",
+    "size": 106645,
+    "sha256": "e6ef6eba953493462d4d391a74f6a21dd8ec568ece7819f2641e5c79cc5b9928"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K04_00-30-000.jpg",
+    "localPath": "assets/keyframes/K04_00-30-000.jpg",
+    "driveFileId": "1Wxz21SKy9lTPLr_bmM-YOC4_PjiEXtL2",
+    "size": 191856,
+    "sha256": "244dabed1cc7577c99b112e99a358656530b182247ef6252efcd04eb7f8b4d48"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K05_00-38-000.jpg",
+    "localPath": "assets/keyframes/K05_00-38-000.jpg",
+    "driveFileId": "1TguZWKBeLUdzowXO-N4FjYJSwDLdU2Oh",
+    "size": 98124,
+    "sha256": "5674e2c427d095f5334cc91f00829dfb563de0fded732179b88e767395e69e5e"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K06_00-47-000.jpg",
+    "localPath": "assets/keyframes/K06_00-47-000.jpg",
+    "driveFileId": "13AeKXeutS1wNzgfRi2MLx0y-L_-Nz9zD",
+    "size": 131868,
+    "sha256": "21d4c83567bf20a642ca343714d978dcfd217ae4ab69aab086abe14321633930"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K07_00-54-000.jpg",
+    "localPath": "assets/keyframes/K07_00-54-000.jpg",
+    "driveFileId": "1rIdYtX1hxZkW39_wRbO53aDYushkuKC7",
+    "size": 150096,
+    "sha256": "2eca2854082da7513f9837c75882d0cbfc58a401380dafc5788924a7dea02dcf"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K08_00-59-000.jpg",
+    "localPath": "assets/keyframes/K08_00-59-000.jpg",
+    "driveFileId": "1sfsK4Pq-BrMWNfpZfxF2ay8wAaPKLA8y",
+    "size": 145133,
+    "sha256": "484dcb079dea52156d4af46705557e3da3c0dae85204ecf424d5db3793a28ce3"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K09_01-01-000.jpg",
+    "localPath": "assets/keyframes/K09_01-01-000.jpg",
+    "driveFileId": "1BU5zbi_W3Rt5kYMMEKxS73F9GaW5tDas",
+    "size": 186190,
+    "sha256": "7d5cfa1d6a377eb06c6ce316ddbd9172c18d16cc7159f472d5cd18844a8eceba"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K10_01-06-000.jpg",
+    "localPath": "assets/keyframes/K10_01-06-000.jpg",
+    "driveFileId": "1HfTZ23vUvZLtEokRjIa3KQX-trYT3mkL",
+    "size": 167635,
+    "sha256": "0c5ec83865a3e7ecc841d3a36735bca34ead97c9dba1c3532ae29a07d00a51f8"
+  },
+  {
+    "sourcePath": "../keyframes/04_sickkids-bravery-beads/K11_01-09-000.jpg",
+    "localPath": "assets/keyframes/K11_01-09-000.jpg",
+    "driveFileId": "1mykAWuh0ghlWNKdW932D6B5e1aK5Ubov",
+    "size": 130839,
+    "sha256": "ff217729261adc8f4a330b278a7b7e610085bd3d640bbf77d257031d02d1e160"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "16oIohMnfTEMHKHQJ48hJkTGHduZEcj7L",
+    "size": 92377,
+    "sha256": "9bf47eaf3bd4617b4181776b9fc9574f3de71e868f5e4aea88c765d38da7f07d"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_002_00-00-03.303.jpg",
+    "localPath": "assets/frames/shot_002_00-00-03.303.jpg",
+    "driveFileId": "1ErOSzDyUKvCOOUh6ja5kKIWPZP543Lwu",
+    "size": 100174,
+    "sha256": "c247de13a4b9a181c090be125e083bf9db4c36c72f5ec369cf6b902112beab0a"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_003_00-00-06.389.jpg",
+    "localPath": "assets/frames/shot_003_00-00-06.389.jpg",
+    "driveFileId": "1W8NXYzTmNpReQkJsRDoc9lxUXrRiIW2l",
+    "size": 93710,
+    "sha256": "dd3a8fc22d7f9dc3c80dfe50cc97a2c7a6eb9f2e5df439ed5a35789c0e3c4921"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_004_00-00-15.648.jpg",
+    "localPath": "assets/frames/shot_004_00-00-15.648.jpg",
+    "driveFileId": "1lWnN9V60I_inz1LNI_Mu3RHjzRiUdgUD",
+    "size": 86913,
+    "sha256": "24b0934d0b269b1df7b553751245fd304b398237735a6a712d31bb3c668103f2"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_005_00-00-18.443.jpg",
+    "localPath": "assets/frames/shot_005_00-00-18.443.jpg",
+    "driveFileId": "12c9WURpSJHDfBInARfV9AYPerEdkDaI5",
+    "size": 94367,
+    "sha256": "e253a4ad0913691a88289a0eabe19696c2f0a9297f564d118e32ceff0422ecfd"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_006_00-00-21.404.jpg",
+    "localPath": "assets/frames/shot_006_00-00-21.404.jpg",
+    "driveFileId": "19JXf0BQ2OVhppcVw2cfmBPTOnJWGwTtW",
+    "size": 83847,
+    "sha256": "ba575914833bd494869e3ea38b768b75c88dd10341118d756be96562fdc8ca17"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_007_00-00-23.531.jpg",
+    "localPath": "assets/frames/shot_007_00-00-23.531.jpg",
+    "driveFileId": "1YIcVUT04LNbOFDCGm7Y43kLGNOamtE9q",
+    "size": 109815,
+    "sha256": "795f0221c3cc0ff74ab6fe9dcb4c44d9252d8978ec1da254f3031029c7315ab7"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_008_00-00-26.409.jpg",
+    "localPath": "assets/frames/shot_008_00-00-26.409.jpg",
+    "driveFileId": "1POEnR391KxYZ_MfVBnVRUcxsDq4Lojt5",
+    "size": 125306,
+    "sha256": "e0877eddd5f625e26447193c438a3e20f326a26fe3c90e7f9a195f923e91f668"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_009_00-00-30.622.jpg",
+    "localPath": "assets/frames/shot_009_00-00-30.622.jpg",
+    "driveFileId": "1_F3jzvC2ZoKdHIeC6QqbZJvwcgJjyEdi",
+    "size": 138208,
+    "sha256": "341a573aebe5f061b8ac5411a5b3b48c4daaca88bb215a50de3405a26075a935"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_010_00-00-34.959.jpg",
+    "localPath": "assets/frames/shot_010_00-00-34.959.jpg",
+    "driveFileId": "1kfkaAd8XyH5rmw1hh_sfgp84qUv_jaMj",
+    "size": 78034,
+    "sha256": "7553d02e3b7f374f6fd645c9b246b4d84c6245aa9f0831b1f2f14489161182c1"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_011_00-00-41.299.jpg",
+    "localPath": "assets/frames/shot_011_00-00-41.299.jpg",
+    "driveFileId": "1_bKSqIpnbX0wBudYoUT6WrQ5dmD3bRAU",
+    "size": 78240,
+    "sha256": "baa7d314a90b3a1491863dd96603b286003efb4de1f856d921776c0dfeb443f4"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_012_00-00-42.621.jpg",
+    "localPath": "assets/frames/shot_012_00-00-42.621.jpg",
+    "driveFileId": "10LkcDwF2-S5rF8VvYEjWBCS2ccaIlJAQ",
+    "size": 75476,
+    "sha256": "16c35a1452a8333cac7eb528fe8ea6e3bd6418d690b5f0cb6fd561874cd53ba1"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_013_00-00-43.843.jpg",
+    "localPath": "assets/frames/shot_013_00-00-43.843.jpg",
+    "driveFileId": "1lahrXVEp-XBSlmdUq_9fyCUMseEjbC3Z",
+    "size": 128502,
+    "sha256": "a71d862fdc7401dd35c152366e9cedcabac43277a5ab225aaed3d716d016a098"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_014_00-00-45.237.jpg",
+    "localPath": "assets/frames/shot_014_00-00-45.237.jpg",
+    "driveFileId": "11eTyeawWVJX94tjSUG8DKJbcUj7RnlMU",
+    "size": 137132,
+    "sha256": "9dc63e61cb2f7aa66d9dad74feb02460e2eba39d891aa96737d2afb06a84ebb3"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_015_00-00-46.039.jpg",
+    "localPath": "assets/frames/shot_015_00-00-46.039.jpg",
+    "driveFileId": "1Jtzzf9nSo2zEe9cVPwlN_b29ZB4CEe1n",
+    "size": 191545,
+    "sha256": "5e1c9ca3bc444e9eb31b001001ac94cda37c8127a03ab9eb36a63b243596206a"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_016_00-00-46.838.jpg",
+    "localPath": "assets/frames/shot_016_00-00-46.838.jpg",
+    "driveFileId": "1KhidZmOydhe6iAcnqwszsJVAX13arb7z",
+    "size": 116895,
+    "sha256": "c6cecee0be7e03ff0f725af559720faea5224696094aca834653f406ba37a7bc"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_017_00-00-47.698.jpg",
+    "localPath": "assets/frames/shot_017_00-00-47.698.jpg",
+    "driveFileId": "12uIv7XzQZqPaFPLL_rQwtT9aaQ8bM-SR",
+    "size": 144026,
+    "sha256": "4b8193894abd3d299c6f0aefd181edd6d280690d835e53ec4bc2621cfb70f2a0"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_018_00-00-48.437.jpg",
+    "localPath": "assets/frames/shot_018_00-00-48.437.jpg",
+    "driveFileId": "1iVCXa5dZ12B5CwrZKHMNMY2i9WeYlr6A",
+    "size": 135142,
+    "sha256": "a2d2b5ed2279ff62b7126ea2a7ac81ecd741e412fc6c27fe76d54d70a90b551f"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_019_00-00-49.084.jpg",
+    "localPath": "assets/frames/shot_019_00-00-49.084.jpg",
+    "driveFileId": "1sT-2bMT49A-hrOtOyh-nMhuYbp01NM-D",
+    "size": 102776,
+    "sha256": "49780b394b085d96b8c7445023605e1acf81f9a67aba0b5aaf8dfd50aa9afb3d"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_020_00-00-49.977.jpg",
+    "localPath": "assets/frames/shot_020_00-00-49.977.jpg",
+    "driveFileId": "18qNPq7JOgmE1p3BAJA3NuLUAeDIqBup4",
+    "size": 164154,
+    "sha256": "6a4639d494972862975836edc3cf1a78507a80f01fcfe4af417fcc7c27c84452"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_021_00-00-50.977.jpg",
+    "localPath": "assets/frames/shot_021_00-00-50.977.jpg",
+    "driveFileId": "1fe614eLymxYdQeK2_qSR8YGx0M7twmUo",
+    "size": 127329,
+    "sha256": "80f6b91f63615b5c75428a75852d0d6d8b220d47c1dbe6e877108321c0007437"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_022_00-00-51.690.jpg",
+    "localPath": "assets/frames/shot_022_00-00-51.690.jpg",
+    "driveFileId": "1BattD8QX2Kl4TQl4P8CDjCsWdrop0XAL",
+    "size": 95938,
+    "sha256": "e2d29da3685a1f6c7d27de6e88d27d642917baf01e8091a30be375dc6efa727f"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_023_00-00-52.480.jpg",
+    "localPath": "assets/frames/shot_023_00-00-52.480.jpg",
+    "driveFileId": "1Tix43Q35vE5OezLtW3iE9HEIPgKh8zca",
+    "size": 95578,
+    "sha256": "d0e3b43644f05e23c79b6fdbff2edc41ed521835a7ff5f1382557d180b80435c"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_024_00-00-53.728.jpg",
+    "localPath": "assets/frames/shot_024_00-00-53.728.jpg",
+    "driveFileId": "1q7E_um2lWIN1ML0bexd09V2rzI18LGwE",
+    "size": 130820,
+    "sha256": "a98dfe4987ca3d547084f8ccddcfa69a6062525f1f3fcbe2ce6649e45cb1a52e"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_025_00-00-55.747.jpg",
+    "localPath": "assets/frames/shot_025_00-00-55.747.jpg",
+    "driveFileId": "1IQ8Wolr7XKGD8_QgdZWWiJB1ELyemQgD",
+    "size": 95699,
+    "sha256": "1b227dcf46266fc8ef7852d811ba30b6a3f1f84b6661cbd02bc4eee45fca77f5"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_026_00-00-56.815.jpg",
+    "localPath": "assets/frames/shot_026_00-00-56.815.jpg",
+    "driveFileId": "180JC_23QsKsDmpCTEfX1vYRTExVOPDrD",
+    "size": 126509,
+    "sha256": "a47203f9451bbced553f5b3cef356cbc80c92c90f38f5f70dcb9eb1a5e0a03e2"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_027_00-00-58.798.jpg",
+    "localPath": "assets/frames/shot_027_00-00-58.798.jpg",
+    "driveFileId": "1g7RpMMg7Jc3OPIvFmsbYCmJNdrOBvP0c",
+    "size": 122096,
+    "sha256": "b5309f6d401c1782b083cf0a00a6b664500fc05bca9e437d2cdb53308c347e65"
+  },
+  {
+    "sourcePath": "../frames/04_144_02THE_VANITY_SICKKIDS_478225124/shot_028_00-00-59.943.jpg",
+    "localPath": "assets/frames/shot_028_00-00-59.943.jpg",
+    "driveFileId": "1z7N0oAeHFX6g4wJf3HPasS-j8pUNrS7u",
+    "size": 138486,
+    "sha256": "03c488467829b08f96057faf39c7bac098e40f5e37d6062d6e36ae5f7d0097c8"
+  }
+]

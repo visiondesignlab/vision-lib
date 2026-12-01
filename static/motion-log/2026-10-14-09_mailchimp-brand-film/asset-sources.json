@@ -1,0 +1,471 @@
+[
+  {
+    "sourcePath": "../contact_sheets/09_mailchimp-brand-film_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/09_mailchimp-brand-film_selected_keyframes.jpg",
+    "driveFileId": "1pK7kh3-d7yQx6vGQ3gu9w5t1JKNOQV_t",
+    "size": 685456,
+    "sha256": "44fd9dcec03c1c2c386ff23bf063d9c904416850685ee594951f8c289c28ee96"
+  },
+  {
+    "sourcePath": "../keyframes/09_mailchimp-brand-film/K01_00-01-000.jpg",
+    "localPath": "assets/keyframes/K01_00-01-000.jpg",
+    "driveFileId": "1OpQ0njgx-hDHKe8Hz0PuxCpd9ZynkjTb",
+    "size": 54433,
+    "sha256": "84647c3a1dd21ba87c236dcb7f14401157cc42f8faeb5d7ab4a40d76298e92b0"
+  },
+  {
+    "sourcePath": "../keyframes/09_mailchimp-brand-film/K02_00-04-000.jpg",
+    "localPath": "assets/keyframes/K02_00-04-000.jpg",
+    "driveFileId": "1qEhEHBygnKwyyNMgQUAXmI_cmUh8vrAe",
+    "size": 429672,
+    "sha256": "3175017174b5be2913bbfe79937ee507f3962130c9a1ad7e3fe11e8813830dbc"
+  },
+  {
+    "sourcePath": "../keyframes/09_mailchimp-brand-film/K03_00-09-000.jpg",
+    "localPath": "assets/keyframes/K03_00-09-000.jpg",
+    "driveFileId": "1g1p2Wyox67DRUvocxprf5jlPG7NWccju",
+    "size": 181375,
+    "sha256": "d833e60321a70ae5c3872a63ceb4c224ac143752c39ea15ce89c13ec916e6cc4"
+  },
+  {
+    "sourcePath": "../keyframes/09_mailchimp-brand-film/K04_00-16-000.jpg",
+    "localPath": "assets/keyframes/K04_00-16-000.jpg",
+    "driveFileId": "1wrt6412dW5c7Z_iQTI3uOOBLKIw7PSR0",
+    "size": 270145,
+    "sha256": "cf6ca3fc07659000ec6f11877fbdafdff7115c6a0a1999cb79f0831cc4d00433"
+  },
+  {
+    "sourcePath": "../keyframes/09_mailchimp-brand-film/K05_00-24-000.jpg",
+    "localPath": "assets/keyframes/K05_00-24-000.jpg",
+    "driveFileId": "1FUHqGfNGXxwxv_aaP0L4LRYXNqe0JvUQ",
+    "size": 201758,
+    "sha256": "a983ae8dcac2c302348d0240ddad7e9660bee552639ef2c30d2cdb56a4d820a4"
+  },
+  {
+    "sourcePath": "../keyframes/09_mailchimp-brand-film/K06_00-36-000.jpg",
+    "localPath": "assets/keyframes/K06_00-36-000.jpg",
+    "driveFileId": "1mmNAsTaZ4w8Ywd-qo97wXtM2nJrMm5OT",
+    "size": 302657,
+    "sha256": "867d654bb1a38734d9444b47af686dccfd61c6a3dc4da7fb7f7427edcd46eb55"
+  },
+  {
+    "sourcePath": "../keyframes/09_mailchimp-brand-film/K07_00-49-000.jpg",
+    "localPath": "assets/keyframes/K07_00-49-000.jpg",
+    "driveFileId": "173b4EhxmqX0YNqYtHx0Jrt9FBgStX6XO",
+    "size": 337591,
+    "sha256": "572d1355d422c908838bb95800c4d1a0362cebc24e7511e7a9ce3770e24c64bd"
+  },
+  {
+    "sourcePath": "../keyframes/09_mailchimp-brand-film/K08_00-58-000.jpg",
+    "localPath": "assets/keyframes/K08_00-58-000.jpg",
+    "driveFileId": "1n9RMmKe5VytEUUJdTgB9mFZXpSSfBXKS",
+    "size": 50002,
+    "sha256": "898a070ff55f08e0f74d494acf3198c7395647af68b95fdddb48855140c7fa38"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1F7-wCpLD-RZB-rUh8YDv3UfbPFVCGbtl",
+    "size": 48246,
+    "sha256": "196acd5495f92808fded0444212d4a6956f777cc743f043477d04b64a5efb1ce"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_002_00-00-04.012.jpg",
+    "localPath": "assets/frames/shot_002_00-00-04.012.jpg",
+    "driveFileId": "1-wN936qbj1EOVkIklKc0KARu_AsLHPnq",
+    "size": 415088,
+    "sha256": "62bc7bab6845224fe89514b2ef32f1370f20d970d3521c77c29560311e3933f2"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_003_00-00-06.598.jpg",
+    "localPath": "assets/frames/shot_003_00-00-06.598.jpg",
+    "driveFileId": "1WFQNa7OoI4-T-LAAwX08tgunzawkC0n0",
+    "size": 148976,
+    "sha256": "1ccf1fe89a7961447e557993a8def0fa9ab7ce96ddcb549bff01d10423b543f9"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_004_00-00-08.558.jpg",
+    "localPath": "assets/frames/shot_004_00-00-08.558.jpg",
+    "driveFileId": "1m2_5BmBMu3Wu7_wq6qwEE3xMfSbFwAGR",
+    "size": 157296,
+    "sha256": "a6605448d28a214ce0bfa0ea0f495089c0d29a579358d148ec1de145a1c42832"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_005_00-00-10.810.jpg",
+    "localPath": "assets/frames/shot_005_00-00-10.810.jpg",
+    "driveFileId": "1LObeGH3vjuWbS0apZEnFgyQPlSQY9KCK",
+    "size": 275324,
+    "sha256": "dc1e71f09f74e39cb1dcf1594ec989ad505fbbc5ee88a22570d6b3e3134826d6"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_006_00-00-12.270.jpg",
+    "localPath": "assets/frames/shot_006_00-00-12.270.jpg",
+    "driveFileId": "1b2m4DLpkkw9s-TDpUeta97_EQpVB2pJ1",
+    "size": 193037,
+    "sha256": "a8c971f8bef97b57b522280abb1bb3284c65b772bf2eacd6b02159cbf6c00554"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_007_00-00-13.104.jpg",
+    "localPath": "assets/frames/shot_007_00-00-13.104.jpg",
+    "driveFileId": "1KbxeQ34P5dxDbQI2oy70NAdZMeth1mBO",
+    "size": 221775,
+    "sha256": "d3c736152160b4a185656d35269360536c5eb7e5d52b64db90a7fa9fa87d40a1"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_008_00-00-14.814.jpg",
+    "localPath": "assets/frames/shot_008_00-00-14.814.jpg",
+    "driveFileId": "1CIKIVTULdNwgYntUO1Z8hQzXm0C5VBZ0",
+    "size": 244750,
+    "sha256": "7d8b16d54398c7727c7cf6b9aa0bf90c9914f0d1d9b9a98b0ce777b6af15e7c5"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_009_00-00-16.357.jpg",
+    "localPath": "assets/frames/shot_009_00-00-16.357.jpg",
+    "driveFileId": "1erRkvOBNJoMjOcdWfmGAU_0_9JHFC85m",
+    "size": 295099,
+    "sha256": "8a79efef3fe7dfec48cbe8e3d71018a82b64370dcedb34d776548e452e705f0e"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_010_00-00-17.901.jpg",
+    "localPath": "assets/frames/shot_010_00-00-17.901.jpg",
+    "driveFileId": "1MdDJtaFjA8mw-aaue76vjKrM_WnQFVNf",
+    "size": 172071,
+    "sha256": "60b620a5033344567bde979a5e63b1b887025d838d3ce9db272dd1384a9a2cf7"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_011_00-00-20.216.jpg",
+    "localPath": "assets/frames/shot_011_00-00-20.216.jpg",
+    "driveFileId": "1yk4yC7o6fm8Wl__Mmj55Fi4C4Eq9Vjdu",
+    "size": 142778,
+    "sha256": "ba762869e03c4f85ce7bac6ffdeb5f6d316318cc05726f9cc871d75fc940e048"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_012_00-00-20.905.jpg",
+    "localPath": "assets/frames/shot_012_00-00-20.905.jpg",
+    "driveFileId": "18tFrSi530z4_P7_LjlRrAYkEAJWJZGf6",
+    "size": 225846,
+    "sha256": "0a8f09294aa408b272a1c9818bbb6984cd8f0b773f773286a146a6418d5028aa"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_013_00-00-21.523.jpg",
+    "localPath": "assets/frames/shot_013_00-00-21.523.jpg",
+    "driveFileId": "1_F4pomrDv7zdiVuApu0aO6HZ8gi6iRMm",
+    "size": 205894,
+    "sha256": "fa90ef0fc96fa30d21e7f5fed342f33dc4b01282e3b9e40f2ad902b82fdd7814"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_014_00-00-21.857.jpg",
+    "localPath": "assets/frames/shot_014_00-00-21.857.jpg",
+    "driveFileId": "1tfpu_yX2ucSVeHhLKKqfctoIzVourpQY",
+    "size": 192524,
+    "sha256": "aba0db185aa8198e8850cd48241334104636fdc17333ffabd90ffa056c21cbbc"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_015_00-00-22.191.jpg",
+    "localPath": "assets/frames/shot_015_00-00-22.191.jpg",
+    "driveFileId": "13aiy2g9pVrwPQbahHI6CqUc7P1HJtRLI",
+    "size": 217327,
+    "sha256": "b3aafc0a5d97c3b0348351afa0936bf39ff42f6a3b476e458f6dff36fd32b6ab"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_016_00-00-22.809.jpg",
+    "localPath": "assets/frames/shot_016_00-00-22.809.jpg",
+    "driveFileId": "16p2qzne1WOZJrf9-2eY3yio_BsEfuu3g",
+    "size": 110285,
+    "sha256": "67cc4eba3bcb98d78abca032487dd8861ba90ebc6112a7b490317f9b085a5333"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_017_00-00-23.609.jpg",
+    "localPath": "assets/frames/shot_017_00-00-23.609.jpg",
+    "driveFileId": "1vBAD2FTD1_e812SG2ezwA_7Ba8YlklWM",
+    "size": 197297,
+    "sha256": "e7a7f1844f875b4ccd88146413ba4dee60b70cc2c8745f7f9beaab6a23e93a0e"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_018_00-00-24.243.jpg",
+    "localPath": "assets/frames/shot_018_00-00-24.243.jpg",
+    "driveFileId": "1ufDQTfaVwpIlbvGzAki-kMpmMWsaZ6RI",
+    "size": 196582,
+    "sha256": "6f4739d5a02cbf280edfee9cf4c52a3b0951da2bc1be7a02a6f8304448f4138b"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_019_00-00-25.492.jpg",
+    "localPath": "assets/frames/shot_019_00-00-25.492.jpg",
+    "driveFileId": "1M6vqdJkx8RX-lfN4ExK-ZXcM-U9N3fbV",
+    "size": 204964,
+    "sha256": "defa02561d494fb5bf6f8700c3b17cc85fdb5f667e8e12f13b7c3bf83bdc2b16"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_020_00-00-27.104.jpg",
+    "localPath": "assets/frames/shot_020_00-00-27.104.jpg",
+    "driveFileId": "1E_vWESRwb92im0iQqJEoDp9nGCfdbJA8",
+    "size": 294901,
+    "sha256": "4f02bbec46ca4fbe8f3b8b3059fe153c5a93eae2a5701df3f1f6e6bf04a5a05a"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_021_00-00-27.886.jpg",
+    "localPath": "assets/frames/shot_021_00-00-27.886.jpg",
+    "driveFileId": "17gLyuLmvte44x5b36CYDUUK9QgR_if70",
+    "size": 399062,
+    "sha256": "29d5e230e849b2a65f712ce7a129c11b353e11a62f87a8edef792b217796e8c5"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_022_00-00-28.562.jpg",
+    "localPath": "assets/frames/shot_022_00-00-28.562.jpg",
+    "driveFileId": "1X9mlThr2x_AqBtvgXuW86Lnr2rZRDxuA",
+    "size": 352720,
+    "sha256": "e32ed017c9ac6210d8e321da5bd94e049830698259a3cfbb4ef9acd1ffb0572c"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_023_00-00-29.201.jpg",
+    "localPath": "assets/frames/shot_023_00-00-29.201.jpg",
+    "driveFileId": "1mxCaOuaeNFeEf5qaz-pVIsj8oqsIyIZ-",
+    "size": 389049,
+    "sha256": "8d06d835dc222425c87aac0e6d66cd02b1d50da9297e3403d4d1f9214123e4b5"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_024_00-00-30.138.jpg",
+    "localPath": "assets/frames/shot_024_00-00-30.138.jpg",
+    "driveFileId": "1ER9CnUhi1Z-DTjX5iOADvhTnNnY2WGTg",
+    "size": 352114,
+    "sha256": "a287f6f7c098780cd36c092ce4369922ee5ac679578dd7fc976a74e02405bbcd"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_025_00-00-31.036.jpg",
+    "localPath": "assets/frames/shot_025_00-00-31.036.jpg",
+    "driveFileId": "14jDO4hMrB_5ixESl8u4gLfDnZccD3JZT",
+    "size": 252179,
+    "sha256": "c0b8d0ee18e99383bb814a21d0afa8054459a531eb20b3474cf7d8bc58b00e54"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_026_00-00-32.037.jpg",
+    "localPath": "assets/frames/shot_026_00-00-32.037.jpg",
+    "driveFileId": "1LNCesVxPi4S6XrN6qMSzD_eZZfvB9nvB",
+    "size": 328479,
+    "sha256": "d9a4deefd7cb9aaf1cdfcbf684de75a2eb2b2f23920095cbf8b3f6152ec70b3f"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_027_00-00-33.208.jpg",
+    "localPath": "assets/frames/shot_027_00-00-33.208.jpg",
+    "driveFileId": "1G9P9zulmQHUPa6UHfBk84tFzrwCb4YDK",
+    "size": 123655,
+    "sha256": "e65b7d7c9f969d58f9632c3d81214f701a134d3ae8f2621f774ce0be47039eb9"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_028_00-00-34.811.jpg",
+    "localPath": "assets/frames/shot_028_00-00-34.811.jpg",
+    "driveFileId": "1zAKztzsjcfOjqt7dCrqhIkaQNgN343-V",
+    "size": 274376,
+    "sha256": "9d67f3fde17f690663084cef0bb9dc6b1f8c2f65c53f8e1d56f153a967fee82d"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_029_00-00-36.059.jpg",
+    "localPath": "assets/frames/shot_029_00-00-36.059.jpg",
+    "driveFileId": "1ny8oJhq_RNEF_kQaNIgfo2lSmctMLkoQ",
+    "size": 280030,
+    "sha256": "2b1b5b01aaeca989bbe06d9faad798a66b9ee93a0c0aeaf06a9b94476d95df83"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_030_00-00-37.165.jpg",
+    "localPath": "assets/frames/shot_030_00-00-37.165.jpg",
+    "driveFileId": "1wRjhXUCTFN6DFKSZn-ZNbUdCddn4GJIT",
+    "size": 301782,
+    "sha256": "999ca7f9333795ab246f8452df3cda44dcc2b2f66e32b791346372d3c68cea2b"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_031_00-00-38.129.jpg",
+    "localPath": "assets/frames/shot_031_00-00-38.129.jpg",
+    "driveFileId": "1IvA_Nd8gab5nUEbm_fVtSTbfREmU7zbS",
+    "size": 66351,
+    "sha256": "a8a983b4f9de5142fc7a058fea2204ebb2d91ef1c059d3ef109c6706fcbe9d68"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_032_00-00-41.517.jpg",
+    "localPath": "assets/frames/shot_032_00-00-41.517.jpg",
+    "driveFileId": "1UvfjLEjwzQlsivgxpE40kD3N0Y2PmYoA",
+    "size": 180777,
+    "sha256": "5cdbbd33d64240e33d3b91c4b5c5e9371644958a411ca452800e7b023c4c764d"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_033_00-00-42.035.jpg",
+    "localPath": "assets/frames/shot_033_00-00-42.035.jpg",
+    "driveFileId": "1Msp29CdbPT9g7ubTmFTG2aDBWSN33fgu",
+    "size": 169122,
+    "sha256": "1537fe02fc0b0de2d3f7d039679503e6e49f02bb51a173c603942ab6022cef05"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_034_00-00-42.659.jpg",
+    "localPath": "assets/frames/shot_034_00-00-42.659.jpg",
+    "driveFileId": "1soZ5gopwQB6IzO3m5azHQphYVrOxU4Ne",
+    "size": 166138,
+    "sha256": "32039df50ad99c909ceb8d5d134cdc6afc0de06b7ebb8fc5a49d90f029772624"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_035_00-00-43.219.jpg",
+    "localPath": "assets/frames/shot_035_00-00-43.219.jpg",
+    "driveFileId": "1qSWeoh4rbmWlWg3xb4EEPz097CGQvl6v",
+    "size": 129911,
+    "sha256": "e2ee1484c8a0fcf7060d93906feb259798ba617403ab2280ac49db24647cbc74"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_036_00-00-44.027.jpg",
+    "localPath": "assets/frames/shot_036_00-00-44.027.jpg",
+    "driveFileId": "12ONPGypMRSb8t0XRvxDo7EQfp31w5J5r",
+    "size": 82195,
+    "sha256": "0ad522d881c7718c245ce683e6b206720386e63b4c49ebbf51a7e7b1b4dea5db"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_037_00-00-44.877.jpg",
+    "localPath": "assets/frames/shot_037_00-00-44.877.jpg",
+    "driveFileId": "1nnrpdz6zCzNOpJQOAHbXyxFEsJLO_PD1",
+    "size": 272713,
+    "sha256": "4928b8ad742bd677b35a6ab5de1adafd50202be934ad375f18ac806c01509af1"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_038_00-00-45.611.jpg",
+    "localPath": "assets/frames/shot_038_00-00-45.611.jpg",
+    "driveFileId": "1ecX-TTy_kyrZzQMBItAERrIxUBfwsqKx",
+    "size": 243062,
+    "sha256": "f13cddb1a216224a7532ecf6515d44a027b42ac3ff371d708e3aac4df31dcb13"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_039_00-00-46.079.jpg",
+    "localPath": "assets/frames/shot_039_00-00-46.079.jpg",
+    "driveFileId": "1rjTeeVwVOFxx8v-0yYQ0nPjI1W6Yg1_c",
+    "size": 224136,
+    "sha256": "56b8926f98cd06b3f6e4ed5233d0d8161feb18cddb9f4c567df3d16e103a8964"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_040_00-00-46.496.jpg",
+    "localPath": "assets/frames/shot_040_00-00-46.496.jpg",
+    "driveFileId": "1HYRj2hlVw-5aaA47DVrWd_MsIhoKv61A",
+    "size": 208303,
+    "sha256": "eec2f94cfff667658a39875ff7431b565fb245c228a4b9a5cb537e57d085f149"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_041_00-00-46.945.jpg",
+    "localPath": "assets/frames/shot_041_00-00-46.945.jpg",
+    "driveFileId": "1G0zFHPrKwbZhhpI3swIBR3Z1hXrnk1hF",
+    "size": 207766,
+    "sha256": "a20624d38215f60fe77360454edc935ddc6774f775a160488905b7b5a2cf0d7e"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_042_00-00-47.382.jpg",
+    "localPath": "assets/frames/shot_042_00-00-47.382.jpg",
+    "driveFileId": "1voFTc7Ai7VU4qOQqSyWDAAbZgL5HMB5M",
+    "size": 190221,
+    "sha256": "adc558b26ba397b48ba27788478f9475f683930685f61e4bf45e57a1e2208212"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_043_00-00-47.716.jpg",
+    "localPath": "assets/frames/shot_043_00-00-47.716.jpg",
+    "driveFileId": "19NNmnIx08i0mYhpUh4g5TvVrF-vdARW4",
+    "size": 188439,
+    "sha256": "1daead0f81bc51d9c505efaaa0eb8e2df953bdd45d2312e62bb5975f90d09ae5"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_044_00-00-48.145.jpg",
+    "localPath": "assets/frames/shot_044_00-00-48.145.jpg",
+    "driveFileId": "1lXjHHXIqq530aCFHiDzOJvvzZYJBBe_a",
+    "size": 201019,
+    "sha256": "4c739382542a51ccf4da6261044caa6e65253f3609cd6010312324755b9ce743"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_045_00-00-48.634.jpg",
+    "localPath": "assets/frames/shot_045_00-00-48.634.jpg",
+    "driveFileId": "1watLoqYuY9nF2hhNy2-vfFfx8b5F5_SV",
+    "size": 286119,
+    "sha256": "ad0787a16eab244311a863eea7b73ff2bfe48f977f7203b7a3b593e0d98980c9"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_046_00-00-48.967.jpg",
+    "localPath": "assets/frames/shot_046_00-00-48.967.jpg",
+    "driveFileId": "1J__7zKLfy6Ams0_PiHc6WEKUBs11ki4a",
+    "size": 316783,
+    "sha256": "d155cc70acadef95f9b25f2806c546ff72cd87813391b1fb984b6be4d29e7f4e"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_047_00-00-49.301.jpg",
+    "localPath": "assets/frames/shot_047_00-00-49.301.jpg",
+    "driveFileId": "1nHWM2jeVw5A2Vp1UDHF7kpalxv78smsD",
+    "size": 310886,
+    "sha256": "4b5ae5ec48324a02ea0727d553db9db05a5ef127e93baab71530b1266ee57e5a"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_048_00-00-49.635.jpg",
+    "localPath": "assets/frames/shot_048_00-00-49.635.jpg",
+    "driveFileId": "1YVfOQv7v7ndE0sa5GeShucdUBPbuDDZt",
+    "size": 279125,
+    "sha256": "3733a56b632e3e0c8c559e960bdd19a7703f55ef5c90a5faacc3c8ea56f5a336"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_049_00-00-50.285.jpg",
+    "localPath": "assets/frames/shot_049_00-00-50.285.jpg",
+    "driveFileId": "1ATZR1dPKOiPoRT2d9ZnbGUnLhxhrViga",
+    "size": 289018,
+    "sha256": "21193cb02e40da554818298426b6fbb34cdd484a88764e425c1209da914ac55b"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_050_00-00-51.136.jpg",
+    "localPath": "assets/frames/shot_050_00-00-51.136.jpg",
+    "driveFileId": "1hCa8IW5ZCnMpkC53o5FcQ4-bo46Jboia",
+    "size": 357192,
+    "sha256": "8c3059af1ce991d945dcd2609f831508c722d2a9518a6aeea953d7ab3c11586e"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_051_00-00-51.470.jpg",
+    "localPath": "assets/frames/shot_051_00-00-51.470.jpg",
+    "driveFileId": "1EyMxHDG-T849m4fPaK1kUwTpH816xVBd",
+    "size": 332034,
+    "sha256": "0eaa5ebb2afb706a51a816465f0044636ead55a6db07c9adb1d48d20ac58470a"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_052_00-00-51.803.jpg",
+    "localPath": "assets/frames/shot_052_00-00-51.803.jpg",
+    "driveFileId": "1YXVItGkGaeVySTYAcqI_6a3BZ7oX1qCB",
+    "size": 297047,
+    "sha256": "a9fc3f989cba9c441557754229c119a6fce7027d90826fec1d230d0a0b2534c0"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_053_00-00-52.264.jpg",
+    "localPath": "assets/frames/shot_053_00-00-52.264.jpg",
+    "driveFileId": "1N_gmQ1T9FROFOajhpCyjhdkbrRlLaER4",
+    "size": 276194,
+    "sha256": "bb909f4c9e294a932d687bb2476693423f2b2543bc127b8947876f2a3e2b4ca5"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_054_00-00-53.121.jpg",
+    "localPath": "assets/frames/shot_054_00-00-53.121.jpg",
+    "driveFileId": "1x9HQSU9Vjp31tsMJxrVsZUrGzjrlEjdA",
+    "size": 243236,
+    "sha256": "ca914a3dddc02c21135e566a8a61cfac7742d97b59d1b551dd9c3973ebf5c7bd"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_055_00-00-54.162.jpg",
+    "localPath": "assets/frames/shot_055_00-00-54.162.jpg",
+    "driveFileId": "1ywBtAP1Chd6XvXeyN47NabeJRZ_RoER4",
+    "size": 267007,
+    "sha256": "2e01a56417b3bb32c0b4c1102c9a10a51374a43be27078ad81f1b7a3c53e93a7"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_056_00-00-54.806.jpg",
+    "localPath": "assets/frames/shot_056_00-00-54.806.jpg",
+    "driveFileId": "16ICjRgFXMeHlSerFjio_-0IPHqzu_YVy",
+    "size": 249135,
+    "sha256": "9b56de622862116c5bbddb1c82abf55b7f319e967e8d8b25002d62119ac92fd5"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_057_00-00-55.140.jpg",
+    "localPath": "assets/frames/shot_057_00-00-55.140.jpg",
+    "driveFileId": "112PTfRETZVU4y0YWCxdn05AdBP8G4OWU",
+    "size": 228140,
+    "sha256": "0fd501e301015dbbd95c9bb63a4e7dd994703b01a518aaea669d119d2d2d7c6b"
+  },
+  {
+    "sourcePath": "../frames/09_144_23BUCK_MAILCHIMP_478227118/shot_058_00-00-55.897.jpg",
+    "localPath": "assets/frames/shot_058_00-00-55.897.jpg",
+    "driveFileId": "1kpDe7TMiOJk7JGJB-9nQB8TXHwr1rJIM",
+    "size": 162584,
+    "sha256": "bcd2ca7dc2e8077446f0a4bd9aea95529915645440fcf751b57614531b9b4104"
+  }
+]

@@ -1,0 +1,303 @@
+[
+  {
+    "sourcePath": "../contact_sheets/08_the-shrewd-awakening_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/08_the-shrewd-awakening_selected_keyframes.jpg",
+    "driveFileId": "17ccODAQf7wWjr_oTj9nx4rF1c-hKx3Gn",
+    "size": 615119,
+    "sha256": "d2b5eba4565e53cc3d32287ddfae177fe06eb8845e8cc5c339ac9d97cddbee06"
+  },
+  {
+    "sourcePath": "../keyframes/08_the-shrewd-awakening/K01_00-03-000.jpg",
+    "localPath": "assets/keyframes/K01_00-03-000.jpg",
+    "driveFileId": "184SHcrPcM7bkFWs8JJ8wKtDuSgRW74fi",
+    "size": 22582,
+    "sha256": "f257f26c2d64dbb2915a2ada5fa995f9886e51c1162f78fe5d3410bf6a184594"
+  },
+  {
+    "sourcePath": "../keyframes/08_the-shrewd-awakening/K02_00-09-000.jpg",
+    "localPath": "assets/keyframes/K02_00-09-000.jpg",
+    "driveFileId": "1QNXhnP6L3vBF9Ni-GSrglq95cZNXiCkN",
+    "size": 64526,
+    "sha256": "0243f2899a16d946ec247bb45e122492f5c2ad54672149877af79758d67bb039"
+  },
+  {
+    "sourcePath": "../keyframes/08_the-shrewd-awakening/K03_00-17-000.jpg",
+    "localPath": "assets/keyframes/K03_00-17-000.jpg",
+    "driveFileId": "1wBOF1qhx4yWOuNKzo6Obhh8GuXGNjmzN",
+    "size": 181571,
+    "sha256": "487e6b74f149c462c73a0dbf33917070939299d7b1374f23f54edf5bc02039ca"
+  },
+  {
+    "sourcePath": "../keyframes/08_the-shrewd-awakening/K04_00-24-000.jpg",
+    "localPath": "assets/keyframes/K04_00-24-000.jpg",
+    "driveFileId": "1A6keqlyvxObOu28UjMkssND8yuHLC35K",
+    "size": 236093,
+    "sha256": "782668e5dacec46c2d819b8d02ac5e62039ac18e2d03dcdf802ad0fcad02d073"
+  },
+  {
+    "sourcePath": "../keyframes/08_the-shrewd-awakening/K05_00-44-000.jpg",
+    "localPath": "assets/keyframes/K05_00-44-000.jpg",
+    "driveFileId": "1BFZTf7URio51Tz2JCkWpD1CssvmGxdaK",
+    "size": 227228,
+    "sha256": "1dbc9be1b8c65c7e8f540fa5bc53b2ea0655a2d4563264815a7203b0c44cd3f5"
+  },
+  {
+    "sourcePath": "../keyframes/08_the-shrewd-awakening/K06_01-07-000.jpg",
+    "localPath": "assets/keyframes/K06_01-07-000.jpg",
+    "driveFileId": "1Zox7PkYYkAeLvmeJ6qkZNKnHIg_FGuff",
+    "size": 272558,
+    "sha256": "111d2223d39485dbfe0241fc3966f2f69c08f133f7fa332518d5bf59a43a8bde"
+  },
+  {
+    "sourcePath": "../keyframes/08_the-shrewd-awakening/K07_01-31-000.jpg",
+    "localPath": "assets/keyframes/K07_01-31-000.jpg",
+    "driveFileId": "1j5jdDppJ52G0TO-ON-d-3BK3MSgG3uCE",
+    "size": 120460,
+    "sha256": "60afb340b2e36e6e849694cc3ff1eef48a55a39057c2461c43778ad4c3e2379d"
+  },
+  {
+    "sourcePath": "../keyframes/08_the-shrewd-awakening/K08_02-04-000.jpg",
+    "localPath": "assets/keyframes/K08_02-04-000.jpg",
+    "driveFileId": "1aR1mjHusBTbVeyjeQn6xF7lG8sGgsE_e",
+    "size": 206243,
+    "sha256": "4a1f62bc4812b1a29ff32d8f586f1b9c8484f5aa7205c73b9707513733053dd3"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1ze_7XG5AjPckMDbMcIoudDQvIVFJO07U",
+    "size": 15248,
+    "sha256": "05810ec0aa51c601aa14a3ef9767ebb58ff5eaeccd5e1e71649558a7c00feda1"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_002_00-00-05.950.jpg",
+    "localPath": "assets/frames/shot_002_00-00-05.950.jpg",
+    "driveFileId": "1DzohDbWwCKudCd8v1Wy_mCcXFFpz1JPj",
+    "size": 29196,
+    "sha256": "025666c9c6b760c61c95907afe5d2ed619aa23bbcc96d5605d621438c8549cf7"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_003_00-00-13.790.jpg",
+    "localPath": "assets/frames/shot_003_00-00-13.790.jpg",
+    "driveFileId": "1rskJ3XGDtdNtGIN2p2SvMHF2s3x6LXbK",
+    "size": 138007,
+    "sha256": "ab68e76ba880c9cb353eac0af733d042d173006533a8879cda6ad8f23b994e49"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_004_00-00-18.390.jpg",
+    "localPath": "assets/frames/shot_004_00-00-18.390.jpg",
+    "driveFileId": "1UHd3iS4PZA934etxH8CjgaEOFaOqE-yJ",
+    "size": 292047,
+    "sha256": "8a14b2cfa6f88c4a9573ff7ea4890470ab40db3158984fd8180aabbc7e984dbb"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_005_00-00-21.390.jpg",
+    "localPath": "assets/frames/shot_005_00-00-21.390.jpg",
+    "driveFileId": "11JZIKxD1Aggk0hEoBGrVtD1h0NIHUcxF",
+    "size": 199497,
+    "sha256": "7312664242e8b77f15af78dbe77383e4ded272ae9f688129ea92182a4cf69b05"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_006_00-00-24.390.jpg",
+    "localPath": "assets/frames/shot_006_00-00-24.390.jpg",
+    "driveFileId": "1QrijWI_G8HyILqP7-mt8oAVDJ_b_SE9D",
+    "size": 199694,
+    "sha256": "445cf6465599d888cd1d25bfb56eea302e878dead1dfb798f84545330c5c59e6"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_007_00-00-26.430.jpg",
+    "localPath": "assets/frames/shot_007_00-00-26.430.jpg",
+    "driveFileId": "17vgTGNvSCgyYm1ktlk0o0d_ZIeBQOwgb",
+    "size": 404637,
+    "sha256": "5ab365d327d489c58b2283faa418e4d7830d32b06b6fc8fa15cd1c1fb4869737"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_008_00-00-29.670.jpg",
+    "localPath": "assets/frames/shot_008_00-00-29.670.jpg",
+    "driveFileId": "1jwPOuK-8-rEd7nHGAV5a3YkMRoAfSBMt",
+    "size": 214715,
+    "sha256": "908774c95b44e970fe78bdd1c4d66d284c8b9e0a7e79c695fd50d322a254c899"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_009_00-00-32.830.jpg",
+    "localPath": "assets/frames/shot_009_00-00-32.830.jpg",
+    "driveFileId": "1pAQsxp5ShiofK2CPXAPjHImPhQYsmBuA",
+    "size": 233469,
+    "sha256": "6d0a469149def082336ab4d7eb0b6eeb9179007174181a104e4462c38a966dc3"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_010_00-00-35.540.jpg",
+    "localPath": "assets/frames/shot_010_00-00-35.540.jpg",
+    "driveFileId": "13nHfVqGeBjtWtTCsSGnOUvKrIQrN3KiR",
+    "size": 217513,
+    "sha256": "ea324ccf4b0edd854e00125ce1e5fa089c4166152ba0d2f552a21b9175f1cdd4"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_011_00-00-36.710.jpg",
+    "localPath": "assets/frames/shot_011_00-00-36.710.jpg",
+    "driveFileId": "1GTSns57NvfPefaWtAtFCkoj6e1zVVjDM",
+    "size": 197860,
+    "sha256": "b6b8c0a3cea69712e497a49d63656674867c4a61f1dd78826e8dd93c735cd5f8"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_012_00-00-40.750.jpg",
+    "localPath": "assets/frames/shot_012_00-00-40.750.jpg",
+    "driveFileId": "17r1ciCeL0M3IES47dVG-lpWDvUYtkBjc",
+    "size": 169263,
+    "sha256": "efee269beca6af030126cdf839a8bcdfc0fd0bddbef0af1c42820f28e55c9b62"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_013_00-00-45.790.jpg",
+    "localPath": "assets/frames/shot_013_00-00-45.790.jpg",
+    "driveFileId": "1Ul1E10i7zyb6wuVALk7s66zvDUgS2Ptb",
+    "size": 276248,
+    "sha256": "e2050a6b2b69af25cec3311719f98d304c88810ce174cbdca839442e726f1d54"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_014_00-00-49.630.jpg",
+    "localPath": "assets/frames/shot_014_00-00-49.630.jpg",
+    "driveFileId": "186mlwk_mp04uT7-2PgKqaBIjzZKRF-Hp",
+    "size": 334709,
+    "sha256": "077bea97095b5e6a476a24de51e7911e31c26eb5c45557dc2348506d0db821a9"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_015_00-00-53.670.jpg",
+    "localPath": "assets/frames/shot_015_00-00-53.670.jpg",
+    "driveFileId": "1eBpCHeRAEbniQqBEvC9OXQ-Hzdi5adel",
+    "size": 202962,
+    "sha256": "5000e199216ada6c9d76035265586449ab736bb90d502abecf786806d1727919"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_016_00-00-57.790.jpg",
+    "localPath": "assets/frames/shot_016_00-00-57.790.jpg",
+    "driveFileId": "1EBKXhtI5FeoxcJrMpKkn7zH2XylMg2wI",
+    "size": 136454,
+    "sha256": "16b547bf9b15a4984a036e803647a6c50bf4a9ffccf49cae8ded0b699b8a4617"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_017_00-01-01.390.jpg",
+    "localPath": "assets/frames/shot_017_00-01-01.390.jpg",
+    "driveFileId": "1lzcTdEqaJm8OmO6noutfsSSBd43Iq4Sm",
+    "size": 192254,
+    "sha256": "b4d061568483d7bbab08355307c3c39d617b2cdd9cb0bccbd1514a0aef2bee7e"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_018_00-01-04.390.jpg",
+    "localPath": "assets/frames/shot_018_00-01-04.390.jpg",
+    "driveFileId": "1qBR2ozCnvM8xzrceX8F5i-NHdm5oSyEC",
+    "size": 146403,
+    "sha256": "49690d95d33fe08242eb1d1d7f423c7ecb85266d0b172b3759b086f51e399a28"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_019_00-01-07.430.jpg",
+    "localPath": "assets/frames/shot_019_00-01-07.430.jpg",
+    "driveFileId": "1oXlri5s4qIk5d2wM1LJT7tgFE93XoMIA",
+    "size": 238980,
+    "sha256": "c39aaeb362a219ef202b291a4d0ffc67346ec4d9c207bd2f2971ba2615cf63eb"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_020_00-01-11.470.jpg",
+    "localPath": "assets/frames/shot_020_00-01-11.470.jpg",
+    "driveFileId": "1InGSIC-4l42anSP_k7OKsO8c6rCSgTnF",
+    "size": 322367,
+    "sha256": "58ef5816b8c47f4ae55418452bf2cbc5ba875f114c4b89388e9b4fe07427af42"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_021_00-01-15.230.jpg",
+    "localPath": "assets/frames/shot_021_00-01-15.230.jpg",
+    "driveFileId": "1nu3UrlcZdcUjfkvFp1ADYCQy1cq0sIvS",
+    "size": 252501,
+    "sha256": "bcd0a627dc4e8dedbb49321ddfc144aaad450bd3e72b7de48c5b7ae9e235341e"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_022_00-01-19.270.jpg",
+    "localPath": "assets/frames/shot_022_00-01-19.270.jpg",
+    "driveFileId": "1f_ot8jMi2viKkQwPUJjaSC_QnAHnbGOs",
+    "size": 322849,
+    "sha256": "7fdcc9fb6b773d02b571c91d644fcfdad68849be69ded1c39a85684c0426963b"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_023_00-01-21.310.jpg",
+    "localPath": "assets/frames/shot_023_00-01-21.310.jpg",
+    "driveFileId": "1urM09dAFUy7FDYF_ollq4PjI-11pe_mB",
+    "size": 240785,
+    "sha256": "28c0510ba43455b937cb87f190860bc5e401be163a74da9b494c5d1aab82850c"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_024_00-01-23.230.jpg",
+    "localPath": "assets/frames/shot_024_00-01-23.230.jpg",
+    "driveFileId": "1oX6VjLeZ923TwOwBk1_qOjejqzQw1hhY",
+    "size": 161784,
+    "sha256": "ddf57bb5fddf1ca57917973850dde415a35fbc5f5e36d222ae019d5efda893a5"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_025_00-01-27.070.jpg",
+    "localPath": "assets/frames/shot_025_00-01-27.070.jpg",
+    "driveFileId": "1jkaeeFHi7Gu3c4y6r6h36nV8-dZxxCXA",
+    "size": 215684,
+    "sha256": "4fc043900a766611dbb4789371f8fa83c400b6069d3299138bf18eac7dd232d9"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_026_00-01-31.110.jpg",
+    "localPath": "assets/frames/shot_026_00-01-31.110.jpg",
+    "driveFileId": "1ZJdDCHDvaEx3XOCYDx5_t9yYqvr9Dw9I",
+    "size": 119175,
+    "sha256": "8a701d32916b8019b0a47fedf99018fc507172095f75df0824c6b56810ca6f04"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_027_00-01-36.510.jpg",
+    "localPath": "assets/frames/shot_027_00-01-36.510.jpg",
+    "driveFileId": "1PnhXDn8eeiE3trd9oMD0ZCQfpOEV-4m9",
+    "size": 376167,
+    "sha256": "28299515fa30de98e247d5e02a6c2e016087402b160655546a069b301fd3bbc7"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_028_00-01-43.150.jpg",
+    "localPath": "assets/frames/shot_028_00-01-43.150.jpg",
+    "driveFileId": "1Xmc_pGbuEgw4q1CjE2zABmo1Q-bYaj0d",
+    "size": 318747,
+    "sha256": "118a2fd2c6cab52cac11d8f5efd13fbfa5180ff41221c711164f607781f43066"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_029_00-01-48.190.jpg",
+    "localPath": "assets/frames/shot_029_00-01-48.190.jpg",
+    "driveFileId": "1g-F3KVpdQ7Et_8qGfzwR2uMNkRz8-Yyi",
+    "size": 223270,
+    "sha256": "73668922e01845575e7dccfef4e2c618b1829c706d856193c4c8e607b1f84dbd"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_030_00-01-52.230.jpg",
+    "localPath": "assets/frames/shot_030_00-01-52.230.jpg",
+    "driveFileId": "1b-X1kKhRaxR2EZmclQxfFJ2D7GL9L8cl",
+    "size": 320397,
+    "sha256": "0f1d02e75b08972069da782f5ff2b6b821d4cd65920dfa33060f2d4ab89febdc"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_031_00-01-55.870.jpg",
+    "localPath": "assets/frames/shot_031_00-01-55.870.jpg",
+    "driveFileId": "1VVGuvnL-sRBmKs5w7zkJNgmBOxN6Ewk0",
+    "size": 286226,
+    "sha256": "654e1dead8ef09dbbdca497266f5c9bd23a646600b5076ff1b6325238c14b6e9"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_032_00-01-59.588.jpg",
+    "localPath": "assets/frames/shot_032_00-01-59.588.jpg",
+    "driveFileId": "1tDE_QOeePwMHV_Ey7HqdaXx1dFuVxWv_",
+    "size": 250021,
+    "sha256": "fb633b8163b0d7b85d48a77d208261072e99a0185e0eded60e68b5c000816ccc"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_033_00-02-00.510.jpg",
+    "localPath": "assets/frames/shot_033_00-02-00.510.jpg",
+    "driveFileId": "15KPRs8XSHUPHKFeraXLl09SbKuhbrGs5",
+    "size": 173345,
+    "sha256": "e59d913bf93b51d367fa86d424c4cff0a2aefb915c5bad1ae455e6fc5ccb667f"
+  },
+  {
+    "sourcePath": "../frames/08_141_29TOMASZEWICZ_SHREWD_AWAKENING_New_418154707/shot_034_00-02-09.390.jpg",
+    "localPath": "assets/frames/shot_034_00-02-09.390.jpg",
+    "driveFileId": "1S2cuHankOlkzB-ij3Mbz7MsEcl6dUmCK",
+    "size": 18582,
+    "sha256": "036c00a912771152734844863e75551a6fd2b9f39384c2b7dc52d362daf2b4d0"
+  }
+]

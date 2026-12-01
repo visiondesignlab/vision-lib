@@ -1,0 +1,65 @@
+
+<header>
+<h1>Vol.37 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-11-29 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Spring 把设计改动送进现有 GitHub 分支和 PR，个人 Pro 月付每席 20 美元，评审者可以免费评论。Pierre 把同一个图标按三个尺寸重画，再让 Figma 和 React 从同一批 SVG 出货。另一头，Mat Marquis 用 CSS 给页边便笺一点随机倾斜，滚动时还能守住每张便笺原来的角度。交付时先定好哪些东西必须一致，再给视觉留出变化的空间：组件行为进 PR，图标轮廓随尺寸调，随机数留给页边。</p>
+<h2>● Products</h2>
+<h3>Spring</h3>
+<p class="mixed-script">Spring 接上 GitHub 仓库后，可以在已有应用上改界面，生成分支预览，再交给团队走 PR 和原来的 CI。官网个人 Free 档每月 250 credits、限 1 个仓库。Pro 月付每席 20 美元，含 2,000 credits。评审可用免费 viewer 席位留言，编辑需要 builder 席位。组织仓库的安装可能要 owner 批准。</p>
+<figure><img alt="Spring 界面里的 Send to review 操作" decoding="async" height="1590" loading="lazy" src="01.jpg" width="1990"/><figcaption>Spring 界面里的 Send to review 操作</figcaption></figure>
+<p class="mixed-script">最省事的场景是改一处现有控件，评审直接用真应用验证交互和边界状态。官网说底层 Claude Code 由 Spring credits 覆盖，失败和重跑怎么扣、一个实际需求要烧多少，还没实测，先不下结论。</p>
+<p class="mixed-script">Spring 官网<a class="source-url" href="https://www.spring.tech/" rel="noopener noreferrer" target="_blank">https://www.spring.tech/</a> · 个人与团队价目<a class="source-url" href="https://www.spring.tech/pricing" rel="noopener noreferrer" target="_blank">https://www.spring.tech/pricing</a></p>
+<h3>Open Artifact</h3>
+<p class="mixed-script">Open Artifact 用本地服务打开项目文件夹，提供设计 token 和 UI 编辑界面，还能把画布上的批注交给 agent。Jim Liu 在 GitHub 以 Apache 2.0 开源项目，作者说明本地使用无需账号。agent 的接入、执行成本和修改回写还没实测，先不下结论。</p>
+<figure><img alt="Open Artifact 官方演示帧，画布批注与色彩 token" decoding="async" height="1080" loading="lazy" src="02.jpg" width="1920"/><figcaption>Open Artifact 官方演示帧，画布批注与色彩 token</figcaption></figure>
+<p class="mixed-script">这个工作流最适合查「改了哪一层」。比如把表单的错误色从十几个硬编码收回语义 token，最终 diff 应该清楚显示引用和 token 值各变了什么。</p>
+<p class="mixed-script">Open Artifact 项目与演示<a class="source-url" href="https://github.com/JimLiu/open-artifact" rel="noopener noreferrer" target="_blank">https://github.com/JimLiu/open-artifact</a></p>
+<h2>● Case Study</h2>
+<h3>On Drawing Icons</h3>
+<p class="mixed-script">Mark Otto 在 Pierre 的制作笔记里披露了 1,200 多个图标，覆盖 12、16、24 三套网格，部分图标有多种造型。清单记录名称、默认值、变体维度和文件路径，优化后的 SVG 同时喂给 Figma 导出与 React 组件。</p>
+<figure><img alt="Pierre 图标在不同网格中的描边和边距示例" decoding="async" height="1232" loading="lazy" src="03.png" width="1600"/><figcaption>Pierre 图标在不同网格中的描边和边距示例</figcaption></figure>
+<p>细节在 12 像素：同一个造型缩小后，描边、留白和重心都需要重新审。设计系统里可以把默认变体和缺失尺寸时使用的替代版本写进同一份清单，再开一页 1×、2× 的真实尺寸对照。光看放大的稿，抓不住细线粘连。</p>
+<p class="mixed-script">Pierre 制作笔记<a class="source-url" href="https://pierre.computer/writing/on-drawing-icons" rel="noopener noreferrer" target="_blank">https://pierre.computer/writing/on-drawing-icons</a></p>
+<h3>HOW+HOW</h3>
+<p class="mixed-script">HOW+HOW 把品牌术语做成可展开的在线手册，又上线了单独的 AI Guide，用问答组织服务、客户和获奖案例，并链接回工作页。两个入口都适合业务方先查资料，带着原案例进提案会议。</p>
+<p>工作室网站常把服务范围散在几个大项目里。这里可以借用问答的粒度：每个答案说清一个能力，再给一个具体项目让人核对。公开页面可以读到，模型实际会怎么引用还没实测，先不下结论。</p>
+<p class="mixed-script">Branding Handbook<a class="source-url" href="https://how.studio/branding-handbook" rel="noopener noreferrer" target="_blank">https://how.studio/branding-handbook</a> · AI Guide<a class="source-url" href="https://how.studio/ai-guide" rel="noopener noreferrer" target="_blank">https://how.studio/ai-guide</a></p>
+<h2>● Articles</h2>
+<h3>Understanding CSS random()</h3>
+<p class="mixed-script">Mat Marquis 给页边便笺加了随机旋转，并用命名的随机值让静态样式和滚动驱动的关键帧读到同一角度。每个元素需要独立抽值时可以用 <code>auto</code>，共享结果时则要留意命名和调用位置的作用。</p>
+<figure><img alt="原文示例，正文排版稳定，右侧便笺各有倾角" decoding="async" height="900" loading="lazy" src="04.png" width="1876"/><figcaption>原文示例，正文排版稳定，右侧便笺各有倾角</figcaption></figure>
+<p>拿它做笔记、卡片叠放和视觉点缀刚好。正文顺序和交互位置固定，基础样式先让便笺平放，支持的浏览器再加轻微旋转。团队的浏览器矩阵还没实测，先不下结论。</p>
+<p class="mixed-script">Mat Marquis 原文与演示<a class="source-url" href="https://piccalil.li/blog/understanding-css-random/" rel="noopener noreferrer" target="_blank">https://piccalil.li/blog/understanding-css-random/</a> · CSS Values 5 草案<a class="source-url" href="https://drafts.csswg.org/css-values-5/#random" rel="noopener noreferrer" target="_blank">https://drafts.csswg.org/css-values-5/#random</a></p>
+<h3>Lighting That Feels Just Right</h3>
+<p class="mixed-script">Maxime Heckel 拆了屏幕空间间接光的盲区：相机一转，视野之外的几何就不再给这一步提供信息。文章还演示在场景里放探针采样，再把结果插值到附近的表面，减弱镜头移动时的光照跳变。</p>
+<figure><img alt="原文的实时光照实验场景" decoding="async" height="1418" loading="lazy" src="05.png" width="1930"/><figcaption>原文的实时光照实验场景</figcaption></figure>
+<p class="mixed-script">如果商品展示允许绕到背面，立项先拍同一物体的正背两帧，再量 GPU 帧耗时。单张正面效果图很难暴露背面丢光，也容易低估升级实时光照的成本。</p>
+<p class="mixed-script">Maxime Heckel 的实验与图解<a class="source-url" href="https://blog.maximeheckel.com/posts/lighting-that-feels-just-right/" rel="noopener noreferrer" target="_blank">https://blog.maximeheckel.com/posts/lighting-that-feels-just-right/</a></p>
+<h3>High Fidelity, Low Definition</h3>
+<p class="mixed-script">Sean Goodwin 把「画面多精致」和「方案多明确」放在两条轴上。AI 能很快把一份定义模糊的想法做出成品感，评审也容易提前滑到圆角和阴影。</p>
+<figure><img alt="Sean Goodwin 绘制的双轴草图" decoding="async" height="857" loading="lazy" src="06.png" width="1874"/><figcaption>Sean Goodwin 绘制的双轴草图</figcaption></figure>
+<p>原型如果要回答「用户知不知道下一步去哪里」，首轮评审只留真实标签、内容顺序和可点的路径。已经验证了路径，再用高保真看动效和视觉层级，讨论会具体得多。</p>
+<p class="mixed-script">Sean Goodwin 原文<a class="source-url" href="https://www.seangood.win/articles/high-fidelity-low-definition" rel="noopener noreferrer" target="_blank">https://www.seangood.win/articles/high-fidelity-low-definition</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Hunger Has a Cure</h3>
+<p class="mixed-script">Jungler 和 La Chose 为 Action Against Hunger 做的 35 秒动画，由 Margherita Premuroso 执导。制作方公开的法语版从暗处的眼睛开场，再用橘色地面上的小人物和压过来的大影子交代压迫感。颗粒留在黑色手绘轮廓里，手伸过来时仍能一眼分清谁在动。后段切到空出大面积的橘底字卡，给文案和落款留下独立的阅读时间。</p>
+<figure data-film-source="https://vimeo.com/1250666552"><img alt="Stash 刊登的制作静帧，橘底上的人物与手绘黑色轮廓" decoding="async" height="1080" loading="lazy" src="07.jpg" width="1920"/><figcaption>Stash 刊登的制作静帧，橘底上的人物与手绘黑色轮廓</figcaption></figure>
+<p class="mixed-script">做产品页的开场片，可以借这套节奏先交代关系，再把关键信息交给干净的文字层。起一版三镜头分镜：远景拉开比例，近景只留一个明确动作，末帧换成独立排版。放到 390px 宽的静音预览里，让同事复述画面里发生了什么。</p>
+<p class="mixed-script">原片｜Jungler Vimeo<a class="source-url" href="https://vimeo.com/1250666552" rel="noopener noreferrer" target="_blank">https://vimeo.com/1250666552</a> · 制作方 La Chose 公开法语版<a class="source-url" href="https://fr.linkedin.com/posts/la-chose_aussi-monstrueuse-soit-elle-la-faim-se-soigne-activity-7528726495071121408-sOND" rel="noopener noreferrer" target="_blank">https://fr.linkedin.com/posts/la-chose_aussi-monstrueuse-soit-elle-la-faim-se-soigne-activity-7528726495071121408-sOND</a> · Stash 制作记录<a class="source-url" href="https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">首页与 WordPress 列表今日无新帖，补记最近三条与画面节奏有关的信号。</p>
+<ul>
+<li><strong>Hunger Has a Cure</strong> · 品牌公益短片 · 已升级为今日主卡。Stash<a class="source-url" href="https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/</a></li>
+<li><strong>Blade Runner 2099</strong> · 片头设计 · Antibody 让虹彩材质缓慢改换，标题依然有独立的阅读节拍。移用到片头组件时，可以给高光运动和字卡停留各设时长。Stash<a class="source-url" href="https://www.stashmedia.tv/iridescent-airlock-antibody-opens-blade-runner-2099-series/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/iridescent-airlock-antibody-opens-blade-runner-2099-series/</a> · Patrick Clair 原片<a class="source-url" href="https://vimeo.com/1249897098" rel="noopener noreferrer" target="_blank">https://vimeo.com/1249897098</a></li>
+<li><strong>The Tower &amp; The Witch</strong> · 概念游戏预告 · Ripplet 案例里，切换抽帧节奏的决定细到元素和镜头。插画角色与镜头要一起动时，可以先给角色逐拍出图，摄影机保持连续，再看合成里哪部分需要跟拍。Stash<a class="source-url" href="https://www.stashmedia.tv/the-tower-the-witch-new-spec-game-trailer-by-ripplet/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/the-tower-the-witch-new-spec-game-trailer-by-ripplet/</a> · 原片<a class="source-url" href="https://vimeo.com/1249472104" rel="noopener noreferrer" target="_blank">https://vimeo.com/1249472104</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Spring 项目首次接入、失败重跑以及 PR 回审分别如何记 credits。</li>
+<li>Open Artifact 批注触发修改后，token diff 是否仍好审。CSS <code>random()</code> 则盯命名共享值与降级样式的跨浏览器组合。</li>
+<li>Stash 下一批更新优先看带制作过程的产品发布片，尤其是有竖版剪辑可对照的案例。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<p class="mixed-script">今天覆盖 Spring、Open Artifact、Pierre 图标交付、HOW+HOW 品牌手册与 AI Guide、CSS <code>random()</code>、Maxime 的实时光照和 Sean Goodwin 的原型评审文章。视频主卡为 Jungler《Hunger Has a Cure》，承接昨日快讯补了镜头拆解。Stash 补记 Jungler、Antibody《Blade Runner 2099》、Ripplet《The Tower &amp; The Witch》，三条等后续有素材或制作更新再跟。</p>

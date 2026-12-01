@@ -1,0 +1,93 @@
+[
+  {
+    "sourcePath": "../contact_sheets/01_babybel-office-break_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/01_babybel-office-break_selected_keyframes.jpg",
+    "driveFileId": "1AsSgaZ3uU105nU9m1ULWww-NAc1E3Q6n",
+    "size": 412299,
+    "sha256": "2e76282a431efbfb071bbd935a2421202c75fad7d4dd741f3121d3bca7adad93"
+  },
+  {
+    "sourcePath": "../keyframes/01_babybel-office-break/K01_00-00-550.jpg",
+    "localPath": "assets/keyframes/K01_00-00-550.jpg",
+    "driveFileId": "15ZA39HbVkIUoITb60_4341hd7vcZgemU",
+    "size": 116597,
+    "sha256": "58019661cebbf10eb20d437d3215cfb33b93a33124f66f967073af618f851c6c"
+  },
+  {
+    "sourcePath": "../keyframes/01_babybel-office-break/K02_00-08-650.jpg",
+    "localPath": "assets/keyframes/K02_00-08-650.jpg",
+    "driveFileId": "161jcXa0KYwVWdb4cnAei2hjlvG39cdb3",
+    "size": 102030,
+    "sha256": "74c6554e58417f6466651dbf327207813c8f992633617da97d522c5efe08834e"
+  },
+  {
+    "sourcePath": "../keyframes/01_babybel-office-break/K03_00-09-530.jpg",
+    "localPath": "assets/keyframes/K03_00-09-530.jpg",
+    "driveFileId": "1-wqZ2KWHRkE0-5XPpwJRpqcgOza0GuCF",
+    "size": 109233,
+    "sha256": "e0252084920a50daf6d690e1f837d337495110469a7c63fa9530043c122ad75d"
+  },
+  {
+    "sourcePath": "../keyframes/01_babybel-office-break/K04_00-10-630.jpg",
+    "localPath": "assets/keyframes/K04_00-10-630.jpg",
+    "driveFileId": "1N0zWsFfxFfTeLMljsqcOctwF9OpAehEz",
+    "size": 105624,
+    "sha256": "001e56af551786a293590047c5e6739b5c9a60ea4de3cb4f92e2902a94739462"
+  },
+  {
+    "sourcePath": "../keyframes/01_babybel-office-break/K05_00-16-590.jpg",
+    "localPath": "assets/keyframes/K05_00-16-590.jpg",
+    "driveFileId": "1fmdSaaYkmxVcr-m_ieWNda5r-NQIINUk",
+    "size": 171002,
+    "sha256": "6ac4013196c3e64770326bc83a41287bedfeda0b2fec84fc012c66a45892ad14"
+  },
+  {
+    "sourcePath": "../keyframes/01_babybel-office-break/K06_00-18-390.jpg",
+    "localPath": "assets/keyframes/K06_00-18-390.jpg",
+    "driveFileId": "1HZtiQbvKboXmnJ01mzgc1yYpfujEdFXs",
+    "size": 140352,
+    "sha256": "720bdb77bfc7591962950e7287cdda29b651476e6ef024d2caec75176c709539"
+  },
+  {
+    "sourcePath": "../frames/01_Babybel_Office_Break___STASH_MAGAZINE_1083518100/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1laiyNTtIiNiiPj4P9JDolxXtS_cDRgiM",
+    "size": 101105,
+    "sha256": "b81fbedc427dcfbfef5579e7e713f94f88d47899717ef2a71cca55a27a1d81b4"
+  },
+  {
+    "sourcePath": "../frames/01_Babybel_Office_Break___STASH_MAGAZINE_1083518100/shot_002_00-00-08.654.jpg",
+    "localPath": "assets/frames/shot_002_00-00-08.654.jpg",
+    "driveFileId": "1cNYw4TBycQw8oAZSCHoxHNp79IHbZYEj",
+    "size": 93438,
+    "sha256": "c165640a560b3623d0f98520c27fc9e4df0c2a34e163a861280e58abbea69d94"
+  },
+  {
+    "sourcePath": "../frames/01_Babybel_Office_Break___STASH_MAGAZINE_1083518100/shot_003_00-00-09.534.jpg",
+    "localPath": "assets/frames/shot_003_00-00-09.534.jpg",
+    "driveFileId": "1PFwL7OTVn-AdaGLf0r9l46ibmBFbQrUN",
+    "size": 98796,
+    "sha256": "72a5dbb94983ed3d9fb6072b4a16135cb16e114334a560acdeed64fa69954ab3"
+  },
+  {
+    "sourcePath": "../frames/01_Babybel_Office_Break___STASH_MAGAZINE_1083518100/shot_004_00-00-10.630.jpg",
+    "localPath": "assets/frames/shot_004_00-00-10.630.jpg",
+    "driveFileId": "1CKU3yUD0F7OVw1ywNum9um1ySgtjNbz0",
+    "size": 96220,
+    "sha256": "1594fee6ccd92a12948b229724167ad10ef5c37a10837432d1ca79669248fdc5"
+  },
+  {
+    "sourcePath": "../frames/01_Babybel_Office_Break___STASH_MAGAZINE_1083518100/shot_005_00-00-16.590.jpg",
+    "localPath": "assets/frames/shot_005_00-00-16.590.jpg",
+    "driveFileId": "15rovk3fv_Pj9Pv98Kue4lOrWDJxWPNvP",
+    "size": 149078,
+    "sha256": "656f1461b91706105c6ec073605f77fcb91632cd07ba8899249679959473962f"
+  },
+  {
+    "sourcePath": "../frames/01_Babybel_Office_Break___STASH_MAGAZINE_1083518100/shot_006_00-00-18.390.jpg",
+    "localPath": "assets/frames/shot_006_00-00-18.390.jpg",
+    "driveFileId": "1HAppvWiV9yEaaFWuY4iCjKHZJ3B6QGo3",
+    "size": 122332,
+    "sha256": "04bd08c8d9cf0b95d1606f6cdd86fee1555687a808464153d86b265967cb0fb9"
+  }
+]

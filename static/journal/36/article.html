@@ -1,0 +1,64 @@
+
+<header>
+<h1>Vol.36 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-11-28 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Framer 新增按部署、表单和定时触发的站点自动化，每次运行消耗工作区 AI credits。FigmaEval 把同一份需求、品牌资源和组件给不同模型，再同时检查画面和可编辑结构。Trizz 的旧作《Beautiful Machine》把工程数据里的撞击传导翻成一束蓝光，Stash 昨天重新收录了它。今天这几条都适合拿来问一个验收问题：改动能不能追溯到触发条件、设计约束或真实的产品行为。</p>
+<h2>● Products</h2>
+<h3>Automations, Connectors, and Slack Agent</h3>
+<figure><img alt="Framer Automations 站点设置，模板覆盖表单通知、分析报告、部署通知和审计" decoding="async" height="1600" loading="lazy" src="01.png" width="2400"/><figcaption>Framer Automations 站点设置，模板覆盖表单通知、分析报告、部署通知和审计</figcaption></figure>
+<p class="mixed-script">Framer 的 11 月 24 日更新把 AI 工作流放进站点设置。自动化可在发布、部署、分支合并、表单提交等事件后运行，也能定时跑。每条流程可以单独选择连接器工具，以所有者权限执行。每次运行消耗共享的工作区 AI credits，运行记录里可看状态、时长和用量。</p>
+<p class="mixed-script">部署后生成一份检查摘要，是个成本容易量的起点。给一条固定规则和一个接收频道，先看一周的失败记录和 credits，再决定是否给它改站点内容的权限。实际项目里的失败扣费和重试表现还没实测，先不下结论。</p>
+<p class="mixed-script">Framer 更新公告<a class="source-url" href="https://www.framer.com/updates/automations-connectors-slack" rel="noopener noreferrer" target="_blank">https://www.framer.com/updates/automations-connectors-slack</a> · 运行与权限<a class="source-url" href="https://www.framer.com/help/articles/how-to-use-framer-automations/" rel="noopener noreferrer" target="_blank">https://www.framer.com/help/articles/how-to-use-framer-automations/</a> · Credits 说明<a class="source-url" href="https://www.framer.com/help/articles/how-ai-credits-and-agents-pricing-work/" rel="noopener noreferrer" target="_blank">https://www.framer.com/help/articles/how-ai-credits-and-agents-pricing-work/</a></p>
+<h3>Chromagraph Camera</h3>
+<figure><img alt="Chromagraph 官方商店截图，成片和胶卷式缩略图在拍摄后一起出现" decoding="async" height="2556" loading="lazy" src="02.jpg" width="1179"/><figcaption>Chromagraph 官方商店截图，成片和胶卷式缩略图在拍摄后一起出现</figcaption></figure>
+<p class="mixed-script">摄影师 Steve Yedlin 参与设计的 Chromagraph 从 RAW 数据开始处理，取景时先构图，拍完进图库看渲染结果。只拍照片。美国 App Store 标价 12.99 美元，1.3.0 新加的 Crossover 控件用来调亮部和暗部颜色有多不同。</p>
+<p>它主动把颜色判断从按下快门前移到拍摄后。对需要统一出片风格的相机，这是一个具体的界面取舍，也会增加现场逐张复核的成本。弱光下肤色和高光的表现还没实测，先不下结论。</p>
+<p class="mixed-script">App Store 介绍与版本记录<a class="source-url" href="https://apps.apple.com/us/app/chromagraph-camera/id6803329435?ct=sysm&amp;pt=123858684" rel="noopener noreferrer" target="_blank">https://apps.apple.com/us/app/chromagraph-camera/id6803329435?ct=sysm&amp;pt=123858684</a></p>
+<h2>● Design Systems</h2>
+<h3>FigmaEval</h3>
+<figure><img alt="FigmaEval 项目页并排展示同一份汉堡定制 brief 的两套输出" decoding="async" height="960" loading="lazy" src="03.png" width="1440"/><figcaption>FigmaEval 项目页并排展示同一份汉堡定制 brief 的两套输出</figcaption></figure>
+<p class="mixed-script">这份 11 月 24 日发布的预印本用 84 个多屏任务评测 11 个模型。每题给定功能、内容、设计组件与素材，原始布局留作隐藏参考。作者同时检查界面和 Figma 原生结构，还让专业设计师做成对盲评。</p>
+<p>同一个点餐任务里，配料分组、规格控件和订单汇总一摆在一起，差别就出来了。团队可以借这一题的做法，评审时打开两份源稿，看同一次加购穿过了哪些页面、组件引用还在不在。公开结果属于论文设定里的那套工具和任务。</p>
+<p class="mixed-script">论文<a class="source-url" href="https://arxiv.org/abs/2611.32321" rel="noopener noreferrer" target="_blank">https://arxiv.org/abs/2611.32321</a> · 原始 brief 与并排样例<a class="source-url" href="https://pcnngyy.github.io/figmaeval/" rel="noopener noreferrer" target="_blank">https://pcnngyy.github.io/figmaeval/</a></p>
+<h2>● Articles</h2>
+<h3>The beauty of CSS mixins</h3>
+<p class="mixed-script">Patrick Brosset 的 Mixin Zen Garden 让一套 HTML 保持原样，由主题表定义 <code>@mixin</code>，页面用 <code>@apply</code> 把规则应用到页头、导航和内容区。还可以把媒体查询放进 mixin，给一组断点起名字。本机 Chromium 开实验选项打开两套主题，样式表能加载，布局仍显示为默认的单栏。</p>
+<p>白标产品最有意思的是主题可以成组改结构样式，像侧栏位置、字阶和间距。当前仍适合实验，生产环境先保留变量方案与默认样式，才有现实的兼容测试对象。</p>
+<p class="mixed-script">作者原文<a class="source-url" href="https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/" rel="noopener noreferrer" target="_blank">https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/</a> · Mixin Zen Garden<a class="source-url" href="https://patrickbrosset.com/lab/mixins-zen-garden/" rel="noopener noreferrer" target="_blank">https://patrickbrosset.com/lab/mixins-zen-garden/</a></p>
+<h3>gemini-frontend-design</h3>
+<p class="mixed-script">Gemini 团队的 DemoLab 以 Apache 2.0 开放了这份前端设计 Skill。它按任务类型决定首屏形态，给正文字号和字体家族设上限，也要求在已有项目沿用原有 token。仓库给出了内部偏好结果，公开说明里没有完整的任务样本和评分流程，不能用它估算自己的通过率。</p>
+<p>把这份规则用在短落地页比一口气套进复杂后台更好检查。尤其先看它是否能遵守已有的组件和密度，再看视觉风格。还没实测，先不下结论。</p>
+<p class="mixed-script">DemoLab 说明<a class="source-url" href="https://github.com/google-gemini/demolab" rel="noopener noreferrer" target="_blank">https://github.com/google-gemini/demolab</a> · 原始 Skill<a class="source-url" href="https://github.com/google-gemini/demolab/tree/main/skills/gemini-frontend-design" rel="noopener noreferrer" target="_blank">https://github.com/google-gemini/demolab/tree/main/skills/gemini-frontend-design</a></p>
+<h2>● Case Study</h2>
+<h3>Rsquare Rebrand</h3>
+<figure><img alt="Rsquare Sans 字样，紧凑的大写字母、数字及正负乘除符号" decoding="async" height="2636" loading="lazy" src="04.jpg" width="4702"/><figcaption>Rsquare Sans 字样，紧凑的大写字母、数字及正负乘除符号</figcaption></figure>
+<p class="mixed-script">Rsquare 和 November 一起做了全大写的 Rsquare Sans，既当字标也当展示字。两个 R 组成独立的识别标记，设计团队又把这套语言用到提案、入职材料和 Slack 贴纸。全大写的重量在海报里够硬，内部材料也保留了用常规正文阅读的空间。</p>
+<p class="mixed-script">Rsquare 制作案例<a class="source-url" href="https://www.rsquare.work/work/rsquare-rebrand" rel="noopener noreferrer" target="_blank">https://www.rsquare.work/work/rsquare-rebrand</a></p>
+<h3>Structure and Beauty</h3>
+<figure><img alt="Hang Ten 官网首屏，用方形模块构成青绿背景并留出标题与导航空间" decoding="async" height="960" loading="lazy" src="05.png" width="1440"/><figcaption>Hang Ten 官网首屏，用方形模块构成青绿背景并留出标题与导航空间</figcaption></figure>
+<p class="mixed-script">Hang Ten 与 Mission Creative 从字标 H 里的方形切口延展出图形系统，Dalton Maag 参与调整字标。官网先定桌面和手机，再将字体、颜色、间距和交互写进 <code>design.md</code>。团队用这份文件重建首屏验证，官网经人工审查、反馈和迭代后完成。</p>
+<p>最实在的交付是把首屏还原当成规范的测试用例。复刻时哪里还得回问设计师，就把那一条补成具体的断点行为、组件用法或视觉示例。</p>
+<p class="mixed-script">双方联合发布的制作记录<a class="source-url" href="https://hangten.ai/blog/structure-and-beauty" rel="noopener noreferrer" target="_blank">https://hangten.ai/blog/structure-and-beauty</a> · Hang Ten 实际官网<a class="source-url" href="https://hangten.ai/" rel="noopener noreferrer" target="_blank">https://hangten.ai/</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Beautiful Machine</h3>
+<figure data-film-source="https://vimeo.com/1250635744"><img alt="Trizz《Beautiful Machine》原片静帧，蓝光标出球杆与球接触的区域" decoding="async" height="1080" loading="lazy" src="06.jpg" width="1920"/><figcaption>Trizz《Beautiful Machine》原片静帧，蓝光标出球杆与球接触的区域</figcaption></figure>
+<p class="mixed-script">Stash 11 月 27 日收录的这支片子是 Trizz 为 TaylorMade SLDR 铁杆做的 2014 年广告。开头用冷银色的微距镜头交代金属纹路，先让画面安静下来，等到杆面碰球才亮出整片的高饱和蓝。镜头沿带有沟槽的杆面和背部走，最后退回清晰的产品轮廓与白色字卡。制作方说视觉依据是击球能量怎样沿球杆传导，片长约 32 秒。</p>
+<p>如果要做有工程卖点的首屏动画，先请工程同事标三张图，确认接触点、传递方向和可解释的终点。再做动与静两个版本。动效可以拉长过程，静态版本要能靠同样的三个标记讲清结构。</p>
+<p class="mixed-script">Vimeo 原片<a class="source-url" href="https://vimeo.com/1250635744" rel="noopener noreferrer" target="_blank">https://vimeo.com/1250635744</a> · Stash 制作记录<a class="source-url" href="https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/</a> · Trizz 作品目录<a class="source-url" href="https://www.lutimedia.com/trizz" rel="noopener noreferrer" target="_blank">https://www.lutimedia.com/trizz</a> · 2014 年首发报道<a class="source-url" href="https://www.awn.com/news/ebeling-group-s-trizz-drives-new-campaign-taylormade" rel="noopener noreferrer" target="_blank">https://www.awn.com/news/ebeling-group-s-trizz-drives-new-campaign-taylormade</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li>The Art of Impact<a class="source-url" href="https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/</a>｜<strong>产品片 / CG</strong>｜已升级为今日主卡。把最亮的颜色留到关键物理事件发生，产品材质也有了铺垫。</li>
+<li>Jungler Keeps it Hands-On<a class="source-url" href="https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/</a>｜<strong>公益片 / 手绘动画</strong>｜Jungler 保留了线条的停顿和粗糙的材料边缘。类似手绘资产可以把纹理留在画面层，文字、署名和行动按钮单独做成清晰可读的一层。</li>
+<li>David Carson Time<a class="source-url" href="https://www.stashmedia.tv/david-carson-time-destination-nyc-swatch-watch-launch-film-by-joao-vaz-oliveira/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/david-carson-time-destination-nyc-swatch-watch-launch-film-by-joao-vaz-oliveira/</a>｜<strong>产品片 / 字体拼贴</strong>｜11 月 9 日收录的补看，João Vaz Oliveira 用 Cinema 4D 的 Cloner 串起近百份设计和草图。做有随机性的作品轮播，可以先锁定产品在画面中的落点，再让周围的字与纸张换位。</li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Framer 自动化的失败扣费、重复事件处理和所有者变更后的权限。</li>
+<li>FigmaEval 的任务与评分数据是否够完整，可否复用到品牌一致性评审。</li>
+<li>CSS mixins 的实现进度，优先复查命名断点和主题表的实际应用。</li>
+<li>Trizz 是否公开原始能量数据或更多制作分解，Jungler 是否发布手绘与合成的对照。</li>
+</ul>
+<h2>● 已覆盖 / 避免重复</h2>
+<p class="mixed-script">本期记录 Framer Automations、Chromagraph、FigmaEval、CSS mixins、Gemini DemoLab 前端 Skill、Rsquare、Hang Ten。视频主卡是 Trizz 的《Beautiful Machine》。Stash 新记 Jungler，David Carson Time 仅补 Cloner 怎样组织草稿，不再当新片报。</p>

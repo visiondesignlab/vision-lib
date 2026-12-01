@@ -1,0 +1,478 @@
+[
+  {
+    "sourcePath": "../contact_sheets/02_coca-cola-open_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/02_coca-cola-open_selected_keyframes.jpg",
+    "driveFileId": "1tAkSwC9kG6iM045sll6olb_3l1icfaRE",
+    "size": 926593,
+    "sha256": "3407d706c874d13b04305f3725deef24b8db0a747dcb0ba53c20f780fa56d388"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K01_00-01-000.jpg",
+    "localPath": "assets/keyframes/K01_00-01-000.jpg",
+    "driveFileId": "1OEuLRMxJOFaUnAfBcXFtpbLQPndPqhjF",
+    "size": 117163,
+    "sha256": "8ed4035b2288eb3f899a868d8961b2021ef7d9e736596330b2d4423a1109420c"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K02_00-10-000.jpg",
+    "localPath": "assets/keyframes/K02_00-10-000.jpg",
+    "driveFileId": "18jSnfiGiCwVGQz5oDIFB9sBs4TgMtL5z",
+    "size": 119603,
+    "sha256": "685213f4ef193289572eabe4dbc616e7c2b6966866b314bb56bc0c4712aa85d3"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K03_00-18-000.jpg",
+    "localPath": "assets/keyframes/K03_00-18-000.jpg",
+    "driveFileId": "1pRSSiOR4SakzWuF2wc3q_dWInJVgoFhf",
+    "size": 183993,
+    "sha256": "787f5455cf062084792c46ad46bf5e5fc66f35c73ec2814be3052c12e059fec9"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K04_00-27-000.jpg",
+    "localPath": "assets/keyframes/K04_00-27-000.jpg",
+    "driveFileId": "1AJAN4gZM7af-nYU7JcTiISvQynf04o6h",
+    "size": 144827,
+    "sha256": "55f4572532f6c588f061906243b66e491f8b85046352a7095520f32c2fb309ed"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K05_00-41-500.jpg",
+    "localPath": "assets/keyframes/K05_00-41-500.jpg",
+    "driveFileId": "1t3hTe4YHciwv3p4kYIYz_f9dcERkdliO",
+    "size": 182332,
+    "sha256": "5b5038d5766d2d15bb60789d2d30a8e577366d451ee2a9f24287600ce6dd23c2"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K06_00-54-000.jpg",
+    "localPath": "assets/keyframes/K06_00-54-000.jpg",
+    "driveFileId": "1IliyOIEQM8KQuu_w8otamIJO4n8ChNy7",
+    "size": 122507,
+    "sha256": "61f3112206151f8797f689335a82237d9f42ed58b46901668b036074203355fa"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K07_01-01-000.jpg",
+    "localPath": "assets/keyframes/K07_01-01-000.jpg",
+    "driveFileId": "1E-vzKv01VSBwO2tyjgUxPLtll-hNAbmy",
+    "size": 238855,
+    "sha256": "23275fc3fa2945a28b8ab4bdf106c84ff8a418920e16b5c0cf209d27816f4f0c"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K08_01-09-000.jpg",
+    "localPath": "assets/keyframes/K08_01-09-000.jpg",
+    "driveFileId": "10UipUy_iWXpYsSy_XDxffW187rNnpkt1",
+    "size": 162897,
+    "sha256": "d5748e1611f95bb8896376dad04fc375871be4b0f92584c0ff601382ef44e2f9"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K09_01-16-000.jpg",
+    "localPath": "assets/keyframes/K09_01-16-000.jpg",
+    "driveFileId": "17VtsFcFge7DvBmxuMHJggV1MleCTUhXA",
+    "size": 194712,
+    "sha256": "d1ff4741eadff48cfa486c38d77735956168df6bafbf3a257979cfda755256e4"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K10_01-24-500.jpg",
+    "localPath": "assets/keyframes/K10_01-24-500.jpg",
+    "driveFileId": "137P-JIkYB4_PfqD_P6nbebLKrbFDb7It",
+    "size": 236303,
+    "sha256": "2e67038ae78348e74d0d24ac2f902f81465086e0a772b6f3cca2bec591a04789"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K11_01-27-000.jpg",
+    "localPath": "assets/keyframes/K11_01-27-000.jpg",
+    "driveFileId": "13s0l_neI_kPwjAe0XIvF2JVgmuTe6zXm",
+    "size": 206837,
+    "sha256": "222a129bd25b3455a7c0b43a0f25e8abf3d7688f360164b8cce16067f0ebbc5b"
+  },
+  {
+    "sourcePath": "../keyframes/02_coca-cola-open/K12_01-29-000.jpg",
+    "localPath": "assets/keyframes/K12_01-29-000.jpg",
+    "driveFileId": "1OeuUda9V3hhZUSnrhUMn9GYEAp7ch_r1",
+    "size": 71979,
+    "sha256": "426812d4178f03a42feb699850e163f1935fa3753bae44f2b879f12099a8ab1a"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1Yqv16kaPOgmKlEVhETY2epa5wPXT3Bvy",
+    "size": 104705,
+    "sha256": "e2b2aedeefc88e81417910b9e4a1d9a1a5fdd516bceb2c9df5166e5344c108e2"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_002_00-00-03.586.jpg",
+    "localPath": "assets/frames/shot_002_00-00-03.586.jpg",
+    "driveFileId": "18b8GXZx_PcWGiIfKcj9GmZJMPJXhQXSF",
+    "size": 115857,
+    "sha256": "e9abfb4507f057d8cb6e0e98a674aaf3c51693a0089ffedac2ba4ec3bb711202"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_003_00-00-04.830.jpg",
+    "localPath": "assets/frames/shot_003_00-00-04.830.jpg",
+    "driveFileId": "1JtOQ_udYsSpQIUzF0HsRe5LoDN4e7ipv",
+    "size": 115399,
+    "sha256": "2be5930223ae3c630ad1c6581ff53b0a8faa3a04e0321c2000875dce5b307845"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_004_00-00-06.794.jpg",
+    "localPath": "assets/frames/shot_004_00-00-06.794.jpg",
+    "driveFileId": "15Pelb3q7Knf2yY5GgS3Avr-i7h4cKNFn",
+    "size": 96969,
+    "sha256": "03495166eefad214c544516906e9bcea8ba6cc61435622a9eb835c9130f78082"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_005_00-00-07.514.jpg",
+    "localPath": "assets/frames/shot_005_00-00-07.514.jpg",
+    "driveFileId": "10O43Ozap96cZZW7AatPz5q6IhDoI6O1C",
+    "size": 103087,
+    "sha256": "a3dfd44514ebb3bf5eca4c7bd6387297856ac25c49cad32719814c807685327b"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_006_00-00-08.173.jpg",
+    "localPath": "assets/frames/shot_006_00-00-08.173.jpg",
+    "driveFileId": "1VcQRro5rtz_02K_tCIsSmO-Fuddrj-5K",
+    "size": 139635,
+    "sha256": "b211bc3814828ef08b5adfb77dcf6c8c94f36e84d68c0fe66421098b4a69f974"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_007_00-00-08.718.jpg",
+    "localPath": "assets/frames/shot_007_00-00-08.718.jpg",
+    "driveFileId": "1fr5XrbGORl-96sOUEc9mh1-GZ-6Ti1fH",
+    "size": 117990,
+    "sha256": "e6b0018a378eea93486acce4f0dc4eed7f5e85ffb1eb70a49f77da34135767f6"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_008_00-00-09.390.jpg",
+    "localPath": "assets/frames/shot_008_00-00-09.390.jpg",
+    "driveFileId": "1bvG8P1FS4-l5w5Z0jjmkGYfqYS_bXheZ",
+    "size": 215313,
+    "sha256": "7f91ba7d4b55f3ad294e4bdee8da4814bd6febcf7502e711d46ac22feaa0e588"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_009_00-00-10.416.jpg",
+    "localPath": "assets/frames/shot_009_00-00-10.416.jpg",
+    "driveFileId": "1y_nVCTCsO_Ze6OQK8aG6OxEKmYUo1Ndx",
+    "size": 104212,
+    "sha256": "91965f7f4affc5db1aca11757ca6cd67f99c0763ac21567744ac8b14b5b6c54d"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_010_00-00-11.710.jpg",
+    "localPath": "assets/frames/shot_010_00-00-11.710.jpg",
+    "driveFileId": "1wgtgsRDKDEY7xI4Sp5vEgTPQygWUBOnS",
+    "size": 109785,
+    "sha256": "0219fda5f54763145e1ba4a262a617052ac5803942d71650a055e991fd1def7b"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_011_00-00-13.510.jpg",
+    "localPath": "assets/frames/shot_011_00-00-13.510.jpg",
+    "driveFileId": "1oJNy_5mWx-_aWHShDz8J0O4w_pN48k-o",
+    "size": 135969,
+    "sha256": "c0e5194d4cb2afce6fdc4de5fc2ee02ec3b758eb94da6cc18c41c197cbc7a301"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_012_00-00-14.896.jpg",
+    "localPath": "assets/frames/shot_012_00-00-14.896.jpg",
+    "driveFileId": "1BprEQ_Dg6-jWcElA6z4weWZEc0tDatXA",
+    "size": 154654,
+    "sha256": "fc75bac53495760aaf60e3454d08119fbc07981411480766d45e3ec82b73d4cf"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_013_00-00-16.081.jpg",
+    "localPath": "assets/frames/shot_013_00-00-16.081.jpg",
+    "driveFileId": "1PcE2EIQy3mbqzmo3B0XJtuBq3fh28NbP",
+    "size": 155587,
+    "sha256": "ea945508beffdae5a6517110acd484765ea6758b7db9ac6a8fabb951fd4737d5"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_014_00-00-17.104.jpg",
+    "localPath": "assets/frames/shot_014_00-00-17.104.jpg",
+    "driveFileId": "1RdHw1cHPqX9-gNSOCj6WQ5U4X4KqzBOr",
+    "size": 197302,
+    "sha256": "bc1229c06d8b8a495b474521260c6eb86a3b62ffb692773123c3b0991a648665"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_015_00-00-18.041.jpg",
+    "localPath": "assets/frames/shot_015_00-00-18.041.jpg",
+    "driveFileId": "10qrB-EEKa29HyXOUoB2Jn9M2go96T2R_",
+    "size": 168439,
+    "sha256": "1f9435309f70346ea5662aaf4313fd19994dde45e0ac19261edd8bc8941b01f7"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_016_00-00-19.049.jpg",
+    "localPath": "assets/frames/shot_016_00-00-19.049.jpg",
+    "driveFileId": "1CAbK38PmIEQBWhyuP3h9YEPlvO_PY1oO",
+    "size": 191481,
+    "sha256": "910381cfe4ac524d63d4220bf1109bbd8d5520d2610708f02ec464e4aad73a94"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_017_00-00-19.809.jpg",
+    "localPath": "assets/frames/shot_017_00-00-19.809.jpg",
+    "driveFileId": "1rZWwXgruZc_alDx2ghYKN7emWX5GFVA1",
+    "size": 175430,
+    "sha256": "0094f670fdde404883d34369c69879de1c582c04a20cc20f409d10f5929efb31"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_018_00-00-20.830.jpg",
+    "localPath": "assets/frames/shot_018_00-00-20.830.jpg",
+    "driveFileId": "1Wo_-OCPRKivLWlRs_8_asZtAS5uyVKRr",
+    "size": 228593,
+    "sha256": "27249e4b961d13d933a41ae95c1f9a714d0d97f03995c98fecc5eddbd7da81b2"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_019_00-00-23.230.jpg",
+    "localPath": "assets/frames/shot_019_00-00-23.230.jpg",
+    "driveFileId": "1cIvdoxd1Fmp4IuuragT81l6qrkdlV423",
+    "size": 98240,
+    "sha256": "e71ddbb56d841b0451c13bbee65c77614490b9b82e6ce3c744c2e2469073bc1a"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_020_00-00-26.374.jpg",
+    "localPath": "assets/frames/shot_020_00-00-26.374.jpg",
+    "driveFileId": "1beuFt16Ysg9rGQP0r8ZOjh8FnDD5kQaH",
+    "size": 119773,
+    "sha256": "7fc6e331f5729806e912d7cef784eb1468d8752a6d73ac5a92b9e95cc8ba0802"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_021_00-00-27.315.jpg",
+    "localPath": "assets/frames/shot_021_00-00-27.315.jpg",
+    "driveFileId": "1-56EwDgg5uxq731j57FcWeaQj0YZNL-w",
+    "size": 144094,
+    "sha256": "2faf649e701d858b82f0266ddae25539f57861499c3e6824c28c0a67d368b252"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_022_00-00-28.510.jpg",
+    "localPath": "assets/frames/shot_022_00-00-28.510.jpg",
+    "driveFileId": "1h73LqTD5PTqX_M15XfbPDJplw_dKY6t-",
+    "size": 108211,
+    "sha256": "c895c812ae04ce456c3d9f0e1b3d857bb6290b13dbf65e4d94efbd8a4a387c78"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_023_00-00-30.683.jpg",
+    "localPath": "assets/frames/shot_023_00-00-30.683.jpg",
+    "driveFileId": "1wN2em-8cYrN97xw_SrVT7t9_5BoLCNfu",
+    "size": 74657,
+    "sha256": "bcadf3d971b2373b87872edd977de44852c508dcf5e44d9abd7b26fc62c79ed9"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_024_00-00-31.582.jpg",
+    "localPath": "assets/frames/shot_024_00-00-31.582.jpg",
+    "driveFileId": "1FY0eHemKzqHpHHtfl4A0X-tUXbVQBYIe",
+    "size": 134427,
+    "sha256": "2add8d28747ac12063c124c7540d53b8467b3c51f886e2be3804e373712700cc"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_025_00-00-32.950.jpg",
+    "localPath": "assets/frames/shot_025_00-00-32.950.jpg",
+    "driveFileId": "1tugJrn22xqvN3NwcZCi63h1SIoCUsajf",
+    "size": 128174,
+    "sha256": "755b6740a3fd0bd248e4a90b8854f4f39d9c6f5f10105f18764d55527dcc34ba"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_026_00-00-35.510.jpg",
+    "localPath": "assets/frames/shot_026_00-00-35.510.jpg",
+    "driveFileId": "1capZgP0kgbiFZR6Bkng7pkn5vtQB_EuF",
+    "size": 141235,
+    "sha256": "d58dfab65197bf4169c92abe2c2211e69f22c565040c06c6a74163922c5657e2"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_027_00-00-38.478.jpg",
+    "localPath": "assets/frames/shot_027_00-00-38.478.jpg",
+    "driveFileId": "1kwpuqb74xYL41jyd-m_QBtCZPa1nPr-4",
+    "size": 89599,
+    "sha256": "62211416a165ef4020f4f23fcbd26856d3e0ecc74d34fda0567c6f5019fcf871"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_028_00-00-38.982.jpg",
+    "localPath": "assets/frames/shot_028_00-00-38.982.jpg",
+    "driveFileId": "12zYkIzqK7PDTDbtmeMGfJDrCvqsCjTsi",
+    "size": 123040,
+    "sha256": "7a9f316ca63e25ed1808fe3fa65f289821c28de91b77f28e0fbf5c77bd866e21"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_029_00-00-39.478.jpg",
+    "localPath": "assets/frames/shot_029_00-00-39.478.jpg",
+    "driveFileId": "1txHBCixaoiIqXDE0n5dwE68qNXjh9_4o",
+    "size": 129913,
+    "sha256": "a69b85c474c1764c3638e03bf6dfd0b47dd53a9a4b1eba78d91c60fde63ae123"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_030_00-00-40.013.jpg",
+    "localPath": "assets/frames/shot_030_00-00-40.013.jpg",
+    "driveFileId": "1V_J1J8Pd9c-7TobBgEtR-T1DIydA57bn",
+    "size": 99652,
+    "sha256": "241f1b89efde5aa6ce3426f3b94d2c668239550a1405d5deee37cdf44904a6ae"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_031_00-00-40.910.jpg",
+    "localPath": "assets/frames/shot_031_00-00-40.910.jpg",
+    "driveFileId": "1fIYF93fIsSNkmqya1BuAVoZbRrOATLJ0",
+    "size": 183524,
+    "sha256": "f6fb454fc488ff72db5490272cbf99110a84c22943a13ebac67ff6460555c810"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_032_00-00-43.430.jpg",
+    "localPath": "assets/frames/shot_032_00-00-43.430.jpg",
+    "driveFileId": "1qlDugTntDBDwEhDpNur1NvCcys7pOUa9",
+    "size": 135799,
+    "sha256": "9309890383361d5721666687ceb6d28d78b0057e02e6fad86f0248684556e27d"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_033_00-00-45.264.jpg",
+    "localPath": "assets/frames/shot_033_00-00-45.264.jpg",
+    "driveFileId": "1NLjlNGh3HdbVc_LOqPhij_IJ83e2AW7b",
+    "size": 151969,
+    "sha256": "f817e50b584ca33abcd589b299083697aeb8f1584b0247ad9d7ce53acb270599"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_034_00-00-46.079.jpg",
+    "localPath": "assets/frames/shot_034_00-00-46.079.jpg",
+    "driveFileId": "1bIa_JR_bPlyYsEGLcHGbXQFNkLue5cy8",
+    "size": 103854,
+    "sha256": "6eb822dab11ffcd81bd79a11a7921dced53e36166af8d5a5a46056e0c426cc6a"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_035_00-00-46.904.jpg",
+    "localPath": "assets/frames/shot_035_00-00-46.904.jpg",
+    "driveFileId": "1HKRlp3rbR7fypDGHE5nrTBDgPQe_zK8t",
+    "size": 187583,
+    "sha256": "170f4aa4f16926c0f7d42addfdd46a700483eedd54612add2199f77879e8d47b"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_036_00-00-47.689.jpg",
+    "localPath": "assets/frames/shot_036_00-00-47.689.jpg",
+    "driveFileId": "1ZhabYzatT3OWDUcGHGpy_-A0wssxg7-_",
+    "size": 147332,
+    "sha256": "78fd6f5ffb0b0e49f22a621d518ea006fe998e88881d85ec93694c46e0f97083"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_037_00-00-48.373.jpg",
+    "localPath": "assets/frames/shot_037_00-00-48.373.jpg",
+    "driveFileId": "1kM83jGsILTwdBXHGRCySFwMxujJVBrIp",
+    "size": 99185,
+    "sha256": "8c740bb1186870f132c822639f522d096e36bcda6cf1586ca30a0c8840d73604"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_038_00-00-48.948.jpg",
+    "localPath": "assets/frames/shot_038_00-00-48.948.jpg",
+    "driveFileId": "1Wr9fjJ-CQgG9NxOhxmbttc_UWfQGxcSP",
+    "size": 124711,
+    "sha256": "e4b95955f9b3bba9becfe7a99ead088029848697f9deb7461125cf96e5d04f31"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_039_00-00-49.548.jpg",
+    "localPath": "assets/frames/shot_039_00-00-49.548.jpg",
+    "driveFileId": "1SG6WY2yswiW_7Gq4qsCGzqKZCQWAKtXd",
+    "size": 121419,
+    "sha256": "b6aaff218dc114d924420a903c5fdc831ab024a8df95d4620305af4121c07ed4"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_040_00-00-50.148.jpg",
+    "localPath": "assets/frames/shot_040_00-00-50.148.jpg",
+    "driveFileId": "13gU1JGfIHcZAVbEcK5nXD5BLtnFeqQCA",
+    "size": 119321,
+    "sha256": "daeceb04134fc5d1daf3496bd5aa4377cc47a74968a4ad92407dfa66b837716a"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_041_00-00-51.070.jpg",
+    "localPath": "assets/frames/shot_041_00-00-51.070.jpg",
+    "driveFileId": "17y28llalTBdKIVl33ri79K35ozwyi9CN",
+    "size": 158200,
+    "sha256": "c60d57fa3b43006efab144fcc188ca0192a407016fabcfbec22a75134663409f"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_042_00-00-53.630.jpg",
+    "localPath": "assets/frames/shot_042_00-00-53.630.jpg",
+    "driveFileId": "1GEjnuxZ7sk6nHIs3XuL4p7nqw7UKA6KP",
+    "size": 100153,
+    "sha256": "a63414587ca88608de462e00f17ec08b30d45948ac77660e6ecdaae4ec082d14"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_043_00-00-59.230.jpg",
+    "localPath": "assets/frames/shot_043_00-00-59.230.jpg",
+    "driveFileId": "1QiUA8Txy-jrY0Lly1Obs3Y-Hir-3xph_",
+    "size": 100950,
+    "sha256": "1dccb9ac4198b8b65f6dc1b58133c17f4cf823d744579626dd3b67cdad007449"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_044_00-01-01.430.jpg",
+    "localPath": "assets/frames/shot_044_00-01-01.430.jpg",
+    "driveFileId": "1e1KgmoJDdv7d1U1aOBy9IOY5GGkyY3bl",
+    "size": 202317,
+    "sha256": "e79258d16c07b9e4fa8e8c2f807701739d43e5193f35c9bd6bfce1e046a4f259"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_045_00-01-04.151.jpg",
+    "localPath": "assets/frames/shot_045_00-01-04.151.jpg",
+    "driveFileId": "1MLRVa5r4C58zkhF7DufMabqX6k3NPT8i",
+    "size": 169361,
+    "sha256": "79a1a65e5376ac5814da2bbb21dfdc2a689a20b8d295a7e5a7621f32786f0ca9"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_046_00-01-05.239.jpg",
+    "localPath": "assets/frames/shot_046_00-01-05.239.jpg",
+    "driveFileId": "1RQdzAiOqZDTI7UysmEj5flWGiA44ZfOY",
+    "size": 125106,
+    "sha256": "8357412e7b435a6b9ca2c60b7ab8898c338530dcd0462b53ddedaeee2f4a8108"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_047_00-01-06.140.jpg",
+    "localPath": "assets/frames/shot_047_00-01-06.140.jpg",
+    "driveFileId": "1CbDgn3wQHeGX4RqquhCkWssbuVCErBcI",
+    "size": 130753,
+    "sha256": "8618218a1cfcfdf2b5c6c7e27bfbf6538d0ac7d085be9571c90d50b8b1407ba5"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_048_00-01-07.094.jpg",
+    "localPath": "assets/frames/shot_048_00-01-07.094.jpg",
+    "driveFileId": "1cKEMxWX__nZ06lOJVOicO3Dw7OVRlleI",
+    "size": 161667,
+    "sha256": "f1bc71487cc2548314feb43010d11c9d86cea38d6ab7698c1a481d7a87b58af4"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_049_00-01-08.190.jpg",
+    "localPath": "assets/frames/shot_049_00-01-08.190.jpg",
+    "driveFileId": "14Q3JVakprIQBGiI5gDSTxl3vK5MhepQm",
+    "size": 160902,
+    "sha256": "65ca8d5bfdeb0868f3f2a9ff750d46f6e7f65d978a615d98a629510a27cfa59a"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_050_00-01-09.670.jpg",
+    "localPath": "assets/frames/shot_050_00-01-09.670.jpg",
+    "driveFileId": "1697DYx38l5-Adml49idW_V2I_QeZD1M5",
+    "size": 173414,
+    "sha256": "75f587d1105404bd6d4c7e688d6c5333ac06c03ef2ce82c614f91a5914b99a0c"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_051_00-01-11.390.jpg",
+    "localPath": "assets/frames/shot_051_00-01-11.390.jpg",
+    "driveFileId": "18sLONYNt_ru48r-bQ2ivuoJYVrcp_K1G",
+    "size": 154593,
+    "sha256": "c9983e5f8e315a1dd5a927cca9680f3980a7852e381d8ae69b752b4c08d8405a"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_052_00-01-12.990.jpg",
+    "localPath": "assets/frames/shot_052_00-01-12.990.jpg",
+    "driveFileId": "1bdkjuuTloQg0-NFFrWjFEgDQXlWl9Ldj",
+    "size": 205870,
+    "sha256": "314b5b9ad81a923a5b00e2650b77a79f1fe99b9b5ea4d0e50ca9a28de6c30255"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_053_00-01-16.230.jpg",
+    "localPath": "assets/frames/shot_053_00-01-16.230.jpg",
+    "driveFileId": "1WQL1p8ArUb6_vyFX8p8wH_ncvOt0U1LF",
+    "size": 150666,
+    "sha256": "2d23c07693e83c6885de279cb6bb6dcb65e8588699675fa50119314fd17f1fe4"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_054_00-01-18.270.jpg",
+    "localPath": "assets/frames/shot_054_00-01-18.270.jpg",
+    "driveFileId": "1qSF0spoFpDwtlrhImUc7CyyGgsceMbaR",
+    "size": 193206,
+    "sha256": "abeaeeaa9f0445fe2898321fc3a3e404ac9058d9538db5903e30ff29eaaf4fba"
+  },
+  {
+    "sourcePath": "../frames/02_141_02TIME_BASED_ARTS_COKE_418152749/shot_055_00-01-25.030.jpg",
+    "localPath": "assets/frames/shot_055_00-01-25.030.jpg",
+    "driveFileId": "1BqAibv3Kru-fO8aVRpSmrpkS26i8QJKM",
+    "size": 188150,
+    "sha256": "efdc2fdae989fa89b73bf535e790d0c0e4d7b3ee8754b5ae180275d8a62ff015"
+  }
+]

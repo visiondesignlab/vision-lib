@@ -1,0 +1,583 @@
+[
+  {
+    "sourcePath": "../contact_sheets/03_no-frills-a-cart-apart_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/03_no-frills-a-cart-apart_selected_keyframes.jpg",
+    "driveFileId": "1DNdjcAq2h8R7bY8ir7_W6SA6lgx2iwVv",
+    "size": 1383757,
+    "sha256": "d7b4d4747288e8044e9ea1836548f418535d95f04514f5af3164b127cf665549"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K01_00-01-000.jpg",
+    "localPath": "assets/keyframes/K01_00-01-000.jpg",
+    "driveFileId": "1MVbFxVpdsZxjHebo26CZoteSe57G1N8U",
+    "size": 59828,
+    "sha256": "97bb0422b4cdf4d02725b23f0e9fbcd2fa3c55cd127eba2097b10863a189c4c8"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K02_00-14-000.jpg",
+    "localPath": "assets/keyframes/K02_00-14-000.jpg",
+    "driveFileId": "148edGSuEvx28swg2NqPKlUgfvq8PuE4j",
+    "size": 218452,
+    "sha256": "f5f2133cca7a7549a33f170a5d6e2f8e96b60e4d0d6f0765b7940666564f3731"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K03_00-23-000.jpg",
+    "localPath": "assets/keyframes/K03_00-23-000.jpg",
+    "driveFileId": "1iVxVZZERlPilb4cRCOi1pfRWpRSGHLH2",
+    "size": 153497,
+    "sha256": "99dad590a8dd69aa153062cc2b13906748892b5f9bd66e3c09c80a71df40ebaf"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K04_00-32-000.jpg",
+    "localPath": "assets/keyframes/K04_00-32-000.jpg",
+    "driveFileId": "1Kzg9b5DAinn7UnQtM4jzDbNuTlGZ8N4A",
+    "size": 278214,
+    "sha256": "85854a2bf68b37c5d6c2fdfd424c3f5ad0d03b57f3898113a6a6752fa7f028d2"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K05_00-45-000.jpg",
+    "localPath": "assets/keyframes/K05_00-45-000.jpg",
+    "driveFileId": "1Z1By1hz7hmo4VCS-I9L-D7F_7KGvxOjU",
+    "size": 205399,
+    "sha256": "e764b67d60486a24bcacfcd2ad07f696799c0be9c27f16d6244df6e4eb166d16"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K06_00-58-000.jpg",
+    "localPath": "assets/keyframes/K06_00-58-000.jpg",
+    "driveFileId": "1WFR5AxHARhDMw_8sXUCuDZqWPmsbq4th",
+    "size": 206222,
+    "sha256": "a4c23348e24153890608a32756bc05baff839d3262ddaf56727059651c4bbb43"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K07_01-08-000.jpg",
+    "localPath": "assets/keyframes/K07_01-08-000.jpg",
+    "driveFileId": "1Zg2hY7HOZOD6CUKGB4x4cktFk06zMNUy",
+    "size": 408240,
+    "sha256": "dc46ec011069257318752ef135334963473b09f0c4f6e71193eeab659e34862c"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K08_01-18-000.jpg",
+    "localPath": "assets/keyframes/K08_01-18-000.jpg",
+    "driveFileId": "1xvNXz2nQN1Q9e2OduVjCmZ0L5_vZnb-F",
+    "size": 389840,
+    "sha256": "2fef5dca9c22cdbda8088dccaaa0dc91e139bbb839e213bf3635df80000fffb7"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K09_01-32-000.jpg",
+    "localPath": "assets/keyframes/K09_01-32-000.jpg",
+    "driveFileId": "1QHyFnJWR4B_9yFyFXwV1I-OWaUW8XxbC",
+    "size": 346906,
+    "sha256": "40b54f06db011dfe2f439df18a18d94d93da34d1fd8014b1ce30435225ee43b8"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K10_01-42-000.jpg",
+    "localPath": "assets/keyframes/K10_01-42-000.jpg",
+    "driveFileId": "18Ingkr9fwJTfSfQWb0Js_p_KZSD2dCGW",
+    "size": 327307,
+    "sha256": "13429bcc7033db6339ec1b574f04c5993cc9df45fde35249e1e833b669453d90"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K11_01-53-000.jpg",
+    "localPath": "assets/keyframes/K11_01-53-000.jpg",
+    "driveFileId": "1V_qzCn71gDGeS7MKEmTbScoehVT7GufX",
+    "size": 254746,
+    "sha256": "c5c7878fe1d1fed896440de8d5e2b0e39b31dd38fede388b5085cb5fbd486a63"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K12_02-05-000.jpg",
+    "localPath": "assets/keyframes/K12_02-05-000.jpg",
+    "driveFileId": "1xI8ulxKIpG1-WCurzrEy_zU-B08KwQQW",
+    "size": 277268,
+    "sha256": "3dc1fb5f6f6df2a5e50b2a2712ad8870b42aa202fa915d8aa1c0bdfa61b75fc8"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K13_02-07-000.jpg",
+    "localPath": "assets/keyframes/K13_02-07-000.jpg",
+    "driveFileId": "1HacAKfG4WWryOPR2XSszKOHmCZUNnTwL",
+    "size": 67373,
+    "sha256": "3f121bc56afeda18975e4ace69172a007b2cff0daab5d5563c67490e00c93bc1"
+  },
+  {
+    "sourcePath": "../keyframes/03_no-frills-a-cart-apart/K14_02-11-000.jpg",
+    "localPath": "assets/keyframes/K14_02-11-000.jpg",
+    "driveFileId": "1ypt-7GnMJ8Q6-OpnWEN-0iaiLh7tVXxk",
+    "size": 93189,
+    "sha256": "528f1e6283b9f9c6821badc9bdbd9a75f76ad1deadd49f054d547fc04c5f296c"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1Xjxizy_-fZ962DEW-WcR1XqkRQQtlnZ0",
+    "size": 73172,
+    "sha256": "87ec881f542fc459c9481e1fb03f829b6b3e5ca240ccd613e38ecbbf7c1e4c9a"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_002_00-00-11.269.jpg",
+    "localPath": "assets/frames/shot_002_00-00-11.269.jpg",
+    "driveFileId": "1uCA-3nrh1mpfpsRYsyQbyplWGJSg0A8S",
+    "size": 84707,
+    "sha256": "c5997fd22cf34ffb57542f39298556a23ca3dbb01661fda75820a42b8d075eb1"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_003_00-00-13.104.jpg",
+    "localPath": "assets/frames/shot_003_00-00-13.104.jpg",
+    "driveFileId": "1V2EwgDqH6nrnrDZ_mPKXsHTyxKBnvj9_",
+    "size": 258205,
+    "sha256": "784069954333efd9fa2b0867b1045292579966a12ada6b034aa9aaec195e7e4b"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_004_00-00-15.607.jpg",
+    "localPath": "assets/frames/shot_004_00-00-15.607.jpg",
+    "driveFileId": "11QZvCuoiE0sIB0oiXs4Ov8nxHwVb6V1g",
+    "size": 128898,
+    "sha256": "cce6e3157354cf692fed8a88b1aca786abe6e17bb198c2381207ea1217ba72cf"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_005_00-00-17.692.jpg",
+    "localPath": "assets/frames/shot_005_00-00-17.692.jpg",
+    "driveFileId": "1-Y5pqrtQtlj2f0tPPn1HcynG95uhdSoH",
+    "size": 233073,
+    "sha256": "b9399baca876201f2aa601551b96bad97279e0fd2498b14409ce8fdbbeef666b"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_006_00-00-19.459.jpg",
+    "localPath": "assets/frames/shot_006_00-00-19.459.jpg",
+    "driveFileId": "1UXcJ4MvjTLtB9c2NmW0Nf_pG43_DgcUI",
+    "size": 238939,
+    "sha256": "bb1db1be60d645eb8000edf5bbb7d17371b10907cdaa7eabeb402f5a91c2cb5f"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_007_00-00-20.740.jpg",
+    "localPath": "assets/frames/shot_007_00-00-20.740.jpg",
+    "driveFileId": "1cNKwjU9nf9obSWhZNKEgI8QKY_0oU0Yv",
+    "size": 152605,
+    "sha256": "78da8f3e05eb91393814f620954c682a9440c69a158408bd7acf03b8daf1891d"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_008_00-00-21.988.jpg",
+    "localPath": "assets/frames/shot_008_00-00-21.988.jpg",
+    "driveFileId": "1mio-TFmkSq3WjZ1iEF-hTMsRRj3mpe9c",
+    "size": 57063,
+    "sha256": "6d81d6e0497ec78edd90d9b4080717116982760bf043fe5b07fc88499c894efe"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_009_00-00-24.982.jpg",
+    "localPath": "assets/frames/shot_009_00-00-24.982.jpg",
+    "driveFileId": "11WzMFxdNDiHtmJsQEtX9IFPzcxSpTue5",
+    "size": 342178,
+    "sha256": "40de65234f062fe371c0185297faa7686b94923198f05d874883c4313101426d"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_010_00-00-25.890.jpg",
+    "localPath": "assets/frames/shot_010_00-00-25.890.jpg",
+    "driveFileId": "1WjS2lzZK3QqpmagMq5OJqVvMQ5OLHw6u",
+    "size": 83248,
+    "sha256": "b9572acf4e03f00cffd70acf3d029eef9748e4d1896e009933798a026cdab3a0"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_011_00-00-26.818.jpg",
+    "localPath": "assets/frames/shot_011_00-00-26.818.jpg",
+    "driveFileId": "1aE8psG0fHQOdtXoVLLdsajz2XaJSfXb_",
+    "size": 196289,
+    "sha256": "b57eccb7b4339bef4c36c1776d6f45061ec8948b8386021f090fad079710a8ff"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_012_00-00-27.911.jpg",
+    "localPath": "assets/frames/shot_012_00-00-27.911.jpg",
+    "driveFileId": "1fE8OOzqHeHKN6QBQjT3BtK0rA_aHFlh-",
+    "size": 291526,
+    "sha256": "cf0f85d591d81335f4d492230ab5f390520c2641087fb02ef7cb824b57a7f13f"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_013_00-00-31.206.jpg",
+    "localPath": "assets/frames/shot_013_00-00-31.206.jpg",
+    "driveFileId": "1mFXHj6PgJAKtWNSLP-gYSmK_u6rVC3lZ",
+    "size": 226109,
+    "sha256": "113cf5bb6b0848095edac840df81d41ef3df0a512178ffab8fc2894a08de75e0"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_014_00-00-32.874.jpg",
+    "localPath": "assets/frames/shot_014_00-00-32.874.jpg",
+    "driveFileId": "1-ls3_57CLdaK_JwM6K-VVhGqZQcWs3Ef",
+    "size": 268776,
+    "sha256": "d45070019fe864e6a881da34b2a06f101556abc9e86a55d3232086a5829e5f10"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_015_00-00-34.542.jpg",
+    "localPath": "assets/frames/shot_015_00-00-34.542.jpg",
+    "driveFileId": "1RUXDdjpRBs39l3kn4tTrEcEsN7JwUOuR",
+    "size": 456463,
+    "sha256": "3ae90fe316fee43f67521d7de2013e1676c42bdcd7129398bb47ca0bad72bb6b"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_016_00-00-36.127.jpg",
+    "localPath": "assets/frames/shot_016_00-00-36.127.jpg",
+    "driveFileId": "1H3RWgcJaUzCy4PqwwES7PQ3TCnAXRbDY",
+    "size": 147901,
+    "sha256": "f688cee49ca6ea0a0d90c53843c574025dc37cfb4385789d29329a1e9bdcaac8"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_017_00-00-37.796.jpg",
+    "localPath": "assets/frames/shot_017_00-00-37.796.jpg",
+    "driveFileId": "1iQyz8WcL5uwe3thwoNzLhdFWGpOad-mS",
+    "size": 257346,
+    "sha256": "3f6b9f5451f5ec5eb8d647b790a756093185ded702fe1deef8885781d09e15f2"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_018_00-00-39.098.jpg",
+    "localPath": "assets/frames/shot_018_00-00-39.098.jpg",
+    "driveFileId": "1IucgQFnGg0IEM7Fq4luo4yzNSYqJRrEV",
+    "size": 285424,
+    "sha256": "ccf71bfca27ed2d55f44280f1e0c9a5bf4f995576f2786546714ec3225a1aeff"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_019_00-00-39.537.jpg",
+    "localPath": "assets/frames/shot_019_00-00-39.537.jpg",
+    "driveFileId": "1D83MZNnSz7JqVk_IjREaTap27tx1K81f",
+    "size": 296207,
+    "sha256": "c1f236e2ba00f943855ec43a8ae6683b9b6fc6903618c1f037386c781802baaf"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_020_00-00-40.423.jpg",
+    "localPath": "assets/frames/shot_020_00-00-40.423.jpg",
+    "driveFileId": "1qhvTHHcRGtIZ4m4IoafSmMLgUv-LT9EH",
+    "size": 282267,
+    "sha256": "3170f48a2ad78d799434fb0937364889239674565582596af7df7edf6e54ec6d"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_021_00-00-42.047.jpg",
+    "localPath": "assets/frames/shot_021_00-00-42.047.jpg",
+    "driveFileId": "1hCvGw4HA-FcvGbbE24_DD2Xvl9Jhg2f8",
+    "size": 385590,
+    "sha256": "28fdb61ef3cabd31084a1d3195ea001582d481f0b655c56102c84a381f550bfc"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_022_00-00-42.905.jpg",
+    "localPath": "assets/frames/shot_022_00-00-42.905.jpg",
+    "driveFileId": "1ZfWZlVmNN9szifKDa51jsQR7JFgrNSf3",
+    "size": 439508,
+    "sha256": "8f0e406116e84bff5a66e524822871d9728ae21e20b2f7bdc51a9c9db130baf9"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_023_00-00-43.843.jpg",
+    "localPath": "assets/frames/shot_023_00-00-43.843.jpg",
+    "driveFileId": "1TuCHAu8Nya1sygW7mSJQ48OEnPUwUiLA",
+    "size": 102098,
+    "sha256": "4986ea2db6350d2e68052b985431c204cba86b896f6658d10befc2d5628ea7af"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_024_00-00-45.495.jpg",
+    "localPath": "assets/frames/shot_024_00-00-45.495.jpg",
+    "driveFileId": "1WWP6BCj97PVSEVPSpF9At2YX2PwfsVG7",
+    "size": 123931,
+    "sha256": "3b9a260da543e4a3e62b73cde435438e2e6a4c6186327f8f7c65eeb306f7115d"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_025_00-00-46.846.jpg",
+    "localPath": "assets/frames/shot_025_00-00-46.846.jpg",
+    "driveFileId": "1X_Ed13ChgugmXMHAXwU4T5BZqJPJwyzv",
+    "size": 244423,
+    "sha256": "897af43d7f506f835d8521bbdcd882735731c5b1fd27336328217336dd95324b"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_026_00-00-48.681.jpg",
+    "localPath": "assets/frames/shot_026_00-00-48.681.jpg",
+    "driveFileId": "1oKKgnaqZ5pi34EVwWjSs1wc14Me3-6OO",
+    "size": 245440,
+    "sha256": "959745a12635cb084c0622157e0d6c11fb246080314cd99d09e2c9711d907017"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_027_00-00-50.225.jpg",
+    "localPath": "assets/frames/shot_027_00-00-50.225.jpg",
+    "driveFileId": "1o0vBTIgaelL3bbpX9Uqbq_txgBLYMQ8J",
+    "size": 139453,
+    "sha256": "67cd9ba506d35715aba8a7fbf30cdbeabc319eb04ca50743868d83112c8b2e04"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_028_00-00-51.404.jpg",
+    "localPath": "assets/frames/shot_028_00-00-51.404.jpg",
+    "driveFileId": "1EDSU8I1s_zgacdXTMxv_ibRRFwMaIGEX",
+    "size": 207990,
+    "sha256": "91de92483b224f0abac990e1a916fe26b26ac3208ccdebcc9c8f28cb08fa79e4"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_029_00-00-52.393.jpg",
+    "localPath": "assets/frames/shot_029_00-00-52.393.jpg",
+    "driveFileId": "1HuoGuYaCTOjAGJUFyB7Y_J5AG9QSIsqD",
+    "size": 201130,
+    "sha256": "87a88b3a6d4faaf88899f3343a0e60906ab4eb27e45c69878e02c13049fcff9c"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_030_00-00-55.414.jpg",
+    "localPath": "assets/frames/shot_030_00-00-55.414.jpg",
+    "driveFileId": "1confEUcWCOrhetcLu8rc4L-7JKKX7sF8",
+    "size": 282532,
+    "sha256": "7dba70f2cc8bfddf5aff789549e69603c494ce78e01033a55019b635c379248d"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_031_00-00-56.311.jpg",
+    "localPath": "assets/frames/shot_031_00-00-56.311.jpg",
+    "driveFileId": "1FCUUZP1gWrQHbm2p6EPhUq3jzfaC8Plv",
+    "size": 262236,
+    "sha256": "3c453fa2dc55e274c88a795d274bfe2c9e79136924e585eec9f6d993f4aedc09"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_032_00-00-57.482.jpg",
+    "localPath": "assets/frames/shot_032_00-00-57.482.jpg",
+    "driveFileId": "1u9LK2UHrIYrMNdAZkIcE6cPIK5VAa4so",
+    "size": 159683,
+    "sha256": "b171e6a8016bd5647195aef6f1ab88356c5e0e662da1d3c23763b83e1480e6b7"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_033_00-00-59.159.jpg",
+    "localPath": "assets/frames/shot_033_00-00-59.159.jpg",
+    "driveFileId": "1R64Crh4MAUY5JZe7oZkvURcfj7ETaBD4",
+    "size": 107104,
+    "sha256": "a0ae04bfbfc4f10012bb34c26a4f74c54cba2f78ad977b5096e1e05cf8317c57"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_034_00-01-00.109.jpg",
+    "localPath": "assets/frames/shot_034_00-01-00.109.jpg",
+    "driveFileId": "1zdPWiG7VLDtu-uGL9-EIIwsSkt7DSUJx",
+    "size": 101945,
+    "sha256": "e8bcb5f5a4a3f8a625dd0b2ad75dd5cd7632f387dadceef32628666e53df5f00"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_035_00-01-00.520.jpg",
+    "localPath": "assets/frames/shot_035_00-01-00.520.jpg",
+    "driveFileId": "1IeaFTqp-g8Ju4elxc2nP1FAsujS1AwZ0",
+    "size": 246610,
+    "sha256": "945751989676ff340854ddbe01ccc909a4d084b3ca5089fa72c73a3c7a0dc343"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_036_00-01-00.918.jpg",
+    "localPath": "assets/frames/shot_036_00-01-00.918.jpg",
+    "driveFileId": "1WNApEhf3UUMEsDfRDICkp166-JVgqSTN",
+    "size": 206695,
+    "sha256": "1a8389dbdb33fef8731280f3a3180b90f54aabd3fb7998322babb1d5afc394d3"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_037_00-01-01.370.jpg",
+    "localPath": "assets/frames/shot_037_00-01-01.370.jpg",
+    "driveFileId": "1PG_QpGf9TXKZV1krkLZRDP-4WvJzd2I5",
+    "size": 243101,
+    "sha256": "82011da79459db5ae758afdcc108666d20278b41108f178e110c9257f82bd78a"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_038_00-01-02.153.jpg",
+    "localPath": "assets/frames/shot_038_00-01-02.153.jpg",
+    "driveFileId": "1a9yutTuIgR8xHzuj58lmYUJUMkzQ0qSD",
+    "size": 295406,
+    "sha256": "47de8ab6eed01b2326c089a39e432609e859382260e2bc12fba37de9aff76207"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_039_00-01-03.905.jpg",
+    "localPath": "assets/frames/shot_039_00-01-03.905.jpg",
+    "driveFileId": "1u-wN2YgoUCpEtOLMTg4hTHvabM1k8lEW",
+    "size": 297040,
+    "sha256": "36a60a1bc47ab65832736f033fbc7e58a6c047da00d7cc705580bd86ed604f29"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_040_00-01-07.158.jpg",
+    "localPath": "assets/frames/shot_040_00-01-07.158.jpg",
+    "driveFileId": "1BHX5JzG9SDvsWWd7r1YSoFu7UPPWBkQs",
+    "size": 387790,
+    "sha256": "0d5d6fade2590add6a933794af12c3f51178c3d48e6c357aadf463b68341f81c"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_041_00-01-09.369.jpg",
+    "localPath": "assets/frames/shot_041_00-01-09.369.jpg",
+    "driveFileId": "1hURK70F3TP0JamKwQbe81bSNTyYxUzqH",
+    "size": 121664,
+    "sha256": "96dbc452ccef24db9426edefcd157cf06f1b4b013bf9b0544ec0b1387f49f9e0"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_042_00-01-11.246.jpg",
+    "localPath": "assets/frames/shot_042_00-01-11.246.jpg",
+    "driveFileId": "1ZiPTYfMApTsUfn5qW17bo7FrfD-5oCRR",
+    "size": 244521,
+    "sha256": "9696f2877d1983dd76556b8b71e9f1c46a5e4f5eaa1bfd50a5ab95f505c40dcf"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_043_00-01-13.012.jpg",
+    "localPath": "assets/frames/shot_043_00-01-13.012.jpg",
+    "driveFileId": "1dog9OdcWq4KFykbhHeiftBlXZFCRK6JX",
+    "size": 279463,
+    "sha256": "b67b9d4da7e8419e4c97b21a793a0f45d0b3adb7b7ae6ac2d19bbcd02efc4e6b"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_044_00-01-14.373.jpg",
+    "localPath": "assets/frames/shot_044_00-01-14.373.jpg",
+    "driveFileId": "1t892INfJTmokqnt_-bXvNRx6_X5PdG3K",
+    "size": 185371,
+    "sha256": "aa13c8c1d34a3fef78e3f017ca5eb09d6c96131ce11dd360ece06fb977cf705f"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_045_00-01-15.750.jpg",
+    "localPath": "assets/frames/shot_045_00-01-15.750.jpg",
+    "driveFileId": "1oREn4OxK9a9OsXixsQ_lbOT3ObHSk4xT",
+    "size": 137816,
+    "sha256": "e2e68b5fff15af54e08930e7f4a0f1b8cce64d13de59da24f4f41b6a9bef5a98"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_046_00-01-17.877.jpg",
+    "localPath": "assets/frames/shot_046_00-01-17.877.jpg",
+    "driveFileId": "1HBPijUQgUsID07a5u3I9oPAmOpSHaPNZ",
+    "size": 269435,
+    "sha256": "2ca04d7d2aea97d0b6da3a43eed7d9c3d7b9bf2fcc1a67e4ce4fb39a66abdf2a"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_047_00-01-19.444.jpg",
+    "localPath": "assets/frames/shot_047_00-01-19.444.jpg",
+    "driveFileId": "1_MuF5J5l3gwNSKkiyetfrTvXyM9WZf33",
+    "size": 65266,
+    "sha256": "46d157e5b926731d60b4cbf9bedc1accd6e52837540a84ec6a33f444c929fe49"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_048_00-01-20.435.jpg",
+    "localPath": "assets/frames/shot_048_00-01-20.435.jpg",
+    "driveFileId": "181dj4HsUIX_tJvLlyUYJCFZkOyG9YWoV",
+    "size": 248062,
+    "sha256": "8c17c35ce0dc75d96a16d23acb1956cc14f64fa8fb34cfd564647f53e2be25ce"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_049_00-01-21.631.jpg",
+    "localPath": "assets/frames/shot_049_00-01-21.631.jpg",
+    "driveFileId": "1LPlbP8r0SCXnlGfzs9iRXLFKPhmPHwOk",
+    "size": 262445,
+    "sha256": "2c4b9c947ab71db65aeb1841eb49116fe5ed7e9be579e2a32ef93065def804d0"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_050_00-01-25.093.jpg",
+    "localPath": "assets/frames/shot_050_00-01-25.093.jpg",
+    "driveFileId": "1MNp59-Csyh-UTfLMVBgYUl28EmIxyaH3",
+    "size": 207246,
+    "sha256": "068e2f46e1166d17c4ccbf31282a43e37d500354d53b78e8ebb4434a3afa0793"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_051_00-01-26.636.jpg",
+    "localPath": "assets/frames/shot_051_00-01-26.636.jpg",
+    "driveFileId": "18fAdpnTWdtfyf1st4BCvOhSvQ-zIRnMo",
+    "size": 257899,
+    "sha256": "b5a95e329b10e6d50994891b63db12c81766d90bce9c0a2fe07b9afe21fd2dd3"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_052_00-01-28.304.jpg",
+    "localPath": "assets/frames/shot_052_00-01-28.304.jpg",
+    "driveFileId": "1kBTSUwku_gcehdEPKrNY87sK9GPFR2Oo",
+    "size": 372990,
+    "sha256": "d5aa6176fdccd89efb37905a1042e67bf13cc17947d5c43663c15659c4a1b770"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_053_00-01-29.931.jpg",
+    "localPath": "assets/frames/shot_053_00-01-29.931.jpg",
+    "driveFileId": "1Gaae86ABz5teegOu9Kcs4PNRYpVLNmYJ",
+    "size": 364099,
+    "sha256": "bb2b7146e8c05b12f66abff1234321239d9023eb84f45241452553f300ebeea0"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_054_00-01-31.546.jpg",
+    "localPath": "assets/frames/shot_054_00-01-31.546.jpg",
+    "driveFileId": "1HfLGjETBpzc3KJ17azsmlTilpSmlnFcj",
+    "size": 307112,
+    "sha256": "192adc62c1f5ca0423c83dd66dfb8678c24db7b092df4f397e498766fee1432d"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_055_00-01-32.976.jpg",
+    "localPath": "assets/frames/shot_055_00-01-32.976.jpg",
+    "driveFileId": "1p4WxaGh0E_CqzWSwtBTYLoAEODLXpgbg",
+    "size": 172456,
+    "sha256": "5357aec3e7734b9e004432280e27a5c9c74625c3b569ececf548ad49402daf36"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_056_00-01-35.186.jpg",
+    "localPath": "assets/frames/shot_056_00-01-35.186.jpg",
+    "driveFileId": "1ct2sh1KcYyVFuyl96h5hrZZlp1O1jEqU",
+    "size": 321547,
+    "sha256": "e4c9e716e2c2d2283655280059762ffe0bf471f5cb12d1692dad86729835d65b"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_057_00-01-37.856.jpg",
+    "localPath": "assets/frames/shot_057_00-01-37.856.jpg",
+    "driveFileId": "1-W_9yOWUlVivvu5zIkFYEADR_tJfgP6k",
+    "size": 143763,
+    "sha256": "220e25b7604da3454b73a118ada7755ec0b70390c1e55d386c77c31e3599b19f"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_058_00-01-43.862.jpg",
+    "localPath": "assets/frames/shot_058_00-01-43.862.jpg",
+    "driveFileId": "1sg3mWCeyN5JeFPVLeAaw8ryxWfIlMMmi",
+    "size": 46342,
+    "sha256": "e515c0268b1c19356d8a84671db8a83267103e369b3f9949711cfd576d25e09f"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_059_00-01-48.032.jpg",
+    "localPath": "assets/frames/shot_059_00-01-48.032.jpg",
+    "driveFileId": "1WuTBa-AkhNG_oX4B6RpLWoSUDMo91EMt",
+    "size": 116699,
+    "sha256": "a15b429aadeca1acee964d68156ef7589f1c32d54cbb7ea3be9dd6ce55e0b505"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_060_00-01-50.785.jpg",
+    "localPath": "assets/frames/shot_060_00-01-50.785.jpg",
+    "driveFileId": "1HeXDo5uf_-0T73njJp47SzeLQTKi-_p3",
+    "size": 126669,
+    "sha256": "109c33c65d8875d8f201ed46af573f905788d0e562cd984c2ac06db047410608"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_061_00-01-52.662.jpg",
+    "localPath": "assets/frames/shot_061_00-01-52.662.jpg",
+    "driveFileId": "10q7uctA7R1waSc6Vy48-b-NPibGiiHho",
+    "size": 237749,
+    "sha256": "599d5087da48ee68f68d9b39f46b31468c45f9bb5d88dbe5e61bc82e7b49b0ba"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_062_00-01-54.289.jpg",
+    "localPath": "assets/frames/shot_062_00-01-54.289.jpg",
+    "driveFileId": "1UFLoPDBO5ZmutaiDWrmNFXwNphBJBuQi",
+    "size": 239356,
+    "sha256": "560d6ed88160051a50ad2b55b489b5fcc196c442b7b2a043a9189cc393b91c75"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_063_00-01-55.748.jpg",
+    "localPath": "assets/frames/shot_063_00-01-55.748.jpg",
+    "driveFileId": "1CKiXXJ9-EbSnuivVZNzBYKnDZ76f3jiG",
+    "size": 229462,
+    "sha256": "6f3eda7455ea735e109f1aff757fbf1dd7f7e2930649989fda7a10ea0bb0c958"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_064_00-01-59.066.jpg",
+    "localPath": "assets/frames/shot_064_00-01-59.066.jpg",
+    "driveFileId": "1K-Uowp5IS91PjFODi9ibc_A4RA1xCsU1",
+    "size": 65751,
+    "sha256": "8944eb731b96017364d9005bdaeaf1e54a72206a71992d26893517a05c4003ed"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_065_00-02-00.211.jpg",
+    "localPath": "assets/frames/shot_065_00-02-00.211.jpg",
+    "driveFileId": "1FTbn9yTjpILSE8HBZvPNdJZfejjeyDNP",
+    "size": 185464,
+    "sha256": "0981ececeaf409fd8a0f86bfe0a2d435141d2d6df280f93f2a313e536663aa29"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_066_00-02-01.787.jpg",
+    "localPath": "assets/frames/shot_066_00-02-01.787.jpg",
+    "driveFileId": "1sDnLvMkl6DeKdzdveBOPdtFnQjey7DxK",
+    "size": 187028,
+    "sha256": "d64b5ff874f3eece962d249a39bd725b6e7dc81514a1bebf10dd41d11dd7e73c"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_067_00-02-02.881.jpg",
+    "localPath": "assets/frames/shot_067_00-02-02.881.jpg",
+    "driveFileId": "1l5_leKtcC5uJGpDel1EkcH_MoDnzr5Ye",
+    "size": 213126,
+    "sha256": "c4ff9c4b541fc01928e07368994162e900adfda30816c66803b282a0b0a0ade6"
+  },
+  {
+    "sourcePath": "../frames/03_142_11THE_VANITY_NO_FRILLS_437655224/shot_068_00-02-06.384.jpg",
+    "localPath": "assets/frames/shot_068_00-02-06.384.jpg",
+    "driveFileId": "1k0XcarFVQBVRuLvShTRLWsJjHxi0KukC",
+    "size": 67662,
+    "sha256": "492475be052280a7241a246b4e07bb603066c72b9357d09a44c90b577306d5d0"
+  }
+]

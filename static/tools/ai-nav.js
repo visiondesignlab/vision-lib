@@ -1,5 +1,6 @@
 const {icon} = window.VisionSite;
 import {toolSearch} from './tool-search.js';
+import {designSoftware, bindDesignSoftware} from './design-software.js';
 const {path} = window.VisionSite;
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
 const favoritesKey = 'vision.ai-navigation.favorites:' + path('/');
@@ -34,12 +35,14 @@ export function directory({categories, entries}, replaceURL, enhanceSelect) {
   let category = categories.some(c => c.id === params.get('category')) ? params.get('category') : '';
   const filters = [{id:'', name:'全部分类'}, ...categories];
   el.innerHTML = `<header class="ai-directory-head"><h1>AI 导航</h1><span>${categories.length} 个分类 · ${entries.length} 个入口</span></header>
+    ${designSoftware()}
     <div class="ai-layout"><aside class="ai-categories" aria-label="入口分类"></aside><div class="ai-results">
     <div class="ai-filters"><div class="ai-mobile-category"><select id="ai-directory-category" aria-label="选择分类">${filters.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</select></div>
     <div data-search-slot></div></div>
     <div class="ai-summary" role="status"></div><div class="ai-groups"></div></div></div>
 `;
   const $ = s => el.querySelector(s);
+  bindDesignSoftware($('.design-software'));
   const search = toolSearch('搜索 AI 入口', '搜索名称、用途或网址', params.get('q'), () => render(true));
   $('[data-search-slot]').replaceWith(search.field);
   const q = search.input, select = $('select'), rail = $('.ai-categories');

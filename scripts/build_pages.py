@@ -14,6 +14,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from media_delivery import excluded_backups
+from scripts.pages_motion_images import optimize_motion_images
 PRIVATE = {'discovery', 'revision', 'review_log', 'notes', '_version', 'origin'}
 
 
@@ -75,6 +76,7 @@ def build(output, base):
     def ignore_backups(directory, names):
         return {name for name in names if name in excluded or str((Path(directory) / name).relative_to(ROOT)) in external}
     shutil.copytree(ROOT / 'static', output / 'static', ignore=ignore_backups)
+    motion_images = optimize_motion_images(output)
     for directory in ('media', 'brand_skills'):
         if (ROOT / 'publish' / directory).exists():
             shutil.copytree(ROOT / 'publish' / directory, output / directory)
@@ -107,7 +109,7 @@ def build(output, base):
     (output / 'index.html').write_text(shell)
     (output / '404.html').write_text(shell)
     (output / 'static/index.html').unlink()
-    routes = ['tools/ai-nav', 'tools/ai-models', 'tools/image-slicer', 'tools/playground', 'assets/brand', 'assets/design', 'review', 'cms', 'guide', 'submit', 'journal', 'motion-log', 'academy', *('c/' + cid for cid in sorted(ids))]
+    routes = ['tools/ai-nav', 'tools/ai-models', 'tools/image-slicer', 'tools/playground', 'assets/brand', 'assets/design', 'assets/files', 'review', 'cms', 'guide', 'submit', 'journal', 'motion-log', 'academy', *('c/' + cid for cid in sorted(ids))]
     for route in routes:
         target = output / route / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -129,7 +131,8 @@ def build(output, base):
     total = sum(p.stat().st_size for p in output.rglob('*') if p.is_file())
     if total >= 1024 ** 3:
         raise ValueError(f'Pages output exceeds 1 GiB: {total} bytes')
-    report = {'cases': len(cases), 'basePath': base, 'bytes': total, 'routes': len(routes)}
+    report = {'cases': len(cases), 'basePath': base, 'bytes': total, 'routes': len(routes),
+              'motionImages': motion_images}
     (output / 'build-info.json').write_text(json.dumps(report, indent=2))
     print(json.dumps(report))
     return report
