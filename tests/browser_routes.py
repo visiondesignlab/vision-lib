@@ -358,10 +358,13 @@ def verify(base, pw, width):
         expect(page.get_by_role("heading", name="AI 学堂", exact=True)).to_be_visible()
         expect(page.locator("#primaryNav [data-tab=academy]")).to_have_class("on")
         academy = page.locator(".academy-card")
-        expect(academy).to_have_count(3)
+        academy_catalog = json.loads((ROOT / "static/academy/catalog.json").read_text())
+        assert academy_catalog, "Academy catalog must contain published learning resources"
+        expect(academy).to_have_count(len(academy_catalog))
         assert academy.evaluate_all("links=>links.map(a=>a.href)") == [
-            "https://academy.claude.com/", "https://academy.runwayml.com/courses",
-            "https://app.tapnow.ai/home/taptv"]
+            item["url"] for item in academy_catalog]
+        for item in academy_catalog:
+            expect(academy.filter(has_text=item["name"])).to_have_count(1)
         page.wait_for_function("Array.from(document.querySelectorAll('.academy-card img')).every(img=>img.complete && img.naturalWidth>0)")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         go("/assets/design")
