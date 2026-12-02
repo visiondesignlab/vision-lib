@@ -81,13 +81,21 @@ def login(password, ip):
             attempts.append(now)
             return None, '密码不正确，请重新输入', 401
         _attempts.pop(ip, None)
+        token, entry = create_session()
+        return (token, entry), None, 200
+
+
+def create_session():
+    """Internal authenticated callers only; never exposed as a login endpoint."""
+    with _lock:
+        now = time.time()
         token = secrets.token_urlsafe(32)
         entry = {'csrf': secrets.token_urlsafe(24), 'expires': now + TTL}
         for key, value in list(_sessions.items()):
             if value['expires'] <= now:
                 _sessions.pop(key, None)
         _sessions[hashlib.sha256(token.encode()).hexdigest()] = entry
-        return (token, entry), None, 200
+        return token, entry
 
 
 def logout(headers):

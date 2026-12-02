@@ -10,6 +10,7 @@ import cms_content as cms
 import cms_migration
 import submissions
 import video_library
+import cms_relay
 from cms_upload import upload
 
 STATIC = os.path.join(store.ROOT, "static")
@@ -230,6 +231,7 @@ class H(BaseHTTPRequestHandler):
                 result, error, code = cms_auth.login(body.get("current_password"), self.client_address[0])
                 if error:
                     return self.send_json({"error": error}, code)
+                cms_relay.sync_password(body.get("new_password"))
                 cms_auth.set_password(body.get("new_password"))
                 initial = os.path.join(store.DATA, 'cms_initial_password.txt')
                 if os.path.exists(initial):
@@ -288,6 +290,7 @@ def main():
     print(f"Vision Lab on http://{a.host}:{a.port}  CMS: /review", flush=True)
     with SiteServer((a.host, a.port), H) as server:
         submissions.start()
+        cms_relay.start(a.port)
         server.serve_forever()
 
 

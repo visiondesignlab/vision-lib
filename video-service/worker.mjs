@@ -47,6 +47,13 @@ export class VideoLibrary extends DurableObject {
       expires INTEGER, state TEXT, upload TEXT, parts TEXT DEFAULT '{}', cover INTEGER DEFAULT 0, bytes INTEGER)`);
     this.sql.exec('CREATE TABLE IF NOT EXISTS limits(bucket TEXT PRIMARY KEY, count INTEGER, expires INTEGER)');
     this.sql.exec('CREATE TABLE IF NOT EXISTS admin_sessions(token TEXT PRIMARY KEY, expires INTEGER, credential TEXT)');
+    this.sql.exec('CREATE TABLE IF NOT EXISTS cms_settings(name TEXT PRIMARY KEY, value TEXT)');
+    this.cmsJobs=new Map();this.cmsPoll=null;this.cmsSeen=0;
+  }
+  async passwordConfig() {
+    const saved=this.sql.exec("SELECT value FROM cms_settings WHERE name='password'").toArray()[0];
+    const override=saved?JSON.parse(saved.value):null;
+    return override?.source===await sha(this.env.ADMIN_PASSWORD_HASH||'')?override.config:JSON.parse(this.env.ADMIN_PASSWORD_HASH||'null');
   }
   get(id) {return this.sql.exec('SELECT * FROM videos WHERE id=?',id).toArray()[0];}
   async session(request) {
@@ -54,7 +61,7 @@ export class VideoLibrary extends DurableObject {
     if(!bearer.startsWith('Bearer ') || bearer.length>200)return null;
     const token=await sha(bearer.slice(7));
     const row=this.sql.exec('SELECT * FROM admin_sessions WHERE token=?',token).toArray()[0];
-    if(!row || row.expires<=Date.now() || row.credential!==await sha(this.env.ADMIN_PASSWORD_HASH||''))return null;
+    if(!row || row.expires<=Date.now() || row.credential!==await sha(JSON.stringify(await this.passwordConfig())))return null;
     return row;
   }
   async authenticate(request,path) {
@@ -65,13 +72,13 @@ export class VideoLibrary extends DurableObject {
       if(this.sql.exec('SELECT count FROM limits WHERE bucket=?',bucket).toArray()[0]?.count>=5)fail('尝试次数过多，请 5 分钟后重试。',429);
       this.sql.exec('INSERT INTO limits VALUES(?,1,?) ON CONFLICT(bucket) DO UPDATE SET count=count+1',bucket,now+300000);
       let body;try{body=await request.json();}catch{fail('提交内容格式有误。');}
-      const config=JSON.parse(this.env.ADMIN_PASSWORD_HASH);
+      const config=await this.passwordConfig();
       if(typeof body.password!=='string' || body.password.length>256 ||
         await sha(await passwordHash(body.password,config,this.env.ADMIN_KEY))!==await sha(config.hash))fail('密码不正确，请重新输入。',401);
       this.sql.exec('DELETE FROM limits WHERE bucket=?',bucket);
       this.sql.exec('DELETE FROM admin_sessions WHERE expires<?',now);
       const token=crypto.randomUUID()+crypto.randomUUID(),expires=now+12*3600000;
-      this.sql.exec('INSERT INTO admin_sessions VALUES(?,?,?)',await sha(token),expires,await sha(this.env.ADMIN_PASSWORD_HASH));
+      this.sql.exec('INSERT INTO admin_sessions VALUES(?,?,?)',await sha(token),expires,await sha(JSON.stringify(config)));
       return json({token,expires});
     }
     const session=await this.session(request);if(!session)fail('请先登录管理员账号。',401);
@@ -90,11 +97,66 @@ export class VideoLibrary extends DurableObject {
       assets:[{name:'下载视频',url:base+'/video.mp4?download=1'}]};
   }
   async fetch(request) {
+    if(new URL(request.url).pathname.startsWith('/admin/cms')) {
+      // Relay replies must be able to enter while the browser request is waiting.
+      // They must never be held behind the video mutation concurrency gate.
+      try{return await this.cmsRelay(request);}catch(error){return json({error:error instanceof UserError?error.message:'内容服务暂时不可用，请重试。'},error.status||503);}
+    }
     // The Worker buffers each bounded part first. Serialize R2 mutations and their SQL
     // records together so completion/cancellation cannot race with an in-flight part.
     return this.ctx.blockConcurrencyWhile(async()=>{
       try {return await this.handle(request);}
       catch(error) {return json({error:error instanceof UserError?error.message:'上传服务暂时不可用，请重试。'},error.status||503);}
+    });
+  }
+  async cmsRelay(request) {
+    const path=new URL(request.url).pathname,master=request.headers.get('X-Video-Admin')==='1';
+    if(path.startsWith('/admin/cms-relay/')) {
+      if(!master)fail('无权连接内容服务。',403);
+      if(path==='/admin/cms-relay/password' && request.method==='POST') {
+        const config=await request.json();
+        if(config.iterations!==100000 || !/^[a-f0-9]{32}$/.test(config.salt) || !/^[a-f0-9]{64}$/.test(config.hash))fail('密码配置无效。');
+        this.sql.exec("INSERT OR REPLACE INTO cms_settings VALUES('password',?)",JSON.stringify({source:await sha(this.env.ADMIN_PASSWORD_HASH),config}));
+        this.sql.exec('DELETE FROM admin_sessions');return json({ok:true});
+      }
+      if(path==='/admin/cms-relay/poll' && request.method==='GET') {
+        this.cmsSeen=Date.now();
+        const take=()=>{const job=[...this.cmsJobs.values()].find(x=>!x.sent);if(job){job.sent=true;return [job.request];}return [];};
+        const jobs=take();if(jobs.length)return json({jobs});
+        if(this.cmsPoll)return json({jobs:[]},409);
+        return new Promise(resolve=>{
+          const timer=setTimeout(()=>{this.cmsPoll=null;resolve(json({jobs:[]}));},25000);
+          this.cmsPoll=()=>{clearTimeout(timer);this.cmsPoll=null;resolve(json({jobs:take()}));};
+        });
+      }
+      if(path==='/admin/cms-relay/reply' && request.method==='POST') {
+        const body=await request.json(),job=this.cmsJobs.get(body.id);
+        if(!job)return json({ok:false},410);
+        if(!Number.isInteger(body.status)||body.status<200||body.status>599)fail('响应格式不正确。');
+        this.cmsJobs.delete(body.id);clearTimeout(job.timer);
+        job.resolve(json(body.data,body.status));return json({ok:true});
+      }
+      return json({error:'入口不存在。'},404);
+    }
+    if(!await this.session(request))fail('请先登录管理员账号。',401);
+    if(path!=='/admin/cms' || request.method!=='POST')fail('入口不存在。',404);
+    const body=await request.json();
+    const patterns={GET:/^\/api\/admin\/(?:cases(?:\/[\w.-]+)?|ai-directory|submissions)(?:\?[^#]*)?$/,
+      PUT:/^\/api\/admin\/cases\/[\w.-]+$/,
+      POST:/^\/api\/(?:admin\/(?:cases(?:\/[\w.-]+\/(?:submit|approve|reject|unpublish|delete))?|ai-directory|submissions(?:\/sync|\/[0-9a-f]{32})?|video-migration|uploads)|auth\/password)$/};
+    if(typeof body.path!=='string' || body.path.includes('\\') || !patterns[body.method]?.test(body.path))fail('不支持的内容管理请求。',403);
+    if(Date.now()-this.cmsSeen>40000)fail('原有内容服务暂未连接，请保持本机服务运行后重试。团队习作仍可正常管理。',503);
+    if(this.cmsJobs.size>=20)fail('内容管理正在处理其他操作，请稍后再试。',429);
+    if(body.path==='/api/auth/password') {
+      const config=await this.passwordConfig(),data=body.body||{};
+      if(typeof data.new_password!=='string'||data.new_password.length<12||data.new_password.length>256)fail('密码需为 12–256 个字符。');
+      if(typeof data.current_password!=='string'||data.current_password.length>256 || await sha(await passwordHash(data.current_password,config,this.env.ADMIN_KEY))!==await sha(config.hash))fail('当前密码不正确。',401);
+    }
+    const id=crypto.randomUUID();
+    return new Promise(resolve=>{
+      const timer=setTimeout(()=>{this.cmsJobs.delete(id);resolve(json({error:'内容服务响应超时，请刷新列表核对操作结果。'},504));},100000);
+      this.cmsJobs.set(id,{request:{...body,id},resolve,timer,sent:false});
+      this.cmsPoll?.();
     });
   }
   async handle(request) {
@@ -214,7 +276,7 @@ export default {
         if(env.ADMIN_KEY && bearer.startsWith('Bearer ') && await sha(bearer.slice(7))===await sha(env.ADMIN_KEY))trustedHeaders.set('X-Video-Admin','1');
       }
       if(!read) {
-        const limit=/\/parts\/\d+$/.test(url.pathname)?PART:url.pathname.endsWith('/cover')?COVER:16384;
+        const limit=url.pathname==='/admin/cms'?28*1024*1024:url.pathname==='/admin/cms-relay/reply'?8*1024*1024:/\/parts\/\d+$/.test(url.pathname)?PART:url.pathname.endsWith('/cover')?COVER:16384;
         const body=request.method==='DELETE'?null:await bounded(request,limit);
         const h=trustedHeaders;
         h.set('X-Upload-Client',await sha(request.headers.get('CF-Connecting-IP')||'local'));

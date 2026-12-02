@@ -5,6 +5,9 @@ import unittest
 import urllib.error
 import urllib.request
 import uuid
+import hashlib
+import hmac
+from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
 
 BASE = os.environ.get('VISION_VIDEO_TEST_URL', '').rstrip('/')
@@ -49,6 +52,45 @@ class VideoLibraryContract(unittest.TestCase):
     def tearDown(self):
         for upload in self.owned:
             self.call('/uploads/' + upload['id'], 'DELETE', token=upload['token'])
+
+    @unittest.skipUnless(os.environ.get('VISION_VIDEO_TEST_ADMIN_PASSWORD'), 'Local admin password required')
+    def test_original_cms_relay_is_authenticated_and_restricted(self):
+        password=os.environ['VISION_VIDEO_TEST_ADMIN_PASSWORD']
+        key=os.environ['VISION_VIDEO_TEST_ADMIN_KEY']
+        token=self.call('/auth/login','POST',{'password':password})[2]['token']
+        self.assertEqual(self.call('/admin/cms-relay/poll',token=token)[0],403)
+        self.assertEqual(self.call('/admin/cms','POST',{'path':'/data/cases.json','method':'GET'},token)[0],403)
+        self.assertEqual(self.call('/admin/cms','POST',{'path':'/api/admin/cases','method':'GET'})[0],401)
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            poll=pool.submit(self.call,'/admin/cms-relay/poll',token=key)
+            # A browser request may reach the Worker just before its first poll.
+            import time
+            time.sleep(.2)
+            browser=pool.submit(self.call,'/admin/cms','POST',{'path':'/api/admin/cases?status=all','method':'GET'},token)
+            job=poll.result()[2]['jobs'][0]
+            self.assertEqual(job['path'],'/api/admin/cases?status=all')
+            result={'cases':[{'id':'disposable-relay-fixture'}]}
+            self.assertEqual(self.call('/admin/cms-relay/reply','POST',{'id':job['id'],'status':200,'data':result},key)[0],200)
+            self.assertEqual(browser.result()[2],result)
+        self.call('/auth/logout','POST',{},token)
+
+    @unittest.skipUnless(os.environ.get('VISION_VIDEO_TEST_ADMIN_PASSWORD'), 'Local admin password required')
+    def test_password_rotation_revokes_cloud_sessions(self):
+        password=os.environ['VISION_VIDEO_TEST_ADMIN_PASSWORD'];key=os.environ['VISION_VIDEO_TEST_ADMIN_KEY']
+        token=self.call('/auth/login','POST',{'password':password})[2]['token']
+        def config(value):
+            salt=uuid.uuid4().hex
+            material=hmac.new(key.encode(),value.encode(),hashlib.sha256).digest()
+            return {'salt':salt,'iterations':100000,'hash':hashlib.pbkdf2_hmac('sha256',material,bytes.fromhex(salt),100000).hex()}
+        self.assertEqual(self.call('/admin/cms-relay/password','POST',config(password),token)[0],403)
+        changed=password+'-rotated'
+        try:
+            self.assertEqual(self.call('/admin/cms-relay/password','POST',config(changed),key)[0],200)
+            self.assertEqual(self.call('/auth/session',token=token)[0],401)
+            self.assertEqual(self.call('/auth/login','POST',{'password':password})[0],401)
+            self.assertEqual(self.call('/auth/login','POST',{'password':changed})[0],200)
+        finally:
+            self.assertEqual(self.call('/admin/cms-relay/password','POST',config(password),key)[0],200)
 
     def test_multipart_publication_range_and_withdrawal(self):
         size = PART + 123
