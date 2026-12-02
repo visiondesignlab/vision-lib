@@ -11,7 +11,7 @@ async function get(url) {
   return response;
 }
 function issues() {
-  return catalog ||= get(sitePath('/static/journal/issues.json')).then(r => r.json()).catch(error => { catalog = null; throw error; });
+  return catalog ||= get(sitePath('/static/journal/issues.json')).then(r => r.json()).then(rows=>rows.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||Number(b.volume)-Number(a.volume))).catch(error => { catalog = null; throw error; });
 }
 function card(issue, latest = false) {
   const {volume, headline, date, intro} = issue;

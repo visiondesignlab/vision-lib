@@ -88,6 +88,19 @@ class CMSTests(unittest.TestCase):
         self.assertEqual(code, 201, c)
         return c
 
+    def test_cloud_video_management_uses_existing_admin_and_csrf(self):
+        path = '/api/admin/community-videos/11111111-1111-4111-8111-111111111111'
+        with patch.object(server.video_library, 'change', return_value={'case': {'title': 'Edited'}}) as change:
+            self.assertEqual(self.req(path, {'title': 'Edited'}, method='PUT', auth=False)[0], 401)
+            change.assert_not_called()
+            self.login()
+            self.assertEqual(self.req(path, {}, method='PUT', headers={'X-CSRF-Token': ''})[0], 403)
+            self.assertEqual(self.req(path, {}, method='PUT', headers={'Origin': 'https://other.invalid'})[0], 403)
+            change.assert_not_called()
+            self.assertEqual(self.req(path, {'title': 'Edited', 'version': 1}, method='PUT')[0], 200)
+            change.assert_called_once_with('11111111-1111-4111-8111-111111111111', 'edit', {'title': 'Edited', 'version': 1})
+            self.assertEqual(self.req(path + '/delete', {}, method='POST')[0], 200)
+
     def action(self, c, name, **kwargs):
         code, result, _ = self.req('/api/admin/cases/'+c['id']+'/'+name, {'_version':c['_version'],**kwargs})
         self.assertEqual(code, 200, result)
