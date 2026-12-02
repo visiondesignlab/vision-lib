@@ -41,6 +41,7 @@ jobs:
           python -m playwright install --with-deps chromium
           python tests/browser_routes.py
           python tests/browser_video_upload.py
+          python tests/browser_cloud_admin.py
           python tests/browser_design_files.py
           python tests/browser_playground.py
           python tests/browser_product_ui.py
