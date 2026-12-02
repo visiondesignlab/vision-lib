@@ -1,0 +1,59 @@
+
+<header>
+<h1>Vol.40 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-02 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Storybook 11 转正，组件状态的改动可以汇进一张 UI Review 页面。Framer 把间距、字体和阴影的控件带进 Agent 对话，价格页给免费档每月 500 AI credits。Hexby 把现有项目的页面和组件铺成画布，测试期免费，模型用量仍走团队自己的账户。改一个数值越来越省事，评审该多花点时间查影响范围。同一张卡被哪些页面复用，长文案会不会挤坏手机布局，出错时界面还能不能读？</p>
+<h2>● Design Systems</h2>
+<h3>Storybook 11</h3>
+<p class="mixed-script">11 月中旬看过 beta，这次是 12 月 1 日的正式版。官方提供 Codex 和 Claude Code 插件，也开放可组合的无头 CLI，agent 可以拿到 story 和组件文档。新版 factory API 把类型检查延伸到 story 和插件参数，文档提取覆盖 React、Vue、Angular、Web Components 和 Svelte。升级前先过一遍迁移指南里的手动项。</p>
+<figure><img alt="Storybook 官方演示在同一页列出登录表单的多个状态" decoding="async" height="1305" loading="lazy" src="01.png" width="2000"/><figcaption>Storybook 官方演示在同一页列出登录表单的多个状态</figcaption></figure>
+<p class="mixed-script">UI Review 那张图把默认登录、记住我和密码显隐摆到了一起。拿一张有 loading 和 error 的现有表单试迁移，验收时用同一组 story 看 agent 改动前后。生成评审页在现有项目里能省多少时间，还没实测，先不下结论。 正式发布<a class="source-url" href="https://storybook.js.org/blog/storybook-11/" rel="noopener noreferrer" target="_blank">https://storybook.js.org/blog/storybook-11/</a> · 迁移指南<a class="source-url" href="https://storybook.js.org/docs/migration-guide" rel="noopener noreferrer" target="_blank">https://storybook.js.org/docs/migration-guide</a></p>
+<h2>● Products</h2>
+<h3>Agents: Design Controls</h3>
+<p class="mixed-script">Framer 现在会在对话里给视觉修改配上熟悉的属性控件。示例把两张卡的间距、圆角和高度放进同一组滑杆，Agent 也可以按要求把多个图层绑到一组自定义控件。官网免费档每月 500 AI credits，年付 Basic 从每月 10 美元起，包含每月 1,000 AI credits。手动拖动和再次请求 Agent 的具体扣费还没实测，先不下结论。</p>
+<figure><img alt="Framer 官方演示的卡片组控件，显示间距、圆角和高度" decoding="async" height="900" loading="lazy" src="02.png" width="1600"/><figcaption>Framer 官方演示的卡片组控件，显示间距、圆角和高度</figcaption></figure>
+<p class="mixed-script">这个入口适合把对话里「再紧一点」落成具体尺寸。收尾回画布看窄屏，尤其要查被一块儿调高的卡片有没有把 CTA 推出首屏。 更新说明<a class="source-url" href="https://www.framer.com/updates/agents-design-controls" rel="noopener noreferrer" target="_blank">https://www.framer.com/updates/agents-design-controls</a> · Framer 价格<a class="source-url" href="https://www.framer.com/pricing/" rel="noopener noreferrer" target="_blank">https://www.framer.com/pricing/</a></p>
+<h3>Hexby</h3>
+<p class="mixed-script">Hexby 能把现有项目的页面和共享组件摆上画布，点选元素可以调尺寸、字或颜色，也可以把批注连同元素上下文交给自己的 coding agent。12 月 1 日对外发布的版本仍处于免费 beta，无需卡、没有座位上限。Claude Code、Codex 等继续用已有账户的 tokens 或额度，买单的地方还是原来的账户。</p>
+<figure><img alt="Hexby 官网示例把页面路线和共享组件摆在同一个画布里" decoding="async" height="1290" loading="lazy" src="03.png" width="2160"/><figcaption>Hexby 官网示例把页面路线和共享组件摆在同一个画布里</figcaption></figure>
+<p class="mixed-script">最想先看一次共享组件的 diff。只圈首页一张卡提意见，最终改到的是首页实例、共享组件，还是写死的一套新样式？还没实测，先不下结论。 Hexby<a class="source-url" href="https://hexby.ai/" rel="noopener noreferrer" target="_blank">https://hexby.ai/</a> · Beta 价格与用量说明<a class="source-url" href="https://hexby.ai/pricing/" rel="noopener noreferrer" target="_blank">https://hexby.ai/pricing/</a></p>
+<h3>Raycast Browser Use</h3>
+<p class="mixed-script">macOS 2.14 给 Raycast AI 加了浏览器操作。官方说它能在后台开页面、填表，或从标签页、书签和历史拿信息，Chrome、Firefox、Safari 都需要 Raycast 浏览器扩展 2.0。Raycast AI 随付费计划提供，扩展设置可以阻止指定网站及其子域被读取和控制。</p>
+<p class="mixed-script">原型里若也想把表单操作交给 agent，就在提交前一屏列出目标页面、将写入的字段和会被触发的按钮。后台跑起来之后，用户很难从窗口变化猜到这些。具体站点的兼容性还没实测，先不下结论。 2.14 更新<a class="source-url" href="https://www.raycast.com/changelog/macos/2-14" rel="noopener noreferrer" target="_blank">https://www.raycast.com/changelog/macos/2-14</a> · Raycast 价格<a class="source-url" href="https://www.raycast.com/pricing" rel="noopener noreferrer" target="_blank">https://www.raycast.com/pricing</a> · 浏览器扩展手册<a class="source-url" href="https://manual.raycast.com/browser-extension" rel="noopener noreferrer" target="_blank">https://manual.raycast.com/browser-extension</a></p>
+<h2>● Case Study</h2>
+<h3>Visa Sans</h3>
+<p class="mixed-script">Base Design 给 Visa 更新视觉系统，Displaay 的字体案例把招牌细节拆到了字形里。标志的 12° 切角进入斜体，也出现在小写 s、数字 6 与 9 和部分货币符号上。字族有六个字重，各带斜体，数字默认等宽。</p>
+<figure><img alt="Visa Sans 字样展示字母、数字和货币符号的细节" decoding="async" height="1440" loading="lazy" src="04.png" width="1080"/><figcaption>Visa Sans 字样展示字母、数字和货币符号的细节</figcaption></figure>
+<p class="mixed-script">支付产品可以直接借等宽数字这条规则。排账单和看余额时，金额上下对齐能让人更快扫到变化。做账单时看金额的个位和小数点能不能对成列，再决定字号和字重。 Base Design 案例<a class="source-url" href="https://www.basedesign.com/projects/visa?now=true" rel="noopener noreferrer" target="_blank">https://www.basedesign.com/projects/visa?now=true</a> · Displaay 字体制作<a class="source-url" href="https://displaay.net/custom/visa" rel="noopener noreferrer" target="_blank">https://displaay.net/custom/visa</a></p>
+<h3>Scenario</h3>
+<p class="mixed-script">Pentagram 给柯桥的定制织物品牌做了 3×3 网格字标。定制中文字的字重和结构跟拉丁字标对齐，长文继续交给 Noto Sans SC 和 Pitch。色块套着照片走，从布样册延伸到网站。</p>
+<figure><img alt="Scenario 名片在正反两面调换 3×3 字标和色块的位置" decoding="async" height="2500" loading="lazy" src="05.jpg" width="2000"/><figcaption>Scenario 名片在正反两面调换 3×3 字标和色块的位置</figcaption></figure>
+<p class="mixed-script">好看的地方是网格能为织物留出整块空间。用到商品详情时，可以让同一套网格管图和标题的位置，把成分、克重和起订量留给有充足行距的规格表。 Pentagram 案例<a class="source-url" href="https://www.pentagram.com/work/scenario" rel="noopener noreferrer" target="_blank">https://www.pentagram.com/work/scenario</a></p>
+<h2>● Articles</h2>
+<h3>HTML esoterica - en-GB vs en_GB</h3>
+<p class="mixed-script">Terence Eden 用两根线讲清两个字段。HTML 的 <code>lang="en-GB"</code> 走 BCP 47，给页面内容及其文本属性标语言。Open Graph 的 <code>og:locale="en_GB"</code> 描述分享元数据，用下划线。多语言 CMS 如果同时写这两处，发布测试各断言一次。英国英语页面和分享卡可以由同一条语言配置生成，但序列化要各走各的格式。 HTMHell 文章<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/1/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/1/</a> · HTML 标准<a class="source-url" href="https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes" rel="noopener noreferrer" target="_blank">https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes</a> · Open Graph<a class="source-url" href="https://ogp.me/#optional" rel="noopener noreferrer" target="_blank">https://ogp.me/#optional</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Lovable</h3>
+<p class="mixed-script">FutureDeluxe 给 Lovable 两周年做的 60 秒品牌片。制作团队在 Stash 说，镜头畸变、浅景深和轻微光学瑕疵是有意保留下来的，程序化图形也从散乱的流动逐步收束为几何形态。剧照里最抢眼的是黑底上叠着品红、橙和冷蓝的亮边，色彩重合处近似镜头拍出的漏光。片长和制作者已由原片页核对，以下依据制作说明与公开剧照，完整回放受限。</p>
+<figure data-film-source="https://vimeo.com/1249732113"><img alt="FutureDeluxe 品牌片剧照组图，展示颜色、光学散焦与纹理" decoding="async" height="1125" loading="lazy" src="06.png" width="2000"/><figcaption>FutureDeluxe 品牌片剧照组图，展示颜色、光学散焦与纹理</figcaption></figure>
+<p class="mixed-script">拿来做生成式产品的首屏，可以把「还在变化」和「有东西可继续改」分配给两段动效。前一拍让模糊光带流动，后一拍让轮廓固定下来、主文案出现。先做一支 3 秒循环和一张同构图静帧，两版都在手机上对着按钮测可读性。减弱动态版本直接显示收束后的画面。 FutureDeluxe 原片<a class="source-url" href="https://vimeo.com/1249732113" rel="noopener noreferrer" target="_blank">https://vimeo.com/1249732113</a> · Stash 制作说明与剧照<a class="source-url" href="https://www.stashmedia.tv/futuredeluxe-helps-lovable-shape-the-world/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/futuredeluxe-helps-lovable-shape-the-world/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li><strong>FutureDeluxe Helps Lovable Shape the World</strong> · Brand film。已升级为今日主卡。 Stash<a class="source-url" href="https://www.stashmedia.tv/futuredeluxe-helps-lovable-shape-the-world/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/futuredeluxe-helps-lovable-shape-the-world/</a></li>
+<li><strong>Suddenly, the iPhone 17 Pro Feels Impossibly Cool</strong> · CG / Spec spot。Visual Tense 的个人练习用拆解、回装和微距把注意力带到平时看不到的结构。硬件商详的爆炸层可借这套尺度切换，每一步只标当前出现的零件。 Stash<a class="source-url" href="https://www.stashmedia.tv/suddenly-the-iphone-17-pro-feels-impossibly-cool/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/suddenly-the-iphone-17-pro-feels-impossibly-cool/</a> · 创作者原片<a class="source-url" href="https://vimeo.com/1251585550" rel="noopener noreferrer" target="_blank">https://vimeo.com/1251585550</a></li>
+<li><strong>Noma Bar &amp; Ale Pixel Cultivate the UPSIDE of Chicken</strong> · 2D / Explainer。制作方从一个鸡蛋切入，让观众有一个认识后续变化的参照物。解释复杂流程时，先让同一个形状在步骤间接力，再补术语。 Stash<a class="source-url" href="https://www.stashmedia.tv/noma-bar-ale-pixel-cultivate-the-upside-of-chicken/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/noma-bar-ale-pixel-cultivate-the-upside-of-chicken/</a> · Dutch Uncle<a class="source-url" href="https://www.dutchuncle.co.uk/blog/noma-bar-x-upside-foods-the-future-of-meat" rel="noopener noreferrer" target="_blank">https://www.dutchuncle.co.uk/blog/noma-bar-x-upside-foods-the-future-of-meat</a></li>
+<li><strong>Reclaim Pictopia</strong> · Character design / Festival。柏林展期为 2027 年 4 月 29 日至 5 月 2 日，Animation Fest 有短片放映和观众投票。做产品角色的团队可以从节目单挑同一角色在静帧、短片和小尺寸图标里的三种表现。 Stash<a class="source-url" href="https://www.stashmedia.tv/reclaim-pictopia-register-now-for-pictoplasma-berlin-2027/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/reclaim-pictopia-register-now-for-pictoplasma-berlin-2027/</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Storybook 11 的迁移实录，尤其是自定义插件参数和旧 story 能不能一起进评审页。</li>
+<li>Framer 多图层控件是否有跨断点的覆盖提示，Hexby 会不会在保存前标出共享组件的影响范围。</li>
+<li>Stash 看新发布的品牌片或片头。Lovable 等能播放时再补镜头节拍和声音进入的时机。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>工具和实现已记 Storybook 11 正式版、Framer Design Controls、Hexby beta、Raycast Browser Use、HTML 与 Open Graph 的 locale 格式。Storybook beta 与 Framer Automations 只在有新变化时回访。</li>
+<li>品牌案例已记 Visa Sans、Scenario。视频主卡已记 FutureDeluxe《Lovable》。Stash 已记 Lovable、Visual Tense 的 iPhone 17 Pro、Noma Bar 与 Ale Pixel 的 UPSIDE Foods、Pictoplasma Berlin 2027。此前已写的 All Better、Club Black 和 Jungler 从观察列表略过。</li>
+</ul>

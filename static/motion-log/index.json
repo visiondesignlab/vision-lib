@@ -5628,6 +5628,274 @@
     "externalAttachments": 6
   },
   {
+    "id": "2026-10-12-08_carlsberg-chamber-of-secrets",
+    "title": "Carlsberg — Chamber of Secrets",
+    "date": "2026-10-12",
+    "intro": "把一瓶啤酒变成通往秘密酿造宇宙的钥匙，用实验室、太空与机器人奇观证明传统背后仍有好奇心。",
+    "brand": "Carlsberg",
+    "creator": "Glassworks",
+    "duration": "00:40.043",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-00-500.jpg",
+    "embed": "https://player.vimeo.com/video/707983527?h=3a4a26333b&title=0&byline=0&portrait=0",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2022-advertising/",
+    "reportSource": "https://docs.google.com/document/d/1hn6hRWIevh1dZWF-ogaCj2rBpz8_wHbB/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1hn6hRWIevh1dZWF-ogaCj2rBpz8_wHbB",
+    "sha256": "6a0a17440432e6b353798c633374b3ac9c0c4924129c586c33396ca0f372570e",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 10,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(10 张,按内容需要选取)"
+      },
+      {
+        "id": "section-17",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-18",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-24",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-25",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-26",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-27",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 23,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-12-09_magnum-remix",
+    "title": "Magnum — Remix",
+    "date": "2026-10-12",
+    "intro": "把巧克力、白色冰淇淋和坚果拆成可旋转、可混合的材料轨道，让 Remix 口味在重组过程中被直接尝到。",
+    "brand": "Magnum",
+    "creator": "ManvsMachine / LOLA MullenLowe",
+    "duration": "00:32.939",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-00-500.jpg",
+    "embed": "https://player.vimeo.com/video/728262308?h=3a4a26333b&title=0&byline=0&portrait=0",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2022-advertising/",
+    "reportSource": "https://docs.google.com/document/d/1W8hxIa4rI30mn4JPi_4DDp-pJ2xGBZgi/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1W8hxIa4rI30mn4JPi_4DDp-pJ2xGBZgi",
+    "sha256": "418e8bd77d6015a1e6decf04cb6bb0b41adae78cc711bf251fb76f77e1178954",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 11,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(11 张,按内容需要选取)"
+      },
+      {
+        "id": "section-18",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-19",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-25",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-26",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-27",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-28",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 42,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-12-10_google-material-design-someform",
+    "title": "Google — Material Design",
+    "date": "2026-10-12",
+    "intro": "把界面组件当作有重量、弹性和触感的真实原子，证明 Material Design 可以从屏幕规则生长成一套可居住的物理世界。",
+    "brand": "Google Design",
+    "creator": "Someform Studio",
+    "duration": "01:51.723",
+    "spec": "3840×2160 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-04-000.jpg",
+    "embed": "https://player.vimeo.com/video/768270073?h=193bd51e1f",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2022-3d-style/",
+    "reportSource": "https://docs.google.com/document/d/1p0yboXJPEu85tRhvJ19QKhct99eX59pY/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1p0yboXJPEu85tRhvJ19QKhct99eX59pY",
+    "sha256": "41c7c4ec635455ab6701def4231d7fb66915f7a6fc0b88840133c6ade538f802",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 17,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(17 张,按内容需要选取)"
+      },
+      {
+        "id": "section-24",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-25",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-31",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-32",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-33",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-34",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 39,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-11-01_woolmark-wear-wool-not-waste",
+    "title": "Woolmark — Wear Wool, Not Waste",
+    "date": "2026-10-11",
+    "intro": "把一场由合成纤维衣物引发的城市异变，收束成羊毛可回归自然的材料主张。",
+    "brand": "The Woolmark Company",
+    "creator": "Studio Birthplace",
+    "duration": "01:00.053",
+    "spec": "3840×2160 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-00-550.jpg",
+    "embed": "https://player.vimeo.com/video/1028486218?title=0&byline=0&portrait=0",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-vfx/",
+    "reportSource": "https://docs.google.com/document/d/1WRmpZFOP08Rbws7TDC9UjnDl-sflmWyW/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1WRmpZFOP08Rbws7TDC9UjnDl-sflmWyW",
+    "sha256": "ee38bd1e7c30b2128f91b4c63a07aa04b949ccb30d89c3ca20cb8d0c528ba478",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 9,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(9 张,按内容需要选取)"
+      },
+      {
+        "id": "section-16",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-17",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-23",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-24",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-25",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-26",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 33,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-06-01_alo_handbags",
     "title": "Alo Handbags — Tendril",
     "date": "2026-10-06",
