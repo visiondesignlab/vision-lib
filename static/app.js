@@ -1,4 +1,5 @@
 import {submissionPage,analysisSection} from "./submissions.js";
+import {cloudVideos,showVideoUpload,ownsUpload,removeUpload,editManagedVideo,deleteManagedVideo} from "./video-library.js";
 /* Vision Lab — vanilla JS SPA */
 (() => {
 const $ = (s, el = document) => el.querySelector(s);
@@ -8,9 +9,11 @@ const {path: sitePath, routePath, staticMode} = window.VisionSite;
 const mobileLayout = matchMedia("(max-width: 900px)"), reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const touchLayout = matchMedia("(hover: none) and (pointer: coarse)");
 let navOpen = false, navAnimation = null, detailExit = null;
-let CASES = [], casesLoaded = false, STATE = {tab: "video", cat: "全部", tag:"", q: "", sort: "random"};
+let CASES = [], casesLoaded = false, STATE = {tab: "video", cat: "全部", tag:"", q: "", sort: "new"};
+let localCases = [], uploadedCases = [], cloudError = false, cloudRefreshing = false;
 const tabSort = new Map();
 const randomGalleryTabs = new Set(["video", "showcase"]);
+const latestGalleryTabs = new Set(["video", "showcase", "graphic"]);
 let galleryOrder = new Map();
 let adminSession = false, authRevision = 0, authReady = false;
 const TABS = {
@@ -106,7 +109,7 @@ function playPreview(card) {
 }
 function syncPreviews() {
   for (const card of previewVisibility.keys()) if (!card.isConnected) { stopPreview(card); previewObserver.unobserve(card); previewVisibility.delete(card); }
-  const blocked = document.hidden || navOpen || !overlay.hidden || reducedMotion.matches || navigator.connection?.saveData;
+  const blocked = document.hidden || navOpen || !overlay.hidden || !!document.querySelector('dialog[open]') || reducedMotion.matches || navigator.connection?.saveData;
   if (!touchLayout.matches) { if (blocked) previewVisibility.forEach((_,card) => stopPreview(card)); return; }
   const playing = blocked ? [] : [...previewVisibility].filter(([,ratio])=>ratio>=.65).sort((a,b)=>b[1]-a[1]).slice(0,2).map(([card])=>card);
   previewVisibility.forEach((_,card) => playing.includes(card) ? playPreview(card) : stopPreview(card));
@@ -120,6 +123,7 @@ new MutationObserver(() => {
   syncPreviews();
 }).observe(app,{childList:true,subtree:true});
 document.addEventListener("visibilitychange", syncPreviews);
+document.addEventListener('video-upload-state', syncPreviews);
 touchLayout.addEventListener("change", syncPreviews);
 reducedMotion.addEventListener("change", () => {
   if (reducedMotion.matches) document.getAnimations().forEach(a => { if (a.effect?.getTiming().iterations !== Infinity) { try { a.finish(); } catch (_) {} } });
@@ -168,7 +172,7 @@ function avatarOf(c) {
 document.addEventListener("error", e => {
   if (e.target.matches?.(".av img")) e.target.closest(".av").hidden = true;
 }, true);
-function caseDate(c) { return (c.source?.date || c.added_at || "").slice(0, 16); }
+function caseDate(c) { return (latestGalleryTabs.has(c.type)?(c.added_at || c.source?.date || ""):(c.source?.date || c.added_at || "")).slice(0, 23); }
 function popularity(c) { const m = c.source?.metrics || {}; return Number(c.heat ?? ((Number(m.views ?? m.post_views) || 0) + 50 * ((Number(m.likes ?? m.post_likes) || 0) + (Number(m.stars) || 0)))) || 0; }
 function api(path, opt = {}) {
   const h = Object.assign({"Content-Type": "application/json"}, opt.headers || {});
@@ -297,16 +301,57 @@ function showSectionSummary(tab, title) {
   showStats();
 }
 function load() {
-  const request = api("/api/cases").then(data => {
+  const request = Promise.all([api("/api/cases"),cloudVideos().then(rows=>{cloudError=false;return rows;}).catch(()=>{cloudError=true;return uploadedCases;})]).then(([data,uploads]) => {
     // Navigation after a write must see the latest data, even if another tab also triggers a refresh.
     if (request !== latestCasesLoad) return latestCasesLoad;
-    CASES = data.cases;
+    localCases = data.cases; uploadedCases = uploads; CASES = [...uploadedCases,...localCases];
     casesLoaded = true;
     showStats();
   });
   latestCasesLoad = request;
   return request;
 }
+async function refreshUploads() {
+  if(cloudRefreshing || document.hidden)return;
+  cloudRefreshing=true;
+  try {
+    const rows=await cloudVideos(), changed=JSON.stringify(rows)!==JSON.stringify(uploadedCases)||cloudError;
+    cloudError=false; uploadedCases=rows; CASES=[...uploadedCases,...localCases];showStats();
+    if(changed && app.dataset.view==='grid:video' && overlay.hidden && !document.querySelector('dialog[open]') && !document.activeElement?.matches('input,textarea'))renderGrid();
+  } catch {cloudError=true;}
+  finally{cloudRefreshing=false;}
+}
+setInterval(()=>{if(app.dataset.view==='grid:video' && overlay.hidden && !document.querySelector('dialog[open]'))refreshUploads();},20000);
+window.addEventListener('focus',()=>{if(app.dataset.view==='grid:video')refreshUploads();});
+function cloudVideoChanged(c) {
+  uploadedCases=uploadedCases.map(row=>row.id===c.id?c:row);CASES=[...uploadedCases,...localCases];showStats();
+  if(!overlay.hidden && routePath()==='/c/'+c.id)openDetail(c.id);else renderGrid();
+}
+function cloudVideoRemoved(id) {
+  uploadedCases=uploadedCases.filter(row=>row.id!==id);CASES=[...uploadedCases,...localCases];showStats();nav('/?tab=video');
+}
+function openVideoUpload(files) {
+  showVideoUpload({files,onPublished:c=>{
+    uploadedCases=[c,...uploadedCases.filter(row=>row.id!==c.id)];CASES=[...uploadedCases,...localCases];cloudError=false;
+    STATE.tab='video';STATE.cat='团队习作';STATE.tag='';STATE.q='';tabSort.set('video','new');
+    replaceURL(sitePath('/?'+new URLSearchParams({tab:'video',cat:'团队习作'})));showStats();renderGrid();
+  },onView:c=>nav('/c/'+c.id)});
+}
+let videoDragDepth=0, videoDropHint=null;
+const acceptsVideoDrop=()=>app.dataset.view==='grid:video'&&overlay.hidden&&!document.querySelector('dialog[open]');
+const hasDraggedFiles=e=>Array.from(e.dataTransfer?.types||[]).includes('Files');
+function clearVideoDrop(){videoDragDepth=0;videoDropHint?.remove();videoDropHint=null;}
+document.addEventListener('dragenter',e=>{
+  if(!acceptsVideoDrop()||!hasDraggedFiles(e))return;e.preventDefault();videoDragDepth++;
+  if(!videoDropHint){videoDropHint=document.createElement('div');videoDropHint.className='video-page-drop';videoDropHint.innerHTML=`${icon('plus')}<strong>松开以上传视频</strong><span>MP4 · 单个文件不超过 200 MB</span>`;document.body.append(videoDropHint);}
+});
+document.addEventListener('dragover',e=>{if(acceptsVideoDrop()&&hasDraggedFiles(e)){e.preventDefault();e.dataTransfer.dropEffect='copy';}});
+document.addEventListener('dragleave',()=>{if(--videoDragDepth<=0)clearVideoDrop();});
+document.addEventListener('dragend',clearVideoDrop);
+document.addEventListener('drop',e=>{
+  const accepted=acceptsVideoDrop()&&hasDraggedFiles(e);clearVideoDrop();if(!accepted)return;
+  e.preventDefault();openVideoUpload([...e.dataTransfer.files]);
+});
 
 /* ---------------- router */
 let historyIndex = history.state?.visionIndex || 0, currentURL = location.href, restoringHistory = false;
@@ -420,12 +465,22 @@ function syncAdminControls() {
     $(".head", app)?.insertAdjacentHTML("afterend", `<div class="content-admin-toolbar" data-admin-control aria-label="栏目管理"><span>管理员模式</span><a class="pill-btn shadow" href="/cms/new?type=${encodeURIComponent(STATE.tab)}" data-link>${icon('plus')} 新建内容</a><a class="pill-btn shadow" href="/cms/content?type=${encodeURIComponent(STATE.tab)}" data-link>管理本栏目</a></div>`);
     app.querySelectorAll(".card-item").forEach(item => {
       const card = $(".card", item);
+      const cloudCase=CASES.find(c=>c.id===card.dataset.id);
+      if(cloudCase?.cloud_upload){
+        item.insertAdjacentHTML('beforeend',`<button type="button" class="card-manage" data-admin-control aria-label="编辑：${esc(cloudCase.title)}">编辑</button>`);
+        $('.card-manage',item).onclick=()=>editManagedVideo(cloudCase,cloudVideoChanged);return;
+      }
       item.insertAdjacentHTML("beforeend", `<a class="card-manage" data-admin-control data-link href="/cms/edit/${esc(card.dataset.id)}" aria-label="编辑：${esc($("img", card)?.alt || "内容")}">编辑</a>`);
     });
   }
   if (!overlay.hidden) {
     const id = routePath().match(/^\/c\/([\w.-]+)/)?.[1], c = CASES.find(c => c.id === id);
     if (!c) return;
+    if(c.cloud_upload){
+      overlay.insertAdjacentHTML('beforeend',`<div class="content-admin-toolbar detail-admin-tools" data-admin-control aria-label="内容管理操作"><button class="pill-btn shadow" data-cloud-edit>编辑内容</button><button class="pill-btn shadow" data-cloud-delete>删除视频</button></div>`);
+      $('[data-cloud-edit]',overlay).onclick=()=>editManagedVideo(c,cloudVideoChanged);
+      $('[data-cloud-delete]',overlay).onclick=()=>deleteManagedVideo(c,cloudVideoRemoved);return;
+    }
     const target = {video:'灵感库',showcase:TABS.video.name}[c.type];
     overlay.insertAdjacentHTML("beforeend", `<div class="content-admin-toolbar detail-admin-tools" data-admin-control aria-label="内容管理操作">
       <a class="pill-btn shadow" data-link href="/cms/edit/${esc(c.id)}">编辑内容</a>${target?`<button class="pill-btn shadow" data-quick="migrate">迁移到「${target}」</button>`:''}
@@ -720,6 +775,8 @@ async function renderDirectory() {
   }
 }
 function render() {
+  clearVideoDrop();
+  document.querySelectorAll('.video-upload-dialog[open]').forEach(d=>d.close());
   if (!isDesignFilesRoute()) designFilesView?.deactivate();
   playgroundView?.deactivate();
   journalController?.abort();
@@ -783,7 +840,7 @@ function startGalleryVisit(tab) {
   }
   // Keep one order for filters, detail navigation and returning to this grid.
   galleryOrder = new Map(ids.map((id, index) => [id, index]));
-  tabSort.set(tab, "random");
+  tabSort.set(tab, "new");
 }
 function catsFor(tab, list) {
   const counts=new Map();
@@ -822,7 +879,7 @@ function filtered() {
   else if (STATE.tab === "skill_repo" && STATE.sort === "new") l.sort((a, b) => (b.featured - a.featured) || ((a.rank || 999) - (b.rank || 999)));
   else if (STATE.tab === "skill_repo" && STATE.sort === "latest") l.sort((a, b) => (b.added_at || b.source?.date || "").localeCompare(a.added_at || a.source?.date || ""));
   else if (STATE.sort === "hot") l.sort((a, b) => popularity(b) - popularity(a));
-  else l.sort((a, b) => (b.featured - a.featured) || caseDate(b).localeCompare(caseDate(a)));
+  else l.sort((a, b) => (latestGalleryTabs.has(STATE.tab)?0:(b.featured - a.featured)) || caseDate(b).localeCompare(caseDate(a)));
   return l;
 }
 function cardHTML(c) {
@@ -871,16 +928,17 @@ function brandSkillCard(c) {
 function renderGrid() {
   const randomGallery = randomGalleryTabs.has(STATE.tab);
   if (randomGallery && app.dataset.view !== "grid:" + STATE.tab) startGalleryVisit(STATE.tab);
-  STATE.sort = tabSort.get(STATE.tab) || (randomGallery ? "random" : "new");
+  STATE.sort = tabSort.get(STATE.tab) || "new";
   closeMenu();
   const T = TABS[STATE.tab] || TABS.video; setNav(STATE.tab);
   app.dataset.view = "grid:" + STATE.tab;
   const all = CASES.filter(c => c.type === STATE.tab), list = filtered();
   const cats = catsFor(STATE.tab, all);
   app.innerHTML = `<div class="head"><h1>${T.name}</h1><span class="sub">${T.sub}</span>
-      <div class="right"><input class="search" id="q" type="search" aria-label="搜索标题、品牌、标签" placeholder="搜索标题、品牌、标签" value="${esc(STATE.q)}"></div></div>
+      <div class="right"><input class="search" id="q" type="search" aria-label="搜索标题、品牌、标签" placeholder="搜索标题、品牌、标签" value="${esc(STATE.q)}">${STATE.tab==='video'?`<button type="button" class="pill-btn dark" id="uploadVideo">${icon('plus')} 上传视频</button>`:''}</div></div>
     <div class="bar"><div class="chips" role="group" aria-label="分类筛选">${cats.map(k => `<button class="chip ${k === STATE.cat ? "on" : ""}" aria-pressed="${k === STATE.cat}" data-cat="${esc(k)}">${esc(k)}</button>`).join("")}</div>
       <div class="right">${tagFilter(all)}<select class="pill-btn shadow" id="sort">${randomGallery ? '<option value="random">随机</option>' : ''}<option value="new">${STATE.tab === "skill_repo" ? "按排名" : "最新"}</option>${STATE.tab === "skill_repo" ? '<option value="latest">最新</option>' : ''}<option value="hot">${STATE.tab === "skill_repo" ? "按热度" : "最热"}</option></select></div></div>
+    ${STATE.tab==='video'&&cloudError?'<p class="video-library-status" role="status">团队习作暂时无法刷新。<button type="button" class="pill-btn shadow" id="retryUploads">重试</button></p>':''}
     ${list.length ? `<div class="grid${STATE.tab === "brand_skill" ? " brand-skills-grid" : ""}">${list.map(cardHTML).join("")}</div>` :
       emptyState({icon:all.length ? 'search' : 'inbox', title:all.length ? '没有匹配的内容' : '这里还没有内容', description:all.length ? '试试其他关键词，或清除筛选查看全部内容。' : STATE.tab === 'graphic' ? '在内容管理平台提交平面作品，审核发布后会出现在这里。' : '审核发布后的内容会显示在这里。', actionsHTML:all.length ? '<button type="button" data-clear-filters>清除筛选</button>' : ''})}`;
   $('[data-clear-filters]', app)?.addEventListener('click', () => {
@@ -890,6 +948,8 @@ function renderGrid() {
     replaceURL(url); renderGrid(); $('#q').focus({preventScroll:true});
   });
   $("#sort").value = STATE.sort;
+  $('#retryUploads')?.addEventListener('click',refreshUploads);
+  $('#uploadVideo')?.addEventListener('click',()=>openVideoUpload());
   syncAdminControls();
   $("#sort").onchange = e => { tabSort.set(STATE.tab, e.target.value); renderGrid(); };
   enhanceSelect($("#sort"), "排序");
@@ -1146,7 +1206,7 @@ function openDetail(id) {
       <h3>${esc(c.title)}</h3><p>${esc(isShow ? (c.description || c.subtitle) : c.subtitle)}</p>
       <div class="when">${esc((s.date || "").slice(0, 10))}${c.version && !isShow ? (isBrandRepo ? " · " : " · v") + esc(c.version) : ""} ${isShow ? "" : trust}</div></div>
     ${!isShow && !isBrandRepo ? `<div class="kv">${metricsRows(c)}</div>` : ""}
-    ${body}</div>
+    ${body}${ownsUpload(c)?'<div class="sec"><button class="pill-btn shadow" id="removeOwnUpload">撤回我的上传</button></div>':''}</div>
     <div class="stage${c.type === 'graphic' && caseMediaItems(c).length > 1 ? ' is-gallery' : ''}"${c.type === 'graphic' && caseMediaItems(c).length > 1 ? ' tabindex="0" role="region" aria-label="作品素材，向下滚动浏览"' : ''}>${stageHTML(c)}${videoShortcuts(c,prev,next)}</div>`;
   const gallery = $('.stage.is-gallery', overlay);
   const players = [...overlay.querySelectorAll('.stage video')];
@@ -1170,6 +1230,9 @@ function openDetail(id) {
   }
   prepareDetail();
   syncAdminControls();
+  $('#removeOwnUpload',overlay)?.addEventListener('click',()=>removeUpload(c,id=>{
+    uploadedCases=uploadedCases.filter(row=>row.id!==id);CASES=[...uploadedCases,...localCases];showStats();nav(sitePath('/?tab=video'));
+  }));
   if (isBrandRepo) {
     bindSkillSample(c.brand_repository.samples);
     const copyInstall = $("[data-copy-install]", overlay);

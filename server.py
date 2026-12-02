@@ -9,6 +9,7 @@ import cms_auth
 import cms_content as cms
 import cms_migration
 import submissions
+import video_library
 from cms_upload import upload
 
 STATIC = os.path.join(store.ROOT, "static")
@@ -217,6 +218,9 @@ class H(BaseHTTPRequestHandler):
                 return self.send_json({"error": "请先登录内容管理平台"}, 401)
             if method != "GET" and not self.mutation_allowed():
                 return self.send_json({"error": "会话校验失败，请刷新后重试"}, 403)
+            community = re.fullmatch(r"/api/admin/community-videos/([a-f0-9-]{36})(?:/(delete))?", p)
+            if community and ((method == 'PUT' and not community[2]) or (method == 'POST' and community[2])):
+                return self.send_json(video_library.change(community[1], community[2] or 'edit', self.body()))
             if p == "/api/auth/logout" and method == "POST":
                 cms_auth.logout(self.headers)
                 return self.send_json({"ok": True}, headers={"Set-Cookie": cms_auth.cookie_header(max_age=0)})
