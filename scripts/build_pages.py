@@ -70,8 +70,8 @@ def build(output, base):
         if not re.fullmatch(r'[\w.-]+', cid) or cid in ids:
             raise ValueError('Invalid or duplicate case ID')
         ids.add(cid)
-    # Never copy the private store, logs, backups, CMS code or arbitrary media.
-    excluded = {'README.md', 'cms.js', 'cms-directory.js', 'cms-submissions.js', 'cms.html', '.DS_Store'}
+    # Never copy the private store, logs, backups, credentials or arbitrary media.
+    excluded = {'README.md', 'cms.html', '.DS_Store'}
     external = excluded_backups(ROOT)
     def ignore_backups(directory, names):
         return {name for name in names if name in excluded or str((Path(directory) / name).relative_to(ROOT)) in external}
@@ -109,7 +109,7 @@ def build(output, base):
     (output / 'index.html').write_text(shell)
     (output / '404.html').write_text(shell)
     (output / 'static/index.html').unlink()
-    routes = ['tools/ai-nav', 'tools/ai-models', 'tools/image-slicer', 'tools/playground', 'assets/brand', 'assets/design', 'assets/files', 'review', 'cms', 'cms/team-videos', 'guide', 'submit', 'journal', 'motion-log', 'academy', *('c/' + cid for cid in sorted(ids))]
+    routes = ['tools/ai-nav', 'tools/ai-models', 'tools/image-slicer', 'tools/playground', 'assets/brand', 'assets/design', 'assets/files', 'review', 'cms', 'cms/team-videos', 'cms/content', 'cms/new', 'cms/settings', 'cms/ai-nav', 'cms/submissions', 'guide', 'submit', 'journal', 'motion-log', 'academy', *('c/' + cid for cid in sorted(ids))]
     for route in routes:
         target = output / route / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)

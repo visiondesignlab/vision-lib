@@ -2,10 +2,13 @@
 import json
 import mimetypes
 import os
+import http.cookiejar
+import urllib.request
+import urllib.error
 from pathlib import Path
 from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright, expect
-from browser_routes import fixture, ROOT
+from browser_routes import fixture, ROOT, PASSWORD
 
 
 def verify(base, pw, width):
@@ -16,6 +19,15 @@ def verify(base, pw, width):
               status='published',category='团队习作',title='Team upload',source={'author':'Teammate'},
               added_at='2026-12-02T01:00:00Z',version=1,media={},tags=[])
     state={'signed':False,'present':True,'edits':0,'deleted':False,'errors':[]}
+    local=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    def local_api(path,method='GET',data=None):
+        headers={'Content-Type':'application/json','Origin':base}
+        if path!='/api/auth/login':headers['X-CSRF-Token']=local_session['csrf']
+        req=urllib.request.Request(base+path,method=method,headers=headers,data=None if data is None else json.dumps(data).encode())
+        try:r=local.open(req)
+        except urllib.error.HTTPError as error:r=error
+        with r:return r.status,json.load(r)
+    _,local_session=local_api('/api/auth/login','POST',{'password':PASSWORD})
     shell=(ROOT/'static/index.html').read_text().replace('href="/','href="/vision-lib/').replace('src="/','src="/vision-lib/')
     shell=shell.replace('<script src=', '<script>window.VISION_CONFIG={staticMode:true,basePath:"/vision-lib"};</script><script src=',1)
 
@@ -42,6 +54,9 @@ def verify(base, pw, width):
         elif path.startswith(('/auth/','/admin/')) and not authenticated:status=401;body={'error':'请先登录管理员账号。'}
         elif path=='/auth/session':body={'expires':9999999999999}
         elif path=='/auth/logout':state['signed']=False
+        elif path=='/admin/cms':
+            job=request.post_data_json
+            status,body=local_api(job['path'],job['method'],job.get('body'))
         elif path in ('/videos','/admin/videos'):body={'cases':[case] if state['present'] else []}
         elif path.startswith('/admin/videos/'):
             if request.method=='PUT':
@@ -61,6 +76,21 @@ def verify(base, pw, width):
     page.locator('#reviewBtn').click();page.fill('#password','wrong');page.click('.login-form [type=submit]')
     expect(page.locator('#login-error')).to_contain_text('密码不正确')
     page.fill('#password','correct-test-password');page.click('.login-form [type=submit]')
+    expect(page.locator('#cms h1')).to_have_text('内容工作台')
+    nav=page.locator('.cms-subnav nav')
+    for label in ['工作台','全部内容','我的内容','审核队列','团队习作','作品投稿','AI 导航','账号设置']:
+        expect(nav.locator('a').filter(has_text=label)).to_be_visible()
+    nav.get_by_text('全部内容',exact=True).click()
+    expect(page.locator('#table')).to_contain_text('QA video')
+    page.locator('#table [data-id="qa-4"] .row-actions [data-action="edit"]').click()
+    page.fill('[name=title]',f'Original CMS retained {width}')
+    page.locator('#save').click()
+    expect(page.locator('#save-state')).to_have_text('已保存')
+    expect(page.locator('[name=title]')).to_have_value(f'Original CMS retained {width}')
+    for route,title in [('settings','账号设置'),('ai-nav','AI 导航'),('submissions','作品投稿')]:
+        page.goto(base+'/vision-lib/cms/'+route)
+        expect(page.locator('#cms h1')).to_have_text(title)
+    nav.get_by_text('团队习作',exact=True).click()
     expect(page.locator('[data-team-table] tbody tr')).to_have_count(1)
     page.locator('[data-team-table] .row-actions [data-edit]').click()
     page.fill('dialog input[name=title]','Edited from CMS');page.click('dialog [type=submit]')
@@ -81,7 +111,7 @@ def verify(base, pw, width):
     assert page.evaluate("sessionStorage.getItem('vision-cloud-admin-session')") is None
     assert 'correct-test-password' not in page.evaluate('JSON.stringify({...localStorage,...sessionStorage})')
     assert not state['errors'],state['errors']
-    browser.close();print(f'{width}px: public login, CMS/detail editing, deletion, reload and logout passed.')
+    browser.close();print(f'{width}px: original CMS navigation/content editing plus team management passed.')
 
 
 if __name__=='__main__':

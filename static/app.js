@@ -463,11 +463,11 @@ async function logoutAdmin() {
 function syncAdminControls() {
   document.querySelectorAll("[data-admin-control]").forEach(el => el.remove());
   if (!adminSession) return;
-  if (!staticMode && app.dataset.view === 'tool:ai-nav') {
+  if (app.dataset.view === 'tool:ai-nav') {
     $('.ai-directory-head', app)?.insertAdjacentHTML('beforeend', '<a data-link data-admin-control class="pill-btn shadow" href="/cms/ai-nav">管理 AI 导航</a>');
   }
-  if (app.dataset.view?.startsWith("grid:") && (!staticMode || STATE.tab==='video')) {
-    if(!staticMode)$(".head", app)?.insertAdjacentHTML("afterend", `<div class="content-admin-toolbar" data-admin-control aria-label="栏目管理"><span>管理员模式</span><a class="pill-btn shadow" href="/cms/new?type=${encodeURIComponent(STATE.tab)}" data-link>${icon('plus')} 新建内容</a><a class="pill-btn shadow" href="/cms/content?type=${encodeURIComponent(STATE.tab)}" data-link>管理本栏目</a></div>`);
+  if (app.dataset.view?.startsWith("grid:")) {
+    $(".head", app)?.insertAdjacentHTML("afterend", `<div class="content-admin-toolbar" data-admin-control aria-label="栏目管理"><span>管理员模式</span><a class="pill-btn shadow" href="/cms/new?type=${encodeURIComponent(STATE.tab)}" data-link>${icon('plus')} 新建内容</a><a class="pill-btn shadow" href="/cms/content?type=${encodeURIComponent(STATE.tab)}" data-link>管理本栏目</a></div>`);
     if(STATE.tab==='video')$(".head",app)?.insertAdjacentHTML('afterend',`<div class="content-admin-toolbar" data-admin-control><a class="pill-btn shadow" href="${sitePath('/cms/team-videos')}" data-link>管理团队习作</a></div>`);
     app.querySelectorAll(".card-item").forEach(item => {
       const card = $(".card", item);
@@ -476,7 +476,6 @@ function syncAdminControls() {
         item.insertAdjacentHTML('beforeend',`<button type="button" class="card-manage" data-admin-control aria-label="编辑：${esc(cloudCase.title)}">编辑</button>`);
         $('.card-manage',item).onclick=()=>editManagedVideo(cloudCase,cloudVideoChanged);return;
       }
-      if(staticMode)return;
       item.insertAdjacentHTML("beforeend", `<a class="card-manage" data-admin-control data-link href="/cms/edit/${esc(card.dataset.id)}" aria-label="编辑：${esc($("img", card)?.alt || "内容")}">编辑</a>`);
     });
   }
@@ -488,7 +487,6 @@ function syncAdminControls() {
       $('[data-cloud-edit]',overlay).onclick=()=>editManagedVideo(c,cloudVideoChanged);
       $('[data-cloud-delete]',overlay).onclick=()=>deleteManagedVideo(c,cloudVideoRemoved);return;
     }
-    if(staticMode)return;
     const target = {video:'灵感库',showcase:TABS.video.name}[c.type];
     overlay.insertAdjacentHTML("beforeend", `<div class="content-admin-toolbar detail-admin-tools" data-admin-control aria-label="内容管理操作">
       <a class="pill-btn shadow" data-link href="/cms/edit/${esc(c.id)}">编辑内容</a>${target?`<button class="pill-btn shadow" data-quick="migrate">迁移到「${target}」</button>`:''}
@@ -550,7 +548,7 @@ function renderCMS() {
   });
 }
 function loadCMS(){
-  if (!cmsLoading) cmsLoading=import(sitePath(staticMode?'/static/cloud-cms.js':'/static/cms.js')).then(({createCMS})=>{
+  if (!cmsLoading) cmsLoading=import(sitePath('/static/cms.js')).then(({createCMS})=>{
     cmsView=createCMS({navigate:nav,replaceURL,onContentChange:refreshPublicContent,onSessionChange,
       onCounts:counts=>{adminTotals=counts;showStats();}});
     return cmsView;
@@ -938,7 +936,7 @@ function renderGrid() {
   const all = CASES.filter(c => c.type === STATE.tab), list = filtered();
   const cats = catsFor(STATE.tab, all);
   app.innerHTML = `<div class="head"><h1>${T.name}</h1><span class="sub">${T.sub}</span>
-      <div class="right"><input class="search" id="q" type="search" aria-label="搜索标题、品牌、标签" placeholder="搜索标题、品牌、标签" value="${esc(STATE.q)}">${STATE.tab==='video'?`<button type="button" class="pill-btn dark" id="uploadVideo">${icon('plus')} 上传视频</button>`:''}</div></div>
+      <div class="right"><input class="search" id="q" type="search" aria-label="搜索标题、品牌、标签" placeholder="搜索标题、品牌、标签" value="${esc(STATE.q)}">${STATE.tab==='video'?`<button type="button" class="pill-btn dark" id="uploadVideo">${icon('plus')} 提交作品</button>`:''}</div></div>
     <div class="bar"><div class="chips" role="group" aria-label="分类筛选">${cats.map(k => `<button class="chip ${k === STATE.cat ? "on" : ""}" aria-pressed="${k === STATE.cat}" data-cat="${esc(k)}">${esc(k)}</button>`).join("")}</div>
       <div class="right">${tagFilter(all)}<select class="pill-btn shadow" id="sort">${randomGallery ? '<option value="random">随机</option>' : ''}<option value="new">${STATE.tab === "skill_repo" ? "按排名" : "最新"}</option>${STATE.tab === "skill_repo" ? '<option value="latest">最新</option>' : ''}<option value="hot">${STATE.tab === "skill_repo" ? "按热度" : "最热"}</option></select></div></div>
     ${STATE.tab==='video'&&cloudError?'<p class="video-library-status" role="status">团队习作暂时无法刷新。<button type="button" class="pill-btn shadow" id="retryUploads">重试</button></p>':''}

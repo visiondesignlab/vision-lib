@@ -47,7 +47,7 @@ class PagesTests(unittest.TestCase):
             'static/style.css': 'video{filter:url("/static/media-controls.svg#half")}',
             'static/assets/viaim/manifest.json': '{"href":"/static/brand.pdf"}',
             'static/README.html': "<script>fetch('/static/README.md')</script>",
-            'static/cms.js': 'PRIVATE_CMS',
+            'static/cms.js': 'PUBLIC_CMS_UI',
             'data/admin_token.txt': 'PRIVATE_TOKEN',
             'media/unpublished.png': 'PRIVATE_MEDIA',
             'publish/media/approved.png': 'PUBLIC_MEDIA',
@@ -74,7 +74,7 @@ class PagesTests(unittest.TestCase):
         self.build()
         self.assertFalse((self.output / 'data').exists())
         self.assertFalse((self.output / 'media/unpublished.png').exists())
-        self.assertFalse((self.output / 'static/cms.js').exists())
+        self.assertEqual((self.output / 'static/cms.js').read_text(), 'PUBLIC_CMS_UI')
         self.assertTrue((self.output / 'media/approved.png').exists())
 
     def test_project_paths_and_direct_routes(self):

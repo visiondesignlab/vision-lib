@@ -40,6 +40,24 @@ export async function cloudAdminLogout() {
   catch(error){if(error.status!==401)throw error;}
   saveSession(null);
 }
+export async function cloudCMSRequest(apiPath,options={}) {
+  if(apiPath==='/api/auth/login'){await cloudAdminLogin(JSON.parse(options.body).password);return {csrf:'cloud-session'};}
+  if(apiPath==='/api/auth/session'){await cloudAdminSession();return {csrf:'cloud-session'};}
+  if(apiPath==='/api/auth/logout'){await cloudAdminLogout();return {ok:true};}
+  const session=currentSession();
+  if(!session)throw Object.assign(Error('请先登录管理员账号。'),{status:401});
+  const payload={path:apiPath,method:options.method||'GET',headers:options.headers||{}};
+  if(options.body instanceof Blob){
+    if(options.body.size>20*1024*1024)throw Error('公网素材上传支持 20 MB 以内的文件；较大素材请从本机后台上传。');
+    payload.binary=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result.split(',')[1]);reader.onerror=reject;reader.readAsDataURL(options.body);});
+  }else if(options.body)payload.body=JSON.parse(options.body);
+  const response=await fetch((await config())+'/admin/cms',{method:'POST',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',
+    headers:{'Content-Type':'application/json',Authorization:'Bearer '+session.token},body:JSON.stringify(payload),signal:AbortSignal.timeout(110000)});
+  const value=await response.json();
+  if(!response.ok){if(response.status===401){saveSession(null);document.dispatchEvent(new Event('cloud-admin-expired'));}
+    throw Object.assign(Error(value.error||'内容管理请求失败。'),{status:response.status});}
+  return value;
+}
 export const managedVideos=()=>window.VisionSite.staticMode?cloudAdminRequest('/admin/videos').then(r=>r.cases):cloudVideos();
 export async function cloudVideos() {
   const result=await request('/videos',{signal:AbortSignal.timeout(5000)});
