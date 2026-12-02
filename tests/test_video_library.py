@@ -130,6 +130,36 @@ class VideoLibraryContract(unittest.TestCase):
             else:
                 self.assertEqual(status, 201, body)
 
+    @unittest.skipUnless(os.environ.get('VISION_VIDEO_TEST_ADMIN_PASSWORD'), 'Local login password required')
+    def test_browser_admin_login_revocation_and_permissions(self):
+        password=os.environ['VISION_VIDEO_TEST_ADMIN_PASSWORD']
+        self.assertEqual(self.call('/auth/login','POST',{'password':'incorrect'})[0],401)
+        self.assertEqual(self.call('/auth/login','POST',{'password':password},origin='https://other.invalid')[0],403)
+        status,headers,session=self.call('/auth/login','POST',{'password':password})
+        self.assertEqual(status,200,session)
+        token=session['token']
+        self.assertEqual(headers['Cache-Control'],'no-store')
+        self.assertNotIn(password,json.dumps(session))
+        self.assertEqual(self.call('/auth/session',token=token)[0],200)
+        self.assertEqual(self.call('/admin/videos')[0],401)
+        self.assertEqual(self.call('/admin/videos',token=token)[0],200)
+        _,_,upload=self.start()
+        path='/uploads/'+upload['id']
+        self.call(path+'/parts/1','PUT',b'\x00\x00\x00\x18ftypmp42'+bytes(52),upload['token'])
+        self.call(path+'/complete','POST',{},upload['token'])
+        edit=dict(title='Online admin updated',author='Team',description='Updated',version=1)
+        admin='/admin/videos/'+upload['id']
+        self.assertEqual(self.call(admin,'PUT',edit,upload['token'])[0],401)
+        self.assertEqual(self.call(admin,'PUT',edit,token)[2]['case']['version'],2)
+        self.assertEqual(self.call(admin,'PUT',edit,token)[0],409)
+        self.assertEqual(self.call(admin,'DELETE',token=token)[0],200)
+        self.assertEqual(self.call('/auth/logout','POST',{},token)[0],200)
+        self.assertEqual(self.call('/auth/session',token=token)[0],401)
+        self.assertEqual(self.call('/admin/videos',token=token)[0],401)
+        for _ in range(5):
+            self.assertEqual(self.call('/auth/login','POST',{'password':'wrong'})[0],401)
+        self.assertEqual(self.call('/auth/login','POST',{'password':password})[0],429)
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

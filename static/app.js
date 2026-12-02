@@ -1,5 +1,5 @@
 import {submissionPage,analysisSection} from "./submissions.js";
-import {cloudVideos,showVideoUpload,ownsUpload,removeUpload,editManagedVideo,deleteManagedVideo} from "./video-library.js";
+import {cloudVideos,showVideoUpload,ownsUpload,removeUpload,editManagedVideo,deleteManagedVideo,cloudAdminSession,cloudAdminLogout} from "./video-library.js";
 /* Vision Lab — vanilla JS SPA */
 (() => {
 const $ = (s, el = document) => el.querySelector(s);
@@ -414,7 +414,7 @@ let cmsView = null, cmsLoading = null;
 const isCMSRoute = () => /^\/(?:review\/?|cms(?:\/.*)?)$/.test(routePath());
 const authChannel = !staticMode && typeof BroadcastChannel !== "undefined" ? new BroadcastChannel("vision-admin-session") : null;
 function setAdminSession(signedIn) {
-  signedIn = !staticMode && !!signedIn;
+  signedIn = !!signedIn;
   if (authReady && adminSession === signedIn) return;
   authReady = true; adminSession = signedIn;
   document.body.classList.toggle("admin-mode", adminSession);
@@ -434,8 +434,12 @@ function onSessionChange(signedIn) {
   if (changed) authChannel?.postMessage("changed");
 }
 async function refreshAdminSession() {
-  if (staticMode) return;
   const revision = ++authRevision;
+  if(staticMode){
+    try{await cloudAdminSession();if(revision===authRevision)setAdminSession(true);}
+    catch(error){if(error.status===401&&revision===authRevision)setAdminSession(false);}
+    return;
+  }
   try {
     const response = await fetch("/api/auth/session", {credentials:"same-origin", cache:"no-store"});
     if (revision === authRevision && (response.ok || response.status === 401)) setAdminSession(response.ok);
@@ -444,8 +448,9 @@ async function refreshAdminSession() {
 async function logoutAdmin() {
   if (cmsView && !cmsView.canLeave()) return;
   try {
-    const session = await api("/api/auth/session");
-    await api("/api/auth/logout", {method:"POST", headers:{"X-CSRF-Token":session.csrf}, body:"{}"});
+    if(staticMode)await cloudAdminLogout();
+    else{const session = await api("/api/auth/session");
+    await api("/api/auth/logout", {method:"POST", headers:{"X-CSRF-Token":session.csrf}, body:"{}"});}
     onSessionChange(false);
     cmsView?.prepareNavigation();
     if (isCMSRoute()) nav("/?tab=video");
@@ -458,11 +463,12 @@ async function logoutAdmin() {
 function syncAdminControls() {
   document.querySelectorAll("[data-admin-control]").forEach(el => el.remove());
   if (!adminSession) return;
-  if (app.dataset.view === 'tool:ai-nav') {
+  if (!staticMode && app.dataset.view === 'tool:ai-nav') {
     $('.ai-directory-head', app)?.insertAdjacentHTML('beforeend', '<a data-link data-admin-control class="pill-btn shadow" href="/cms/ai-nav">管理 AI 导航</a>');
   }
-  if (app.dataset.view?.startsWith("grid:")) {
-    $(".head", app)?.insertAdjacentHTML("afterend", `<div class="content-admin-toolbar" data-admin-control aria-label="栏目管理"><span>管理员模式</span><a class="pill-btn shadow" href="/cms/new?type=${encodeURIComponent(STATE.tab)}" data-link>${icon('plus')} 新建内容</a><a class="pill-btn shadow" href="/cms/content?type=${encodeURIComponent(STATE.tab)}" data-link>管理本栏目</a></div>`);
+  if (app.dataset.view?.startsWith("grid:") && (!staticMode || STATE.tab==='video')) {
+    if(!staticMode)$(".head", app)?.insertAdjacentHTML("afterend", `<div class="content-admin-toolbar" data-admin-control aria-label="栏目管理"><span>管理员模式</span><a class="pill-btn shadow" href="/cms/new?type=${encodeURIComponent(STATE.tab)}" data-link>${icon('plus')} 新建内容</a><a class="pill-btn shadow" href="/cms/content?type=${encodeURIComponent(STATE.tab)}" data-link>管理本栏目</a></div>`);
+    if(STATE.tab==='video')$(".head",app)?.insertAdjacentHTML('afterend',`<div class="content-admin-toolbar" data-admin-control><a class="pill-btn shadow" href="${sitePath('/cms/team-videos')}" data-link>管理团队习作</a></div>`);
     app.querySelectorAll(".card-item").forEach(item => {
       const card = $(".card", item);
       const cloudCase=CASES.find(c=>c.id===card.dataset.id);
@@ -470,6 +476,7 @@ function syncAdminControls() {
         item.insertAdjacentHTML('beforeend',`<button type="button" class="card-manage" data-admin-control aria-label="编辑：${esc(cloudCase.title)}">编辑</button>`);
         $('.card-manage',item).onclick=()=>editManagedVideo(cloudCase,cloudVideoChanged);return;
       }
+      if(staticMode)return;
       item.insertAdjacentHTML("beforeend", `<a class="card-manage" data-admin-control data-link href="/cms/edit/${esc(card.dataset.id)}" aria-label="编辑：${esc($("img", card)?.alt || "内容")}">编辑</a>`);
     });
   }
@@ -477,10 +484,11 @@ function syncAdminControls() {
     const id = routePath().match(/^\/c\/([\w.-]+)/)?.[1], c = CASES.find(c => c.id === id);
     if (!c) return;
     if(c.cloud_upload){
-      overlay.insertAdjacentHTML('beforeend',`<div class="content-admin-toolbar detail-admin-tools" data-admin-control aria-label="内容管理操作"><button class="pill-btn shadow" data-cloud-edit>编辑内容</button><button class="pill-btn shadow" data-cloud-delete>删除视频</button></div>`);
+      overlay.insertAdjacentHTML('beforeend',`<div class="content-admin-toolbar detail-admin-tools" data-admin-control aria-label="内容管理操作"><button class="pill-btn shadow" data-cloud-edit>编辑内容</button><button class="pill-btn shadow" data-cloud-delete>删除视频</button><a class="pill-btn shadow" data-link href="${sitePath('/cms/team-videos')}">管理团队习作</a></div>`);
       $('[data-cloud-edit]',overlay).onclick=()=>editManagedVideo(c,cloudVideoChanged);
       $('[data-cloud-delete]',overlay).onclick=()=>deleteManagedVideo(c,cloudVideoRemoved);return;
     }
+    if(staticMode)return;
     const target = {video:'灵感库',showcase:TABS.video.name}[c.type];
     overlay.insertAdjacentHTML("beforeend", `<div class="content-admin-toolbar detail-admin-tools" data-admin-control aria-label="内容管理操作">
       <a class="pill-btn shadow" data-link href="/cms/edit/${esc(c.id)}">编辑内容</a>${target?`<button class="pill-btn shadow" data-quick="migrate">迁移到「${target}」</button>`:''}
@@ -528,11 +536,6 @@ function refreshPublicContent() {
   }).catch(() => toast("内容已更新，浏览列表暂时未能刷新，请稍后重试"));
 }
 function renderCMS() {
-  if (staticMode) {
-    app.dataset.view = "static-info"; setNav("review");
-    app.innerHTML = emptyState({icon:'folder', title:'内容管理在本机进行', description:'线上版本展示已发布内容。在本机更新并发布后，即可同步到网站。', actionsHTML:`<a href="${sitePath('/')}" data-link>返回案例库</a>`});
-    return;
-  }
   app.dataset.view = "cms";
   setNav("review");
   if (cmsView) {
@@ -547,7 +550,7 @@ function renderCMS() {
   });
 }
 function loadCMS(){
-  if (!cmsLoading) cmsLoading=import(sitePath('/static/cms.js')).then(({createCMS})=>{
+  if (!cmsLoading) cmsLoading=import(sitePath(staticMode?'/static/cloud-cms.js':'/static/cms.js')).then(({createCMS})=>{
     cmsView=createCMS({navigate:nav,replaceURL,onContentChange:refreshPublicContent,onSessionChange,
       onCounts:counts=>{adminTotals=counts;showStats();}});
     return cmsView;
@@ -1271,7 +1274,7 @@ document.addEventListener("keydown", e => {
 });
 
 
-if (staticMode) document.querySelectorAll('a[href$="/review"]').forEach(a => a.remove());
+document.addEventListener('cloud-admin-expired',()=>{if(staticMode)onSessionChange(false);});
 if (routePath()==='/submit' || isCMSRoute() || isGuideRoute() || isDirectoryTool() || routePath() === '/static/README.html' || isSlicerRoute() || isBrandAssetsRoute() || isDesignAssetsRoute() || isDesignFilesRoute() || isJournalRoute()) render();
 Promise.all([load(), refreshAdminSession()]).then(() => { if (!isCMSRoute() && !isDirectoryTool() && !isDesignAssetsRoute() && !isDesignFilesRoute() && !isJournalRoute()) render(); }).catch(e => {
   if (isCMSRoute() || isDirectoryTool() || isDesignFilesRoute() || isJournalRoute()) return;

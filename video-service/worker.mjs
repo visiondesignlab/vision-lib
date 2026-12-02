@@ -7,6 +7,15 @@ const json = (body, status=200) => Response.json(body, {status, headers:{'Cache-
 class UserError extends Error { constructor(message,status=400) {super(message);this.status=status;} }
 const fail = (message,status=400) => {throw new UserError(message,status);};
 const sha = async value => [...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+const hex = buffer => [...new Uint8Array(buffer)].map(b=>b.toString(16).padStart(2,'0')).join('');
+async function passwordHash(password,config,pepper) {
+  const encoder=new TextEncoder();
+  const key=await crypto.subtle.importKey('raw',encoder.encode(pepper),{name:'HMAC',hash:'SHA-256'},false,['sign']);
+  const input=await crypto.subtle.sign('HMAC',key,encoder.encode(password));
+  const material=await crypto.subtle.importKey('raw',input,'PBKDF2',false,['deriveBits']);
+  return hex(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',iterations:config.iterations,
+    salt:Uint8Array.from(config.salt.match(/../g),x=>parseInt(x,16))},material,256));
+}
 function field(value,max,required=false) {
   if(typeof value!=='string' || value.length>max || /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(value)) fail('请检查标题和说明的长度。');
   const text=value.trim(); if(required && !text)fail('请填写作品名称。'); return text;
@@ -37,8 +46,41 @@ export class VideoLibrary extends DurableObject {
     this.sql.exec(`CREATE TABLE IF NOT EXISTS videos(id TEXT PRIMARY KEY, token TEXT, metadata TEXT, created TEXT,
       expires INTEGER, state TEXT, upload TEXT, parts TEXT DEFAULT '{}', cover INTEGER DEFAULT 0, bytes INTEGER)`);
     this.sql.exec('CREATE TABLE IF NOT EXISTS limits(bucket TEXT PRIMARY KEY, count INTEGER, expires INTEGER)');
+    this.sql.exec('CREATE TABLE IF NOT EXISTS admin_sessions(token TEXT PRIMARY KEY, expires INTEGER, credential TEXT)');
   }
   get(id) {return this.sql.exec('SELECT * FROM videos WHERE id=?',id).toArray()[0];}
+  async session(request) {
+    const bearer=request.headers.get('Authorization')||'';
+    if(!bearer.startsWith('Bearer ') || bearer.length>200)return null;
+    const token=await sha(bearer.slice(7));
+    const row=this.sql.exec('SELECT * FROM admin_sessions WHERE token=?',token).toArray()[0];
+    if(!row || row.expires<=Date.now() || row.credential!==await sha(this.env.ADMIN_PASSWORD_HASH||''))return null;
+    return row;
+  }
+  async authenticate(request,path) {
+    if(path==='/auth/login' && request.method==='POST') {
+      if(!this.env.ADMIN_PASSWORD_HASH || !this.env.ADMIN_KEY)fail('管理员登录尚未配置。',503);
+      const now=Date.now(),bucket='login:'+request.headers.get('X-Upload-Client');
+      this.sql.exec('DELETE FROM limits WHERE expires<?',now);
+      if(this.sql.exec('SELECT count FROM limits WHERE bucket=?',bucket).toArray()[0]?.count>=5)fail('尝试次数过多，请 5 分钟后重试。',429);
+      this.sql.exec('INSERT INTO limits VALUES(?,1,?) ON CONFLICT(bucket) DO UPDATE SET count=count+1',bucket,now+300000);
+      let body;try{body=await request.json();}catch{fail('提交内容格式有误。');}
+      const config=JSON.parse(this.env.ADMIN_PASSWORD_HASH);
+      if(typeof body.password!=='string' || body.password.length>256 ||
+        await sha(await passwordHash(body.password,config,this.env.ADMIN_KEY))!==await sha(config.hash))fail('密码不正确，请重新输入。',401);
+      this.sql.exec('DELETE FROM limits WHERE bucket=?',bucket);
+      this.sql.exec('DELETE FROM admin_sessions WHERE expires<?',now);
+      const token=crypto.randomUUID()+crypto.randomUUID(),expires=now+12*3600000;
+      this.sql.exec('INSERT INTO admin_sessions VALUES(?,?,?)',await sha(token),expires,await sha(this.env.ADMIN_PASSWORD_HASH));
+      return json({token,expires});
+    }
+    const session=await this.session(request);if(!session)fail('请先登录管理员账号。',401);
+    if(path==='/auth/session' && request.method==='GET')return json({expires:session.expires});
+    if(path==='/auth/logout' && request.method==='POST'){
+      this.sql.exec('DELETE FROM admin_sessions WHERE token=?',session.token);return json({ok:true});
+    }
+    return json({error:'入口不存在。'},404);
+  }
   case(row,origin) {
     const m=JSON.parse(row.metadata), id='community-'+row.id, base=origin+'/media/'+row.id;
     return {id,type:'video',status:'published',cloud_upload:true,title:m.title,subtitle:m.author?m.author+' 的习作':'团队习作',
@@ -57,9 +99,13 @@ export class VideoLibrary extends DurableObject {
   }
   async handle(request) {
     const url=new URL(request.url), path=url.pathname, origin=url.origin;
+    if(path.startsWith('/auth/'))return this.authenticate(request,path);
+    if(path.startsWith('/admin/') && request.headers.get('X-Video-Admin')!=='1' && !await this.session(request))fail('请先登录管理员账号。',401);
+    if(path==='/admin/videos' && request.method==='GET') {
+      return json({cases:this.sql.exec("SELECT * FROM videos WHERE state='ready' ORDER BY created DESC").toArray().map(row=>this.case(row,origin))});
+    }
     const admin=path.match(/^\/admin\/videos\/([a-f0-9-]{36})$/);
     if(admin) {
-      if(request.headers.get('X-Video-Admin')!=='1')fail('需要管理员权限。',401);
       const row=this.get(admin[1]);if(!row || row.state!=='ready')fail('视频不存在。',404);
       if(request.method==='DELETE'){await this.remove(row);return json({ok:true});}
       if(request.method==='PUT') {
@@ -157,7 +203,7 @@ export default {
       'Access-Control-Allow-Methods':'GET, HEAD, POST, PUT, DELETE, OPTIONS','Access-Control-Allow-Headers':'Content-Type, Authorization, Range',
       'X-Content-Type-Options':'nosniff','Vary':'Origin'};
     const wrap=response=>{const result=new Response(response.body,response);for(const[k,v]of Object.entries(headers))result.headers.set(k,v);return result;};
-    if(!read && !allowed(origin,env))return json({error:'请从 Vision Lab 页面上传。'},403);
+    if((!read || url.pathname.startsWith('/auth/') || url.pathname.startsWith('/admin/')) && !allowed(origin,env))return json({error:'请从 Vision Lab 页面操作。'},403);
     if(request.method==='OPTIONS')return wrap(new Response(null,{status:204}));
     if(url.pathname==='/config' && read)return wrap(json({maxFileBytes:MAX_FILE,partBytes:PART,capacityBytes:CAPACITY}));
     const library=env.LIBRARY.get(env.LIBRARY.idFromName('library'));
@@ -165,14 +211,13 @@ export default {
       const trustedHeaders=new Headers(request.headers);trustedHeaders.delete('X-Video-Admin');
       if(url.pathname.startsWith('/admin/')) {
         const bearer=request.headers.get('Authorization')||'';
-        if(!env.ADMIN_KEY || !bearer.startsWith('Bearer ') || await sha(bearer.slice(7))!==await sha(env.ADMIN_KEY))fail('需要管理员权限。',401);
-        trustedHeaders.set('X-Video-Admin','1');
+        if(env.ADMIN_KEY && bearer.startsWith('Bearer ') && await sha(bearer.slice(7))===await sha(env.ADMIN_KEY))trustedHeaders.set('X-Video-Admin','1');
       }
       if(!read) {
         const limit=/\/parts\/\d+$/.test(url.pathname)?PART:url.pathname.endsWith('/cover')?COVER:16384;
         const body=request.method==='DELETE'?null:await bounded(request,limit);
         const h=trustedHeaders;
-        h.set('X-Upload-Client',await sha((request.headers.get('CF-Connecting-IP')||'local')+':'+Math.floor(Date.now()/3600000)));
+        h.set('X-Upload-Client',await sha(request.headers.get('CF-Connecting-IP')||'local'));
         request=new Request(request.url,{method:request.method,headers:h,body});
       } else request=new Request(request,{headers:trustedHeaders});
       // Internal metadata needs a body even when the public request is HEAD.

@@ -6,7 +6,7 @@
 - R2: `vision-lab-videos`，Standard，亚太，保持私有。
 - Worker: `vision-lab-videos`，通过 R2 binding 读写，SQLite Durable Object 保存目录、上传状态和配额。不需要把存储密钥放在网页中。
 - 前端地址由 `static/video-library-config.json` 指定。本地页面和 Pages 均运行时读取在线目录，合并到原有案例，视频与新作品目录不进入 Git。
-- 原有 CMS 内容、链接投稿与发布快照继续使用现有流程。云端投稿不显示指向本地 CMS 的无效编辑入口。
+- 原有 CMS 内容、链接投稿与发布快照继续使用现有流程。云端投稿在 CMS 的「团队习作」中独立维护；不混入本地草稿审核队列。
 
 ## 上传与限制
 
@@ -26,8 +26,16 @@
 
 ## 管理员
 
-复用本地 CMS 的管理密码、HttpOnly 会话和 CSRF 校验。视频卡片与详情提供编辑标题、作者、介绍及删除入口，修改即时同步到云端；不把团队视频写回静态 CMS 快照。GitHub Pages 保持现有的公开浏览模式。
+复用本地 CMS 的管理密码、HttpOnly 会话和 CSRF 校验。视频卡片与详情提供编辑标题、作者、介绍及删除入口，修改即时同步到云端；不把团队视频写回静态 CMS 快照。公网也提供管理员登录，使用云端会话管理团队习作；原有静态内容的完整 CMS 保持本地工作流。
 
 本地私有配置为 `data/video_service_admin.json`，权限 0600，字段为 `api_url` 与 `key`。同一密钥放在 Worker 的 `ADMIN_KEY` secret；部署时保留已有 secret binding。密钥不能写入 Git、静态站点、浏览器 localStorage 或日志。
 
 本地 Worker 的 `.dev.vars` 可设置独立测试用 `ADMIN_KEY`，运行合约测试时通过 `VISION_VIDEO_TEST_ADMIN_KEY` 提供相同测试值。后台管理员连接使用 certifi CA 验证 HTTPS，不关闭证书校验。
+
+### 公网管理员登录
+
+Worker `ADMIN_PASSWORD_HASH` secret 保存带盐的 PBKDF2-SHA256 校验值（100,000 次），输入先使用 `ADMIN_KEY` 做 HMAC。首次配置沿用当前本机管理密码，明文不进入 Worker 配置、Git 或日志。之后本机改密不自动修改云端密码，应重新配置此 secret；校验值变化会使旧云端会话立即失效。
+
+`POST /auth/login` 每个 IP 五分钟最多五次失败尝试。成功后生成独立的 12 小时随机会话，只存摘要于 Durable Object；浏览器仅在 sessionStorage 保存此短期凭证，刷新仍可使用，关闭标签页结束。`POST /auth/logout` 服务端撤销会话。`GET /auth/session` 和 `/admin/videos` 逐次验证会话；本地服务器仍可通过私有 ADMIN_KEY 桥接。浏览器不会得到存储或管理员主密钥。
+
+本地合约测试另设 `VISION_VIDEO_TEST_ADMIN_PASSWORD`；只可连接 localhost 的 Wrangler，不对真实团队作品做测试写入。

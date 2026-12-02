@@ -109,7 +109,7 @@ def build(output, base):
     (output / 'index.html').write_text(shell)
     (output / '404.html').write_text(shell)
     (output / 'static/index.html').unlink()
-    routes = ['tools/ai-nav', 'tools/ai-models', 'tools/image-slicer', 'tools/playground', 'assets/brand', 'assets/design', 'assets/files', 'review', 'cms', 'guide', 'submit', 'journal', 'motion-log', 'academy', *('c/' + cid for cid in sorted(ids))]
+    routes = ['tools/ai-nav', 'tools/ai-models', 'tools/image-slicer', 'tools/playground', 'assets/brand', 'assets/design', 'assets/files', 'review', 'cms', 'cms/team-videos', 'guide', 'submit', 'journal', 'motion-log', 'academy', *('c/' + cid for cid in sorted(ids))]
     for route in routes:
         target = output / route / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)

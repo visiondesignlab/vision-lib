@@ -13,8 +13,34 @@ async function request(route,{method='GET',token,body,signal}={}) {
   const response=await fetch(endpoint+route,{method,credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',
     headers:{...(body?{'Content-Type':'application/json'}:{}),...(token?{Authorization:'Bearer '+token}:{})},
     body:body?JSON.stringify(body):undefined,signal:signal?AbortSignal.any([signal,AbortSignal.timeout(20000)]):AbortSignal.timeout(12000)});
-  const data=await response.json();if(!response.ok)throw Error(data.error||'暂时无法连接视频服务。');return data;
+  const data=await response.json();if(!response.ok)throw Object.assign(Error(data.error||'暂时无法连接视频服务。'),{status:response.status});return data;
 }
+const sessionKey='vision-cloud-admin-session';
+let browserSession;
+function saveSession(value) {
+  browserSession=value;
+  try{if(value)sessionStorage.setItem(sessionKey,JSON.stringify(value));else sessionStorage.removeItem(sessionKey);}catch{}
+}
+function currentSession() {
+  try{browserSession=JSON.parse(sessionStorage.getItem(sessionKey)||'null')||browserSession;}catch{}
+  if(!browserSession || browserSession.expires<=Date.now()){saveSession(null);return null;}return browserSession;
+}
+async function cloudAdminRequest(route,options={}) {
+  const session=currentSession();
+  if(!session)throw Object.assign(Error('请先登录管理员账号。'),{status:401});
+  try{return await request(route,{...options,token:session.token});}
+  catch(error){if(error.status===401){saveSession(null);document.dispatchEvent(new Event('cloud-admin-expired'));}throw error;}
+}
+export async function cloudAdminLogin(password) {
+  const session=await request('/auth/login',{method:'POST',body:{password}});saveSession(session);return session;
+}
+export const cloudAdminSession=()=>cloudAdminRequest('/auth/session');
+export async function cloudAdminLogout() {
+  try{await cloudAdminRequest('/auth/logout',{method:'POST',body:{}});}
+  catch(error){if(error.status!==401)throw error;}
+  saveSession(null);
+}
+export const managedVideos=()=>window.VisionSite.staticMode?cloudAdminRequest('/admin/videos').then(r=>r.cases):cloudVideos();
 export async function cloudVideos() {
   const result=await request('/videos',{signal:AbortSignal.timeout(5000)});
   if(!Array.isArray(result.cases))throw Error('作品列表暂时不可用。');
@@ -39,6 +65,7 @@ export function removeUpload(c,onRemoved) {
   }catch(error){d.querySelector('[role=alert]').textContent=error.message;e.target.disabled=false;}};
 }
 async function adminRequest(c,body,remove=false) {
+  if(window.VisionSite.staticMode)return cloudAdminRequest('/admin/videos/'+c.id.replace('community-',''),{method:remove?'DELETE':'PUT',body:remove?undefined:body});
   const session=await fetch('/api/auth/session',{credentials:'same-origin',cache:'no-store'});
   if(!session.ok)throw Error('请先登录管理员账号。');
   const {csrf}=await session.json(), id=c.id.replace('community-','');
