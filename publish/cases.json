@@ -8750,6 +8750,133 @@
    "trust": "社区",
    "updated_at": "2026-11-24T14:27:01+08:00",
    "published_at": "2026-11-24T14:27:01+08:00"
+  },
+  {
+   "id": "cms-16b6626fc3d1458e",
+   "type": "showcase",
+   "title": "Remotion｜重现 Google AI Studio 音频演示",
+   "category": "产品演示",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "@kapish_dima",
+    "author_url": "https://x.com/kapish_dima",
+    "url": "https://x.com/kapish_dima/status/2127429889926246671",
+    "date": "2026-11-30 23:49（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/eagle-5404a359fcc2acc2/74E17DB6-D558-49CB-826F-C60C4978E96B-66a696e461.jpg",
+    "specs": {
+     "resolution": "1280×720",
+     "duration_s": 92.2
+    },
+    "embed": "remote",
+    "video": "https://video.twimg.com/amplify_video/2127429309107191808/vid/avc1/1280x720/h1CHo1WdXZg0F_Aj.mp4",
+    "preview": "https://video.twimg.com/amplify_video/2127429309107191808/vid/avc1/1280x720/h1CHo1WdXZg0F_Aj.mp4"
+   },
+   "added_at": "2026-12-02T10:53:24+08:00",
+   "subtitle": "用 Remotion 复现音频模型演示，将声音可视化、文字与节奏编排成动态短片。",
+   "description": "KapishDima 使用 Remotion 重现了 Google AI Studio 的音频模型演示视频。作者称，制作历时近 12 小时，经历多轮迭代并整理了大量规则。短片以蓝色声音可视化图形与文字动效串联演示，可参考其声音、画面和排版之间的节奏组织。原帖同时预告了 _remocn 的下一阶段。",
+   "tags": [
+    "Remotion",
+    "音频可视化",
+    "动态排版",
+    "Google AI Studio",
+    "代码动画"
+   ],
+   "updated_at": "2026-12-02T10:53:24+08:00",
+   "published_at": "2026-12-02T10:53:24+08:00"
+  },
+  {
+   "id": "cms-962acf24c67b4e34",
+   "type": "showcase",
+   "title": "P&CO｜服装目录网页布局探索",
+   "category": "网页设计",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "@_joshbendall",
+    "author_url": "https://x.com/_joshbendall",
+    "url": "https://x.com/_joshbendall/status/2127919559810408611",
+    "date": "2026-12-02 08:15（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/eagle-024c456822f94947/7744B26D-67FE-48CA-B5E2-0923571EC63B-6ca90d01f7.jpg",
+    "specs": {
+     "resolution": "720×900",
+     "duration_s": 10.7
+    },
+    "embed": "remote",
+    "video": "https://video.twimg.com/amplify_video/2127919358601297920/vid/avc1/720x900/XGTujnw9NmuYqK9m.mp4?tag=14",
+    "preview": "https://video.twimg.com/amplify_video/2127919358601297920/vid/avc1/720x900/XGTujnw9NmuYqK9m.mp4?tag=14"
+   },
+   "added_at": "2026-12-02T10:53:25+08:00",
+   "subtitle": "以人物摄影、密集商品索引和选中状态，探索时尚品牌的动态网页布局。",
+   "description": "Josh Bendall 为 P&CO 发起的个人设计探索，展示一组服装目录网页布局。人物摄影与纵向商品名称列表并置，通过编号、三角标记和选中项变化建立浏览线索。黑白框架与编辑式排版突出服装图像；这是作者的自发概念项目。",
+   "tags": [
+    "网页设计",
+    "时尚电商",
+    "编辑排版",
+    "动态布局",
+    "P&CO"
+   ],
+   "updated_at": "2026-12-02T10:53:25+08:00",
+   "published_at": "2026-12-02T10:53:25+08:00"
+  },
+  {
+   "id": "cms-7ab3e92878c34236",
+   "type": "graphic",
+   "title": "Ilia｜四组生成式动态海报探索",
+   "category": "海报设计",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "@iliazolotukhin",
+    "author_url": "https://x.com/iliazolotukhin",
+    "url": "https://x.com/iliazolotukhin/status/2127745767020630155",
+    "date": "2026-12-01 20:44（北京时间）"
+   },
+   "media": {
+    "kind": "images",
+    "thumbnail": "/media/eagle-c272978f4a08d24a/DFB6B6E0-AE15-4848-B7B9-71D61393DCEE-531e31fd95.jpg",
+    "items": [
+     {
+      "kind": "video",
+      "url": "/media/eagle-c272978f4a08d24a/DFB6B6E0-AE15-4848-B7B9-71D61393DCEE-531e31fd95.mp4",
+      "thumbnail": "/media/eagle-c272978f4a08d24a/DFB6B6E0-AE15-4848-B7B9-71D61393DCEE-531e31fd95.jpg"
+     },
+     {
+      "kind": "video",
+      "url": "/media/eagle-c272978f4a08d24a/2E8DEF1B-FAF0-41EA-ACFF-35AC90921D10-0282d1f34c.mp4",
+      "thumbnail": "/media/eagle-c272978f4a08d24a/2E8DEF1B-FAF0-41EA-ACFF-35AC90921D10-0282d1f34c.jpg"
+     },
+     {
+      "kind": "video",
+      "url": "/media/eagle-c272978f4a08d24a/02C7BBB0-BE0E-4B30-80F5-91AEF77762C2-695e88f269.mp4",
+      "thumbnail": "/media/eagle-c272978f4a08d24a/02C7BBB0-BE0E-4B30-80F5-91AEF77762C2-695e88f269.jpg"
+     },
+     {
+      "kind": "video",
+      "url": "/media/eagle-c272978f4a08d24a/8B8E8F32-E5DA-4D29-9A48-3B1F75F06AA8-7ad1bd7542.mp4",
+      "thumbnail": "/media/eagle-c272978f4a08d24a/8B8E8F32-E5DA-4D29-9A48-3B1F75F06AA8-7ad1bd7542.jpg"
+     }
+    ]
+   },
+   "added_at": "2026-12-02T10:53:25+08:00",
+   "subtitle": "用渐变、噪声、像素与网格组织四种动态海报，同一原帖的素材合并展示。",
+   "description": "Ilia 分享的四组动态海报探索。画面将粉紫渐变、分段字体、发光立方网格、代码片段与像素噪声组合，利用颗粒、色块和参数文字建立不同的视觉节奏。此卡片保留同一原帖的 4 段视频，可在右侧按素材顺序纵向浏览。",
+   "tags": [
+    "动态海报",
+    "生成式设计",
+    "渐变",
+    "像素",
+    "网格",
+    "字体排版"
+   ],
+   "updated_at": "2026-12-02T10:53:25+08:00",
+   "published_at": "2026-12-02T10:53:25+08:00"
   }
  ]
 }

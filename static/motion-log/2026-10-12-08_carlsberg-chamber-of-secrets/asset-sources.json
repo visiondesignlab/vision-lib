@@ -1,0 +1,240 @@
+[
+  {
+    "sourcePath": "../contact_sheets/08_carlsberg-chamber-of-secrets_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/08_carlsberg-chamber-of-secrets_selected_keyframes.jpg",
+    "driveFileId": "1_IYZc6skLmnVIzciCOXL-H85LfnGwBz3",
+    "size": 713585,
+    "sha256": "daa1da896806ef13f63177b9f65a8ac285a72ec424c2559954db1c88f6575507"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K01_00-00-500.jpg",
+    "localPath": "assets/keyframes/K01_00-00-500.jpg",
+    "driveFileId": "13X3e-iukgzNEjH_DsUa2y639WvKGT4S3",
+    "size": 60147,
+    "sha256": "08eb5ec421a2bf678875a5b6643700f667a33dff7ff9102c6023f9c08723bcf7"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K02_00-04-500.jpg",
+    "localPath": "assets/keyframes/K02_00-04-500.jpg",
+    "driveFileId": "1CoBYUfnahTHERVm1yi4seOVrZFkmj88J",
+    "size": 92316,
+    "sha256": "869849180f0d758570d72f68984bc24667448b16e9431b370316a89535666e4e"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K03_00-08-000.jpg",
+    "localPath": "assets/keyframes/K03_00-08-000.jpg",
+    "driveFileId": "1d9sUyArNIM9mNrVh7c22YtFHnhaIiI1H",
+    "size": 132091,
+    "sha256": "b19af98213a2a73183c8a72502ca3de6b929c7daa32b908941a2ee71e83bbd30"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K04_00-12-000.jpg",
+    "localPath": "assets/keyframes/K04_00-12-000.jpg",
+    "driveFileId": "1RwnJZ9rNmJp-tbph2tM1kZAtN5OMpV3O",
+    "size": 235589,
+    "sha256": "8b3b91520706727a9ad194e43bc64a7e6845b40b2471bbfd0dfb390a64f8e3f1"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K05_00-16-000.jpg",
+    "localPath": "assets/keyframes/K05_00-16-000.jpg",
+    "driveFileId": "1nweLS1zCL3F5QfaRyoXz_7KxHtgJN3uG",
+    "size": 108119,
+    "sha256": "0ffb17fbbf78cb58c434aa707af38a3a97324f85a61894a79dd0c6acc6c804ed"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K06_00-21-000.jpg",
+    "localPath": "assets/keyframes/K06_00-21-000.jpg",
+    "driveFileId": "1ImCLy2fWVnOIaE6fuJoGSZfWkuETAk23",
+    "size": 193514,
+    "sha256": "6e092deb35c96829e10ad3702fc7359f2a4e343211a63bd1f9c0d78d46945928"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K07_00-27-000.jpg",
+    "localPath": "assets/keyframes/K07_00-27-000.jpg",
+    "driveFileId": "1_5EG425vjso-Bt16RrDy3IIrLXB2f1P9",
+    "size": 213075,
+    "sha256": "395cd5d3f4a49e15a5c10c3df4583f14ae2bb488aa4a2e8b6e743fc6c0c75498"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K08_00-31-000.jpg",
+    "localPath": "assets/keyframes/K08_00-31-000.jpg",
+    "driveFileId": "1_27s_ILVk81VfhzPKO5I6tuC12qCahHM",
+    "size": 101641,
+    "sha256": "1ce7c088875ed6f198c309b1569e90c0897f02da9aed971e7a82ff7b2366a084"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K09_00-34-000.jpg",
+    "localPath": "assets/keyframes/K09_00-34-000.jpg",
+    "driveFileId": "1rWAv0rhtFkfI9YA2fxJtY1ynUywUvdSu",
+    "size": 167333,
+    "sha256": "34a8fcefe23f5045f2eb44527b1411de3d0f324e7ef65e297732ba463278e3c3"
+  },
+  {
+    "sourcePath": "../keyframes/08_carlsberg-chamber-of-secrets/K10_00-38-500.jpg",
+    "localPath": "assets/keyframes/K10_00-38-500.jpg",
+    "driveFileId": "1k7S_Hu8-f4PoHKDJ_Wh6mvv1yOT8TnvV",
+    "size": 157686,
+    "sha256": "30d174e33bc0ad15a7aa3d256f7d54b751aa77f7f70e184f4d52f1c0ae714354"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_001_00-00-00.486.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.486.jpg",
+    "driveFileId": "10-UjK0B-aAPsTtWWoVxxP2hIMI6Z2uL2",
+    "size": 54167,
+    "sha256": "9545ad053878812accc43912466dcd5c94279cc0b937b37a34f2b86b9bca47c9"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_002_00-00-01.830.jpg",
+    "localPath": "assets/frames/shot_002_00-00-01.830.jpg",
+    "driveFileId": "11jCG_n3zvybIXd-eaKVbDuzsrAWoZBay",
+    "size": 111714,
+    "sha256": "5916f2aba7ae55507d0d9381b381f8900eb286c17a2c22b5a1372fb10a02f5ca"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_003_00-00-03.170.jpg",
+    "localPath": "assets/frames/shot_003_00-00-03.170.jpg",
+    "driveFileId": "1DIvbLOGYEsKEuQRS7n2NMELGkyYOv7bF",
+    "size": 129958,
+    "sha256": "da702803fbcf0e5b6ddd1bd0c8de24877159846277b3cc3dd2e6916114cd4dbd"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_004_00-00-04.266.jpg",
+    "localPath": "assets/frames/shot_004_00-00-04.266.jpg",
+    "driveFileId": "1OjFauc06w3FGBPMsYXSnDPGl5xUAOsHJ",
+    "size": 79283,
+    "sha256": "b1ae0a52d862204e48cdb4ee20a8c30f458f3ef079d09a3ed4e1ebd143303777"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_005_00-00-05.510.jpg",
+    "localPath": "assets/frames/shot_005_00-00-05.510.jpg",
+    "driveFileId": "18XGpNxrB_8QyKWokW88hy4-Xl6ydbZny",
+    "size": 66471,
+    "sha256": "55c283e30ae67ee9822164df7194dfbfa87fd52c485320960f32acfca5f63ac3"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_006_00-00-10.732.jpg",
+    "localPath": "assets/frames/shot_006_00-00-10.732.jpg",
+    "driveFileId": "1M-UQfciP1YqmUQtfsrQb0h1ddocFL4Dh",
+    "size": 114861,
+    "sha256": "75dcfdf1c654231f218ad0088a6f53f70737e804879015830b0f09980eb4a30a"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_007_00-00-12.150.jpg",
+    "localPath": "assets/frames/shot_007_00-00-12.150.jpg",
+    "driveFileId": "1Pdowl_NSaXs2RDA104sBanvImbwzu4JX",
+    "size": 217679,
+    "sha256": "380fe0a3778f41cc2d7f8757e39ebf07dcd9ccd74c18c4f7ebdc3bc7d33fb1fb"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_008_00-00-13.972.jpg",
+    "localPath": "assets/frames/shot_008_00-00-13.972.jpg",
+    "driveFileId": "1hx9IhzAiKhRgqp5LdrbShq1vp8iih1ex",
+    "size": 94197,
+    "sha256": "9d3c954b0fea5a230de851aa282a9efb0b9b05fa72d2f355500349bd784245f7"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_009_00-00-15.390.jpg",
+    "localPath": "assets/frames/shot_009_00-00-15.390.jpg",
+    "driveFileId": "1d3pVMlBuWdKnwNwbJQmmYizG14cKBQad",
+    "size": 105957,
+    "sha256": "c62a9b1db2cf541b5862194045caea5a894f9da4b65b31379f6a4dd7b3766c68"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_010_00-00-19.067.jpg",
+    "localPath": "assets/frames/shot_010_00-00-19.067.jpg",
+    "driveFileId": "1RA3beF3XKB0A6PC6fZxmTMMTtJ-To5lq",
+    "size": 237642,
+    "sha256": "5b66de871098d1ac9c163befa95d61e02ad62469c508093f441386fb7b69dca8"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_011_00-00-20.142.jpg",
+    "localPath": "assets/frames/shot_011_00-00-20.142.jpg",
+    "driveFileId": "1dNX0jIw-UUQarnnD0jgcTw6oAtJPe7QS",
+    "size": 89875,
+    "sha256": "2ffdda517aec494d5c5acbd1e69846e2bdde4ae80d28967ee3196ead2bb887dd"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_012_00-00-20.990.jpg",
+    "localPath": "assets/frames/shot_012_00-00-20.990.jpg",
+    "driveFileId": "1UATctQ0dEMRPwCorGug4tacAsVXVHas8",
+    "size": 176426,
+    "sha256": "785ad26494bccffd388997ca49d37caa883d09df79d7d1a86e97d9edfe990721"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_013_00-00-23.601.jpg",
+    "localPath": "assets/frames/shot_013_00-00-23.601.jpg",
+    "driveFileId": "1tDwprizFAZSJPl7JtNmnxdWTN7WwdF2k",
+    "size": 110922,
+    "sha256": "2683644e0b2a1ce60aa1bfad1a08e5d1aeef8f209006b8b41466cf5c019822dd"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_014_00-00-24.791.jpg",
+    "localPath": "assets/frames/shot_014_00-00-24.791.jpg",
+    "driveFileId": "1QhFmUZm9QAlYPRO0AcOHvc4t7NfiTbif",
+    "size": 73449,
+    "sha256": "a0918d7751693ed152122b097e6db14520d680821e42143e9b24a7977dc920d4"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_015_00-00-26.110.jpg",
+    "localPath": "assets/frames/shot_015_00-00-26.110.jpg",
+    "driveFileId": "1KI6GvmXDWH49zgviU65q4riURwsp4njp",
+    "size": 196156,
+    "sha256": "29ba71b8245d90cacd19f49ebae4b84a172fd2daac1b17a8a63ff98e37a3c1d6"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_016_00-00-27.466.jpg",
+    "localPath": "assets/frames/shot_016_00-00-27.466.jpg",
+    "driveFileId": "1LQlYJd2zPg123N-3xOJlNMWZjjz8Z3Yx",
+    "size": 177664,
+    "sha256": "2d81da07afc61b62d1c3fc65295db1c69654c11bca2f88fd1377665f61663a59"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_017_00-00-28.710.jpg",
+    "localPath": "assets/frames/shot_017_00-00-28.710.jpg",
+    "driveFileId": "1PK26npusuo6EOwF7_C4-9ZnW3r_D2_-H",
+    "size": 134559,
+    "sha256": "8f5ff221e447e77d1b8c241f4747128a179fcb5f67e5a81fa331d98ec76d7af4"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_018_00-00-30.590.jpg",
+    "localPath": "assets/frames/shot_018_00-00-30.590.jpg",
+    "driveFileId": "1I4e21BI05Q3bXTZ5wER6GUQglTWrdIoL",
+    "size": 69070,
+    "sha256": "18cef3cf64fe12880eeb9045369b1822703ca84367ce462ba399cd6f497c4fa1"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_019_00-00-33.395.jpg",
+    "localPath": "assets/frames/shot_019_00-00-33.395.jpg",
+    "driveFileId": "1WA6l2E_6ak9_il0PUA4cXwdyvfqOOfNL",
+    "size": 150184,
+    "sha256": "16cf1c80a503fa4963a14e3f3257d8bf110272ec3578035170f70070f2289ae9"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_020_00-00-34.344.jpg",
+    "localPath": "assets/frames/shot_020_00-00-34.344.jpg",
+    "driveFileId": "1ItstCHN5zrV9utlDC7rt9ajuTgvj1ADY",
+    "size": 81899,
+    "sha256": "bf14974aff51dbb7dfe210ec071a6fb945c1240ef86d3c27017b361bb82d7dbf"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_021_00-00-35.387.jpg",
+    "localPath": "assets/frames/shot_021_00-00-35.387.jpg",
+    "driveFileId": "1uM8lyXUb9wox0sN_TuA-8E7d7OBL9kEs",
+    "size": 92089,
+    "sha256": "20407bca77e1069862c52a7d7d3e7a6d2e9389d6f252975a3b5631e0e52040df"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_022_00-00-36.830.jpg",
+    "localPath": "assets/frames/shot_022_00-00-36.830.jpg",
+    "driveFileId": "1UAEwo5dxNZ4QZBlbJ0_yLoGw3msJB5rY",
+    "size": 109077,
+    "sha256": "1ad3e78589e7a816f08d07c07abfbc9c603584aaaa50e57602053871c50c8dcc"
+  },
+  {
+    "sourcePath": "../frames/08_153_09GLASSWORKS_CARLSBERG.mp4_707983527/shot_023_00-00-38.630.jpg",
+    "localPath": "assets/frames/shot_023_00-00-38.630.jpg",
+    "driveFileId": "1mh7qQJOs_8ACrNW8nq_JLsLOgleCkAz8",
+    "size": 143302,
+    "sha256": "1d46e32d9729f73a3de9406a7f4c47a3e051b065f71771cc9673d6047cde2272"
+  }
+]

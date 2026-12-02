@@ -1,5 +1,11 @@
 [
   {
+    "volume": 40,
+    "date": "2026-12-02",
+    "headline": "Storybook 11",
+    "intro": "Storybook 11 转正，组件状态的改动可以汇进一张 UI Review 页面。Framer 把间距、字体和阴影的控件带进 Agent 对话，价格页给免费档每月 500 AI credits。Hexby 把现有项目的页面和组件铺成画布，测试期免费，模型用量仍走团队自己的账户。改一个数值越来越省事，评审该多花点时间查影响范围。同一张卡被哪些页面复用，长文案会不会挤坏手机布局，出错时界面还能不能读？"
+  },
+  {
     "volume": 39,
     "date": "2026-12-01",
     "headline": "Publish templates and skills to a workspace",
