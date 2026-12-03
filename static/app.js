@@ -131,9 +131,19 @@ reducedMotion.addEventListener("change", () => {
 });
 setMobileNav(false, false);
 
+const detailToolbarObserver = new ResizeObserver(entries => {
+  const toolbar = entries[0]?.target;
+  if (toolbar?.isConnected) overlay.style.setProperty('--detail-toolbar-height', `${toolbar.getBoundingClientRect().height}px`);
+});
 function prepareDetail() {
   const toolbar = $(".panel > .ptop", overlay);
   if (toolbar) overlay.prepend(toolbar);
+  detailToolbarObserver.disconnect();
+  const header = $(':scope > .ptop', overlay);
+  if (header) {
+    overlay.style.setProperty('--detail-toolbar-height', `${header.getBoundingClientRect().height}px`);
+    detailToolbarObserver.observe(header);
+  }
   overlay.scrollTop = 0;
   if (!reducedMotion.matches) {
     $(".panel",overlay)?.animate([{opacity:0,transform:mobileLayout.matches?"translateY(10px)":"translateX(-10px)"},{opacity:1,transform:"none"}],{duration:280,easing:"cubic-bezier(.2,0,0,1)"});
@@ -1004,6 +1014,7 @@ function closeDetail({immediate = false} = {}) {
   }
   cancelDetailExit();
   detailCleanup?.(); detailCleanup = null;
+  detailToolbarObserver.disconnect(); overlay.style.removeProperty('--detail-toolbar-height');
   closeMenu(); overlay.hidden = true; overlay.innerHTML = "";
   syncModalState();
   const previous = detailFocus; detailFocus = null;
