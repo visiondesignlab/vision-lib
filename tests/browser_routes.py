@@ -135,6 +135,51 @@ def verify_detail_actions(page, base, width):
     expect(page.locator(".card")).to_have_count(0)
     assert "tab=video" in page.url and f"cat=Review-{width}" in page.url and "tag=" in page.url
 
+
+def verify_mobile_floating_video(page, base):
+    page.goto(base + "/c/qa-showcase", wait_until="domcontentloaded")
+    player = page.locator("#overlay .stage video")
+    player.evaluate("v=>{v.muted=true;return v.play()}")
+    page.wait_for_function("document.querySelector('#overlay video').currentTime>0.05")
+    original = player.element_handle()
+    original.evaluate("""v=>{
+        v.qaReloads=0;
+        for(const name of ['loadstart','emptied']) v.addEventListener(name,()=>v.qaReloads++);
+    }""")
+    overlay = page.locator("#overlay")
+    stage = page.locator("#overlay>.stage")
+    for width, height in [(390, 844), (430, 932)]:
+        page.set_viewport_size({"width": width, "height": height})
+        overlay.evaluate("e=>e.scrollTop=0")
+        page.wait_for_function("document.querySelector('#overlay').scrollTop===0")
+        overlay.evaluate("e=>e.scrollTop=420")
+        page.wait_for_function("document.querySelector('#overlay').scrollTop>=300")
+        assert stage.evaluate("e=>getComputedStyle(e).position") == "sticky"
+        header = page.locator("#overlay>.ptop").bounding_box()
+        box = player.bounding_box()
+        assert box["y"] >= header["y"] + header["height"]
+        assert box["y"] + box["height"] < height
+        assert stage.bounding_box()["y"] <= header["height"] + 1
+        before = original.evaluate("v=>v.currentTime")
+        page.wait_for_function("t=>document.querySelector('#overlay video').currentTime!==t", arg=before)
+        assert original.evaluate("v=>v===document.querySelector('#overlay video') && !v.paused && v.qaReloads===0")
+        player.evaluate("v=>v.pause()")
+        assert player.evaluate("v=>v.controls && v.paused")
+        assert stage.bounding_box()["y"] <= header["height"] + 1
+        player.evaluate("v=>v.play()")
+    # Rotation keeps the existing side-by-side layout and the same playing element.
+    page.set_viewport_size({"width": 844, "height": 390})
+    assert overlay.evaluate("e=>getComputedStyle(e).display") == "grid"
+    assert stage.evaluate("e=>getComputedStyle(e).position") == "relative"
+    box, panel = stage.bounding_box(), page.locator("#overlay>.panel").bounding_box()
+    assert box["x"] + box["width"] <= panel["x"] + 1
+    assert original.evaluate("v=>v.isConnected && !v.paused && v.qaReloads===0")
+    page.set_viewport_size({"width": 390, "height": 900})
+    page.get_by_role("link", name="关闭详情", exact=True).click()
+    expect(overlay).to_be_hidden()
+    assert original.evaluate("v=>v.paused && v.muted && !v.isConnected && !v.getAttribute('src')")
+
+
 def verify(base, pw, width):
     browser = pw.chromium.launch(channel=os.getenv("BROWSER_CHANNEL") or None)
     errors = []
@@ -196,6 +241,7 @@ def verify(base, pw, width):
         expect(page.get_by_role("menuitemradio", name="Codex", exact=True)).to_be_visible()
         page.keyboard.press("Escape")
         if width == 390:
+            verify_mobile_floating_video(page, base)
             go("/c/qa-showcase")
             page.locator("#overlay .split .caret").click()
             page.get_by_role("menuitemradio", name="复制 Prompt").click()
@@ -339,6 +385,7 @@ def verify(base, pw, width):
         verify_detail_actions(page,base,width)
         go('/c/qa-graphic')
         stack = page.locator('#overlay .stage.is-gallery')
+        assert stack.evaluate('e=>getComputedStyle(e).position') != 'sticky'
         expect(stack.locator('figure')).to_have_count(3)
         expect(stack.locator('video')).to_have_count(1)
         stack.locator('img').evaluate_all("images=>images.forEach(i=>i.loading='eager')")
