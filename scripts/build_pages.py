@@ -141,6 +141,6 @@ def build(output, base):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--output', type=Path, default=ROOT / 'dist')
-    parser.add_argument('--base-path', default='/vision-lib')
+    parser.add_argument('--base-path', default='')
     args = parser.parse_args()
     build(args.output, args.base_path)

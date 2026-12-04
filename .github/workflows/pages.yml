@@ -34,7 +34,7 @@ jobs:
       - name: Run backend and export regression tests
         run: |
           python -m unittest discover -s tests -p 'test_*.py'
-          node --test tests/playground_contract.mjs
+          node --test tests/playground_contract.mjs tests/service_origins.mjs
       - name: Check desktop and mobile routes in Chromium
         run: |
           python -m pip install playwright
@@ -48,7 +48,7 @@ jobs:
       - name: Build public site
         env:
           VISION_INTAKE_URL: ${{ vars.VISION_INTAKE_URL }}
-        run: python scripts/build_pages.py --base-path /vision-lib
+        run: python scripts/build_pages.py --base-path ''
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
@@ -88,5 +88,5 @@ jobs:
           FEISHU_CHAT_IDS: ${{ secrets.FEISHU_CHAT_IDS }}
           BUILD_RESULT: ${{ needs.build.result }}
           DEPLOY_RESULT: ${{ needs.deploy.result }}
-          PAGES_URL: https://visiondesignlab.github.io/vision-lib/
+          PAGES_URL: https://design.viaim.cn/
         run: python scripts/notify_feishu.py

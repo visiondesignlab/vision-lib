@@ -6,6 +6,6 @@
   "r2_buckets": [{"binding": "VIDEOS", "bucket_name": "vision-lab-videos"}],
   "durable_objects": {"bindings": [{"name": "LIBRARY", "class_name": "VideoLibrary"}]},
   "migrations": [{"tag": "v1", "new_sqlite_classes": ["VideoLibrary"]}],
-  "vars": {"SITE_ORIGIN": "https://visiondesignlab.github.io"},
+  "vars": {"SITE_ORIGIN": "https://design.viaim.cn", "ADDITIONAL_SITE_ORIGINS": "https://visiondesignlab.github.io"},
   "observability": {"enabled": false}
 }

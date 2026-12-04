@@ -1,6 +1,10 @@
 # GitHub Pages 发布
 
-目标仓库：`visiondesignlab/vision-lib`。站点路径：`https://visiondesignlab.github.io/vision-lib/`。
+目标仓库：`visiondesignlab/vision-lib`。主站：`https://design.viaim.cn/`。
+
+GitHub Pages 的 Custom domain 设为 `design.viaim.cn`，DNS CNAME 指向 `visiondesignlab.github.io`。主站发布在域名根目录，构建的 `basePath` 为空；旧 `https://visiondesignlab.github.io/vision-lib/` 由 Pages 重定向到新域名。当前使用 Actions 发布，域名以 Pages 设置为准，不依赖仓库中的 CNAME 文件。证书就绪后启用 Enforce HTTPS。
+
+三个 Worker（视频上传 / CMS、Playground、作品链接投稿）的 `SITE_ORIGIN` 为 `https://design.viaim.cn`，`ADDITIONAL_SITE_ORIGINS` 保留旧 Pages 来源，兼容切换时尚未关闭的页面。域名或来源调整后，需要分别部署这些 Worker；仅发布 Pages 不会更新服务端白名单。新域名使用独立的浏览器存储，管理员需重新登录；本机收藏、Playground 记录和上传撤回凭证不会自动跨域迁移。
 
 ## 内容边界
 
@@ -25,7 +29,7 @@ python3 scripts/sync_video_sources.py
 python3 scripts/export_pages_snapshot.py
 python3 -m unittest discover -s tests -p 'test_*.py'
 python3 tests/browser_routes.py   # 先安装 Playwright 和 Chromium，见 README
-python3 scripts/build_pages.py --base-path /vision-lib
+python3 scripts/build_pages.py --base-path ''
 git add -u
 git add static scripts tests docs publish catalog .github ai_directory.py media_delivery.py
 git diff --cached --stat
@@ -35,14 +39,14 @@ git push origin main
 
 提交前遵循项目 AGENTS.md，检查其他项目聊天、当前差异和本地运行结果；其他聊天仍在调整时暂停提交与部署。GitHub CLI 必须使用 `visiondesignlab`，Pages 发布来源为 GitHub Actions。`main` 的推送自动触发构建部署。
 
-本地预览项目子目录：
+本地预览与主站一致的根目录：
 
 ```sh
-python3 scripts/build_pages.py --output output/pages-preview/vision-lib --base-path /vision-lib
-python3 -m http.server 8792 --bind 127.0.0.1 --directory output/pages-preview
+python3 scripts/build_pages.py --output output/pages-domain-preview --base-path ''
+python3 -m http.server 8792 --bind 127.0.0.1 --directory output/pages-domain-preview
 ```
 
-打开 `http://127.0.0.1:8792/vision-lib/`。每条已发布详情、切图与品牌资产均生成独立入口文件，可刷新或直接分享。
+打开 `http://127.0.0.1:8792/`。每条已发布详情、切图与品牌资产均生成独立入口文件，可刷新或直接分享。需要验证旧项目子目录部署时，仍可显式使用 `--base-path /vision-lib`。
 
 构建会检查发布状态、内部字段、素材校验和及 1 GiB 体积上限。PDF 和在线来源视频不占 Pages 文件容量；无在线来源的本地上传附件仍计入体积，不应删除容量校验。
 
