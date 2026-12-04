@@ -1,5 +1,17 @@
 [
   {
+    "volume": 42,
+    "date": "2026-12-04",
+    "headline": "Carousel Effect",
+    "intro": "Framer 给 Stack 加了原生轮播，也把站点本地化接进 MCP。Figma 的设计系统文章拆了一对长得完全一样的按钮，一个仍在用变量，另一个只剩色值。界面越来越容易搭，截一张屏却很难看出接线对不对。评审多做两次实际操作，切一次语言、按一次键盘，常能比再看一张标准稿更早发现问题。"
+  },
+  {
+    "volume": 41,
+    "date": "2026-12-03",
+    "headline": "Manage guest membership by email domain",
+    "intro": "Figma Enterprise 把外部访客的加入规则细化到邮箱域名，Vercel 把接域名的下一步和配置完成后的运行状态放到同一个总览。Reading Eggs 的做法更底层，给既有 Canvas 课件补了一层可用键盘操作的 HTML。三个项目碰到的是同一种评审漏项：主界面画得再完整，例外状态得有人能看见、能操作。设计稿里留一帧专门讲清楚「现在走的哪条规则，下一步点哪里」，比多做一个成功态更值。"
+  },
+  {
     "volume": 40,
     "date": "2026-12-02",
     "headline": "Storybook 11",

@@ -1,0 +1,198 @@
+[
+  {
+    "sourcePath": "../contact_sheets/06_nike-offwhite-spec-design_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/06_nike-offwhite-spec-design_selected_keyframes.jpg",
+    "driveFileId": "1q6CGEY3zBCiTp07Abk_2qBKbqlfpOCKf",
+    "size": 539983,
+    "sha256": "0c330999ce3afbdf0d05263cbdbc06e3eab63c83486dccf7f393cf39764e0f76"
+  },
+  {
+    "sourcePath": "../keyframes/06_nike-offwhite-spec-design/K01_00-00-550.jpg",
+    "localPath": "assets/keyframes/K01_00-00-550.jpg",
+    "driveFileId": "1hSgG7LE-yiulSD5141byLSDWkSrW-7P_",
+    "size": 77948,
+    "sha256": "780a96b5612a837c939b0d0b3768236bf3451450b5a48f2faa12db6ceea2dd8b"
+  },
+  {
+    "sourcePath": "../keyframes/06_nike-offwhite-spec-design/K02_00-04-750.jpg",
+    "localPath": "assets/keyframes/K02_00-04-750.jpg",
+    "driveFileId": "1DexiHN_XJsRcadWZIEfZOogR430mT90j",
+    "size": 117261,
+    "sha256": "66c9689d55686e4925cdb733c1c3e225a120540d5dc75e5f7956f7894cfe6f35"
+  },
+  {
+    "sourcePath": "../keyframes/06_nike-offwhite-spec-design/K03_00-08-710.jpg",
+    "localPath": "assets/keyframes/K03_00-08-710.jpg",
+    "driveFileId": "1KGoVW1s5NeNJy5VkdmpF29H40Ei4pGaa",
+    "size": 103016,
+    "sha256": "a543a8bff8dcc06950b9c6d8ef70f602b951d879e5040c0aa273808f077f84c7"
+  },
+  {
+    "sourcePath": "../keyframes/06_nike-offwhite-spec-design/K04_00-12-450.jpg",
+    "localPath": "assets/keyframes/K04_00-12-450.jpg",
+    "driveFileId": "1BrkBT_9nbg-XIsr1Jr8Df3Gl5hoou49y",
+    "size": 201683,
+    "sha256": "da6aef671c19c7efaa9dd925ec4258277b0e3eb3b79dbb91e40b631cc16bcfd3"
+  },
+  {
+    "sourcePath": "../keyframes/06_nike-offwhite-spec-design/K05_00-15-520.jpg",
+    "localPath": "assets/keyframes/K05_00-15-520.jpg",
+    "driveFileId": "16xNW_algz2jfZHjwqeqNNVm-A6qWHML-",
+    "size": 246819,
+    "sha256": "d4be5fa2e9dbbc3e681386f1af352cff9f5f344220a318ad686da140dc9160f1"
+  },
+  {
+    "sourcePath": "../keyframes/06_nike-offwhite-spec-design/K06_00-20-550.jpg",
+    "localPath": "assets/keyframes/K06_00-20-550.jpg",
+    "driveFileId": "1WGcSXkoE7kJGnF7GNb7P-t-KmdWkabUI",
+    "size": 120520,
+    "sha256": "84baaf4f99f45480ee20936eab0bd78e2471212af050067aa97e4631646ec929"
+  },
+  {
+    "sourcePath": "../keyframes/06_nike-offwhite-spec-design/K07_00-26-510.jpg",
+    "localPath": "assets/keyframes/K07_00-26-510.jpg",
+    "driveFileId": "1EkhjHnXVH8v7JAsmyzy9zaRg3BAoW-UL",
+    "size": 142654,
+    "sha256": "c8228c66562db631753dc82de140d3706507b7fe57a64128afc82856606801f2"
+  },
+  {
+    "sourcePath": "../keyframes/06_nike-offwhite-spec-design/K08_00-34-910.jpg",
+    "localPath": "assets/keyframes/K08_00-34-910.jpg",
+    "driveFileId": "1kfPpUxK_VI16SaZ6vW0ZV2qXEK2-F17Q",
+    "size": 105423,
+    "sha256": "be609324ba71da22ca183bb7c07c6c929d8d67028985efd77049eda573097b1a"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1ByhdU72tgqVqNsqsmsYVabMy2N38LEB3",
+    "size": 70336,
+    "sha256": "ae00b4732719094c1cc7238405aa4101efb0a1557b23a32395726c3a871607d7"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_002_00-00-02.710.jpg",
+    "localPath": "assets/frames/shot_002_00-00-02.710.jpg",
+    "driveFileId": "1v4IHoDjHSPvAwtm0h2Y_RfoRrjja62sg",
+    "size": 164256,
+    "sha256": "34242ae5ea88e0356ecd7fd60d066c6324939f56a279b069426d2f049aef0fd6"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_003_00-00-04.750.jpg",
+    "localPath": "assets/frames/shot_003_00-00-04.750.jpg",
+    "driveFileId": "1H-76qJ1PvIhg7q5sJe3lM4WpkmNkaYef",
+    "size": 105167,
+    "sha256": "c0ff783fe6fcdb2ea5caaf31c4ef4837a998320b1a1f663355df9a00880e0a15"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_004_00-00-06.750.jpg",
+    "localPath": "assets/frames/shot_004_00-00-06.750.jpg",
+    "driveFileId": "1I8kHdvScirvC2hDsVFpB3cQeXuXpKeNz",
+    "size": 129218,
+    "sha256": "24822eea6f27caa654517100b7d068069b68cd9d01dab4845029e1699a4f3977"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_005_00-00-08.710.jpg",
+    "localPath": "assets/frames/shot_005_00-00-08.710.jpg",
+    "driveFileId": "19pcq4MH7J7qmpYr6aBxW2SzC11D1sacK",
+    "size": 94255,
+    "sha256": "f7c70e53468787ca58b2409af1a78d1d468cfcf9b3d88b64e57fee464e81056d"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_006_00-00-10.670.jpg",
+    "localPath": "assets/frames/shot_006_00-00-10.670.jpg",
+    "driveFileId": "1hM5Q4jvIUKsVFTu6rnrmE9HGf8dACswv",
+    "size": 60896,
+    "sha256": "337a7213e3b6b383a5a63c43078de082b4596d6d9c0e6633ba6a60fec7f08964"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_007_00-00-12.454.jpg",
+    "localPath": "assets/frames/shot_007_00-00-12.454.jpg",
+    "driveFileId": "1Ia86eWfXjjleeIflc-0CMZSsmrqOYp3n",
+    "size": 182333,
+    "sha256": "349f1de7d36edd95e72855fc6c07a554c5df777bb90bbba45bba82016e2daf3d"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_008_00-00-13.410.jpg",
+    "localPath": "assets/frames/shot_008_00-00-13.410.jpg",
+    "driveFileId": "1m_f8gYBn3creGuS5HmrJd0Dqse35bKrm",
+    "size": 181045,
+    "sha256": "26d8292cce6d25c7ab3dd16ecb3b84936d563c1366e4ee29491df0491687a478"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_009_00-00-14.475.jpg",
+    "localPath": "assets/frames/shot_009_00-00-14.475.jpg",
+    "driveFileId": "1IQ_krIaIbs8l5nfIYleEEXY8XbJx0loN",
+    "size": 185414,
+    "sha256": "c0a9152310ec64895eaee953ff2341ad948fe3d8614fc6afa7cada81af6f2444"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_010_00-00-15.515.jpg",
+    "localPath": "assets/frames/shot_010_00-00-15.515.jpg",
+    "driveFileId": "1ez2MsVnH2fxNPCoqCYM7l1sqvQNVLM9u",
+    "size": 224113,
+    "sha256": "d176971a9105a02a5de77321c12f2cd0286a3a20120cf2c10d1bb3e89257e996"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_011_00-00-16.710.jpg",
+    "localPath": "assets/frames/shot_011_00-00-16.710.jpg",
+    "driveFileId": "15uosv0pz-OiXH7_6i-0IWkngUyicUxtk",
+    "size": 108429,
+    "sha256": "9da6c925368df00177b0c67dd47d634594c8aa93e349c827f66b7b33ce83244a"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_012_00-00-20.550.jpg",
+    "localPath": "assets/frames/shot_012_00-00-20.550.jpg",
+    "driveFileId": "1bvwvm8Q3QDyBl1-pmC9If_D3LWD7r287",
+    "size": 109153,
+    "sha256": "f60795f19a29b9194ffcee48a4837fdaecc39ff89a52ff520decc8f51a17cc02"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_013_00-00-22.630.jpg",
+    "localPath": "assets/frames/shot_013_00-00-22.630.jpg",
+    "driveFileId": "1ick_bLteLaYDeyHB7VRyRowknWUG6Riu",
+    "size": 148455,
+    "sha256": "e680f77f7ab844a659cd964676c9f8d0641b1530ded84724ec59df206956a097"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_014_00-00-26.510.jpg",
+    "localPath": "assets/frames/shot_014_00-00-26.510.jpg",
+    "driveFileId": "1D3Q22E33i_AMIWLFAWWSzav13GaHpEiA",
+    "size": 129390,
+    "sha256": "2c4f06d42397bf922df990219e1181110db48588bce1f6c51d675e50a63dcbb8"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_015_00-00-28.590.jpg",
+    "localPath": "assets/frames/shot_015_00-00-28.590.jpg",
+    "driveFileId": "18QhiVK2Q45ZihlVKitPFkLyERVQ3rruN",
+    "size": 144928,
+    "sha256": "12e2a1181aa752dcd7b90b4170b467f46bd28ff5a140e1d08ba23306e9254f8d"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_016_00-00-30.750.jpg",
+    "localPath": "assets/frames/shot_016_00-00-30.750.jpg",
+    "driveFileId": "1fag53oXPitG4Xaelo7S1jsMza5krkNCx",
+    "size": 178809,
+    "sha256": "0f27895b7809d52753446b219296c5fcda0ac1ecb2394eb9b0830028987db450"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_017_00-00-32.910.jpg",
+    "localPath": "assets/frames/shot_017_00-00-32.910.jpg",
+    "driveFileId": "1g3yl_yvLH98_i-9h1bzrGcX3w1DQym2m",
+    "size": 126110,
+    "sha256": "ed2e768a5d4a017d998248f4be932ca350494486a17e9a5621e3b1c3fd705737"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_018_00-00-34.910.jpg",
+    "localPath": "assets/frames/shot_018_00-00-34.910.jpg",
+    "driveFileId": "1i-DLWRsFrNywjpPf9hfP-hOfUQt-SByn",
+    "size": 96239,
+    "sha256": "c614a8c8029aced3bc178474c8cce500485c3da94e2bc0d8f4c4c978a69e46df"
+  },
+  {
+    "sourcePath": "../frames/06_161_20_COMBEAUD_NIKE_862179010/shot_019_00-00-36.710.jpg",
+    "localPath": "assets/frames/shot_019_00-00-36.710.jpg",
+    "driveFileId": "1zA8i8PPLkzQVmgr7nMwnTPe1IXYDSyfm",
+    "size": 46230,
+    "sha256": "94531a27d1fd853af5c58c2a518c44923a1405ee0564b532a8637c1b43ca9354"
+  }
+]

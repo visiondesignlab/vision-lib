@@ -1,0 +1,57 @@
+
+<header>
+<h1>Vol.42 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-04 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Framer 给 Stack 加了原生轮播，也把站点本地化接进 MCP。Figma 的设计系统文章拆了一对长得完全一样的按钮，一个仍在用变量，另一个只剩色值。界面越来越容易搭，截一张屏却很难看出接线对不对。评审多做两次实际操作，切一次语言、按一次键盘，常能比再看一张标准稿更早发现问题。</p>
+<h2>● Products</h2>
+<h3>Carousel Effect</h3>
+<p class="mixed-script">Framer 12 月 3 日发布的 Carousel Effect 可以直接加到 Stack 上，自带分页、吸附、拖拽和滑动。画布里的绝对定位子层可以做成自定义控制件，内置变量可显示页码或控制选中态。做作品集时，缩略图、圆点和进度文字可以共用同一个当前页。</p>
+<figure><img alt="Framer 官方示例展示画布内的轮播和自定义缩略图控制" decoding="async" height="1150" loading="lazy" src="01.png" width="2048"/><figcaption>Framer 官方示例展示画布内的轮播和自定义缩略图控制</figcaption></figure>
+<p class="mixed-script">准备上线时先编一组不用手势的操作，看看用 Tab 能不能找到上一页和下一页、换页后焦点停在哪。键盘和读屏表现还没实测，先不下结论。 Framer 发布说明<a class="source-url" href="https://www.framer.com/updates/carousel-effect" rel="noopener noreferrer" target="_blank">https://www.framer.com/updates/carousel-effect</a></p>
+<h3>Localization via MCP</h3>
+<p class="mixed-script">Framer MCP 现在能让外部 AI 工具操作站点本地化，内置 Agent 的翻译能力也同时更新。官方演示从英语首页加出日语版本，把翻译后的页面和执行过程并排给人看。价格页将 Localization 列为付费站点加购，Basic 和 Pro 的对比表列 $20 每个 locale，AI credits 在 workspace 内共享。</p>
+<figure><img alt="Framer 官方本地化演示的日语页面及 MCP 操作过程" decoding="async" height="900" loading="lazy" src="02.png" width="1600"/><figcaption>Framer 官方本地化演示的日语页面及 MCP 操作过程</figcaption></figure>
+<p class="mixed-script">第一轮回归先看导航和 SEO 标题，日语导航变长后容易撞到语言切换，翻完的网页也要确认仍指向正确语言。自定义字段、改回原文和重跑成本还没实测，先不下结论。 Framer 更新<a class="source-url" href="https://www.framer.com/updates/localization-via-mcp" rel="noopener noreferrer" target="_blank">https://www.framer.com/updates/localization-via-mcp</a> · Framer 价格<a class="source-url" href="https://www.framer.com/pricing/" rel="noopener noreferrer" target="_blank">https://www.framer.com/pricing/</a></p>
+<h3>Declare</h3>
+<p class="mixed-script">David Temkin 的 Declare 是一门写界面的 DSL，布局、状态、动效和主题可以放在同一份程序里，仓库用 MIT 许可。官网的日历把日、周、月、年做成同一张能连续缩放的面，源码也能在浏览器里打开。</p>
+<figure><img alt="Declare 官方日历示例，右上角有日、周、月、年视图切换" decoding="async" height="1400" loading="lazy" src="03.png" width="2240"/><figcaption>Declare 官方日历示例，右上角有日、周、月、年视图切换</figcaption></figure>
+<p class="mixed-script">日历适合拿来讨论跨视图过渡，以及过渡中途用户还能点什么。现有 React 组件能迁多少、生产交付要补多少工具，还没实测，先不下结论。 Declare 官网<a class="source-url" href="https://davidtemkin.github.io/declarelang/" rel="noopener noreferrer" target="_blank">https://davidtemkin.github.io/declarelang/</a> · 源码与许可<a class="source-url" href="https://github.com/davidtemkin/declarelang" rel="noopener noreferrer" target="_blank">https://github.com/davidtemkin/declarelang</a></p>
+<h2>● Design Systems</h2>
+<h3>How to prevent drift in your design system</h3>
+<p class="mixed-script">Figma 博客把两个同色的 Continue 按钮摊开给人看。左边绑定语义变量，右边被存成了固定的十六进制值。Agent 从画布拿上下文时可能会把固定值原样带进实现，视觉回归图在第一次交付时看不出区别。</p>
+<figure><img alt="Figma 原文对比外观相同的可追溯变量绑定和硬编码填充" decoding="async" height="841" loading="lazy" src="04.png" width="2100"/><figcaption>Figma 原文对比外观相同的可追溯变量绑定和硬编码填充</figcaption></figure>
+<p class="mixed-script">验收表里可以加一行「切换主题，核对变量绑定」。原型里两个按钮都过稿时，让前端和设计一起点一下主题开关，找出只有颜色碰巧相同的状态，再看生成的代码引用了哪个角色的 token。 Figma 原文<a class="source-url" href="https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/" rel="noopener noreferrer" target="_blank">https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/</a></p>
+<h2>● Case Study</h2>
+<h3>Any Given Moment</h3>
+<p class="mixed-script">Any Given Moment 的作品集用左侧刻度盘切项目，右侧是大图。当前项目横过来读，邻项倾斜、变淡。Paul Lacour 在作品集中署名，视觉设计由 Any Other Name 完成。这是 5 月已被 Hover States 收录的项目，12 月的新报道把它翻了出来。</p>
+<figure><img alt="Any Given Moment 的项目刻度盘与右侧品牌作品大图" decoding="async" height="1400" loading="lazy" src="05.png" width="1400"/><figcaption>Any Given Moment 的项目刻度盘与右侧品牌作品大图</figcaption></figure>
+<p class="mixed-script">转盘让换项目的速度有了手感。作品数量多时，站点仍给人一个 Index 入口，可以直接查名字。给同类作品集做原型，先用十几个真实标题试一遍滚动和扫描，两种找作品的习惯才都能验。 项目官网<a class="source-url" href="https://www.anygivenmoment.co/" rel="noopener noreferrer" target="_blank">https://www.anygivenmoment.co/</a> · Paul Lacour 作品集<a class="source-url" href="https://www.paullacour.com/" rel="noopener noreferrer" target="_blank">https://www.paullacour.com/</a> · Hover States<a class="source-url" href="https://www.hoverstat.es/features/any-given-moment" rel="noopener noreferrer" target="_blank">https://www.hoverstat.es/features/any-given-moment</a></p>
+<h2>● Articles</h2>
+<h3>The struggle with the IME composition issue during form submit events</h3>
+<p class="mixed-script">HTMHell 的例子很眼熟。中日文输入法选词时按 Enter，页面自己的 <code>keydown</code> 同时把表单交了。作者解释了 Safari 的事件顺序，以及 <code>event.isComposing</code> 在该顺序下为什么可能太早变成 <code>false</code>。标准表单先让原生 <code>submit</code> 处理提交。聊天框或命令面板必须自定义 Enter 时，就把「确认候选词」「按两次 Enter」「直接点按钮」都列进验收，至少试一回 Safari。 HTMHell 原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/3/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/3/</a></p>
+<h3>Expanded Font Fallbacks</h3>
+<p class="mixed-script">Geoff Graham 替换可变标题字时发现，定制字一旦没加载，大字号会把系统回退字撑得太满。文章用单独的 <code>@font-face</code> 给回退字配 <code>size-adjust</code>，再把它放进字体栈。文章里的 55% 对应作者的这对字体，项目里要用机器上确实可用的回退字重新量。把主字体请求关掉，量一行有没有掉成两行，再定比例。 CSS-Tricks 原文<a class="source-url" href="https://css-tricks.com/expanded-font-fallbacks/" rel="noopener noreferrer" target="_blank">https://css-tricks.com/expanded-font-fallbacks/</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Weekend Characters: The shop with personality</h3>
+<p class="mixed-script">多伦多动画工作室 Polyester 给 Kensington Market 店铺做的 51 秒宣传片，是 2023 年开店短片的后续。制作团队先按分镜拍街区，再用三个月把逐帧角色合进实拍。本次依据制作说明、原片元数据与官方发布的剧照拆解，完整版播放器返回 401，镜头时长和配乐卡点暂不下判断。</p>
+<figure data-film-source="https://vimeo.com/1251431109"><img alt="Polyester 店铺宣传片剧照，粉色手绘角色与带黄色箭头的 OPEN 立招在实拍人行道上" decoding="async" height="1080" loading="lazy" src="06.png" width="1920"/><figcaption>Polyester 店铺宣传片剧照，粉色手绘角色与带黄色箭头的 OPEN 立招在实拍人行道上</figcaption></figure>
+<p class="mixed-script">一帧就能看出合成是怎么服务导流的。店外那块粉色 OPEN 招牌把暖色角色、现场木板和真正的进店方向连在一起，黄色箭头负责把视线送到门口。街上另一张图把角色贴近长椅和路人，实拍空间给手绘角色一个可判断的尺度。可以给线下活动页先画一张「角色、招牌、店门」同时出现的静帧，手机上静音看两秒，知道活动在哪里，再往里加动作。 Polyester 原片<a class="source-url" href="https://vimeo.com/1251431109" rel="noopener noreferrer" target="_blank">https://vimeo.com/1251431109</a> · Stash 成片与制作过程<a class="source-url" href="https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li><strong>Retail Personality: Polyester’s Weekend Characters</strong> · 逐帧动画 / 零售品牌片。已升级为今日主卡。 Stash<a class="source-url" href="https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/</a></li>
+<li><strong>The Rings of Power Season 3 Main Title Sequence</strong> · 片头 / 实拍粒子与 CG。Plains Of Yonder 把前两季的声波成形概念继续用下去，这次将高速摄影拍到的土、烟和颗粒接到 CG 地貌里。做抽象片头时，先用近摄实物定纹理，再拿数字粒子拉开尺度，可以给两种材料一个接得上的起点。 Stash 制作记录<a class="source-url" href="https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/</a> · 成片<a class="source-url" href="https://vimeo.com/1252549758" rel="noopener noreferrer" target="_blank">https://vimeo.com/1252549758</a></li>
+<li><strong>Suddenly, the iPhone 17 Pro Feels Impossibly Cool</strong> · CG / 概念产品片回看。Visual Tense 的个人项目把硬件结构交给微距和装配镜头，声音由 Solter 设计。重看这支的声音工序可以从三段物理动作入手，给接触、扣合、停止各留一个听得见的落点。 Stash<a class="source-url" href="https://www.stashmedia.tv/suddenly-the-iphone-17-pro-feels-impossibly-cool/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/suddenly-the-iphone-17-pro-feels-impossibly-cool/</a> · 创作者原片<a class="source-url" href="https://vimeo.com/1251585550" rel="noopener noreferrer" target="_blank">https://vimeo.com/1251585550</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Framer 轮播做一版键盘与读屏验证，顺手检查减弱动态时分页有没有保留。</li>
+<li>本地化继续看自定义 CMS 字段和旧译文的处理，等一条可复现的变更记录。</li>
+<li>Stash 盯能看到成片与制作分层的品牌片。Weekend Characters 等播放器恢复后补节奏和声音。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期已记 Framer Carousel 与 Localization via MCP、Declare、Figma 变量绑定漂移、Any Given Moment 作品盘、IME 误提交和字体回退尺寸。</li>
+<li>视频主卡已记《Weekend Characters》，Stash 已记同片、The Rings of Power 第三季片头和 iPhone 17 Pro 的声音制作回看。上一期的 Spark、Organic Growth 与 Club Black 不重复展开。</li>
+</ul>
