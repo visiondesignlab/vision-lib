@@ -55,8 +55,10 @@ export default {
       return reply({items:await inbox.list(after)});
     }
     if (url.pathname !== "/submissions") return reply({error:"入口不存在"}, 404);
-    if (!env.SITE_ORIGIN || request.headers.get("Origin") !== env.SITE_ORIGIN) return reply({error:"来源无效"}, 403);
-    const cors = {"Access-Control-Allow-Origin":env.SITE_ORIGIN, "Vary":"Origin",
+    const origin = request.headers.get("Origin");
+    const allowed = [env.SITE_ORIGIN, ...(env.ADDITIONAL_SITE_ORIGINS || '').split(',').map(s=>s.trim())];
+    if (!origin || !allowed.includes(origin)) return reply({error:"来源无效"}, 403);
+    const cors = {"Access-Control-Allow-Origin":origin, "Vary":"Origin",
       "Access-Control-Allow-Methods":"POST, OPTIONS", "Access-Control-Allow-Headers":"Content-Type"};
     if (request.method === "OPTIONS") return new Response(null, {status:204, headers:cors});
     if (request.method !== "POST") return reply({error:"仅支持投稿"}, 405, cors);

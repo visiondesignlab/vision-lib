@@ -37,7 +37,7 @@ async function bounded(request,limit) {
     if(size>limit){await reader.cancel();fail('上传内容超过大小限制。',413);} chunks.push(value);}
   const bytes=new Uint8Array(size); let at=0; for(const chunk of chunks){bytes.set(chunk,at);at+=chunk.length;} return bytes;
 }
-const allowed = (origin,env) => [env.SITE_ORIGIN,'http://127.0.0.1:8787','http://localhost:8787',
+const allowed = (origin,env) => !!origin && [env.SITE_ORIGIN,...(env.ADDITIONAL_SITE_ORIGINS||'').split(',').map(s=>s.trim()),'http://127.0.0.1:8787','http://localhost:8787',
   'http://127.0.0.1:8792','http://127.0.0.1:8794'].includes(origin);
 
 export class VideoLibrary extends DurableObject {

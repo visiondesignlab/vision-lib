@@ -78,7 +78,7 @@ export class GenerationSession extends DurableObject {
 export default {
   async fetch(request,env){
     const origin=request.headers.get('Origin'),route=new URL(request.url).pathname;
-    const allowed=new Set([env.SITE_ORIGIN,'http://127.0.0.1:8787','http://localhost:8787','http://127.0.0.1:8792','http://127.0.0.1:8794']);
+    const allowed=new Set([env.SITE_ORIGIN,...(env.ADDITIONAL_SITE_ORIGINS||'').split(',').map(s=>s.trim()),'http://127.0.0.1:8787','http://localhost:8787','http://127.0.0.1:8792','http://127.0.0.1:8794']);
     if(!origin||!allowed.has(origin))return response({error:'请求来源无效'},403);
     const cors={'Access-Control-Allow-Origin':origin,'Vary':'Origin','Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type, Authorization','Access-Control-Max-Age':'600'};
     if(request.method==='OPTIONS')return new Response(null,{status:204,headers:cors});

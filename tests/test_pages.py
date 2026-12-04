@@ -106,6 +106,19 @@ class PagesTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     self.build()
 
+    def test_custom_domain_root_paths_and_deep_links(self):
+        self.build(base='')
+        shell = (self.output / 'index.html').read_text()
+        self.assertIn('href="/"', shell)
+        self.assertIn('src="/static/site.js"', shell)
+        self.assertIn('"basePath": ""', shell)
+        self.assertNotIn('/vision-lib/', shell)
+        for route in ('c/published-case', 'review', 'cms', 'submit', 'journal', 'tools/playground', 'assets/brand'):
+            self.assertEqual((self.output / route / 'index.html').read_text(), shell)
+        data = json.loads((self.output / 'public/cases.json').read_text())
+        self.assertEqual(data['cases'][0]['media']['thumbnail'], '/media/approved.png')
+        self.assertIn('/static/media-controls.svg#half', (self.output / 'static/style.css').read_text())
+
     def test_does_not_erase_unowned_output(self):
         self.output.mkdir()
         (self.output / 'keep.txt').write_text('user file')
