@@ -6164,6 +6164,274 @@
     "externalAttachments": 6
   },
   {
+    "id": "2026-10-11-06_nike-offwhite-spec-design",
+    "title": "Nike × Off-White — Spec Design",
+    "date": "2026-10-11",
+    "intro": "把草图、标记笔、气垫剖面与包装结构连成一条设计推演链，让一双概念鞋像从工作台上的证据中长出来。",
+    "brand": "Nike（非官方概念）",
+    "creator": "Guillaume Combeaud",
+    "duration": "00:40.683",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-00-550.jpg",
+    "embed": "https://player.vimeo.com/video/862179010?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-3d-style/",
+    "reportSource": "https://docs.google.com/document/d/1nq2OVB1Y1DHZsTJ5HLsNvEGguCsnkrRy/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1nq2OVB1Y1DHZsTJ5HLsNvEGguCsnkrRy",
+    "sha256": "eb0b48f71e7e442b917c70cadbf867ccbc09d0021025af9a64fa91702a77fc4c",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 8,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(8 张,按内容需要选取)"
+      },
+      {
+        "id": "section-15",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-16",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-22",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-23",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-24",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-25",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 19,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-11-07_on-cloudboom-max",
+    "title": "On — Cloudboom Max",
+    "date": "2026-10-11",
+    "intro": "用手绘四肢赋予跑鞋夸张人格，把缓震、回弹、抓地和长距离耐力变成一连串可笑但准确的身体动作。",
+    "brand": "ON Running",
+    "creator": "Con McHugh / TwoMuch",
+    "duration": "00:53.077",
+    "spec": "3840×2160 / h264 / 30/1 fps",
+    "cover": "assets/keyframes/K01_00-00-550.jpg",
+    "embed": "https://player.vimeo.com/video/1134349149?title=0&byline=0&portrait=0",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2025-characters/",
+    "reportSource": "https://docs.google.com/document/d/1d62_yAoKoCeSKKKoAnK8ogFEsaUD1r0p/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1d62_yAoKoCeSKKKoAnK8ogFEsaUD1r0p",
+    "sha256": "647bbae92b30dc78a07750f8d4d61aff0167000daa4ff7eb6612819415579452",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 8,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(8 张,按内容需要选取)"
+      },
+      {
+        "id": "section-15",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-16",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-22",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-23",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-24",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-25",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 17,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-11-08_introducing-spline",
+    "title": "Spline — Introducing Spline",
+    "date": "2026-10-11",
+    "intro": "用“寻找一颗会改变世界的球”的旅行故事，演示 Spline 如何让二维角色跨入可交互的三维创作空间。",
+    "brand": "Spline",
+    "creator": "Ordinary Folk",
+    "duration": "01:25.013",
+    "spec": "3840×2160 / h264 / 30/1 fps",
+    "cover": "assets/keyframes/K01_00-00-550.jpg",
+    "embed": "https://player.vimeo.com/video/707986649?h=fa25558d0d&color=f3e126&title=0&byline=0&portrait=0",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2022-explainers/",
+    "reportSource": "https://docs.google.com/document/d/1BZQUZ7wH8XbA3mBknSL8CNPBrydlvnNp/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1BZQUZ7wH8XbA3mBknSL8CNPBrydlvnNp",
+    "sha256": "e09c92386e7622a310f9a8ae712e29a2181903bf62a841694cf6a56f5ae74017",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 11,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(11 张,按内容需要选取)"
+      },
+      {
+        "id": "section-18",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-19",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-25",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-26",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-27",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-28",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 59,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-11-09_into-clarity",
+    "title": "Ticcle Studio — Into Clarity",
+    "date": "2026-10-11",
+    "intro": "把透明播放器从技术图纸、爆炸视图和数据噪声中提纯出来，表现“清晰”既是材料属性也是信息组织原则。",
+    "brand": "Ticcle Studio",
+    "creator": "Ticcle Studio",
+    "duration": "00:27.328",
+    "spec": "1920×1080 / h264 / 30/1 fps",
+    "cover": "assets/keyframes/K01_00-01-280.jpg",
+    "embed": "https://player.vimeo.com/video/1134349515?title=0&byline=0&portrait=0",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2025-passion-projects/",
+    "reportSource": "https://docs.google.com/document/d/1tq1Inba8bwUz9nU4X4ug3q230nx4xwvl/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1tq1Inba8bwUz9nU4X4ug3q230nx4xwvl",
+    "sha256": "9a43f83f63249245872fe9add2eba8d31bdc93c85d02f88173ba637b59de0b95",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 8,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(8 张,按内容需要选取)"
+      },
+      {
+        "id": "section-15",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-16",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-22",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-23",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-24",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-25",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 17,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-06-01_alo_handbags",
     "title": "Alo Handbags — Tendril",
     "date": "2026-10-06",

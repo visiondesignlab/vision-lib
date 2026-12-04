@@ -1,0 +1,499 @@
+[
+  {
+    "sourcePath": "../contact_sheets/08_introducing-spline_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/08_introducing-spline_selected_keyframes.jpg",
+    "driveFileId": "1dNNLukZOX7KcDq63GCjAz-lf8WuKgjOi",
+    "size": 645048,
+    "sha256": "5c4445c42d9fae03bce68c16718dfb18566841a3e75ad45d7a4dd7c8caba866d"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K01_00-00-550.jpg",
+    "localPath": "assets/keyframes/K01_00-00-550.jpg",
+    "driveFileId": "1gNARHM3SvdoYsRfAoBTh8zL5DSmqyWpd",
+    "size": 173181,
+    "sha256": "cb2d7ee1b44438fa68e58360c4143f6a0f98651f176fed2232b570ae8c94f6cb"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K02_00-04-380.jpg",
+    "localPath": "assets/keyframes/K02_00-04-380.jpg",
+    "driveFileId": "1iRQ7LDXyqsxhRWXDr56nS3cjXsh8vEu-",
+    "size": 102257,
+    "sha256": "8e60f2426acabf927a3f1c97cfaa485e6c736c576a56484756643d8c4222ebda"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K03_00-14-580.jpg",
+    "localPath": "assets/keyframes/K03_00-14-580.jpg",
+    "driveFileId": "1yoI_ezf651TmDauDLNbGPJhVR2dIEiGZ",
+    "size": 265147,
+    "sha256": "4bded682a7314d170519325999bda614dacf827f725cb3b70fbbd2e614ec1e2d"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K04_00-23-650.jpg",
+    "localPath": "assets/keyframes/K04_00-23-650.jpg",
+    "driveFileId": "1QtBJ9WZxpYUILY7GI2x7_5FKYRbBdvby",
+    "size": 181826,
+    "sha256": "bcf34f686fd28f6973fa0a60039c1cac63471beb5005e16a2da840129dac319a"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K05_00-27-240.jpg",
+    "localPath": "assets/keyframes/K05_00-27-240.jpg",
+    "driveFileId": "1QAwXppIEVN81Ir3y3NQIEsGn6cGfvc31",
+    "size": 126203,
+    "sha256": "b472e02f74b4ac6617a8e4ce054ef4141d735e5bb54985c0479bbdc68cbe0ba0"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K06_00-39-500.jpg",
+    "localPath": "assets/keyframes/K06_00-39-500.jpg",
+    "driveFileId": "1pk2EvWFez51_PoSgwq4OgEQpv_nuFf_P",
+    "size": 191337,
+    "sha256": "dc2d11d3d586bf4feeb237de9f6fb87a65cd01c1e40bd5c0e171901122a133f0"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K07_00-52-200.jpg",
+    "localPath": "assets/keyframes/K07_00-52-200.jpg",
+    "driveFileId": "1nm1p63CS12HX1KfYzMN-yrtgj6jjvx45",
+    "size": 321739,
+    "sha256": "1de1bffe3217894cb7496df9db1abbdbf5ab1a86712303771cb338a5521ca1da"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K08_01-05-680.jpg",
+    "localPath": "assets/keyframes/K08_01-05-680.jpg",
+    "driveFileId": "1E6w_OubK3HWsnE9rOJwXVrs1VkPqnIlj",
+    "size": 298448,
+    "sha256": "d711c964a03030505dd6a99fdf0419351524d0b5033b50cc6d615dbd1ed0e276"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K09_01-13-550.jpg",
+    "localPath": "assets/keyframes/K09_01-13-550.jpg",
+    "driveFileId": "1pxAmbV1a0HzCaY8mBVihkYUbWsRo5Ait",
+    "size": 263258,
+    "sha256": "5b88f61efdebcc154a781e3ab60407e9aa2d768ed88a6701a9f9e7090cdbd713"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K10_01-18-820.jpg",
+    "localPath": "assets/keyframes/K10_01-18-820.jpg",
+    "driveFileId": "1bX7P3Zq39iYd_7B04BwZHkR2XFs7piY-",
+    "size": 465280,
+    "sha256": "1469ef61c0c728344ca8bf363c6a9d15cf373a69c8c9cf24d11ea948d6778c55"
+  },
+  {
+    "sourcePath": "../keyframes/08_introducing-spline/K11_01-22-520.jpg",
+    "localPath": "assets/keyframes/K11_01-22-520.jpg",
+    "driveFileId": "15RGvlRkaNcWNNBj0gRW1v-CqYj-s7PO0",
+    "size": 61750,
+    "sha256": "b9cb382e204b8319470d12ca81a10b4a45c14bd4a70abc69b9b67e1b8e133812"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1Y5Uzf0ibMSlCNy6M9yzx1fXoZOcYcja7",
+    "size": 163134,
+    "sha256": "71be61c1a965e59b057e83a96c0b797b57498990f528eaf97a707b42c26c0ba7"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_002_00-00-02.771.jpg",
+    "localPath": "assets/frames/shot_002_00-00-02.771.jpg",
+    "driveFileId": "1T98esALX7rZqe3OKxxthWatVM24KhNb0",
+    "size": 175252,
+    "sha256": "7fd6d07244e3ab08018a1e45443a9fefd4af146515255404679e25b8fcb6468d"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_003_00-00-03.482.jpg",
+    "localPath": "assets/frames/shot_003_00-00-03.482.jpg",
+    "driveFileId": "1yEUuBms-DGndyMHbcT51qAP7_zCxKCN_",
+    "size": 169906,
+    "sha256": "05cd37ce439e127652381ad48e9b8cd3587b577ac381bf07da0623d24e8a76c4"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_004_00-00-04.383.jpg",
+    "localPath": "assets/frames/shot_004_00-00-04.383.jpg",
+    "driveFileId": "1p1FS5YZt51z21OZacM2SL_rt4C_phQzO",
+    "size": 98056,
+    "sha256": "6a299c5ca0547a93738118788688e52192b9d9362b10b23283190686991c16dc"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_005_00-00-11.857.jpg",
+    "localPath": "assets/frames/shot_005_00-00-11.857.jpg",
+    "driveFileId": "1BragSiWWWjk6Y0AcYXl8zR63UEl0TIPr",
+    "size": 160981,
+    "sha256": "c3ab583fb7626be3aac966bfa19a8918ac63f82cfc70c2ed48fc902c825a32be"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_006_00-00-12.319.jpg",
+    "localPath": "assets/frames/shot_006_00-00-12.319.jpg",
+    "driveFileId": "1d9Xx80srybXwmK3N5UlBOKUv_zFQljpB",
+    "size": 188036,
+    "sha256": "400cf2eb41a2b1bfe7f2950073190181d43f24dd2fc9a93583e8a52309913c55"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_007_00-00-12.833.jpg",
+    "localPath": "assets/frames/shot_007_00-00-12.833.jpg",
+    "driveFileId": "1Y5fOn1QbK8BEL13ykinAdqHMZCVRyC3h",
+    "size": 189499,
+    "sha256": "32dc96df8e39939eeb80cf3b27c9fdcc0c29c1c4716d50ed4e22bcbbe464bb78"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_008_00-00-13.558.jpg",
+    "localPath": "assets/frames/shot_008_00-00-13.558.jpg",
+    "driveFileId": "1FGMyuIph20O6Pi0PcLqBVPbBoF7vWRp0",
+    "size": 138446,
+    "sha256": "d90ec590f8317de204547b1d7a53a5a563fc860e79a9d7dda303af3898f08911"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_009_00-00-14.583.jpg",
+    "localPath": "assets/frames/shot_009_00-00-14.583.jpg",
+    "driveFileId": "1qe8j1n48Ra2kNbsAwoL1O3BLuVofwZJZ",
+    "size": 244402,
+    "sha256": "f76580f685a2552d30dd479a10b5ff94080bf08ba8309c74860ed9a8e86944f0"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_010_00-00-17.183.jpg",
+    "localPath": "assets/frames/shot_010_00-00-17.183.jpg",
+    "driveFileId": "1Y40m9sLLvXraGeEEV9P-7H3-3uB_VEaU",
+    "size": 351463,
+    "sha256": "5dc399a6e7869830e809432156c2fecf8df4c114be0acd584fd37f9fdd44dfdd"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_011_00-00-21.150.jpg",
+    "localPath": "assets/frames/shot_011_00-00-21.150.jpg",
+    "driveFileId": "1iMQiPVnULrJSrRvM-45oJ7hIaU44gKHG",
+    "size": 240685,
+    "sha256": "4dd7c0f0cc2b90475399713c57e5790e1e77c28e6ef124c4e7e825564c2b94f4"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_012_00-00-23.650.jpg",
+    "localPath": "assets/frames/shot_012_00-00-23.650.jpg",
+    "driveFileId": "1rgUXIjQjb7CxY4-ncvVR_9ywRCtm142f",
+    "size": 166894,
+    "sha256": "6c00f5fb9d74b60996e74dd841d111c5181e9a67aebd46e77a66923fce19263b"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_013_00-00-26.027.jpg",
+    "localPath": "assets/frames/shot_013_00-00-26.027.jpg",
+    "driveFileId": "1wpUN69T_zCjJedoFcH3ek7iXBm6oy3ij",
+    "size": 221670,
+    "sha256": "c9990d8ff6bc6418e3c7f304d85e2da3dc3aab81ce5551e4d72161cdd1174b7d"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_014_00-00-26.537.jpg",
+    "localPath": "assets/frames/shot_014_00-00-26.537.jpg",
+    "driveFileId": "1TNTqfdYd75PwKZb-wAUCVwW2zDlGKX50",
+    "size": 204743,
+    "sha256": "23104ed40877ab7b0a5cdd1efbed3ae412641963b08afedec159f2e839ddc392"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_015_00-00-27.236.jpg",
+    "localPath": "assets/frames/shot_015_00-00-27.236.jpg",
+    "driveFileId": "1Exx7syzp7gAPHUSw_-xpIZDqL0b0ASFe",
+    "size": 118003,
+    "sha256": "b89292fafcd1b2a417640f2c3c986800d0a94ef9feebdfbe804b3d1d846841a5"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_016_00-00-27.693.jpg",
+    "localPath": "assets/frames/shot_016_00-00-27.693.jpg",
+    "driveFileId": "1R_tYYwhG-UlTe6wvgWXDq56WJmjRmsbH",
+    "size": 175288,
+    "sha256": "41feab9a8ec60a7d20b766860e02fe0e64a7dd9f70fd2dafb8a1cdc53a0ea45f"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_017_00-00-28.103.jpg",
+    "localPath": "assets/frames/shot_017_00-00-28.103.jpg",
+    "driveFileId": "1wszcWD2syPiH6OjfHBThO4XCdgMNhM8h",
+    "size": 164137,
+    "sha256": "d11d9fb4c5e053f6862df91006739df93fe9e742c5dd795106b39dc71eabbcaa"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_018_00-00-28.983.jpg",
+    "localPath": "assets/frames/shot_018_00-00-28.983.jpg",
+    "driveFileId": "1uG3GqAasYm9jlD3KmVPnVt8OBdfS4B2d",
+    "size": 108410,
+    "sha256": "e8bf8376cba059e7fc8e1f850100d2f90d1e66f02729d6a0c25071268683c4f5"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_019_00-00-30.052.jpg",
+    "localPath": "assets/frames/shot_019_00-00-30.052.jpg",
+    "driveFileId": "1bBukz3BAeITOL_EqLxDBxOKlsYmTFFFq",
+    "size": 129235,
+    "sha256": "a811c9eed2e7a004f5ea1b71c23c996f767a4c21bf108b83399aa8ad57fdec4d"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_020_00-00-30.528.jpg",
+    "localPath": "assets/frames/shot_020_00-00-30.528.jpg",
+    "driveFileId": "1_c6DLg39RDo8txvPJbiBMyNZhfmZjbTY",
+    "size": 149891,
+    "sha256": "68216ceb8d656803ae654dacbebe3a9f7661b2834d8d335bdc3db40826417dbe"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_021_00-00-31.450.jpg",
+    "localPath": "assets/frames/shot_021_00-00-31.450.jpg",
+    "driveFileId": "1TUBwmN2zzAKzl0BgdT6WWQeOFIo_XllB",
+    "size": 279149,
+    "sha256": "fec94aaefa4bcca6793e873813a1a91dff4d516085d71be76cf36b1594e2e93c"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_022_00-00-37.636.jpg",
+    "localPath": "assets/frames/shot_022_00-00-37.636.jpg",
+    "driveFileId": "1bcxNBkqWx_RYL1awuc94wv2EW9ozUloM",
+    "size": 163588,
+    "sha256": "ec0faf828548c559012a29b44bc02c09d7db78a5cbff5e1837d62619d02c184c"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_023_00-00-38.207.jpg",
+    "localPath": "assets/frames/shot_023_00-00-38.207.jpg",
+    "driveFileId": "1XbRxNTKs_0QEpTlTHUki--ECrL3E74iZ",
+    "size": 181983,
+    "sha256": "fe54536b5def19a7cb8e063669e4e8a05c074ae5597b85c295d92faf18c3a55b"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_024_00-00-38.917.jpg",
+    "localPath": "assets/frames/shot_024_00-00-38.917.jpg",
+    "driveFileId": "1pRpdvQRBFqBQVzI0Drn89lnGwyjHpvtI",
+    "size": 169843,
+    "sha256": "70d3ff158339dc830c1ad0dae6594fbf6b49e2a5ef3c911a6656d2fc394c007c"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_025_00-00-39.623.jpg",
+    "localPath": "assets/frames/shot_025_00-00-39.623.jpg",
+    "driveFileId": "15PqkFeuIvATzhIkXYeM6G-yqYrXxWWdJ",
+    "size": 156070,
+    "sha256": "77bbabe69727e35e733470d8103887198e3b0e90963288492df25f287eda62ea"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_026_00-00-40.483.jpg",
+    "localPath": "assets/frames/shot_026_00-00-40.483.jpg",
+    "driveFileId": "1GHq1dsCPRKPmgB3cayxsNlH82k5awkt4",
+    "size": 145670,
+    "sha256": "aacbeb838540b73cce98b20695a13b19c2b32c7319d0c539ec14fd89146bd269"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_027_00-00-41.979.jpg",
+    "localPath": "assets/frames/shot_027_00-00-41.979.jpg",
+    "driveFileId": "134YjSUMil5Tmt8m2Zf-aeXsVh1N0gIpB",
+    "size": 163349,
+    "sha256": "01a71f34c385d78306b66290c8edc392219486798d6843eceb0977e6dbf95aef"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_028_00-00-42.915.jpg",
+    "localPath": "assets/frames/shot_028_00-00-42.915.jpg",
+    "driveFileId": "10VB7k8QswNt9HubyDBslzpQuve2K-iQh",
+    "size": 156761,
+    "sha256": "ab3b07f866e78682699cf225be082dc54238f6ca297d6523e80b90db25d34246"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_029_00-00-44.029.jpg",
+    "localPath": "assets/frames/shot_029_00-00-44.029.jpg",
+    "driveFileId": "1iOTu7uIsma-SE4z7D_5DtLMzOarkFT1_",
+    "size": 164345,
+    "sha256": "e7072c9cb81360d82c96775f2e7461dd160557c32fdb07d9881a4cf17a1f0fec"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_030_00-00-44.731.jpg",
+    "localPath": "assets/frames/shot_030_00-00-44.731.jpg",
+    "driveFileId": "1eaTOgYzp9VUz-7biydVkrVbUCz1JcBqo",
+    "size": 159695,
+    "sha256": "b1583926b17aead33e2d9953967c9181426ae7ef0cbfbe6a2db2aa6eb989b85e"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_031_00-00-45.177.jpg",
+    "localPath": "assets/frames/shot_031_00-00-45.177.jpg",
+    "driveFileId": "1Hjx02RZvdSfhsA9MFMQ7BzoE3aA-BEz_",
+    "size": 200234,
+    "sha256": "a01e6205211f8b4fea06b93dc11295f92309e38258bd8f635119bd8c72dc2bfe"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_032_00-00-45.695.jpg",
+    "localPath": "assets/frames/shot_032_00-00-45.695.jpg",
+    "driveFileId": "1-NZsYnRLeTGqlRx-47x9AShVTOlyLPUv",
+    "size": 200879,
+    "sha256": "2057cdebf8c98b33abf3faff4a54d9d3478141df1f9f66f69821d53bf42d2f0f"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_033_00-00-46.193.jpg",
+    "localPath": "assets/frames/shot_033_00-00-46.193.jpg",
+    "driveFileId": "1kdxQDRPclQUD1ZPTWZ6i2vBQsdJCtmIq",
+    "size": 148297,
+    "sha256": "ae8dc545e306f395086c357453e85c1762470234dfecd5b9ff3e89d2ef36579d"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_034_00-00-46.552.jpg",
+    "localPath": "assets/frames/shot_034_00-00-46.552.jpg",
+    "driveFileId": "1mI8lkXZANo70yl6ckR8h0V63bdpsRLJ_",
+    "size": 166717,
+    "sha256": "db1677767c01de8920552d1b04841ee4ea17df76101fdcee3e26c12fd945a4d9"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_035_00-00-47.015.jpg",
+    "localPath": "assets/frames/shot_035_00-00-47.015.jpg",
+    "driveFileId": "1tOszfXo365st3XKTrxnD7W7SjZ2dM1Yx",
+    "size": 191356,
+    "sha256": "92d957e02c752c14af04d0dcd78eeec4e263f5d62229abce96da1210b3358c56"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_036_00-00-47.493.jpg",
+    "localPath": "assets/frames/shot_036_00-00-47.493.jpg",
+    "driveFileId": "1a2NdsZzBACvjBISreDn7PqwUEYv1AeRE",
+    "size": 228732,
+    "sha256": "415296f714d302c6b72cd82da522f6a004cba9fde0f415cd00835dd369b5da15"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_037_00-00-47.814.jpg",
+    "localPath": "assets/frames/shot_037_00-00-47.814.jpg",
+    "driveFileId": "1enccDvZ1qh-gdIOIvVfEptanj9jVVS1o",
+    "size": 214370,
+    "sha256": "d5ca723f369d2713086072d4c3f846fdfd546d11e7d433d5d1c471d8f99e3a79"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_038_00-00-48.152.jpg",
+    "localPath": "assets/frames/shot_038_00-00-48.152.jpg",
+    "driveFileId": "1TbE7UBMtWCTFbDxdE0MRhCvm0UxjVfsg",
+    "size": 224766,
+    "sha256": "32ca85f920d99b22348d6a44af086cb23499146d88b64a0637e979ebd0c255b4"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_039_00-00-48.565.jpg",
+    "localPath": "assets/frames/shot_039_00-00-48.565.jpg",
+    "driveFileId": "1DubGYqMyNtL9WrzkAUtKYVyqO80oOEYT",
+    "size": 220232,
+    "sha256": "53dbb90c101cb8e7640fdc8a9c58f6ffb71eb789a171947c6a03956cec57ca08"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_040_00-00-49.099.jpg",
+    "localPath": "assets/frames/shot_040_00-00-49.099.jpg",
+    "driveFileId": "14K7aASdk7-XsX6HODPMSkUrZUejage_t",
+    "size": 255449,
+    "sha256": "251207be9747d83bb2b80a7897a97e4662fb487ee5b15caaedabb53e550bc50d"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_041_00-00-49.888.jpg",
+    "localPath": "assets/frames/shot_041_00-00-49.888.jpg",
+    "driveFileId": "1Sij8ULbziJcnTNJ04aFqzIe1pAjT04Eb",
+    "size": 224170,
+    "sha256": "cabe85a0ab75a5a56b2cdba57301503841988255fa05397a11c6d917eec8c2a0"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_042_00-00-51.017.jpg",
+    "localPath": "assets/frames/shot_042_00-00-51.017.jpg",
+    "driveFileId": "1VaENrUDDMhlCEFkHxq0lCKlc5_zOfYDS",
+    "size": 342512,
+    "sha256": "5c3c9f927cf0965d34bc1a1413f34ad1045a5b4fcc8b28d577a3daa7c7a13280"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_043_00-00-53.283.jpg",
+    "localPath": "assets/frames/shot_043_00-00-53.283.jpg",
+    "driveFileId": "1aSQLAEkiNXAaf07K6TNcY5LNOm6omdDC",
+    "size": 238291,
+    "sha256": "ef23acc5b6b5ac6bfd47fc31aca526fde476b6b2fc9b3dd58d80bc1748e173b5"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_044_00-00-56.417.jpg",
+    "localPath": "assets/frames/shot_044_00-00-56.417.jpg",
+    "driveFileId": "1qBIC-h1uPW3-Qhez8Ib8lL2EAB0f27k5",
+    "size": 190261,
+    "sha256": "58094465207a3da1016d79cbab4c920e06f59658950c0724f1ce1e556dcb6be8"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_045_00-00-59.561.jpg",
+    "localPath": "assets/frames/shot_045_00-00-59.561.jpg",
+    "driveFileId": "1QXRuAGbtLWTtqruuejAsxINFmyeO-ynu",
+    "size": 190092,
+    "sha256": "55a6ba0955a225939e6e68581888b517a44e05d62ad29950a3d3e54338d70bb0"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_046_00-01-00.483.jpg",
+    "localPath": "assets/frames/shot_046_00-01-00.483.jpg",
+    "driveFileId": "1FoP9hLOHaq9Wvxo03LZeD_oHosxZ_Iik",
+    "size": 175196,
+    "sha256": "8e66daa2c38c7024c181e915b2b304b6d38cd5f303314df262fe5fc4f1bf6fa1"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_047_00-01-03.879.jpg",
+    "localPath": "assets/frames/shot_047_00-01-03.879.jpg",
+    "driveFileId": "1HNrTQJtlrpNFlZz5juG0-tjluVTJUgZD",
+    "size": 218866,
+    "sha256": "8f203a3c238dbb9c6a136f33df0abf15251a621d3e22a38984ff765894c414b3"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_048_00-01-04.637.jpg",
+    "localPath": "assets/frames/shot_048_00-01-04.637.jpg",
+    "driveFileId": "1ebIC_pUmauf-lwX412oADZuIpWK7YppN",
+    "size": 186648,
+    "sha256": "fd8c802585e3eb0fc5cea88d28fd38a350e03c0f0cec886fc07b10f1c13cf7fd"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_049_00-01-05.683.jpg",
+    "localPath": "assets/frames/shot_049_00-01-05.683.jpg",
+    "driveFileId": "1THRtQchfiQhkzsc5clJSabpy6_roWPd0",
+    "size": 272674,
+    "sha256": "a335892cb3508b269f42e121d98952e889116f6737af909c35cfad3a9f2ede09"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_050_00-01-07.628.jpg",
+    "localPath": "assets/frames/shot_050_00-01-07.628.jpg",
+    "driveFileId": "1EhRmpUi2ieGmPbSVDtpoUPacnzdxQFSA",
+    "size": 294633,
+    "sha256": "5c015d1fb184a2104b159197e2be0cc5422f9cff2cf62412a73e2ed62a1ab6c8"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_051_00-01-08.550.jpg",
+    "localPath": "assets/frames/shot_051_00-01-08.550.jpg",
+    "driveFileId": "1nSYcc4RuO_asd8QpdQ4a9goQTErs-6BI",
+    "size": 247984,
+    "sha256": "f9e8aee9c9f1a93edcf5eaca1bfd047ea454dc64b863307fc7d66d9add9c3d4d"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_052_00-01-12.017.jpg",
+    "localPath": "assets/frames/shot_052_00-01-12.017.jpg",
+    "driveFileId": "1VBk8Ac3Me-HmeZ8YhTvjqtmHKdjuTnrE",
+    "size": 243900,
+    "sha256": "972514ee3fb6bc360d7d48bea7406778cbc38f7b624656dd905ddaeedc7eace6"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_053_00-01-13.550.jpg",
+    "localPath": "assets/frames/shot_053_00-01-13.550.jpg",
+    "driveFileId": "1YpQ4MxgWegV2ayBMewLGDebEkIbBZC92",
+    "size": 241777,
+    "sha256": "75f6514e339d9176e8f81482f0dfbd6ff3ca8fb50dad5ccccba87d7580a328ea"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_054_00-01-15.083.jpg",
+    "localPath": "assets/frames/shot_054_00-01-15.083.jpg",
+    "driveFileId": "1hy_Lne7nuZslhbkWsWjFpanh-2qstf4p",
+    "size": 149508,
+    "sha256": "312515cbeb2eb7f4cbb3578ecb042cfb440577dcbfb4fdf2a0643f1324c5309c"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_055_00-01-16.695.jpg",
+    "localPath": "assets/frames/shot_055_00-01-16.695.jpg",
+    "driveFileId": "1C7Mb7ovgnnPnJOe94RmZsv6z0qNcZcAw",
+    "size": 194229,
+    "sha256": "898fa82072e7eed611806bc093d34310d197efcd9e9ff6d0d6bb60b2cca99b6b"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_056_00-01-17.396.jpg",
+    "localPath": "assets/frames/shot_056_00-01-17.396.jpg",
+    "driveFileId": "1luFaC1YnaaCutM9EAOFYVwoQiQyRX0ab",
+    "size": 251455,
+    "sha256": "28b96a1d8def725c2d54cdbc53456e1d5cc6c3ba041ec6e2a2d8e1c4ec61e587"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_057_00-01-18.060.jpg",
+    "localPath": "assets/frames/shot_057_00-01-18.060.jpg",
+    "driveFileId": "1iiHKBjfhG2kbtm2NaxxHOy88E6SiGV-Q",
+    "size": 352693,
+    "sha256": "3f96dfbb9a430fa5931d1e42224a1e82775b87cc268616f3fc11c45f9ccaa724"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_058_00-01-18.817.jpg",
+    "localPath": "assets/frames/shot_058_00-01-18.817.jpg",
+    "driveFileId": "1gAjmOPSD85Vuu-K1-kCTkDek97TLQtnp",
+    "size": 425405,
+    "sha256": "470ffca41b7576edf0fbe88b07de2a98a7a7f952590dfd073d0cd37199f6d028"
+  },
+  {
+    "sourcePath": "../frames/08_153_17ORDINARY_FOLK_SPLINE.mp4_707986649/shot_059_00-01-22.517.jpg",
+    "localPath": "assets/frames/shot_059_00-01-22.517.jpg",
+    "driveFileId": "1sPdABSESIT-fGWsClDmRyK5zkrAo5rzF",
+    "size": 60603,
+    "sha256": "0ccd2d77f17eeb11a84f5620bc84de439cf7c2c8aefd5f6122a3651842389219"
+  }
+]

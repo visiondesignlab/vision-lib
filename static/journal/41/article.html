@@ -1,0 +1,57 @@
+
+<header>
+<h1>Vol.41 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-03 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Figma Enterprise 把外部访客的加入规则细化到邮箱域名，Vercel 把接域名的下一步和配置完成后的运行状态放到同一个总览。Reading Eggs 的做法更底层，给既有 Canvas 课件补了一层可用键盘操作的 HTML。三个项目碰到的是同一种评审漏项：主界面画得再完整，例外状态得有人能看见、能操作。设计稿里留一帧专门讲清楚「现在走的哪条规则，下一步点哪里」，比多做一个成功态更值。</p>
+<h2>● Design Systems</h2>
+<h3>Manage guest membership by email domain</h3>
+<p class="mixed-script">Figma Enterprise 管理员现在可以按邮箱域名设置访客加入方式，域名规则优先于组织默认值。规则按完整域名匹配，子域需要单独登记。修改影响后续加入的访客，现有访客继续按原权限访问，受邀资源和席位审批仍按各自的规则走。</p>
+<figure><img alt="Figma 帮助中心的访客加入设置，组织默认值下方可以添加域名例外" decoding="async" height="1440" loading="lazy" src="01.png" width="1920"/><figcaption>Figma 帮助中心的访客加入设置，组织默认值下方可以添加域名例外</figcaption></figure>
+<p class="mixed-script">外包团队换邮箱时，这个开关容易被当成撤销旧账号的入口。交接表可以把「新地址怎么进」与「旧地址还有哪些文件权限」写成两个核对项。企业租户里的邀请链路还没实测，先不下结论。 Figma 更新<a class="source-url" href="https://www.figma.com/release-notes/" rel="noopener noreferrer" target="_blank">https://www.figma.com/release-notes/</a> · 访客权限说明<a class="source-url" href="https://help.figma.com/hc/en-us/articles/4410793238167-Restrict-or-prevent-guest-access" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/4410793238167-Restrict-or-prevent-guest-access</a></p>
+<h2>● Products</h2>
+<h3>Streamlined domain setup and overview page</h3>
+<p class="mixed-script">Vercel 新增的域名先打开 Overview，让人选接入现有项目或使用 Vercel DNS，再显示需要配的记录或 nameserver。配置完成后，同一页开始显示最近 12 小时的请求、错误率和延迟，DNS、证书和 nameserver 各有标签页。</p>
+<figure><img alt="Vercel 新域名总览显示接入项目和设置 Vercel DNS 的两个入口" decoding="async" height="1020" loading="lazy" src="02.png" width="2048"/><figcaption>Vercel 新域名总览显示接入项目和设置 Vercel DNS 的两个入口</figcaption></figure>
+<p class="mixed-script">这个空态用了两张能继续办事的卡。站点发布向导可以抄它的页面结构，特别是 DNS 等待期间，把待生效的记录和复制入口留在原地。真实域名切换还没实测，先不下结论。 Vercel 发布说明<a class="source-url" href="https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns</a></p>
+<h3>Fish Audio S3 Pro and Transcribe 2 Pro</h3>
+<p class="mixed-script">两款模型在 Vercel AI Gateway 免费开放到 12 月 31 日，可以从模型页进 Playground。Transcribe 2 Pro 会给出说话人标记和词级时间信息，足够拿来搭点词回听的原型。S3 Pro 按 UTF-8 字节计输入，中文和日文的一个字通常占多个字节。另有 <code>s3-pro-free</code>，Vercel 写明这个端点更慢，延迟和可用性没有承诺。</p>
+<p class="mixed-script">免费期适合跑同一段多说话人素材，核对时间点跳转和说话人换行。把生成或转写的等待放进流程图，慢端点可以用来演示批处理队列，实时对话要另测。效果和时延还没实测，先不下结论。 Vercel 发布及模型用法<a class="source-url" href="https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free</a></p>
+<h2>● Case Study</h2>
+<h3>Lab’Oratoire</h3>
+<p class="mixed-script">Studio Vacarme 给 Grasse 的 Fab Lab 做了一套围绕振动的识别。窄线在字标里像被切过，在图形里则弯成成组波形。工作室把这套语言延伸到标牌和网站。12 月 2 日刊出的工作室专访也可以拿来对照它们的其他项目。</p>
+<figure><img alt="Studio Vacarme 项目演示中由细线组成的字标和波形图案" decoding="async" height="1080" loading="lazy" src="03.png" width="864"/><figcaption>Studio Vacarme 项目演示中由细线组成的字标和波形图案</figcaption></figure>
+<p class="mixed-script">放到产品里，波形可以占满开屏，缩到工具栏就只留一根轮廓够清楚的线。先把图标缩到 16 像素看细线会不会糊，再决定哪部分动效适合带进日常界面。 Studio Vacarme 项目<a class="source-url" href="https://studiovacarme.com/pages/an-innovative-fablab" rel="noopener noreferrer" target="_blank">https://studiovacarme.com/pages/an-innovative-fablab</a> · It’s Nice That 专访<a class="source-url" href="https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226" rel="noopener noreferrer" target="_blank">https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226</a></p>
+<h2>● Articles</h2>
+<h3>Accessible Fallback HTML for Canvas Elements</h3>
+<p class="mixed-script">Reading Eggs 有一批从 Flash 迁过来的 Canvas 课件。Rhiana Heppenstall 记录了他们如何给画布上的题目加上 HTML 结构，用原生按钮重播说明、给键盘焦点配可见状态，又怎样将剩余次数读成一句能听懂的话。团队在自己支持的 Safari 环境里把辅助 HTML 放到 Canvas 后面，解决了嵌套版本的兼容问题。</p>
+<p class="mixed-script">图形编辑器和互动营销页也能提前画这层结构。交给前端的除了画布稿，还有 Enter 确认什么、焦点去哪、错误如何读出来。文章提到浏览器在做的 <code>content="drawable"</code> 还属于实验，生产路径要以自己的浏览器与辅助技术组合为准。 HTMHell 文章<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/2/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/2/</a> · Letter Grid 示例<a class="source-url" href="https://student-client.readingeggs.com/sample/lesson/3/7" rel="noopener noreferrer" target="_blank">https://student-client.readingeggs.com/sample/lesson/3/7</a></p>
+<h3>Trimming the air above a capital letter</h3>
+<p class="mixed-script">Carmen Ansio 把容易被误认成 padding 的那块空隙剖开看了。用 <code>text-box: trim-start cap alphabetic</code>，首行可以按大写高度贴到缩略图顶边，段内行距依然交给 <code>line-height</code>。有英文字母的单行标签可作为试点。中英混排里顺手塞一个带重音的标题和两行中文，看真实字形，再决定是否把这项做成组件变体。 交互图解<a class="source-url" href="https://www.carmenansio.com/articles/text-box-trim/" rel="noopener noreferrer" target="_blank">https://www.carmenansio.com/articles/text-box-trim/</a> · MDN 参考<a class="source-url" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-box" rel="noopener noreferrer" target="_blank">https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-box</a></p>
+<h3>The web is losing its personality</h3>
+<p class="mixed-script">Ahmad Shadeed 拿一家咖啡馆做了个小练习。先写清首页要说什么，再从门店墙面的材质和咖啡包装里取线索，最后把袋口的形状带进首屏。导航和购买动作仍长得像用户熟悉的控件。</p>
+<figure><img alt="Ahmad Shadeed 的 Kahwa 案例，咖啡袋封口的斜边进入首屏轮廓" decoding="async" height="1782" loading="lazy" src="04.png" width="2360"/><figcaption>Ahmad Shadeed 的 Kahwa 案例，咖啡袋封口的斜边进入首屏轮廓</figcaption></figure>
+<p class="mixed-script">设计评审可以问一句，哪一处细节只能来自这家店？品牌名换掉之后如果全页照样成立，那张图还没做到位。 Ahmad Shadeed 原文<a class="source-url" href="https://ishadeed.com/article/web-personality/" rel="noopener noreferrer" target="_blank">https://ishadeed.com/article/web-personality/</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Spark Prove Better</h3>
+<p class="mixed-script">BUCK 和 Colenso BBDO 给新西兰电信 Spark 做的 30 秒短片，Stash 在 12 月 2 日重新刊载。片子先给客厅和沙发上的手机，随后从屏幕切进俯拍微缩街区。约第 8 秒，邮差、纸箱和写着催促语的小标牌把骗局变成能认出来的道具。约第 16 秒，紫色队列横向排开，20 秒左右漩涡把喧闹吸进去，镜头最后回到原处的手机。</p>
+<figure data-film-source="https://vimeo.com/1252218823"><img alt="Spark 成片约第 8 秒，微缩街区用纸箱、制服和告示牌表现伪装" decoding="async" height="720" loading="lazy" src="05.jpg" width="1280"/><figcaption>Spark 成片约第 8 秒，微缩街区用纸箱、制服和告示牌表现伪装</figcaption></figure>
+<p class="mixed-script">这支片的视线安排很准。先用暖光和浅景深把观众安顿在熟悉的街道，再用一列人和一次整场变紫交代拦截发生的位置。产品里做风险提示，可以用一段三帧动效表现「收到 → 拦截 → 去哪里看」，然后以同样文案交出一个静态版本。第一轮评审把声音关掉，看人能不能单靠画面和文字说出发生了什么。 成片｜Vimeo<a class="source-url" href="https://vimeo.com/1252218823" rel="noopener noreferrer" target="_blank">https://vimeo.com/1252218823</a> · BUCK 制作页<a class="source-url" href="https://buck.co/work/spark-prove-better" rel="noopener noreferrer" target="_blank">https://buck.co/work/spark-prove-better</a> · Stash<a class="source-url" href="https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li><strong>BUCK Helps Spark Stop Scammers (Mini and Otherwise)</strong> · Brand film。已升级为今日主卡。 Stash<a class="source-url" href="https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/</a></li>
+<li><strong>Organic Growth: Borrowed Matter</strong> · Procedural CG。Danil Krivoruchko 把旅行中拍下的 682 件物品压进一座珊瑚式雕塑，远处能读轮廓，拉近后还能找到单个物件。做三维档案时可以先定远景的整体形状，再按观察距离露出对象名称和来源。 Stash<a class="source-url" href="https://www.stashmedia.tv/get-lost-in-danil-krivoruchkos-new-organic-growth-borrowed-matter-project/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/get-lost-in-danil-krivoruchkos-new-organic-growth-borrowed-matter-project/</a> · 创作者原片<a class="source-url" href="https://vimeo.com/1247209191" rel="noopener noreferrer" target="_blank">https://vimeo.com/1247209191</a></li>
+<li><strong>Styleframe &amp; V3 Visuals Blend Performance With Perfume In Spec Mercedes Spot</strong> · CG / 制作回看。新片两条之外回看这条已收录概念片的制作记录，可以把它和成片并排查车辆近景与瓶身近景用了哪些相同光位。做跨 SKU 版本时，前期就把固定的灯位和跟材质走的反射设置各存一份。 Stash<a class="source-url" href="https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/</a> · 制作过程<a class="source-url" href="https://vimeo.com/1250646338" rel="noopener noreferrer" target="_blank">https://vimeo.com/1250646338</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Figma 域名规则改动后，待审批的邀请在外部访客和管理员两侧分别怎么显示。</li>
+<li>Vercel 增加第二个域名后的错误提示，以及语音 Playground 里长中文和多说话人转写的表现。</li>
+<li>Stash 盯新发布的品牌片和片头制作记录。Canvas 课件继续看 Safari 与键盘焦点的实测材料。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期已记 Figma 访客域名、Vercel 域名总览、Fish Audio 两款模型、Lab’Oratoire、Canvas 的 HTML 可达路径、CSS text-box 与 Ahmad Shadeed 的咖啡首屏练习。</li>
+<li>动态主卡已记 BUCK《Spark Prove Better》。Stash 已记 Spark、Organic Growth: Borrowed Matter 和《Club Black》的制作回看。Lovable、iPhone 17 Pro、Pictoplasma Berlin 和 UPSIDE Foods 已在上一期覆盖，本期略过。</li>
+</ul>
