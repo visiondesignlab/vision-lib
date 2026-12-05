@@ -1,5 +1,11 @@
 [
   {
+    "volume": 43,
+    "date": "2026-12-05",
+    "headline": "Attach videos to the Figma agent",
+    "intro": "Figma Agent 现在能收 50 MB 以内的 MP4 作为视觉参考，音频还不在输入范围里。Adobe 则让 Premiere Beta 发出请求，由 After Effects Beta 保存合成，再把链接带回剪辑时间线。一个变化发生在给参考时，另一个发生在交接时。做动效可以直接从短片开始聊，交付前还是要把节奏、可改图层和项目依赖逐项验过。"
+  },
+  {
     "volume": 42,
     "date": "2026-12-04",
     "headline": "Carousel Effect",
