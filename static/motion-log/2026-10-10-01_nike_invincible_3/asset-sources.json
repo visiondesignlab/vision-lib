@@ -1,0 +1,65 @@
+[
+  {
+    "sourcePath": "../contact_sheets/01_nike_invincible_3_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/01_nike_invincible_3_selected_keyframes.jpg",
+    "driveFileId": "1HRqNQaU5RmCdpvPVQTECwgYOHIOh_dhU",
+    "size": 224959,
+    "sha256": "786a88c0238d0d0feac2112a1641f287cc991cd31ab72cbe3a946a89310fe91e"
+  },
+  {
+    "sourcePath": "../keyframes/01_nike_invincible_3/K01_00-00-550.jpg",
+    "localPath": "assets/keyframes/K01_00-00-550.jpg",
+    "driveFileId": "1LFL8XeKTlMHe5qy8p4oke4fb_4tIMAuv",
+    "size": 88817,
+    "sha256": "191443df54a4fb1a80ea23942ae1c9d259d6a538979f9008cd87d5ba351f70df"
+  },
+  {
+    "sourcePath": "../keyframes/01_nike_invincible_3/K02_00-03-967.jpg",
+    "localPath": "assets/keyframes/K02_00-03-967.jpg",
+    "driveFileId": "1HJU8WNTVNKFK9-k80T3W3Ltvqjj9KXK3",
+    "size": 53411,
+    "sha256": "97041010317f1a2427dc6be2e906c2bf46a4f49de66283a1585f7afec08c0eab"
+  },
+  {
+    "sourcePath": "../keyframes/01_nike_invincible_3/K03_00-13-633.jpg",
+    "localPath": "assets/keyframes/K03_00-13-633.jpg",
+    "driveFileId": "1p_KFZ1FpYBnFCSQtlFNGs4afVAd8Qy_V",
+    "size": 60709,
+    "sha256": "619351bcfa401773096aa94b984fb1139ef5b1b2d856a44da13cbf831f3dcc62"
+  },
+  {
+    "sourcePath": "../keyframes/01_nike_invincible_3/K04_00-19-633.jpg",
+    "localPath": "assets/keyframes/K04_00-19-633.jpg",
+    "driveFileId": "1bCh3HwsfEAwe4SdwB5tb_xnAvukx8KPU",
+    "size": 146235,
+    "sha256": "c9c8712162063f84a59bcbf65325f9202aa0a4f121cd546ad6753fd4a90cd5bd"
+  },
+  {
+    "sourcePath": "../frames/01_158_17MEDIA.WORK_NIKE.mp4_806506190/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1SQKEHi75gWFFFulisgiQMgzXq6AqTV8d",
+    "size": 81158,
+    "sha256": "ceeeafe44908c0e9d832b0af7704f0b720526c74467b523a137fa024c76e0413"
+  },
+  {
+    "sourcePath": "../frames/01_158_17MEDIA.WORK_NIKE.mp4_806506190/shot_002_00-00-03.967.jpg",
+    "localPath": "assets/frames/shot_002_00-00-03.967.jpg",
+    "driveFileId": "1lhD3eO3HUCXfveI1Qgt1D1AsPpXKDlH_",
+    "size": 47646,
+    "sha256": "e3b9c6ebef066b7c6bc35ff34f8f84b9b32790edeef33ccf6d0c0c657df63d21"
+  },
+  {
+    "sourcePath": "../frames/01_158_17MEDIA.WORK_NIKE.mp4_806506190/shot_003_00-00-13.633.jpg",
+    "localPath": "assets/frames/shot_003_00-00-13.633.jpg",
+    "driveFileId": "15pGMn3rIeuveR0jGGGYn6G38oHlJF482",
+    "size": 54271,
+    "sha256": "cc0d22e1bad58b819ec0c2fe0cb44b51a2008ac6e464ff17d33f2ecd151064ed"
+  },
+  {
+    "sourcePath": "../frames/01_158_17MEDIA.WORK_NIKE.mp4_806506190/shot_004_00-00-19.633.jpg",
+    "localPath": "assets/frames/shot_004_00-00-19.633.jpg",
+    "driveFileId": "1lP3lvSScA1hAir_Gcdwe7l0XV6_kcRWj",
+    "size": 133078,
+    "sha256": "1d136878776c2e1dfa5aa3e984bbd589091b2cb29d3f23f656873d1dddedce5b"
+  }
+]
