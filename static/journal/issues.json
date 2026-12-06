@@ -1,5 +1,11 @@
 [
   {
+    "volume": 44,
+    "date": "2026-12-06",
+    "headline": "Agent-Friendly Comments",
+    "intro": "Framer 让分支评论可以交给 Agent 执行，还能给评论加图、按分支筛选。Chrome 157 的 HTML-in-Canvas 把真实表单画进 Canvas，浏览器仍能处理键盘焦点、查找和翻译。Garcy 的作品集也给可拖拽画廊留了方向键和 Home 键入口。这几件事放在一起，评审可以少问一句「效果像不像」，多问一句「人离开演示里的操作路径，还能不能完成同一件事」。"
+  },
+  {
     "volume": 43,
     "date": "2026-12-05",
     "headline": "Attach videos to the Figma agent",

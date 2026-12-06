@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from media_delivery import excluded_backups
 from scripts.pages_motion_images import optimize_motion_images
+from scripts.pages_journal_images import optimize_journal_images
 PRIVATE = {'discovery', 'revision', 'review_log', 'notes', '_version', 'origin'}
 
 
@@ -77,6 +78,7 @@ def build(output, base):
         return {name for name in names if name in excluded or str((Path(directory) / name).relative_to(ROOT)) in external}
     shutil.copytree(ROOT / 'static', output / 'static', ignore=ignore_backups)
     motion_images = optimize_motion_images(output)
+    journal_images = optimize_journal_images(output)
     for directory in ('media', 'brand_skills'):
         if (ROOT / 'publish' / directory).exists():
             shutil.copytree(ROOT / 'publish' / directory, output / directory)
@@ -132,7 +134,7 @@ def build(output, base):
     if total >= 1024 ** 3:
         raise ValueError(f'Pages output exceeds 1 GiB: {total} bytes')
     report = {'cases': len(cases), 'basePath': base, 'bytes': total, 'routes': len(routes),
-              'motionImages': motion_images}
+              'motionImages': motion_images, 'journalImages': journal_images}
     (output / 'build-info.json').write_text(json.dumps(report, indent=2))
     print(json.dumps(report))
     return report

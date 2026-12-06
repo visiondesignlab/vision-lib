@@ -1,0 +1,499 @@
+[
+  {
+    "sourcePath": "../contact_sheets/05_loop_airport_lounge_content_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/05_loop_airport_lounge_content_selected_keyframes.jpg",
+    "driveFileId": "1FTYSi1ZzxyYMwzNlM6-LvbwHa1sp7M_l",
+    "size": 1207777,
+    "sha256": "0e412bd8016b9a534a40830b3cfdfc0f7b2c6c72ba48e4ae77f9707437ad95bd"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K01_00-00-550.jpg",
+    "localPath": "assets/keyframes/K01_00-00-550.jpg",
+    "driveFileId": "1KAMSQLSqW2UNPzOLOsDzu6eF47dkemuH",
+    "size": 570795,
+    "sha256": "14ed8339ec1ec51a123cec95ce3bc5a95c6c53ebe30279570f7ec50ab801fc95"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K02_00-06-818.jpg",
+    "localPath": "assets/keyframes/K02_00-06-818.jpg",
+    "driveFileId": "1VFbtGTiMi4gZ7eOBiEUUGGwtomg-nlij",
+    "size": 369818,
+    "sha256": "ddecb0f7772f2bb27df6004d194bad6ca029a2e98cb32efd1887e5def88b5ba9"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K03_00-14-884.jpg",
+    "localPath": "assets/keyframes/K03_00-14-884.jpg",
+    "driveFileId": "1PDVylusRdHHmmWC7D7lczecv2O5qV3wl",
+    "size": 400393,
+    "sha256": "1d8d2a9f9d2b8ad3ae8373dc4e58b49201749e69f2810c39e090ed1c096c0c16"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K04_00-23-650.jpg",
+    "localPath": "assets/keyframes/K04_00-23-650.jpg",
+    "driveFileId": "1lMFWHjy_2L5rgahHMlx0rT-ogPDcKCLG",
+    "size": 204870,
+    "sha256": "996fff276a49fb8d936b46834e14fef6c5dc1b9d5d0c48137c368d78e96ed6da"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K05_00-37-646.jpg",
+    "localPath": "assets/keyframes/K05_00-37-646.jpg",
+    "driveFileId": "1pXSNCE-VzINVVSe-OiKexY7lm6np18ye",
+    "size": 194035,
+    "sha256": "bf18691d5c19e70c442d08540481c1f1d63b13806939053610ca5f4ef88036a8"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K06_00-52-073.jpg",
+    "localPath": "assets/keyframes/K06_00-52-073.jpg",
+    "driveFileId": "1bsG2sxBi4EC4pWXxpYuMHWIP26egl4is",
+    "size": 386222,
+    "sha256": "270fedfb222b21b1e7a5c5c5b350ab2f82a8b0075a2d8ce77233d5e5d6f16ea4"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K07_01-08-316.jpg",
+    "localPath": "assets/keyframes/K07_01-08-316.jpg",
+    "driveFileId": "1u1TVLkeDYGJPqwAl9kexhML6eAbRSQuD",
+    "size": 168793,
+    "sha256": "8f9ea3d225df042e1eed515221d6d674f0d2156b38f4a439617776563dec660c"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K08_01-22-283.jpg",
+    "localPath": "assets/keyframes/K08_01-22-283.jpg",
+    "driveFileId": "1yHxNt0UZ2q_Zxx70hy3IR5lf8XIlz5b1",
+    "size": 252570,
+    "sha256": "6ba140917c38a9b5b395eb4f37ec8d7cb073d884d1812508117d462aadc8dea5"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K09_01-38-783.jpg",
+    "localPath": "assets/keyframes/K09_01-38-783.jpg",
+    "driveFileId": "1hRo33g5d2xL34YyQhdeZ2-hZpNFwj836",
+    "size": 98004,
+    "sha256": "3061e1e302c85ff0ea31841f9a579173cd4789a664d05c0a7c42ccd90f27d564"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K10_02-02-350.jpg",
+    "localPath": "assets/keyframes/K10_02-02-350.jpg",
+    "driveFileId": "1a8nhQaP__UH_J9bpjypLQqM57ewvJVpj",
+    "size": 450650,
+    "sha256": "296b33e70f8d0fb5be1377d4bf271ef00e10e9e88fefae0643ae1a22a78dc63c"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K11_02-27-283.jpg",
+    "localPath": "assets/keyframes/K11_02-27-283.jpg",
+    "driveFileId": "1rioQ9v_f0gY8JHdfxhHD19QLOrOCVaW8",
+    "size": 254680,
+    "sha256": "9fcd087f17152ebf6ac5382991162c8f50117f7a88f0089a4956126d28d18984"
+  },
+  {
+    "sourcePath": "../keyframes/05_loop_airport_lounge_content/K12_02-36-450.jpg",
+    "localPath": "assets/keyframes/K12_02-36-450.jpg",
+    "driveFileId": "1Pb-Jbrckk-jS1RtfzP1aBIRys30IQ47d",
+    "size": 111994,
+    "sha256": "445f24c2d34f9893c112da8ce08749a218d8c4d1cd05c2086cea0e976bb3e36a"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "19EkAyG27VE6d3QleleVh57S9bDSQLP4e",
+    "size": 524225,
+    "sha256": "ed9d1d343b9fe82a7f72c308a9d9752daee5498eeba5a56e9ae64c9592ffdede"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_002_00-00-02.444.jpg",
+    "localPath": "assets/frames/shot_002_00-00-02.444.jpg",
+    "driveFileId": "1DDOeYsrPtF1_FO5lZUbzu8n_Exs-sSn7",
+    "size": 163463,
+    "sha256": "476debea489bbfdf10d4295c776b2fa38445718b78b6ea563c18a71836deda36"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_003_00-00-03.586.jpg",
+    "localPath": "assets/frames/shot_003_00-00-03.586.jpg",
+    "driveFileId": "1KMx9nW6fmFmUzriJ_eS5n0CeY0zfxPMp",
+    "size": 67721,
+    "sha256": "f17bb00baba6455efb74461bec085f654739484f23bb23bf38424a7fa9fdfb4b"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_004_00-00-04.550.jpg",
+    "localPath": "assets/frames/shot_004_00-00-04.550.jpg",
+    "driveFileId": "1aHnOXPbRMocoaAWubW1Caz0d1p-8u0Av",
+    "size": 137680,
+    "sha256": "2364199bea6e4b0b4d66f620e20fe4591bcfe68fcab74413d9d837fe5f3d094b"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_005_00-00-06.439.jpg",
+    "localPath": "assets/frames/shot_005_00-00-06.439.jpg",
+    "driveFileId": "1ZEeAqaUKL3w-SIKwBJKDrX4upxZhfX0E",
+    "size": 269785,
+    "sha256": "49785e87268dccc238d4df80c21a6961095e0f1fc8632f55cc22b54105b9947f"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_006_00-00-06.818.jpg",
+    "localPath": "assets/frames/shot_006_00-00-06.818.jpg",
+    "driveFileId": "1FAbROQ0A9_Rp-v6CUMUF8bEKCqVf4Wxw",
+    "size": 340171,
+    "sha256": "9c5acf1b63e5b799060d730d24ab58478aa8a16d093cf6aa1222cc6a1da04218"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_007_00-00-07.206.jpg",
+    "localPath": "assets/frames/shot_007_00-00-07.206.jpg",
+    "driveFileId": "17TAhIiEF6mttrxtkelDXpZ9YNNGdWGSS",
+    "size": 390913,
+    "sha256": "bb5db273a7005c7488ac4e267ebacc4b94d8680516f78b1465bd69cba8ff4e73"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_008_00-00-07.623.jpg",
+    "localPath": "assets/frames/shot_008_00-00-07.623.jpg",
+    "driveFileId": "1TAQnvZNt5GvSl5rdAtxCCowdQgtflXfy",
+    "size": 160082,
+    "sha256": "07f50fc518daff97300c65f1f329c748c3caf625a9b51e6740063165d956c69e"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_009_00-00-08.060.jpg",
+    "localPath": "assets/frames/shot_009_00-00-08.060.jpg",
+    "driveFileId": "1kgHKh32-nAZclY5qXTlIcZrGZa2V7TL_",
+    "size": 87277,
+    "sha256": "f2ae896a35b4b99e515271b6944e4d2c460a491c19f02a25bd6c963bd900cc57"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_010_00-00-08.816.jpg",
+    "localPath": "assets/frames/shot_010_00-00-08.816.jpg",
+    "driveFileId": "1rozIgam1Bx0mCTP2G6D5recBa74rL9uj",
+    "size": 570311,
+    "sha256": "9bdb82ed2f734810a275a48b018631e637ce0db6803a97acf3bbc17787486dfa"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_011_00-00-10.039.jpg",
+    "localPath": "assets/frames/shot_011_00-00-10.039.jpg",
+    "driveFileId": "1gHCLsnqMYX68o3VCSJFSCvh3DISAEpuQ",
+    "size": 201448,
+    "sha256": "d8b0b83ae45b91dbe456cb01ee91cb726d980b95501ba82769a5bffa37f81866"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_012_00-00-10.380.jpg",
+    "localPath": "assets/frames/shot_012_00-00-10.380.jpg",
+    "driveFileId": "1rCtfR8qL1GzqpbsZGIXIafCYqsG6G6VP",
+    "size": 74797,
+    "sha256": "6b94aa784486f603b669fc23c671e48bf4d32de52ba6793c48e4efc4e863a383"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_013_00-00-11.111.jpg",
+    "localPath": "assets/frames/shot_013_00-00-11.111.jpg",
+    "driveFileId": "17COS0rF4sDImk_c2CNX_xo3dVraVM4ds",
+    "size": 135458,
+    "sha256": "d9064b705af199b6675b1a683fb922193979bced78c2c4862b806d91e450036b"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_014_00-00-12.114.jpg",
+    "localPath": "assets/frames/shot_014_00-00-12.114.jpg",
+    "driveFileId": "1iagl9NBiQuLm0sDV-Leh5ELzR3o9Fc58",
+    "size": 52596,
+    "sha256": "9f8d139f15d796e32fcd07fb628199340da9942b8b5a384e6e024dd60c44e86c"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_015_00-00-12.850.jpg",
+    "localPath": "assets/frames/shot_015_00-00-12.850.jpg",
+    "driveFileId": "14HLi3ywSpsFD6rLYWBov0ReAG_vxLL8n",
+    "size": 212526,
+    "sha256": "7f825249e789266cf838c0384dec878551dd77b4889ff09a5b4aacc37194cbf3"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_016_00-00-14.884.jpg",
+    "localPath": "assets/frames/shot_016_00-00-14.884.jpg",
+    "driveFileId": "1kh2o-f-eergYb0PIQWIrpaqvx1uLQ8hT",
+    "size": 365700,
+    "sha256": "8bad29845bef3b9e50f04d6eea7ae52ee48235ad996a0b620b5b6bed7ac48fb5"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_017_00-00-15.972.jpg",
+    "localPath": "assets/frames/shot_017_00-00-15.972.jpg",
+    "driveFileId": "1sgtB3zfD7JYzQdHP6IL3nMaZNZeRkoGV",
+    "size": 296902,
+    "sha256": "502515c2ee87e3a5050f82d6b69e86b332b21a8d3db35f42ae69452cd435ef23"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_018_00-00-17.183.jpg",
+    "localPath": "assets/frames/shot_018_00-00-17.183.jpg",
+    "driveFileId": "14CcbSIOtDKO4qfu-4IGFECnsLWUb_eTk",
+    "size": 152395,
+    "sha256": "b34281a4f97fe03c751500305b9a3c3942534027ca8b606cc760d048231a51b9"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_019_00-00-19.150.jpg",
+    "localPath": "assets/frames/shot_019_00-00-19.150.jpg",
+    "driveFileId": "1J8saFYHny_MMFRNCICHYgDpeyO5T_Pq2",
+    "size": 209493,
+    "sha256": "ba865d631df6ae71b33e943d8d9dc019bcf688c102552ee07c8c22e32412487d"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_020_00-00-20.983.jpg",
+    "localPath": "assets/frames/shot_020_00-00-20.983.jpg",
+    "driveFileId": "1y2ZjzuIQcSbGhcxIHkfCZCkjgqHpA0rF",
+    "size": 369035,
+    "sha256": "20c5c0c0ea9e325eecca734ea8644283b553799851c3cdaf3a6705b759170a6c"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_021_00-00-23.650.jpg",
+    "localPath": "assets/frames/shot_021_00-00-23.650.jpg",
+    "driveFileId": "11xliB4IeACi8AkoTrGrkoAy1tB332awa",
+    "size": 187656,
+    "sha256": "bbeea2e6b9a9eb5e4e15d52540ca55ba679a1f2457ec52b3558bb60158528c81"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_022_00-00-27.783.jpg",
+    "localPath": "assets/frames/shot_022_00-00-27.783.jpg",
+    "driveFileId": "1x3oOYi5sNojFcpLc2hRTkXwbjkGP5lL0",
+    "size": 147596,
+    "sha256": "7afb65c1a1f15be3723e988ddeb37b8a2b6696fe54edc9a7267b34d3e2316579"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_023_00-00-29.783.jpg",
+    "localPath": "assets/frames/shot_023_00-00-29.783.jpg",
+    "driveFileId": "1jn9PKIOHYdTfYd6Z8J2__lOurJJEI-Gq",
+    "size": 158262,
+    "sha256": "9fd721bf559d87c244513704b42e5e6ea6092b5c97456b5d14c5fbcaa889341e"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_024_00-00-34.116.jpg",
+    "localPath": "assets/frames/shot_024_00-00-34.116.jpg",
+    "driveFileId": "1FjzpSrUMgG3iNnW0NZ-TOXRNsOS2M2q2",
+    "size": 222211,
+    "sha256": "64713cc1b703692867b472bb469307487ab550320dc7320e5ce20dc6df60882a"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_025_00-00-36.626.jpg",
+    "localPath": "assets/frames/shot_025_00-00-36.626.jpg",
+    "driveFileId": "1VSiNWLfrKdPvziY7NQwO10jKPIuNYevZ",
+    "size": 220934,
+    "sha256": "4513e0a70365cce65cb4b367935ee315f8af16b3d1a9c33aa9e592d63061cf9f"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_026_00-00-37.646.jpg",
+    "localPath": "assets/frames/shot_026_00-00-37.646.jpg",
+    "driveFileId": "1Ixa5I_Nkym90V4VhNazJ5rGYgKjzxWsY",
+    "size": 176550,
+    "sha256": "c52c875d101558599430af0b6bee886cf18e34f4b918087fe44002c04264472e"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_027_00-00-38.816.jpg",
+    "localPath": "assets/frames/shot_027_00-00-38.816.jpg",
+    "driveFileId": "1hfwuC-p59g6ygOmjsZNT1_gPFyLzkdFF",
+    "size": 200481,
+    "sha256": "f1fce5a37b4c9425e753c9bc6100a3cef865bb21c6808fa2f25630463f8384af"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_028_00-00-41.050.jpg",
+    "localPath": "assets/frames/shot_028_00-00-41.050.jpg",
+    "driveFileId": "1-KZcKNrbCfvduZvH3BKsriHHzhhFWhqh",
+    "size": 202648,
+    "sha256": "e10a860d93a9685204e0a9e79efc48114ba8b6cc4aaa5045e8099a061e0d80b6"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_029_00-00-45.450.jpg",
+    "localPath": "assets/frames/shot_029_00-00-45.450.jpg",
+    "driveFileId": "15Limw2TnwgWEqgF4ehuemKBfauGzDaxe",
+    "size": 224120,
+    "sha256": "e19b2e57f3bf6a700d2341aefc9a570b1f065564a69d14fe95dca641d8322a01"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_030_00-00-48.916.jpg",
+    "localPath": "assets/frames/shot_030_00-00-48.916.jpg",
+    "driveFileId": "1NqqHzQhBx2g6dC_oTHBYBT8zmaFeXN_X",
+    "size": 222977,
+    "sha256": "fb326591508b300ca4c0d06ce6045dc12b0b1aa736fcb03802ac2817d235c1b1"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_031_00-00-52.073.jpg",
+    "localPath": "assets/frames/shot_031_00-00-52.073.jpg",
+    "driveFileId": "1STIV208rKt5nfw6rnLLKlmpDuqMJI7eQ",
+    "size": 354323,
+    "sha256": "85adf2be921b09b78fbe74d84a86cd1f219f380e01571417c8e929a54eff456b"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_032_00-00-53.450.jpg",
+    "localPath": "assets/frames/shot_032_00-00-53.450.jpg",
+    "driveFileId": "1P8CDQzJGMEvsD-h2vXOWCsYe8rAwj3vO",
+    "size": 250045,
+    "sha256": "08d5ce5e1f757129b0483fc263debfb0e60d4579ae7c4ffbb47d6b2693376b61"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_033_00-00-56.716.jpg",
+    "localPath": "assets/frames/shot_033_00-00-56.716.jpg",
+    "driveFileId": "1ve3a_Z0WMIl0zyqzHZhMm7iXgkaUubuk",
+    "size": 193471,
+    "sha256": "43f92886a8566161316a2414479eefeb539313753e369f1b109cbdfa348cb086"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_034_00-01-01.350.jpg",
+    "localPath": "assets/frames/shot_034_00-01-01.350.jpg",
+    "driveFileId": "1Y7Gc1BnFOvDU-uCtP-V51kfy4HB5Oov8",
+    "size": 159445,
+    "sha256": "efc832b552816ab500b1d2eefc94bbb6d0d2890bfc8a78fc3e2cbb7669b33689"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_035_00-01-06.316.jpg",
+    "localPath": "assets/frames/shot_035_00-01-06.316.jpg",
+    "driveFileId": "18idEUo-UA9KJX500CEbAjkE-WuWyd_EI",
+    "size": 179763,
+    "sha256": "864a84bcc2963f9610a80db545b7af1d52262767e17926faa5a20fbeff3b251e"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_036_00-01-08.316.jpg",
+    "localPath": "assets/frames/shot_036_00-01-08.316.jpg",
+    "driveFileId": "1CixOuftxiPlxjwkx9uXDLmSRQtoFczzQ",
+    "size": 152777,
+    "sha256": "629a72c35513db2fb7d864db79d554527c49d65f99609a7a932fcbcf7674ccb0"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_037_00-01-12.516.jpg",
+    "localPath": "assets/frames/shot_037_00-01-12.516.jpg",
+    "driveFileId": "15P-F3Gyt2Soue-EFOe8vjKKfn610p-1B",
+    "size": 181298,
+    "sha256": "f44c4b1778c95c95a47b211065527f9bae62d72e92f59561589df043f59ff522"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_038_00-01-14.216.jpg",
+    "localPath": "assets/frames/shot_038_00-01-14.216.jpg",
+    "driveFileId": "1NH1G_LyFQU25oPWkqsW1ur_nxDMb9VlG",
+    "size": 335720,
+    "sha256": "b6898ca2b0ede2bc4858e3acacb8be76088fdf09a8073d9f08a79ace37bbd462"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_039_00-01-17.783.jpg",
+    "localPath": "assets/frames/shot_039_00-01-17.783.jpg",
+    "driveFileId": "1Pa5OHXEtFXEq6rezO2IKKuB1-08N94Co",
+    "size": 225542,
+    "sha256": "d487df31c8c7c70e45e6d6fed2c169ed77b534d05a1257e8266ee04ffb5cea2c"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_040_00-01-20.116.jpg",
+    "localPath": "assets/frames/shot_040_00-01-20.116.jpg",
+    "driveFileId": "1Vg698sCX9kWLAomIWxzY1YgSd1Gr8B_9",
+    "size": 292553,
+    "sha256": "e1a9f167e327adaadb53fd8c3bf45e6aaaeaccc0f551c4e405ca40215dbf4baf"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_041_00-01-22.283.jpg",
+    "localPath": "assets/frames/shot_041_00-01-22.283.jpg",
+    "driveFileId": "1-8fhVNzBlNgXL1XPheRFPwPrxwyFAH9K",
+    "size": 227988,
+    "sha256": "c887fd3d8203476cfe8ee6bb9f115f1f6796e74d38add9d841d84df5f81b4be8"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_042_00-01-25.816.jpg",
+    "localPath": "assets/frames/shot_042_00-01-25.816.jpg",
+    "driveFileId": "18KCPX64Q704pyz9KNzvi4BUE8TsqrObb",
+    "size": 199090,
+    "sha256": "3c3f74f74bd10c7763dff1d707dc7afb5a472489d1532d6f5f55394e1f444ea2"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_043_00-01-28.383.jpg",
+    "localPath": "assets/frames/shot_043_00-01-28.383.jpg",
+    "driveFileId": "1-tOiV4GCBPQjsG_6cPbjN-m41zV3o4gv",
+    "size": 148255,
+    "sha256": "0bf33174f2856076d7f2c67af5404a91fa41000175427156f444a1e8ef63b5c9"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_044_00-01-30.750.jpg",
+    "localPath": "assets/frames/shot_044_00-01-30.750.jpg",
+    "driveFileId": "1lg9m_gMVbx8j0-jEohgaVOxLEKADZ8Q7",
+    "size": 174225,
+    "sha256": "5ed72d326d743cf470efd723fd909712b33a1b07ea2132c8abf86c4a833976fa"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_045_00-01-35.116.jpg",
+    "localPath": "assets/frames/shot_045_00-01-35.116.jpg",
+    "driveFileId": "1585mEi_yWgEQ0tImVL86d3ZKV21jPYxs",
+    "size": 208429,
+    "sha256": "1b6acdbf2a7f13a0f48619669bab4f9d2e89ca59f353c3e47836490fecf69091"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_046_00-01-38.783.jpg",
+    "localPath": "assets/frames/shot_046_00-01-38.783.jpg",
+    "driveFileId": "1XsQ7L7eJ7b7O4cHxlIow3Guy7UWk9uVU",
+    "size": 86012,
+    "sha256": "1742e8b4c5bf4ba4ac1f7ab4a9ee72809c27a90c16d9ef4df069ee7a6ce25a8e"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_047_00-01-47.716.jpg",
+    "localPath": "assets/frames/shot_047_00-01-47.716.jpg",
+    "driveFileId": "15XojtonQuJ2vfGa1SUEyhvtcWsrbYozx",
+    "size": 162962,
+    "sha256": "638e7dfebfc8d9ac1d46c93117e574dd84a226062f044f75bc2c3b38192e496b"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_048_00-01-52.083.jpg",
+    "localPath": "assets/frames/shot_048_00-01-52.083.jpg",
+    "driveFileId": "1IkHGORfZWHK8J4JhzxG3a8M7kCv6Xu1H",
+    "size": 401710,
+    "sha256": "d7e9cb7e46fd6a0d124300cc06f032ba4c15e3bac60f04152a77c291cb63d4e4"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_049_00-01-57.550.jpg",
+    "localPath": "assets/frames/shot_049_00-01-57.550.jpg",
+    "driveFileId": "1t_1MGqOaPiRo1UCZJB7H8eLMoifQSces",
+    "size": 244952,
+    "sha256": "b78e9a3fc9ed8e8c4d668408c2418c35d148b4dc36c6cdd66d7df5656bf86ca5"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_050_00-01-59.783.jpg",
+    "localPath": "assets/frames/shot_050_00-01-59.783.jpg",
+    "driveFileId": "1C85Bddav0kUqjaSs6kK526b4lk8NEvqd",
+    "size": 405108,
+    "sha256": "b57f0ce626f537139ef4995e531f45185cfb2417f1e5339b8aa7576f816b13dd"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_051_00-02-02.350.jpg",
+    "localPath": "assets/frames/shot_051_00-02-02.350.jpg",
+    "driveFileId": "1gu1NH2LYfHTQGo_xwBMU8PXhSeenBTPN",
+    "size": 415933,
+    "sha256": "41dc8728cd2183bb0178d4cf67c3a9742bdb18d2787e1aa9f32850e9e70915a1"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_052_00-02-10.916.jpg",
+    "localPath": "assets/frames/shot_052_00-02-10.916.jpg",
+    "driveFileId": "18aaojCqeRTbuP6jE1ODVJ4SdhPtBIQ__",
+    "size": 282309,
+    "sha256": "351cc91a95819d5898927f18098e937fed8aa975062abb14cb5c6cf15307bf57"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_053_00-02-15.083.jpg",
+    "localPath": "assets/frames/shot_053_00-02-15.083.jpg",
+    "driveFileId": "1egBd3xGDc7L4sMPozsvJeqVgozYS-Io-",
+    "size": 142091,
+    "sha256": "3d3efb1c09c3f80ba91409279ba91150d86abac3e20de6821afdc113d5cf8b77"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_054_00-02-20.416.jpg",
+    "localPath": "assets/frames/shot_054_00-02-20.416.jpg",
+    "driveFileId": "1Aj4259PE2QvTSHXqcDrdGDDJcBzP3N8B",
+    "size": 292549,
+    "sha256": "660f15ebc9b88e18fc1a602d32deae925d3d7acc3b608f81bfdd0ac7b0ecb350"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_055_00-02-23.150.jpg",
+    "localPath": "assets/frames/shot_055_00-02-23.150.jpg",
+    "driveFileId": "1Cw0je6ypHzRlgtvHLDfuzbby-eyn7J3F",
+    "size": 240588,
+    "sha256": "48c186d85af8dabcc28593fb712bd001cb6d23d5acf36a13d781d2539238c41f"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_056_00-02-27.283.jpg",
+    "localPath": "assets/frames/shot_056_00-02-27.283.jpg",
+    "driveFileId": "1vm3gyVZ-w6C1AsMnD7XEe2CYYEAiNgZ2",
+    "size": 232314,
+    "sha256": "8c6d34293a3cc1581f6b2b41b598be8472aaf19eb9d69bef9b7ab00c9a6bbc23"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_057_00-02-29.616.jpg",
+    "localPath": "assets/frames/shot_057_00-02-29.616.jpg",
+    "driveFileId": "1oAAwj6hzD9-1hln1ygNCiTftyEqfaTYV",
+    "size": 150760,
+    "sha256": "81d522c071d196e3556843a71b3a82a6e6c9bbffa1b74936ec32403b219637cd"
+  },
+  {
+    "sourcePath": "../frames/05_159_18LOOP_AIRPORT_LOUNGE_CONTENT_825190577/shot_058_00-02-36.450.jpg",
+    "localPath": "assets/frames/shot_058_00-02-36.450.jpg",
+    "driveFileId": "10RsiKNw2fWRfKzAHmVeOPJgc6ARebj3t",
+    "size": 99075,
+    "sha256": "6cbe20da7bf1923488b43db223b2a400e946536785f6f950504e44087673c7f6"
+  }
+]

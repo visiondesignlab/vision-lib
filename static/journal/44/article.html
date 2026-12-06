@@ -1,0 +1,62 @@
+
+<header>
+<h1>Vol.44 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-06 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Framer 让分支评论可以交给 Agent 执行，还能给评论加图、按分支筛选。Chrome 157 的 HTML-in-Canvas 把真实表单画进 Canvas，浏览器仍能处理键盘焦点、查找和翻译。Garcy 的作品集也给可拖拽画廊留了方向键和 Home 键入口。这几件事放在一起，评审可以少问一句「效果像不像」，多问一句「人离开演示里的操作路径，还能不能完成同一件事」。</p>
+<h2>● Products</h2>
+<h3>Agent-Friendly Comments</h3>
+<p class="mixed-script">Framer 12 月 2 日把 <strong>Apply with agent</strong> 放进评论入口。官方同时列出 Automations、Slack Agent 和 MCP 客户端支持，以及评论配图、实时同步、分支筛选和合并时随分支迁移。</p>
+<figure><img alt="Framer 官方演示，页面标题旁的评论面板显示 Apply with agent 操作" decoding="async" height="900" loading="lazy" src="01.jpg" width="1600"/><figcaption>Framer 官方演示，页面标题旁的评论面板显示 Apply with agent 操作</figcaption></figure>
+<p class="mixed-script">先拿已经审过的分支试一条「只改这个标题在 390 px 下的换行」就够了。改完对照桌面断点和共享组件，能看出这种入口省掉的是传话还是整轮改稿。还没实测，先不下结论。 Framer 更新说明<a class="source-url" href="https://www.framer.com/updates/agent-friendly-comments" rel="noopener noreferrer" target="_blank">https://www.framer.com/updates/agent-friendly-comments</a></p>
+<h2>● Articles</h2>
+<h3>HTML-in-Canvas</h3>
+<p class="mixed-script">7 月写过 origin trial。12 月 5 日，参与这个 API 的 Chrome DevRel 工程师 Natalia Markoborodova 用一份可操作表单补上了正式版的变化。Chrome 157 可以绘制 Canvas 内的 HTML，示范里的输入框仍接得到 Tab 焦点，也能参与浏览器查找和翻译。跨源图片与 iframe 有绘制限制，视频字幕需要另行提供。</p>
+<figure><img alt="Chrome 官方示范对照真实 HTML 表单和纯绘制表单，左侧输入框可以展开浏览器自动填充" decoding="async" height="535" loading="lazy" src="02.jpg" width="1050"/><figcaption>Chrome 官方示范对照真实 HTML 表单和纯绘制表单，左侧输入框可以展开浏览器自动填充</figcaption></figure>
+<p class="mixed-script">做 WebGL 配置器时，可以先把材质切换做成有语义的表单，再把视觉变形接上去。拿键盘跑一遍选择颜色、看价格、回到上一个选项，再加一次普通 HTML 降级。跨浏览器和读屏组合还没实测，先不下结论。 作者的交互示范<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/5/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/5/</a> · Chrome 157 实现说明<a class="source-url" href="https://developer.chrome.com/blog/html-in-canvas" rel="noopener noreferrer" target="_blank">https://developer.chrome.com/blog/html-in-canvas</a></p>
+<h3>Vercel CDN adds cache bypass rules for frameworks</h3>
+<p class="mixed-script">Vercel 在 12 月 3 日给框架的 Build Output API 加了 <code>afterCacheBypass</code>。规则可根据请求头、缓存响应头或两者组合决定是否绕过缓存，适用范围是预渲染页面。官方的例子很具体：抓取工具只读 HTML，而缓存里缺少元数据，就交给函数重新生成这次响应。做商品分享卡时，缩略图、标题和描述应按实际抓到的 HTML 验收，浏览器截图很难暴露这一类问题。 Vercel Changelog<a class="source-url" href="https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks</a></p>
+<h2>● Case Study</h2>
+<h3>Garcy Studio</h3>
+<p class="mixed-script">Awwwards 12 月 4 日的 Site of the Day。Garcy 把案子铺在可拖动的作品墙上，页面明写了方向键探索和 Home 复位。另一个入口把搜索做成像软盘的小窗口，熟悉快捷键的访客可以直接叫出来。</p>
+<figure><img alt="Garcy Studio 的 3D 作品墙，海报以不同尺度挂在暗色画面里" decoding="async" height="1200" loading="lazy" src="03.png" width="1600"/><figcaption>Garcy Studio 的 3D 作品墙，海报以不同尺度挂在暗色画面里</figcaption></figure>
+<p class="mixed-script">做整屏作品集最容易漏的是复位。镜头飞出去之后，Home 能把人带回熟悉的起点，页面也给目标明确的人留下了搜索。 Garcy Studio<a class="source-url" href="https://www.garcy.studio/" rel="noopener noreferrer" target="_blank">https://www.garcy.studio/</a> · Awwwards 作品与交互元素<a class="source-url" href="https://www.awwwards.com/sites/garcy-studio" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/garcy-studio</a></p>
+<h3>Afterglow</h3>
+<figure><img alt="Afterglow 同一场景的色场画面与显示原图后的界面" decoding="async" height="450" loading="lazy" src="04.jpg" width="1444"/><figcaption>Afterglow 同一场景的色场画面与显示原图后的界面</figcaption></figure>
+<p class="mixed-script">Sania G 把旅行照片化成满屏色场，点击换景，长按看原图，快捷键菜单还列了暂停、显隐与色彩控制。一张照片先交出它的冷暖关系，等人停下来才交出拍摄对象。做材料或饰面选择时，可以借这次序把色相放在第一眼，把纹理放到按住看细节的那一拍。</p>
+<p class="mixed-script">Afterglow 原站<a class="source-url" href="https://afterglow.place/site/" rel="noopener noreferrer" target="_blank">https://afterglow.place/site/</a> · One Page Love 页面记录<a class="source-url" href="https://onepagelove.com/afterglow" rel="noopener noreferrer" target="_blank">https://onepagelove.com/afterglow</a></p>
+<h2>● Design Trends</h2>
+<h3>Backslanted</h3>
+<figure><img alt="Nikita Nelikhov 排版的 Backslanted 样张，多行 Back 展示不同笔画形态" decoding="async" height="1080" loading="lazy" src="05.png" width="1080"/><figcaption>Nikita Nelikhov 排版的 Backslanted 样张，多行 Back 展示不同笔画形态</figcaption></figure>
+<p class="mixed-script">Yury Ostromentsky 用反向倾斜做了一组字形实验。样张里，同一个 Back 换到 Blackletter、Script 或更粗的版本，字腔与笔画接点一起变了。活动大字可以借这个方法让重音向后拽一下，字号缩到导航尺寸时，应先检查几个窄字母是否还能分清。</p>
+<p class="mixed-script">It’s Nice That 设计师访谈与样张<a class="source-url" href="https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126" rel="noopener noreferrer" target="_blank">https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126</a></p>
+<h2>● Resources</h2>
+<h3>UX Research Cheat Sheet</h3>
+<figure><img alt="NN/g 的 UX 研究方法原图，按四个阶段并列映射研究方法和持续性活动" decoding="async" height="1233" loading="lazy" src="06.png" width="800"/><figcaption>NN/g 的 UX 研究方法原图，按四个阶段并列映射研究方法和持续性活动</figcaption></figure>
+<p class="mixed-script">NN/g 这张旧表把研究分到 Discover、Explore、Test、Listen 四个阶段，又把持续性的活动单列出来。评审最常卡在「该做访谈还是可用性测试」，先借这张图说清此刻缺的是问题本身、方案证据还是上线后的行为数据，方法就容易选多了。</p>
+<p class="mixed-script">NN/g 原文与研究方法图<a class="source-url" href="https://www.nngroup.com/articles/ux-research-cheat-sheet/" rel="noopener noreferrer" target="_blank">https://www.nngroup.com/articles/ux-research-cheat-sheet/</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Recchiuti Confections</h3>
+<p class="mixed-script">Manual 的旧包装案例这周重新被翻出来。今天只看作品页中那条约 8 秒的方形动效。浅色卡片以一个尖角抵住黑色台面，先近乎侧面，随着转动才露出完整字标。黑背景把体积交给卡面明暗与接触阴影，极细的字等到卡面向观众打开才有机会被读到。</p>
+<figure><img alt="Manual 原片约 5.8 秒，卡片在黑色底座上以尖角为支点转动" decoding="async" height="1080" loading="lazy" src="07.jpg" width="1080"/><figcaption>Manual 原片约 5.8 秒，卡片在黑色底座上以尖角为支点转动</figcaption></figure>
+<p class="mixed-script">这八秒最能借的是支点。做商品首屏的转面展示，先让卡片始终和台面接触，再靠角度变化交代厚薄。可以先在原型里做侧面、斜面、正面三帧，把信息最完整的一帧交给静态首屏和减弱动态模式，再检查品牌字和行动按钮能否同时被读到。 Manual 作品页内原片<a class="source-url" href="https://manual.studio/work/recchiuti" rel="noopener noreferrer" target="_blank">https://manual.studio/work/recchiuti</a> · 12 月 3 日包装回看<a class="source-url" href="https://abduzeedo.com/packaging-design-recchiuti-confections-manual/" rel="noopener noreferrer" target="_blank">https://abduzeedo.com/packaging-design-recchiuti-confections-manual/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">首页和 API 的最新一篇仍是昨天的《One Little Blade》。今天回看三篇最近刊出的制作记录。</p>
+<ul>
+<li><strong>The Rings of Power Season 3 Main Title Sequence</strong> · 片头 / CG。制作访谈提到，团队用 3D 打印板在实拍里生成液体乱流。做混合素材时可以先把道具的可控参数拍成小样，后期再据此挑选哪些镜头需要换成模拟。 Stash 制作记录<a class="source-url" href="https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/</a> · 制作过程<a class="source-url" href="https://vimeo.com/1252555241" rel="noopener noreferrer" target="_blank">https://vimeo.com/1252555241</a></li>
+<li><strong>Weekend Characters</strong> · 品牌片 / 逐帧动画。团队在动态分镜阶段录了几版配音，再把角色合进拍好的街区。对实拍加动画的项目，角色说完一拍时画面要留多少空间，可以在外拍锁机位之前决定。 Stash 制作访谈<a class="source-url" href="https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/</a> · 成片<a class="source-url" href="https://vimeo.com/1251431109" rel="noopener noreferrer" target="_blank">https://vimeo.com/1251431109</a></li>
+<li><strong>Spark Prove Better</strong> · 品牌片 / 角色动画。BUCK 的项目页把伪装者与防护队员分别展示，邮差和银行职员的职业道具让两种伪装一眼有别。做产品内的安全教育时，可以给不同风险各留一件能认出的道具，让几种情景共用同一套视觉画法。 Stash<a class="source-url" href="https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/buck-helps-spark-stop-scammers-mini-and-otherwise/</a> · BUCK 制作档案<a class="source-url" href="https://buck.co/work/spark-prove-better" rel="noopener noreferrer" target="_blank">https://buck.co/work/spark-prove-better</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Framer 从评论发起的修改在评审分支上能否清楚定位，尤其是共享组件和其他断点。</li>
+<li>HTML-in-Canvas 表单在放大、键盘和读屏下的焦点位置。商品分享卡再看抓取端拿到的真实 HTML。</li>
+<li>继续找能在公开制作方页面播放的产品片，优先有静帧、动态过程或合成说明的项目。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期已记 Framer Agent-Friendly Comments、Chrome 157 HTML-in-Canvas、Vercel 缓存规则、Garcy、Afterglow、Backslanted 与 NN/g 研究方法图。</li>
+<li>动态主卡记 Manual《Recchiuti Confections》方形卡片动效。Stash 本期记《The Rings of Power》实拍道具、《Weekend Characters》分镜配音、《Spark Prove Better》角色区分。</li>
+<li>12 月 5 日的《One Little Blade》、Organic Growth 与 UPSIDE 已覆盖。本期略过昨天的 Figma 视频参考、Adobe 合成交接和 Mockup 更新。</li>
+</ul>
