@@ -172,7 +172,7 @@ async function copyText(text) {
   }
 }
 function initial(s) { s = (s || "").replace(/^@/, ""); return (s[0] || "·").toUpperCase(); }
-function abs(u) { return !u ? "" : /^https?:/.test(u) ? u : location.origin + sitePath(u); }
+function abs(u) { return !u ? "" : new URL(sitePath(u), location.origin).href; }
 function avatarOf(c) {
   const avatar = c.source?.avatar || c.brand_avatar;
   if (!avatar) return "";

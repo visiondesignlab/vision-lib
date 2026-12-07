@@ -13,6 +13,7 @@ import ai_directory
 import cms_content
 import store
 from media_delivery import excluded_backups
+from asset_storage import AssetStorage
 
 
 def references(value):
@@ -35,6 +36,7 @@ def release_cases():
 
 
 def main():
+    storage = AssetStorage(ROOT)
     cases = release_cases()
     if not cases:
         raise SystemExit('No published content; refusing to replace the public snapshot.')
@@ -46,6 +48,9 @@ def main():
     assets = sorted(set(references(cases)))
     for relative in assets:
         source = (ROOT / relative).resolve()
+        public_path = '/' + relative
+        if storage.mapped(public_path) and (not source.exists() or storage.source_matches(public_path, source)):
+            continue
         if not source.is_relative_to(ROOT) or not source.is_file():
             raise ValueError(f'Invalid public asset: {relative}')
         target = staging / relative
@@ -67,6 +72,14 @@ def main():
         shutil.rmtree(output)
     shutil.move(staging, output)
     print(f'Exported {len(cases)} published records, {len(assets)} referenced assets, {len(large)} release assets.')
+    if storage.enabled:
+        # New public media must be verified before a snapshot is releasable.
+        # The private CMS and unpublished/local-only files never enter this build.
+        from scripts.build_pages import build
+        from scripts.sync_oss_assets import sync
+        prepared = ROOT / 'output/oss-preparation'
+        build(prepared, '', prepare_assets=True)
+        sync(prepared)
 
 
 if __name__ == '__main__':

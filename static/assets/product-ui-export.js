@@ -1,7 +1,7 @@
 /* Export geometry is copied from the reviewed Capture V6 demo/Figma layers. */
 export function createScreenshotExporter(data, catalogURL) {
   const sources = new Map(), images = new Map(), renders = new Map();
-  const resolve = path => new URL(path, catalogURL).href;
+  const resolve = path => window.VisionSite.assetURL(new URL(path, catalogURL).href);
   async function source(path) {
     const url = resolve(path);
     if (!sources.has(url)) sources.set(url, fetch(url).then(response => {
@@ -14,6 +14,7 @@ export function createScreenshotExporter(data, catalogURL) {
     const url = resolve(path);
     if (!images.has(url)) images.set(url, new Promise((resolveImage, reject) => {
       const img = new Image();
+      img.crossOrigin = 'anonymous';
       img.onload = () => resolveImage(img);
       img.onerror = () => { images.delete(url); reject(new Error('图片载入失败，请重试。')); };
       img.src = url;

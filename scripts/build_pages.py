@@ -16,6 +16,8 @@ sys.path.insert(0, str(ROOT))
 from media_delivery import excluded_backups
 from scripts.pages_motion_images import optimize_motion_images
 from scripts.pages_journal_images import optimize_journal_images
+from asset_storage import AssetStorage, eligible
+from scripts.check_public_credentials import assert_clean, local_secrets
 PRIVATE = {'discovery', 'revision', 'review_log', 'notes', '_version', 'origin'}
 
 
@@ -35,20 +37,22 @@ def rebase_text(text, base):
     return re.sub(r'(url\([\"\']?)(/(?!/))', lambda m: m[1] + base + m[2], text)
 
 
-def check_media(value, output):
+def check_media(value, output, storage=None):
     if isinstance(value, dict):
         for child in value.values():
-            check_media(child, output)
+            check_media(child, output, storage)
     elif isinstance(value, list):
         for child in value:
-            check_media(child, output)
+            check_media(child, output, storage)
     elif isinstance(value, str) and value.startswith(('/media/', '/brand_skills/')):
+        if storage and storage.mapped(urlsplit(value).path):
+            return
         target = (output / value.lstrip('/')).resolve()
         if not target.is_relative_to(output) or not target.is_file():
             raise ValueError(f'Missing published asset: {value}')
 
 
-def build(output, base):
+def build(output, base, prepare_assets=False, preview_oss=False):
     base = '/' + base.strip('/') if base.strip('/') else ''
     if not re.fullmatch(r'(?:/[A-Za-z0-9._-]+)*', base):
         raise ValueError('Invalid project base path')
@@ -64,6 +68,7 @@ def build(output, base):
     snapshot = json.loads((ROOT / 'publish/cases.json').read_text())
     cases = snapshot['cases']
     ids = set()
+    storage = AssetStorage(ROOT, force=prepare_assets or preview_oss)
     for case in cases:
         if case.get('status') != 'published' or PRIVATE.intersection(case):
             raise ValueError('Snapshot contains non-public content')
@@ -75,16 +80,30 @@ def build(output, base):
     excluded = {'README.md', 'cms.html', '.DS_Store'}
     external = excluded_backups(ROOT)
     def ignore_backups(directory, names):
-        return {name for name in names if name in excluded or str((Path(directory) / name).relative_to(ROOT)) in external}
+        ignored = set()
+        for name in names:
+            source = Path(directory) / name
+            relative = source.relative_to(ROOT).as_posix()
+            public_path = '/' + relative.removeprefix('publish/')
+            if name in excluded or relative in external:
+                ignored.add(name)
+            elif source.is_file() and storage.mapped(public_path):
+                if storage.source_matches(public_path, source):
+                    ignored.add(name)
+                elif not prepare_assets:
+                    raise ValueError(f'Changed asset requires OSS synchronization: {public_path}')
+        return ignored
     shutil.copytree(ROOT / 'static', output / 'static', ignore=ignore_backups)
     motion_images = optimize_motion_images(output)
     journal_images = optimize_journal_images(output)
     for directory in ('media', 'brand_skills'):
         if (ROOT / 'publish' / directory).exists():
-            shutil.copytree(ROOT / 'publish' / directory, output / directory)
-    check_media(cases, output)
+            shutil.copytree(ROOT / 'publish' / directory, output / directory, ignore=ignore_backups)
+    check_media(cases, output, storage)
     for asset in json.loads((ROOT / 'publish/large-assets.json').read_text()):
         if asset['path'] in external:
+            continue
+        if storage.mapped('/' + asset['path']):
             continue
         target = output / asset['path']
         if not target.resolve().is_relative_to(output):
@@ -96,12 +115,18 @@ def build(output, base):
                 shutil.copyfileobj(response, dest)
         if target.stat().st_size != asset['bytes'] or hashlib.sha256(target.read_bytes()).hexdigest() != asset['sha256']:
             raise ValueError(f"Release asset integrity check failed: {asset['name']}")
+    # Rewrite original URLs before adding an optional GitHub project prefix.
+    # Preparation builds only supply new assets; never deploy them.
+    if storage.enabled and not prepare_assets:
+        storage.apply_build(output)
     manifest = output / 'static/assets/viaim/manifest.json'
     manifest.write_text(json.dumps(prefix(json.loads(manifest.read_text()), base), ensure_ascii=False, indent=2))
     for target in (output / 'static').rglob('*'):
         if target.suffix in ('.css', '.html'):
             target.write_text(rebase_text(target.read_text(), base))
     shell = (output / 'static/index.html').read_text()
+    if storage.enabled and not prepare_assets:
+        shell = shell.replace('<script src=', '<script src="' + base + '/static/asset-map.js"></script>\n<script src=', 1)
     intake = os.getenv('VISION_INTAKE_URL','').strip().rstrip('/')
     if intake and (urlsplit(intake).scheme!='https' or not urlsplit(intake).hostname or
                    urlsplit(intake).username or urlsplit(intake).password or urlsplit(intake).query or urlsplit(intake).fragment):
@@ -118,7 +143,8 @@ def build(output, base):
         target.write_text(shell)
     public = output / 'public'
     public.mkdir()
-    (public / 'cases.json').write_text(json.dumps(prefix(snapshot, base), ensure_ascii=False, separators=(',', ':')))
+    public_snapshot = storage.rewrite_data(snapshot) if not prepare_assets else snapshot
+    (public / 'cases.json').write_text(json.dumps(prefix(public_snapshot, base), ensure_ascii=False, separators=(',', ':')))
     catalog = ROOT / 'publish/ai-directory.json'
     if not catalog.exists():
         catalog = ROOT / 'catalog/ai-directory.json'
@@ -130,11 +156,15 @@ def build(output, base):
     manual = output / 'static/README.html'
     manual.write_text(shell)
     (output / '.nojekyll').touch()
+    assert_clean(output.rglob('*'), local_secrets(ROOT))
     total = sum(p.stat().st_size for p in output.rglob('*') if p.is_file())
-    if total >= 1024 ** 3:
+    if total >= 1024 ** 3 and not prepare_assets:
         raise ValueError(f'Pages output exceeds 1 GiB: {total} bytes')
     report = {'cases': len(cases), 'basePath': base, 'bytes': total, 'routes': len(routes),
-              'motionImages': motion_images, 'journalImages': journal_images}
+              'motionImages': motion_images, 'journalImages': journal_images,
+              'assetStorage': 'oss' if storage.enabled and not prepare_assets else 'local',
+              'assetPaths': len(storage.entries) if storage.enabled else 0,
+              'preparationOnly': prepare_assets}
     (output / 'build-info.json').write_text(json.dumps(report, indent=2))
     print(json.dumps(report))
     return report
@@ -144,5 +174,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--output', type=Path, default=ROOT / 'dist')
     parser.add_argument('--base-path', default='')
+    parser.add_argument('--prepare-assets', action='store_true', help='Build new asset payloads only; this output is not publishable')
+    parser.add_argument('--preview-oss', action='store_true', help='Verify the staged OSS mapping before enabling publication')
     args = parser.parse_args()
-    build(args.output, args.base_path)
+    build(args.output, args.base_path, args.prepare_assets, args.preview_oss)

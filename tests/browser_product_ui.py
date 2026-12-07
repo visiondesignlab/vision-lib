@@ -8,8 +8,11 @@ import hashlib
 import io
 import json
 import os
+import subprocess
+import sys
 from pathlib import Path
 from zipfile import ZipFile
+from urllib.parse import unquote, urlsplit
 
 from PIL import Image, ImageChops
 from playwright.sync_api import expect, sync_playwright
@@ -21,9 +24,50 @@ OUTPUT = ROOT / 'output/product-ui-review'
 CATALOG = json.loads((ASSETS / 'catalog.json').read_text())
 
 
+def prepare_sources():
+    """Restore only missing, hash-verified test sources in a fresh checkout.
+
+    Browser assertions stay offline and still compare actual export pixels with
+    the approved originals. These ignored files never return to the Git tree.
+    """
+    sys.path.insert(0, str(ROOT))
+    from asset_storage import AssetStorage
+    storage = AssetStorage(ROOT)
+    sources = [shot for item in CATALOG['items'] for shot in item['locales'].values()]
+    frame = CATALOG['mockup']['frame']
+    frame_public = '/' + (ASSETS / frame).relative_to(ROOT).as_posix()
+    sources.append({'src': frame, 'sha256': storage.entries.get(frame_public, {}).get('sha256')})
+    for shot in sources:
+        path = ASSETS / shot['src']
+        if not path.exists():
+            public = '/' + path.relative_to(ROOT).as_posix()
+            remote = storage.url(public)
+            if remote == public or not shot['sha256']:
+                raise ValueError('Missing approved test image: ' + public)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            temporary = path.with_suffix('.tmp')
+            subprocess.run(['curl', '--fail', '--silent', '--show-error',
+                '--retry', '3', '--retry-all-errors', '--connect-timeout', '10',
+                '--max-time', '60', '--output', str(temporary), remote],
+                check=True, timeout=300)
+            if hashlib.sha256(temporary.read_bytes()).hexdigest() != shot['sha256']:
+                raise ValueError('Test source integrity failed: ' + public)
+            temporary.replace(path)
+        if shot['sha256']:
+            assert hashlib.sha256(path.read_bytes()).hexdigest() == shot['sha256']
+
+
+
 def check(browser, base, width, pages=False):
     context = browser.new_context(viewport={'width': width, 'height': 1000}, accept_downloads=True)
     context.route('https://**/*', lambda route: route.abort())
+    if not pages:
+        # Intercept before the local server redirects unrelated missing assets
+        # to OSS; Playwright does not reroute the next request in a redirect chain.
+        def local_asset(route):
+            path = ROOT / unquote(urlsplit(route.request.url).path).lstrip('/')
+            route.continue_() if path.is_file() else route.abort()
+        context.route('**/static/**', local_asset)
     page = context.new_page()
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
@@ -155,9 +199,7 @@ if __name__ == '__main__':
     parser.add_argument('--pages-url')
     args = parser.parse_args()
     OUTPUT.mkdir(parents=True,exist_ok=True)
-    for item in CATALOG['items']:
-        for shot in item['locales'].values():
-            assert hashlib.sha256((ASSETS / shot['src']).read_bytes()).hexdigest() == shot['sha256']
+    prepare_sources()
     with fixture() as base, sync_playwright() as playwright:
         browser = playwright.chromium.launch(channel=os.getenv('BROWSER_CHANNEL') or None)
         for width in (1440,390):

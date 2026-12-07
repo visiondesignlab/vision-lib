@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "assetBaseUrl": "https://viaim-design.oss-ap-southeast-1.aliyuncs.com",
+  "bucket": "viaim-design",
+  "endpoint": "https://oss-ap-southeast-1.aliyuncs.com",
+  "prefix": "vision-lib/assets/"
+}

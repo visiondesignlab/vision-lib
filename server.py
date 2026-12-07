@@ -172,6 +172,15 @@ class H(BaseHTTPRequestHandler):
                     return self.send_json({"error": "bad path"}, 400)
                 if first in {"media", "brand_skills"} and not self.is_admin() and not cms.public_asset(p):
                     return self.send_json({"error": "not found"}, 404)
+                if not os.path.isfile(target):
+                    from asset_storage import storage_for
+                    remote = storage_for(store.ROOT).url(p)
+                    if remote != p:
+                        self.send_response(307)
+                        self.send_header("Location", remote)
+                        self.send_header("Content-Length", "0")
+                        self.end_headers()
+                        return
                 return self.send_file(target, head)
             # Public pages and the authenticated CMS share one persistent SPA shell.
             return self.send_file(os.path.join(STATIC, "index.html"), head)

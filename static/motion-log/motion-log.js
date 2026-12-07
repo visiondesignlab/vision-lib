@@ -3,7 +3,7 @@ import {mountFrameViewer} from './frame-viewer.js';
 const {path: sitePath, icon} = window.VisionSite;
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link = id => sitePath('/motion-log' + (id ? '?id=' + encodeURIComponent(id) : ''));
-const asset = (id, file) => sitePath('/static/motion-log/' + id + '/' + file);
+const asset = (id, file) => /^https?:\/\//.test(file) ? file : sitePath('/static/motion-log/' + id + '/' + file);
 function autoplayEmbed(embed) {
   const url = new URL(embed);
   url.searchParams.set('autoplay', '1');

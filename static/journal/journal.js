@@ -2,7 +2,7 @@ const {path: sitePath, icon} = window.VisionSite;
 import {mountJournalFilms} from './films.js';
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link = vol => sitePath('/journal' + (vol ? '?vol=' + vol : ''));
-const asset = (vol, file) => sitePath('/static/journal/' + vol + '/' + file);
+const asset = (vol, file) => /^https?:\/\//.test(file) ? file : sitePath('/static/journal/' + vol + '/' + file);
 let catalog;
 
 async function get(url) {

@@ -3,4 +3,5 @@ beautifulsoup4>=4.12,<5
 numpy>=1.26,<3
 yt-dlp>=2025.1.0
 certifi
+requests>=2.32,<3
 markdown-it-py>=3,<5

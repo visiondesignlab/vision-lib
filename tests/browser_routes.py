@@ -7,7 +7,6 @@ import json
 import os
 import re
 from pathlib import Path
-import shutil
 import socket
 import subprocess
 import sys
@@ -15,6 +14,7 @@ import tempfile
 import time
 from contextlib import contextmanager
 from urllib.request import urlopen
+from PIL import Image
 
 from playwright.sync_api import expect, sync_playwright
 
@@ -28,7 +28,8 @@ def fixture():
         directory = Path(d)
         media = directory / "media"
         example = "ambi-2114733804535377947"
-        shutil.copytree(ROOT / "publish/media" / example, media / example)
+        (media / example).mkdir(parents=True)
+        Image.new('RGB', (320, 180), '#c4d8ea').save(media / example / 'thumb.jpg')
         # Public snapshots now stream original-site videos. Keep playback QA
         # independent of those providers and of removed production MP4 files.
         subprocess.run([

@@ -2,10 +2,29 @@
 (() => {
   const config = window.VISION_CONFIG || {};
   const base = (config.basePath || '').replace(/\/$/, '');
+  function assetURL(value, relativeTo = location.href) {
+    if (typeof value !== 'string' || !window.VISION_ASSETS) return value;
+    try {
+      const url = new URL(value, relativeTo);
+      if (url.origin !== location.origin) return value;
+      let key = decodeURIComponent(url.pathname);
+      if (base && key.startsWith(base + '/')) key = key.slice(base.length);
+      const remote = window.VISION_ASSETS[key];
+      return remote ? remote + url.search + url.hash : value;
+    } catch { return value; }
+  }
   function path(value) {
+    const remote = assetURL(value);
+    if (remote !== value) return remote;
     if (!base || typeof value !== 'string' || !value.startsWith('/') || value.startsWith('//')) return value;
     if (value === base || value.startsWith(base + '/') || value.startsWith(base + '?')) return value;
     return base + value;
+  }
+  // Pages serves this shell for old direct asset bookmarks after binaries move.
+  // Ordinary page routes are absent from the asset map and remain unchanged.
+  if (config.staticMode === true && window.VISION_ASSETS) {
+    const migrated = assetURL(location.href);
+    if (migrated !== location.href) location.replace(migrated);
   }
   function routePath(value = location.pathname) {
     if (base && (value === base || value.startsWith(base + '/'))) value = value.slice(base.length);
@@ -45,5 +64,5 @@
     video.removeAttribute('src');
     video.load();
   }
-  window.VisionSite = Object.freeze({path, routePath, icon, emptyState, videoPlayer, releaseVideo, staticMode: config.staticMode === true});
+  window.VisionSite = Object.freeze({path, assetURL, routePath, icon, emptyState, videoPlayer, releaseVideo, staticMode: config.staticMode === true});
 })();

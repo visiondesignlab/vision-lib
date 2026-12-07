@@ -21,6 +21,8 @@ Pages 使用静态 JSON，图片切图和 AI 提示词跳转在浏览器中运�
 
 ## 发布更新
 
+公开媒体外置流程见 [公开资源存储与迁移](asset-storage.md)。只有 `catalog/storage.json` 的 `enabled` 为 `true` 时才使用 OSS；启用后，快照导出会自动同步新增公开媒体并校验。CORS 与远端对象检查未通过时不得切换或发布。
+
 先在本地完成审核，再执行：
 
 ```sh
@@ -29,9 +31,11 @@ python3 scripts/sync_video_sources.py
 python3 scripts/export_pages_snapshot.py
 python3 -m unittest discover -s tests -p 'test_*.py'
 python3 tests/browser_routes.py   # 先安装 Playwright 和 Chromium，见 README
+python3 scripts/verify_oss_assets.py
 python3 scripts/build_pages.py --base-path ''
+python3 scripts/check_public_credentials.py
 git add -u
-git add static scripts tests docs publish catalog .github ai_directory.py media_delivery.py
+git add static scripts tests docs publish catalog .github ai_directory.py media_delivery.py asset_storage.py
 git diff --cached --stat
 git commit -m "Update Vision Lib published content"
 git push origin main
