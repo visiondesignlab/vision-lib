@@ -34,6 +34,17 @@ def eligible(path):
             and Path(path).suffix.lower() in MEDIA)
 
 
+def deferred_group(path):
+    """Article images are rewritten at build time; only legacy bookmarks need a map."""
+    parts = path.split('/')
+    if len(parts) < 5 or parts[1] != 'static' or parts[2] not in ('motion-log', 'journal'):
+        return None
+    # Journal cards construct this one path dynamically for each volume.
+    if parts[2] == 'journal' and parts[-1] == 'cover.webp':
+        return None
+    return parts[2], parts[3]
+
+
 class AssetStorage:
     def __init__(self, root, force=False):
         self.root = Path(root)
@@ -129,10 +140,33 @@ class AssetStorage:
             elif target.suffix in ('.json', '.html', '.css'):
                 parent = posixpath.dirname(path)
                 before = target.read_text()
-                after = (json.dumps(self.rewrite_data(json.loads(before), parent), ensure_ascii=False, separators=(',', ':'))
-                         if target.suffix == '.json' else self.rewrite_text(before, parent))
+                if target.suffix == '.json':
+                    value = json.loads(before)
+                    if path == '/static/motion-log/index.json':
+                        for report in value:
+                            if isinstance(report.get('cover'), str):
+                                report['cover'] = self.url(report['cover'], posixpath.join(parent, report['id']))
+                    after = json.dumps(self.rewrite_data(value, parent), ensure_ascii=False, separators=(',', ':'))
+                else:
+                    after = self.rewrite_text(before, parent)
                 if after != before:
                     target.write_text(after)
         # Small UI sprites and PDF.js runtime resources intentionally remain same-origin.
-        mapping = json.dumps(self.public_map(), ensure_ascii=True, separators=(',', ':'))
-        (output / 'static/asset-map.js').write_text('window.VISION_ASSETS=' + mapping + ';\n')
+        # Keep growing article collections out of the shared bootstrap. Their
+        # HTML/data already contains final URLs; old image bookmarks load one shard.
+        base = self.base + '/vision-lib/assets/'
+        core, groups = {}, {}
+        for path, url in self.public_map().items():
+            group = deferred_group(path)
+            target = core if group is None else groups.setdefault(group, {})
+            target[path] = url.removeprefix(base)
+        mapping = json.dumps(core, ensure_ascii=True, separators=(',', ':'))
+        # Expand the shared prefix once. Values remain absolute URLs, compatible
+        # with existing consumers and with a cached copy of site.js during rollout.
+        script = ('window.VISION_ASSETS=Object.fromEntries(Object.entries(' + mapping +
+                  ').map(([path,key])=>[path,' + json.dumps(base) + '+key]));\n')
+        (output / 'static/asset-map.js').write_text(script)
+        for (section, item), assets in groups.items():
+            target = output / 'static/asset-maps' / section / (item + '.json')
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(json.dumps({'base': base, 'assets': assets}, ensure_ascii=True, separators=(',', ':')))

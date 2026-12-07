@@ -1,7 +1,8 @@
 import {submissionPage,analysisSection} from "./submissions.js";
 import {cloudVideos,showVideoUpload,ownsUpload,removeUpload,editManagedVideo,deleteManagedVideo,cloudAdminSession,cloudAdminLogout} from "./video-library.js";
 /* Vision Lab — vanilla JS SPA */
-(() => {
+(async () => {
+if (window.VisionSite.assetRedirect && await window.VisionSite.assetRedirect) return;
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const app = $("#app"), overlay = $("#overlay");

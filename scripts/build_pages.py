@@ -126,7 +126,14 @@ def build(output, base, prepare_assets=False, preview_oss=False):
             target.write_text(rebase_text(target.read_text(), base))
     shell = (output / 'static/index.html').read_text()
     if storage.enabled and not prepare_assets:
-        shell = shell.replace('<script src=', '<script src="' + base + '/static/asset-map.js"></script>\n<script src=', 1)
+        # Content versions prevent mixed old/new bootstrap files after deployment.
+        for filename in ('site.js', 'app.js'):
+            if '/static/' + filename + '"' not in shell:
+                continue
+            version = hashlib.sha256((output / 'static' / filename).read_bytes()).hexdigest()[:12]
+            shell = shell.replace('/static/' + filename + '"', '/static/' + filename + '?v=' + version + '"')
+        version = hashlib.sha256((output / 'static/asset-map.js').read_bytes()).hexdigest()[:12]
+        shell = shell.replace('<script src=', '<script src="' + base + '/static/asset-map.js?v=' + version + '"></script>\n<script src=', 1)
     intake = os.getenv('VISION_INTAKE_URL','').strip().rstrip('/')
     if intake and (urlsplit(intake).scheme!='https' or not urlsplit(intake).hostname or
                    urlsplit(intake).username or urlsplit(intake).password or urlsplit(intake).query or urlsplit(intake).fragment):

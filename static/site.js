@@ -20,11 +20,29 @@
     if (value === base || value.startsWith(base + '/') || value.startsWith(base + '?')) return value;
     return base + value;
   }
-  // Pages serves this shell for old direct asset bookmarks after binaries move.
-  // Ordinary page routes are absent from the asset map and remain unchanged.
+  // Pages serves this shell for old asset bookmarks. Article image mappings are
+  // fetched only for that legacy URL, never for normal gallery/report navigation.
+  let assetRedirect = null;
   if (config.staticMode === true && window.VISION_ASSETS) {
     const migrated = assetURL(location.href);
-    if (migrated !== location.href) location.replace(migrated);
+    if (migrated !== location.href) {
+      location.replace(migrated);
+      assetRedirect = Promise.resolve(true);
+    } else {
+      try {
+        const url = new URL(location.href);
+        const key = decodeURIComponent(routePath(url.pathname));
+        const group = key.match(/^\/static\/(motion-log|journal)\/([^/]+)\/.+\.(?:jpe?g|png|webp|avif|gif|mp4|webm|mov|mp3|wav|pdf|zip|pptx|otf|ttf|woff2?)$/i);
+        if (group) assetRedirect = fetch(path('/static/asset-maps/' + group[1] + '/' + encodeURIComponent(group[2]) + '.json'))
+          .then(response => response.ok ? response.json() : null)
+          .then(mapping => {
+            const object = mapping?.assets?.[key];
+            if (!object || !mapping.base?.startsWith('https://')) return false;
+            location.replace(mapping.base + object + url.search + url.hash);
+            return true;
+          }).catch(() => false);
+      } catch { /* A malformed/unknown bookmark follows normal route handling. */ }
+    }
   }
   function routePath(value = location.pathname) {
     if (base && (value === base || value.startsWith(base + '/'))) value = value.slice(base.length);
@@ -64,5 +82,5 @@
     video.removeAttribute('src');
     video.load();
   }
-  window.VisionSite = Object.freeze({path, assetURL, routePath, icon, emptyState, videoPlayer, releaseVideo, staticMode: config.staticMode === true});
+  window.VisionSite = Object.freeze({path, assetURL, assetRedirect, routePath, icon, emptyState, videoPlayer, releaseVideo, staticMode: config.staticMode === true});
 })();

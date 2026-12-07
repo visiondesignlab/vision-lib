@@ -116,6 +116,53 @@ global.window={VISION_CONFIG:{staticMode:true},VISION_ASSETS:{'/media/a.png':'ht
 '''+runtime+'''require('node:assert/strict').equal(global.redirected,'https://assets.example.com/a.png');'''
         subprocess.run(['node','-e',script],check=True)
 
+    def test_article_assets_are_rewritten_without_entering_global_map(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            paths = {'/static/motion-log/report/assets/a.jpg': b'frame',
+                     '/static/journal/1/image.png': b'article',
+                     '/static/journal/1/cover.webp': b'cover',
+                     '/media/thumb.png': b'cms'}
+            storage = configure(root, paths)
+            output = root / 'build'
+            report = output / 'static/motion-log/report/report.html'
+            report.parent.mkdir(parents=True)
+            report.write_text('<img src="assets/a.jpg" data-motion-asset="assets/a.jpg">')
+            index = output / 'static/motion-log/index.json'
+            index.write_text('[{"id":"report","cover":"assets/a.jpg"}]')
+            storage.apply_build(output)
+            remote = storage.url('/static/motion-log/report/assets/a.jpg')
+            self.assertEqual(json.loads(index.read_text())[0]['cover'], remote)
+            self.assertEqual(report.read_text(), f'<img src="{remote}" data-motion-asset="{remote}">')
+            runtime = (output / 'static/asset-map.js').read_text()
+            actual = json.loads(subprocess.check_output(['node', '-e',
+                'global.window={};' + runtime + 'console.log(JSON.stringify(window.VISION_ASSETS));'], text=True))
+            self.assertEqual(actual, {p: storage.url(p) for p in paths if p in ('/media/thumb.png', '/static/journal/1/cover.webp')})
+            for section, item, path in [('motion-log', 'report', '/static/motion-log/report/assets/a.jpg'),
+                                        ('journal', '1', '/static/journal/1/image.png')]:
+                shard = json.loads((output / f'static/asset-maps/{section}/{item}.json').read_text())
+                self.assertEqual(shard['base'] + shard['assets'][path], storage.url(path))
+
+    def test_deferred_bookmarks_fetch_only_their_shard_and_preserve_url_suffix(self):
+        runtime = (Path(__file__).resolve().parents[1] / 'static/site.js').read_text()
+        script = '''const assert=require('node:assert/strict');
+global.redirected=null;global.requests=[];
+global.location={origin:'https://design.viaim.cn',pathname:'/vision-lib/static/motion-log/report/a%20b.jpg',href:'https://design.viaim.cn/vision-lib/static/motion-log/report/a%20b.jpg?v=2#frame',replace:u=>global.redirected=u};
+global.window={VISION_CONFIG:{staticMode:true,basePath:'/vision-lib'},VISION_ASSETS:{}};
+global.fetch=async url=>{requests.push(url);return {ok:true,json:async()=>({base:'https://assets.example.com/',assets:{'/static/motion-log/report/a b.jpg':'a.webp'}})};};
+''' + runtime + '''
+window.VisionSite.assetRedirect.then(ok=>{
+assert.equal(ok,true);assert.equal(redirected,'https://assets.example.com/a.webp?v=2#frame');
+assert.deepEqual(requests,['/vision-lib/static/asset-maps/motion-log/report.json']);
+}).catch(error=>{console.error(error);process.exitCode=1;});
+'''
+        subprocess.run(['node', '-e', script], check=True)
+        normal = script[:script.index('global.fetch=')] + '''
+global.location={origin:'https://design.viaim.cn',href:'https://design.viaim.cn/vision-lib/motion-log?id=report'};
+global.fetch=()=>{throw new Error('Normal pages must not fetch legacy maps');};
+''' + runtime + '''assert.equal(window.VisionSite.assetRedirect,null);'''
+        subprocess.run(['node', '-e', normal], check=True)
+
 
 class ExternalBuildTests(unittest.TestCase):
     setUp = page_fixtures.PagesTests.setUp
