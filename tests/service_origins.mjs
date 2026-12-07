@@ -13,6 +13,8 @@ for (const [directory, file, path] of [
     const config = JSON.parse(await readFile(new URL('wrangler.jsonc', root), 'utf8'));
     let code = await readFile(new URL(file, root), 'utf8');
     code = code.replace(/import \{DurableObject\} from ['"]cloudflare:workers['"];?/, 'class DurableObject {}');
+    // Analytics uses the real local Worker contract suite; the origin-only loader needs no DO export.
+    code = code.replace("export {SiteAnalytics} from './analytics.mjs';", '');
     if (directory === 'playground-service') {
       code = code.replace("import catalog from '../static/playground/catalog.json';", 'const catalog={models:[]};')
         .replaceAll("'../static/playground/protocol.js'", JSON.stringify(new URL('../static/playground/protocol.js', import.meta.url).href))

@@ -1,0 +1,9 @@
+{
+  "retentionDays": 90,
+  "events": ["page_view", "download_click", "outbound_click", "copy", "search", "filter", "video_play", "video_complete", "player_open", "upload_start", "upload_complete", "upload_error", "tool_run", "tool_success", "tool_error", "asset_preview", "network_error", "request_timeout", "media_error"],
+  "targets": ["", "download", "prompt", "share", "search", "filter", "native_video", "external_player", "video_library", "video_upload", "submission", "image_slicer", "playground", "brand_assets", "design_assets", "design_files", "preview", "image", "video"],
+  "actions": ["content.create", "content.edit", "content.submit", "content.approve", "content.reject", "content.unpublish", "content.delete", "content.migrate", "directory.update", "submission.create", "submission.review", "submission.sync", "media.upload", "video.upload", "video.edit", "video.delete", "video.withdraw", "account.login", "account.logout", "account.password"],
+  "routes": ["/", "/journal", "/motion-log", "/academy", "/guide", "/submit", "/tools/ai-nav", "/tools/ai-models", "/tools/image-slicer", "/tools/playground", "/assets/brand", "/assets/design", "/assets/files"],
+  "tabs": ["video", "showcase", "graphic", "brand_skill", "skill_repo"],
+  "sections": ["brand-guidelines", "company-intro", "visual-assets", "product-assets", "font-packages", "product-ui"]
+}

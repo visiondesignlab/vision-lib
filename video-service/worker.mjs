@@ -1,4 +1,5 @@
 import {DurableObject} from 'cloudflare:workers';
+export {SiteAnalytics} from './analytics.mjs';
 
 const MAX_FILE = 200 * 1024 * 1024, PART = 8 * 1024 * 1024, COVER = 512 * 1024;
 const CAPACITY = 8 * 1024 ** 3, TTL = 2 * 3600 * 1000;
@@ -48,7 +49,20 @@ export class VideoLibrary extends DurableObject {
     this.sql.exec('CREATE TABLE IF NOT EXISTS limits(bucket TEXT PRIMARY KEY, count INTEGER, expires INTEGER)');
     this.sql.exec('CREATE TABLE IF NOT EXISTS admin_sessions(token TEXT PRIMARY KEY, expires INTEGER, credential TEXT)');
     this.sql.exec('CREATE TABLE IF NOT EXISTS cms_settings(name TEXT PRIMARY KEY, value TEXT)');
+    this.sql.exec('CREATE TABLE IF NOT EXISTS audit_outbox(id TEXT PRIMARY KEY,event TEXT)');
     this.cmsJobs=new Map();this.cmsPoll=null;this.cmsSeen=0;
+  }
+  audit(action,target='',actor='admin') {
+    const event={id:crypto.randomUUID(),at:Date.now(),action,target,actor,source:'cloud'};
+    this.sql.exec('INSERT INTO audit_outbox VALUES(?,?)',event.id,JSON.stringify(event));
+    this.ctx.waitUntil(this.flushAudit().catch(()=>{}));
+    this.ctx.waitUntil((async()=>{const next=await this.ctx.storage.getAlarm();if(!next||next>Date.now()+60000)await this.ctx.storage.setAlarm(Date.now()+60000);})());
+  }
+  async flushAudit() {
+    if(!this.env.ANALYTICS)return;
+    const rows=this.sql.exec('SELECT * FROM audit_outbox LIMIT 20').toArray();if(!rows.length)return;
+    const response=await this.env.ANALYTICS.get(this.env.ANALYTICS.idFromName('site')).fetch(new Request('https://analytics.internal/audit',{method:'POST',body:JSON.stringify({events:rows.map(row=>JSON.parse(row.event))})}));
+    if(response.ok && (await response.json()).ok)for(const row of rows)this.sql.exec('DELETE FROM audit_outbox WHERE id=?',row.id);
   }
   async passwordConfig() {
     const saved=this.sql.exec("SELECT value FROM cms_settings WHERE name='password'").toArray()[0];
@@ -79,12 +93,12 @@ export class VideoLibrary extends DurableObject {
       this.sql.exec('DELETE FROM admin_sessions WHERE expires<?',now);
       const token=crypto.randomUUID()+crypto.randomUUID(),expires=now+12*3600000;
       this.sql.exec('INSERT INTO admin_sessions VALUES(?,?,?)',await sha(token),expires,await sha(JSON.stringify(config)));
-      return json({token,expires});
+      this.audit('account.login');return json({token,expires});
     }
     const session=await this.session(request);if(!session)fail('请先登录管理员账号。',401);
     if(path==='/auth/session' && request.method==='GET')return json({expires:session.expires});
     if(path==='/auth/logout' && request.method==='POST'){
-      this.sql.exec('DELETE FROM admin_sessions WHERE token=?',session.token);return json({ok:true});
+      this.sql.exec('DELETE FROM admin_sessions WHERE token=?',session.token);this.audit('account.logout');return json({ok:true});
     }
     return json({error:'入口不存在。'},404);
   }
@@ -169,7 +183,7 @@ export class VideoLibrary extends DurableObject {
     const admin=path.match(/^\/admin\/videos\/([a-f0-9-]{36})$/);
     if(admin) {
       const row=this.get(admin[1]);if(!row || row.state!=='ready')fail('视频不存在。',404);
-      if(request.method==='DELETE'){await this.remove(row);return json({ok:true});}
+      if(request.method==='DELETE'){await this.remove(row);this.audit('video.delete',row.id);return json({ok:true});}
       if(request.method==='PUT') {
         let body;try{body=await request.json();}catch{fail('提交内容格式有误。');}
         const meta=JSON.parse(row.metadata);
@@ -177,6 +191,7 @@ export class VideoLibrary extends DurableObject {
         Object.assign(meta,{title:field(body.title,160,true),author:field(body.author||'',80),description:field(body.description||'',2000),
           version:(meta.version||1)+1,updated_at:new Date().toISOString()});
         this.sql.exec('UPDATE videos SET metadata=? WHERE id=?',JSON.stringify(meta),row.id);
+        this.audit('video.edit',row.id);
         return json({case:this.case(this.get(row.id),origin)});
       }
       return json({error:'请求方式不支持。'},405);
@@ -212,7 +227,7 @@ export class VideoLibrary extends DurableObject {
     if(!row || !bearer.startsWith('Bearer ') || await sha(bearer.slice(7))!==row.token)fail('上传凭证无效，请重新选择视频。',403);
     const op=match[2];
     if(!op && request.method==='DELETE') {
-      await this.remove(row); return json({ok:true});
+      await this.remove(row);this.audit('video.withdraw',row.id,'contributor');return json({ok:true});
     }
     if(op==='complete' && request.method==='POST' && row.state==='ready')return json({case:this.case(row,origin)});
     if(row.state!=='pending' || row.expires<Date.now())fail('本次上传已失效，请重新上传。',409);
@@ -239,6 +254,7 @@ export class VideoLibrary extends DurableObject {
       if(!object)object=await upload.complete(Object.values(parts).sort((a,b)=>a.partNumber-b.partNumber));
       if(object.size!==row.bytes)fail('视频大小校验失败，请重新上传。',409);
       this.sql.exec("UPDATE videos SET state='ready' WHERE id=?",row.id);
+      this.audit('video.upload',row.id,'contributor');
       return json({case:this.case(this.get(row.id),origin)},201);
     }
     return json({error:'请求方式不支持。'},405);
@@ -253,7 +269,10 @@ export class VideoLibrary extends DurableObject {
       const expired=this.sql.exec("SELECT * FROM videos WHERE state='pending' AND expires<? LIMIT 5",Date.now()).toArray();
       for(const row of expired)await this.remove(row);
       const next=this.sql.exec("SELECT MIN(expires) AS due FROM videos WHERE state='pending'").one().due;
-      if(next)await this.ctx.storage.setAlarm(Math.max(next,Date.now()+60000));
+      await this.flushAudit().catch(()=>{});
+      const pending=this.sql.exec('SELECT COUNT(*) AS n FROM audit_outbox').one().n;
+      const due=Math.min(next||Infinity,pending?Date.now()+60000:Infinity);
+      if(Number.isFinite(due))await this.ctx.storage.setAlarm(Math.max(due,Date.now()+60000));
     });
   }
 }
@@ -274,6 +293,32 @@ export default {
       if(url.pathname.startsWith('/admin/')) {
         const bearer=request.headers.get('Authorization')||'';
         if(env.ADMIN_KEY && bearer.startsWith('Bearer ') && await sha(bearer.slice(7))===await sha(env.ADMIN_KEY))trustedHeaders.set('X-Video-Admin','1');
+      }
+      if(url.pathname==='/events'||url.pathname==='/admin/analytics'||url.pathname==='/admin/analytics/audit') {
+        if(!env.ANALYTICS)fail('数据统计尚未配置。',503);
+        const analytics=env.ANALYTICS.get(env.ANALYTICS.idFromName('site'));
+        if(url.pathname==='/events') {
+          if(request.method!=='POST')fail('请求方式不支持。',405);
+          if(request.headers.get('DNT')==='1'||/bot|crawler|spider/i.test(request.headers.get('User-Agent')||''))return wrap(json({accepted:0},202));
+          const bytes=await bounded(request,16384);
+          try{JSON.parse(new TextDecoder().decode(bytes));}catch{fail('事件格式无效。');}
+          const client=await sha((env.ADMIN_KEY||'')+new Date().toISOString().slice(0,10)+':'+(request.headers.get('CF-Connecting-IP')||'local'));
+          return wrap(await analytics.fetch(new Request('https://analytics.internal/events',{method:'POST',headers:{'X-Analytics-Client':client},body:bytes})));
+        }
+        const master=trustedHeaders.get('X-Video-Admin')==='1';
+        if(url.pathname.endsWith('/audit')) {
+          if(!master)fail('无权写入操作记录。',403);
+          if(request.method!=='POST')fail('请求方式不支持。',405);
+          const bytes=await bounded(request,16384);
+          try{JSON.parse(new TextDecoder().decode(bytes));}catch{fail('事件格式无效。');}
+          return wrap(await analytics.fetch(new Request('https://analytics.internal/audit',{method:'POST',body:bytes})));
+        }
+        if(request.method!=='GET')fail('请求方式不支持。',405);
+        if(!master) {
+          const session=await library.fetch(new Request(url.origin+'/auth/session',{headers:trustedHeaders}));
+          if(!session.ok)return wrap(session);
+        }
+        return wrap(await analytics.fetch(new Request('https://analytics.internal/summary'+url.search)));
       }
       if(!read) {
         const limit=url.pathname==='/admin/cms'?28*1024*1024:url.pathname==='/admin/cms-relay/reply'?8*1024*1024:/\/parts\/\d+$/.test(url.pathname)?PART:url.pathname.endsWith('/cover')?COVER:16384;

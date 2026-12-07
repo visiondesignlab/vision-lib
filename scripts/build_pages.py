@@ -124,10 +124,33 @@ def build(output, base, prepare_assets=False, preview_oss=False):
     for target in (output / 'static').rglob('*'):
         if target.suffix in ('.css', '.html'):
             target.write_text(rebase_text(target.read_text(), base))
+    # Version ES module dependencies too: a fresh app must not import an older CMS module.
+    script_root = (output / 'static').resolve()
+    versions, visiting = {}, set()
+    module_ref = re.compile(r"([\"'])([./][^\"'\n?]*\.m?js)\1")
+    def version_script(target):
+        target = target.resolve()
+        if target in versions:
+            return versions[target]
+        if target in visiting:
+            return hashlib.sha256(target.read_bytes()).hexdigest()[:12]
+        visiting.add(target)
+        def replace_ref(match):
+            value = match.group(2)
+            dependency = (output / value.lstrip('/')).resolve() if value.startswith('/static/') else (target.parent / value).resolve()
+            if not dependency.is_relative_to(script_root) or not dependency.is_file():
+                return match.group(0)
+            return match.group(1) + value + '?v=' + version_script(dependency) + match.group(1)
+        target.write_text(module_ref.sub(replace_ref, target.read_text()))
+        visiting.remove(target)
+        versions[target] = hashlib.sha256(target.read_bytes()).hexdigest()[:12]
+        return versions[target]
+    for script in (output / 'static').rglob('*.js'):
+        version_script(script)
     shell = (output / 'static/index.html').read_text()
     if storage.enabled and not prepare_assets:
         # Content versions prevent mixed old/new bootstrap files after deployment.
-        for filename in ('site.js', 'app.js'):
+        for filename in ('site.js', 'analytics.js', 'app.js', 'cms.css'):
             if '/static/' + filename + '"' not in shell:
                 continue
             version = hashlib.sha256((output / 'static' / filename).read_bytes()).hexdigest()[:12]
@@ -143,7 +166,7 @@ def build(output, base, prepare_assets=False, preview_oss=False):
     (output / 'index.html').write_text(shell)
     (output / '404.html').write_text(shell)
     (output / 'static/index.html').unlink()
-    routes = ['tools/ai-nav', 'tools/ai-models', 'tools/image-slicer', 'tools/playground', 'assets/brand', 'assets/design', 'assets/files', 'review', 'cms', 'cms/team-videos', 'cms/content', 'cms/new', 'cms/settings', 'cms/ai-nav', 'cms/submissions', 'guide', 'submit', 'journal', 'motion-log', 'academy', *('c/' + cid for cid in sorted(ids))]
+    routes = ['tools/ai-nav', 'tools/ai-models', 'tools/image-slicer', 'tools/playground', 'assets/brand', 'assets/design', 'assets/files', 'review', 'cms', 'cms/team-videos', 'cms/analytics', 'cms/content', 'cms/new', 'cms/settings', 'cms/ai-nav', 'cms/submissions', 'guide', 'submit', 'journal', 'motion-log', 'academy', *('c/' + cid for cid in sorted(ids))]
     for route in routes:
         target = output / route / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)

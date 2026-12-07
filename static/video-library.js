@@ -44,6 +44,7 @@ export async function cloudCMSRequest(apiPath,options={}) {
   if(apiPath==='/api/auth/login'){await cloudAdminLogin(JSON.parse(options.body).password);return {csrf:'cloud-session'};}
   if(apiPath==='/api/auth/session'){await cloudAdminSession();return {csrf:'cloud-session'};}
   if(apiPath==='/api/auth/logout'){await cloudAdminLogout();return {ok:true};}
+  if(apiPath.startsWith('/api/admin/analytics?')){const q=new URL(apiPath,location.origin).searchParams;return cloudAdminRequest('/admin/analytics?days='+encodeURIComponent(q.get('days')||'7')+'&page='+encodeURIComponent(q.get('page')||'0'));}
   const session=currentSession();
   if(!session)throw Object.assign(Error('请先登录管理员账号。'),{status:401});
   const payload={path:apiPath,method:options.method||'GET',headers:options.headers||{}};
@@ -176,7 +177,7 @@ export function showVideoUpload({onPublished,onView,files}) {
     }catch(e){if(version===selection)error.textContent=e.message;}
   }
   form.onsubmit=async e=>{
-    e.preventDefault();if(busy||!file||!meta)return;busy=true;error.textContent='';controller=new AbortController();published=false;
+    e.preventDefault();if(busy||!file||!meta)return;window.VisionAnalytics?.track('upload_start','video_upload');busy=true;error.textContent='';controller=new AbortController();published=false;
     const signal=controller.signal;video.pause();form.querySelector('.video-upload-progress').hidden=false;
     const controls=[...form.querySelectorAll('input,textarea,button')];controls.forEach(el=>el.disabled=true);
     const update=(percent,label)=>{progress.value=percent;status.textContent=label;};
@@ -195,12 +196,12 @@ export function showVideoUpload({onPublished,onView,files}) {
       if(cover&&cover.size<=512*1024)await retry(()=>put('/uploads/'+active.id+'/cover',cover,active.token,signal),signal);
       update(99,'正在展示作品…');
       const result=await retry(()=>request('/uploads/'+active.id+'/complete',{method:'POST',token:active.token,body:{},signal}),signal);
-      published=true;saveReceipt(active.id,active.token);onPublished(result.case);resetMedia();
+      published=true;window.VisionAnalytics?.track('upload_complete','video_upload');saveReceipt(active.id,active.token);onPublished(result.case);resetMedia();
       form.innerHTML=`<div class="video-upload-success">${icon('check')}<h3>上传完成</h3><p>「${esc(result.case.title)}」已公开展示，其他人可以直接观看。</p></div><div class="video-upload-actions"><button type="button" class="pill-btn shadow" data-another>继续上传</button><button type="button" class="pill-btn dark" data-view>查看作品 ${icon('forward')}</button></div>`;
       form.querySelector('[data-view]').onclick=()=>{d.close();onView(result.case);};
       form.querySelector('[data-another]').onclick=()=>{d.close();showVideoUpload({onPublished,onView});};
       form.querySelector('[data-view]').focus();
-    }catch(e){if(e.name!=='AbortError'&&d.isConnected){error.textContent=e.message;status.textContent='上传未完成，可以重试。';controls.forEach(el=>el.disabled=false);}}
+    }catch(e){if(e.name!=='AbortError'&&d.isConnected){window.VisionAnalytics?.track('upload_error','video_upload');error.textContent=e.message;status.textContent='上传未完成，可以重试。';controls.forEach(el=>el.disabled=false);}}
     finally{busy=false;}
   };
   if(files?.length)choose(files);

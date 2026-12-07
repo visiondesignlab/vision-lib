@@ -47,11 +47,14 @@ def verify(base, pw, width):
     def cloud(route):
         request=route.request;path=request.url.removeprefix(api);status=200;body={}
         authenticated=state['signed'] and request.headers.get('authorization')=='Bearer temporary-session'
-        if path=='/auth/login':
+        if path=='/events':status=202;body={'accepted':len(request.post_data_json['events'])}
+        elif path=='/auth/login':
             if request.post_data_json['password']=='correct-test-password':
                 state['signed']=True;body={'token':'temporary-session','expires':9999999999999}
             else:status=401;body={'error':'密码不正确，请重新输入。'}
         elif path.startswith(('/auth/','/admin/')) and not authenticated:status=401;body={'error':'请先登录管理员账号。'}
+        elif path.startswith('/admin/analytics?'):
+            status,body=local_api('/api/admin/analytics?source=local&days=7&page=0');body['source']='public'
         elif path=='/auth/session':body={'expires':9999999999999}
         elif path=='/auth/logout':state['signed']=False
         elif path=='/admin/cms':
@@ -80,6 +83,13 @@ def verify(base, pw, width):
     nav=page.locator('.cms-subnav nav')
     for label in ['工作台','全部内容','我的内容','审核队列','团队习作','作品投稿','AI 导航','账号设置']:
         expect(nav.locator('a').filter(has_text=label)).to_be_visible()
+    nav.get_by_text('数据统计',exact=True).click()
+    expect(page.locator('.analytics h1')).to_have_text('数据统计')
+    expect(page.locator('.analytics .stat')).to_have_count(4)
+    assert page.locator('[data-source]').count()==0
+    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+    with page.expect_download() as exported:page.locator('[data-export]').click()
+    assert exported.value.suggested_filename.startswith('vision-analytics-public-')
     nav.get_by_text('全部内容',exact=True).click()
     expect(page.locator('#table')).to_contain_text('QA video')
     page.locator('#table [data-id="qa-4"] .row-actions [data-action="edit"]').click()

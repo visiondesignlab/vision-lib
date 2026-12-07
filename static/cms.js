@@ -5,6 +5,7 @@ import {analysisSection} from './submissions.js';
 import {submissionManager} from './cms-submissions.js';
 import {directoryManager} from './cms-directory.js';
 import {teamVideoManager} from './cms-team-videos.js';
+import {analyticsDashboard} from './cms-analytics.js';
 import {cloudCMSRequest} from './video-library.js';
 export function createCMS({navigate, replaceURL:replaceSiteURL, onContentChange, onCounts, onSessionChange = () => {}}) {
 const replaceURL=url=>replaceSiteURL(url instanceof URL?url:sitePath(url));
@@ -61,7 +62,7 @@ function login(){
 }
 function shell(active, crumb){
   const pending=cases.filter(c=>c.status==='pending').length;
-  root.innerHTML=`<div class="workspace"><header class="cms-subnav"><span class="muted">内容管理</span><nav aria-label="CMS 二级导航">${[['overview','/cms','工作台'],['content','/cms/content','全部内容'],['mine','/cms/content?owner=mine','我的内容'],['review','/cms/content?status=pending','审核队列'],['team-videos','/cms/team-videos','团队习作'],['submissions','/cms/submissions','作品投稿'],['ai-nav','/cms/ai-nav','AI 导航'],['settings','/cms/settings','账号设置']].map(([key,url,title])=>`<a class="chip ${active===key?'on':''}" ${active===key?'aria-current="page"':''} data-nav href="${url}">${title}${key==='review'&&pending?`<span class="n">${pending}</span>`:''}</a>`).join('')}</nav><button class="btn small" id="cms-logout">退出登录</button></header><div class="main" id="main"></div></div>`;
+  root.innerHTML=`<div class="workspace"><header class="cms-subnav"><span class="muted">内容管理</span><nav aria-label="CMS 二级导航">${[['overview','/cms','工作台'],['content','/cms/content','全部内容'],['mine','/cms/content?owner=mine','我的内容'],['review','/cms/content?status=pending','审核队列'],['team-videos','/cms/team-videos','团队习作'],['submissions','/cms/submissions','作品投稿'],['ai-nav','/cms/ai-nav','AI 导航'],['analytics','/cms/analytics','数据统计'],['settings','/cms/settings','账号设置']].map(([key,url,title])=>`<a class="chip ${active===key?'on':''}" ${active===key?'aria-current="page"':''} data-nav href="${url}">${title}${key==='review'&&pending?`<span class="n">${pending}</span>`:''}</a>`).join('')}</nav><button class="btn small" id="cms-logout">退出登录</button></header><div class="main" id="main"></div></div>`;
   $('#cms-logout').onclick=async()=>{if(!leave())return;busy=true;try{await post('/api/auth/logout');dirty=false;login();}catch(err){toast(err.message);}finally{busy=false;}};
 }
 
@@ -79,6 +80,9 @@ async function render(){
   stopTableLoading();window.VisionMenu.closeMenu();const seq=++routeId;
   try{
     const session=await api('/api/auth/session');if(seq!==routeId)return;csrf=session.csrf;onSessionChange(true);
+    if(routePath()==='/cms/analytics'){
+      shell('analytics','数据统计');stopDirectory=analyticsDashboard($('#main'),{api,esc,onUnauthorized:login});return;
+    }
     if(routePath()==='/cms/team-videos'){
       shell('team-videos','团队习作');stopDirectory=teamVideoManager($('#main'),{onChange:onContentChange,onUnauthorized:login});refreshCounts();return;
     }

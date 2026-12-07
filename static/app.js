@@ -166,7 +166,7 @@ function toast(msg, ms = 3200) {
   clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, ms);
 }
 async function copyText(text) {
-  try { await navigator.clipboard.writeText(text); return true; } catch (e) {
+  try { await navigator.clipboard.writeText(text); window.VisionAnalytics?.track('copy','share'); return true; } catch (e) {
     const ta = document.createElement("textarea"); ta.value = text; ta.style.cssText = "position:fixed;opacity:0";
     document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (_) {}
     ta.remove(); return ok;

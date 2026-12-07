@@ -26,7 +26,7 @@ export function submissionPage() {
       id=Array.from(crypto.getRandomValues(new Uint8Array(16)), byte=>byte.toString(16).padStart(2,'0')).join('');
       lastPayload=payload;
     }
-    button.disabled=true; status.textContent='正在提交…';
+    button.disabled=true; status.textContent='正在提交…';window.VisionAnalytics?.track('upload_start','submission');
     try {
       const endpoint = staticMode ? relay.replace(/\/$/,'')+'/submissions' : '/api/submissions';
       const response = await fetch(endpoint, {method:'POST',credentials:'omit',referrerPolicy:'no-referrer',
@@ -34,7 +34,7 @@ export function submissionPage() {
       if (response.status===404) throw Error('投稿接口暂时不可用，请稍后重试。');
       const result = await response.json();
       if (!response.ok || result.receipt!==id) throw Error(result.error || '提交失败');
-      form.hidden=true;
+      window.VisionAnalytics?.track('upload_complete','submission');form.hidden=true;
       const receipt=document.createElement('div');
       receipt.className='submission-form';receipt.setAttribute('role','status');
       receipt.innerHTML='<h2>已收到投稿</h2><p></p><small></small><button type="button" class="pill-btn shadow">再提交一条</button>';
@@ -43,7 +43,7 @@ export function submissionPage() {
       receipt.querySelector('button').onclick=()=>{receipt.remove();form.reset();lastPayload=null;
         status.textContent='';form.hidden=false;form.elements.url.focus();};
       page.append(receipt);
-    } catch (err) {status.textContent=err.message==='Failed to fetch'?'暂时无法连接收件服务，请稍后重试。':err.message;}
+    } catch (err) {window.VisionAnalytics?.track('upload_error','submission');status.textContent=err.message==='Failed to fetch'?'暂时无法连接收件服务，请稍后重试。':err.message;}
     finally {button.disabled=false;}
   };
   return page;

@@ -11,6 +11,7 @@ import cms_migration
 import submissions
 import video_library
 import cms_relay
+import analytics_store
 from cms_upload import upload
 
 STATIC = os.path.join(store.ROOT, "static")
@@ -44,6 +45,11 @@ class H(BaseHTTPRequestHandler):
 
     # ---------------- helpers
     def send_json(self, obj, code=200, headers=None):
+        if self.command in ('POST','PUT') and 200 <= code < 300:
+            try:
+                analytics_store.audit_response(self.command,urlparse(self.path).path,obj,'system' if self.token_admin() else 'admin')
+            except Exception:
+                pass  # A statistics failure cannot turn a completed mutation into an API error.
         b = json.dumps(obj, ensure_ascii=False).encode()
         self.send_response(code)
         self.send_header("Content-Type", "application/json; charset=utf-8")
@@ -193,6 +199,15 @@ class H(BaseHTTPRequestHandler):
             return self.send_json({"error": "server error"}, 500)
 
     def api(self, method, p, q):
+        if p == '/api/analytics/events' and method == 'POST':
+            if not self.same_origin():
+                return self.send_json({'error':'请求来源无效'},403)
+            if self.headers.get('DNT')=='1' or re.search(r'bot|crawler|spider',self.headers.get('User-Agent',''),re.I):
+                return self.send_json({'accepted':0},202)
+            length=int(self.headers.get('Content-Length') or 0)
+            if not 0 < length <= 16384:
+                return self.send_json({'error':'请求内容过大'},413)
+            return self.send_json(analytics_store.receive(json.loads(self.rfile.read(length)),self.client_address[0]),202)
         if re.match(r"^/api/cases/[\w.-]+/breakdown/?$", p):
             return self.send_json({"error": "在线拉片已取消，请在案例详情中选择自己的 AI 工具", "code": "online_breakdown_removed"}, 410)
         if p == "/api/submissions" and method == "POST":
@@ -228,6 +243,12 @@ class H(BaseHTTPRequestHandler):
                 return self.send_json({"error": "请先登录内容管理平台"}, 401)
             if method != "GET" and not self.mutation_allowed():
                 return self.send_json({"error": "会话校验失败，请刷新后重试"}, 403)
+            if p == '/api/admin/analytics' and method == 'GET':
+                days=int((q.get('days') or ['7'])[0]);days=days if days in (1,7,30,90) else 7
+                page=min(10000,max(0,int((q.get('page') or ['0'])[0])))
+                if (q.get('source') or ['public'])[0]=='local':
+                    return self.send_json(analytics_store.summary(days,page))
+                return self.send_json(video_library.cloud_request(f'/admin/analytics?days={days}&page={page}'))
             community = re.fullmatch(r"/api/admin/community-videos/([a-f0-9-]{36})(?:/(delete))?", p)
             if community and ((method == 'PUT' and not community[2]) or (method == 'POST' and community[2])):
                 return self.send_json(video_library.change(community[1], community[2] or 'edit', self.body()))
@@ -300,6 +321,7 @@ def main():
     with SiteServer((a.host, a.port), H) as server:
         submissions.start()
         cms_relay.start(a.port)
+        analytics_store.start()
         server.serve_forever()
 
 

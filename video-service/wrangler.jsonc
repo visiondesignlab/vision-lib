@@ -3,9 +3,43 @@
   "account_id": "3965f240830d69b74732b49919490c94",
   "main": "worker.mjs",
   "compatibility_date": "2026-11-01",
-  "r2_buckets": [{"binding": "VIDEOS", "bucket_name": "vision-lab-videos"}],
-  "durable_objects": {"bindings": [{"name": "LIBRARY", "class_name": "VideoLibrary"}]},
-  "migrations": [{"tag": "v1", "new_sqlite_classes": ["VideoLibrary"]}],
-  "vars": {"SITE_ORIGIN": "https://design.viaim.cn", "ADDITIONAL_SITE_ORIGINS": "https://visiondesignlab.github.io"},
-  "observability": {"enabled": false}
+  "r2_buckets": [
+    {
+      "binding": "VIDEOS",
+      "bucket_name": "vision-lab-videos"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "LIBRARY",
+        "class_name": "VideoLibrary"
+      },
+      {
+        "name": "ANALYTICS",
+        "class_name": "SiteAnalytics"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "VideoLibrary"
+      ]
+    },
+    {
+      "tag": "v2",
+      "new_sqlite_classes": [
+        "SiteAnalytics"
+      ]
+    }
+  ],
+  "vars": {
+    "SITE_ORIGIN": "https://design.viaim.cn",
+    "ADDITIONAL_SITE_ORIGINS": "https://visiondesignlab.github.io"
+  },
+  "observability": {
+    "enabled": false
+  }
 }

@@ -76,9 +76,10 @@ export async function createPlayground({notify}){
     const count=model().settings.batchSize?1:batch;busy=true;error();updateConnection();$('.pg-submit').textContent='正在提交…';
     try{
       await Promise.all(Array.from({length:count},async()=>{
+        window.VisionAnalytics?.track('tool_run','playground');
         const record={id:uid(),plane:structuredClone(plane),kind:surface,model:model().label,created:Date.now(),status:'submitting',outputs:[],favorite:false};records.unshift(record);saveRecords();renderGallery();
         try{const result=await api.request('/generate',{plane,clientId:record.id});record.requestId=result.requestId;record.status=result.status==='completed'?'queued':result.status;record.pollStart=Date.now();}
-        catch(e){record.status='failed';record.error=e.message;}
+        catch(e){record.status='failed';record.error=e.message;window.VisionAnalytics?.track('tool_error','playground');}
         saveRecords();renderGallery();
       }));
     }finally{busy=false;updateConnection();$('.pg-submit').innerHTML='生成 '+icon('forward');schedule();}
@@ -99,6 +100,7 @@ export async function createPlayground({notify}){
             r.outputs=[...(result.images||[]).map(i=>({url:publicURL(i.url),kind:'image'})),...(result.video?.url?[{url:publicURL(result.video.url),kind:'video'}]:[])].filter(o=>o.url);
             if(!r.outputs.length){r.status='failed';r.error='服务已完成，但没有返回可用媒体地址，请在原站核对。';}
           }else if(['failed','nsfw','canceled'].includes(r.status))r.error=typeof result.error==='string'?result.error:names[r.status];
+          if(!r.analyticsReported&&['completed','failed','nsfw','canceled'].includes(r.status)){r.analyticsReported=true;window.VisionAnalytics?.track(r.status==='completed'?'tool_success':'tool_error','playground');}
         }
       }
       saveRecords();renderGallery();
@@ -138,7 +140,7 @@ export async function createPlayground({notify}){
   function reuse(r){modelId=r.plane.model;surface=r.kind;prompt=r.plane.prompt.text;settingsByModel[modelId]=structuredClone(r.plane.settings);media=structuredClone(r.plane.media);saveDraft();closeDialog();renderComposer();$('textarea').focus();$('textarea').scrollIntoView({block:'center'});}
   async function download(output){
     const r=await fetch(output.url,{credentials:'omit',signal:AbortSignal.timeout(60000)});if(!r.ok)throw Error('原站未允许下载，请使用原文件链接');
-    const blob=await r.blob(),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='vision-'+Date.now()+'.'+(blob.type.split('/')[1]?.split(';')[0]||(output.kind==='video'?'mp4':'png'));a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
+    const blob=await r.blob(),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='vision-'+Date.now()+'.'+(blob.type.split('/')[1]?.split(';')[0]||(output.kind==='video'?'mp4':'png'));window.VisionAnalytics?.track('download_click','playground');a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
   }
   async function bulk(action){
     if(action==='all'){selected=new Set(galleryRows().map(r=>r.id));renderGallery();return;}

@@ -29,6 +29,8 @@ def verify(base, pw, width):
             return
         if path == '/videos':
             body = {'cases': [case] if state['ready'] else []}
+        elif path == '/events':
+            body = {'ok': True}
         elif path == '/uploads':
             assert req.post_data_json['title'] == 'Upload QA'
             body = {'id': uid, 'token': 'qa-token', 'partBytes': 8 * 1024 * 1024}

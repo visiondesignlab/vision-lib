@@ -882,6 +882,7 @@ sliceBtn.addEventListener("click", async () => {
   }
   resetView();
   setBusy(true);
+  window.VisionAnalytics?.track('tool_run','image_slicer');
   setStatus(`处理中：共 ${files.length} 张图片...`);
 
   try {
@@ -932,10 +933,12 @@ sliceBtn.addEventListener("click", async () => {
       manualCuts === null
         ? `按最大 ${chunkWidth}x${chunkHeight}px 自动切片`
         : `按 ${files.length} 张图片各自的定点切线裁切，分段高度不超过 ${chunkHeight}px，每张最大宽度 ${chunkWidth}px`;
+    window.VisionAnalytics?.track('tool_success','image_slicer');
     setStatus(`完成：共切出 ${allSlices.length} 张切片（${resizeText}；${modeText}）。`);
   } catch (error) {
     downloadZipBtn.disabled = allSlices.length === 0;
     syncResultSummary();
+    window.VisionAnalytics?.track('tool_error','image_slicer');
     setStatus(`处理失败：${error.message || "未知错误"}${allSlices.length ? "；已完成的切片仍可下载。" : ""}`);
   } finally {
     setBusy(false);
