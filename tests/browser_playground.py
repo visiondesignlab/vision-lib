@@ -4,7 +4,7 @@ import json
 import os
 from urllib.parse import urlsplit
 from playwright.sync_api import expect, sync_playwright
-from browser_routes import fixture
+from browser_routes import fixture, offline_static_assets
 PNG=base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jWZkAAAAASUVORK5CYII=')
 
 def check(browser,base,width):
@@ -31,6 +31,7 @@ def check(browser,base,width):
         else:raise AssertionError(path)
         r.fulfill(json=result,headers=headers)
     context.route('https://**/*',lambda r:r.abort())
+    offline_static_assets(context)
     context.route('**/static/playground/config.json',lambda r:r.fulfill(json={'apiUrl':'https://playground.fixture'}))
     context.route('https://playground.fixture/**',route)
     context.route('https://media.fixture/**',lambda r:r.fulfill(body=PNG,content_type='image/png',headers={'Access-Control-Allow-Origin':'*'}))

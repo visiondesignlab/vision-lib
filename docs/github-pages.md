@@ -50,6 +50,8 @@ python3 scripts/build_pages.py --output output/pages-domain-preview --base-path 
 python3 -m http.server 8792 --bind 127.0.0.1 --directory output/pages-domain-preview
 ```
 
+需要与线上构建逐字节比对时，使用相同的 `VISION_INTAKE_URL`（GitHub 仓库变量，公开的投稿接口地址）；它不属于 OSS 凭据。
+
 打开 `http://127.0.0.1:8792/`。每条已发布详情、切图与品牌资产均生成独立入口文件，可刷新或直接分享。需要验证旧项目子目录部署时，仍可显式使用 `--base-path /vision-lib`。
 
 构建会检查发布状态、内部字段、素材校验和及 1 GiB 体积上限。PDF 和在线来源视频不占 Pages 文件容量；无在线来源的本地上传附件仍计入体积，不应删除容量校验。

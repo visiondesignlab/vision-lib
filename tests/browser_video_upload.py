@@ -6,7 +6,7 @@ import tempfile
 from urllib.request import urlopen
 
 from playwright.sync_api import expect, sync_playwright
-from browser_routes import fixture, PASSWORD
+from browser_routes import fixture, PASSWORD, offline_static_assets
 
 
 def verify(base, pw, width):
@@ -49,6 +49,7 @@ def verify(base, pw, width):
     def context():
         ctx = browser.new_context(viewport={'width': width, 'height': 900})
         ctx.route('https://**/*', lambda r: r.abort())
+        offline_static_assets(ctx)
         ctx.route(api + '/**', handle)
         ctx.route('**/static/video-library-config.json', lambda r: r.fulfill(
             content_type='application/json', body=json.dumps({'apiUrl': api})))

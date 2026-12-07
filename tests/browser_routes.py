@@ -14,6 +14,7 @@ import tempfile
 import time
 from contextlib import contextmanager
 from urllib.request import urlopen
+from urllib.parse import unquote, urlsplit
 from PIL import Image
 
 from playwright.sync_api import expect, sync_playwright
@@ -22,8 +23,44 @@ ROOT = Path(__file__).resolve().parents[1]
 PASSWORD = "qa-browser-password-12345"  # only used in the disposable test store
 
 
+def offline_static_assets(context):
+    """Stop missing fixture images before the server redirects them to OSS."""
+    def local_asset(route):
+        path = ROOT / unquote(urlsplit(route.request.url).path).lstrip('/')
+        route.continue_() if path.is_file() else route.abort()
+    context.route('**/static/**', local_asset)
+
+
+def restore_public_asset(path, expected=None):
+    """Restore a missing regression-test source using anonymous, verified reads."""
+    import hashlib
+    sys.path.insert(0, str(ROOT))
+    from asset_storage import AssetStorage
+    path = Path(path)
+    if not path.is_file():
+        storage = AssetStorage(ROOT)
+        public = '/' + path.relative_to(ROOT).as_posix()
+        remote = storage.url(public)
+        expected = expected or storage.entries.get(public, {}).get('sha256')
+        if remote == public or not expected:
+            raise ValueError('Missing approved test asset: ' + public)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        temporary = path.with_suffix('.tmp')
+        subprocess.run(['curl', '--fail', '--silent', '--show-error',
+            '--retry', '3', '--retry-all-errors', '--connect-timeout', '10',
+            '--max-time', '60', '--output', str(temporary), remote],
+            check=True, timeout=300)
+        if hashlib.sha256(temporary.read_bytes()).hexdigest() != expected:
+            raise ValueError('Test source integrity failed: ' + public)
+        temporary.replace(path)
+    if expected:
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == expected
+
+
 @contextmanager
 def fixture():
+    for item in json.loads((ROOT / 'static/academy/catalog.json').read_text()):
+        restore_public_asset(ROOT / item['icon'].lstrip('/'))
     with tempfile.TemporaryDirectory(prefix="vision-lab-qa-") as d:
         directory = Path(d)
         media = directory / "media"
@@ -186,6 +223,7 @@ def verify(base, pw, width):
     errors = []
     with browser.new_context(viewport={"width": width, "height": 900}) as ctx:
         ctx.route("https://**/*", lambda route: route.abort())
+        offline_static_assets(ctx)
         # Exercise the online player lifecycle without a live provider/network dependency.
         ctx.route("https://www.youtube.com/iframe_api", lambda route: route.fulfill(content_type="application/javascript", body="""
           window.YT={Player:class {

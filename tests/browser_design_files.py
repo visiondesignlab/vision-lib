@@ -5,7 +5,7 @@ import base64
 from pathlib import Path
 
 from playwright.sync_api import expect, sync_playwright
-from browser_routes import fixture
+from browser_routes import fixture, offline_static_assets
 
 ROOT = Path(__file__).resolve().parents[1]
 catalog = json.loads((ROOT / 'static/design-files/catalog.json').read_text())
@@ -125,6 +125,7 @@ if __name__ == '__main__':
         browser = playwright.chromium.launch(channel=os.environ.get('BROWSER_CHANNEL') or None, headless=True)
         for width in [1440, 390]:
             page = browser.new_page()
+            offline_static_assets(page.context)
             errors = []
             page.on('pageerror', lambda error: errors.append(str(error)))
             exercise(page, base, width)
