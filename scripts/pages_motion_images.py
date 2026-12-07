@@ -23,7 +23,7 @@ def optimize_motion_images(output):
         with Image.open(io.BytesIO(original)) as image:
             buffer = io.BytesIO()
             options = {key: image.info[key] for key in ('icc_profile', 'exif') if image.info.get(key)}
-            image.save(buffer, 'WEBP', quality=90, method=4, **options)
+            image.save(buffer, 'WEBP', quality=90, method=6, **options)
             encoded = buffer.getvalue()
             if len(encoded) >= len(original) * .95:
                 return None
@@ -78,4 +78,4 @@ def optimize_motion_images(output):
                                  sha256=change['sha256'])
             provenance.write_text(json.dumps(assets, ensure_ascii=False, indent=2) + '\n')
     return {'converted': len(converted), 'savedBytes': sum(x['before']-x['after'] for x in converted),
-            'format': 'webp', 'quality': 90, 'dimensions': 'original'}
+            'format': 'webp', 'quality': 90, 'method': 6, 'dimensions': 'original'}

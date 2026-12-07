@@ -6968,6 +6968,274 @@
     "externalAttachments": 6
   },
   {
+    "id": "2026-10-10-08_mezmo_brand_film",
+    "title": "Mezmo — Brand Film",
+    "date": "2026-10-10",
+    "intro": "把日志与遥测数据画成一个会伸缩、分流和校准的机械花园，让复杂数据基础设施变得可读且有节奏。",
+    "brand": "Mezmo",
+    "creator": "Champ Panupong Techawongthawon",
+    "duration": "01:07.136",
+    "spec": "3840×2160 / h264 / 24/1 fps",
+    "cover": "assets/keyframes/K01_00-00-550.jpg",
+    "embed": "https://player.vimeo.com/video/843630778?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-explainers/",
+    "reportSource": "https://docs.google.com/document/d/1Y4jDfCx4IgSfJ-ey88eNh76_k7rvmYNk/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1Y4jDfCx4IgSfJ-ey88eNh76_k7rvmYNk",
+    "sha256": "4ba3d91a0e431b6ec5111842014f40607d990875d94a18d929efddaa1d905fda",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 10,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(10 张,按内容需要选取)"
+      },
+      {
+        "id": "section-17",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-18",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-24",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-25",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-26",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-27",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 17,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-10-09_deepmind_muzero",
+    "title": "Google DeepMind — MuZero",
+    "date": "2026-10-10",
+    "intro": "用棋子、像素游戏与奖励轨迹把 MuZero 的学习过程变成一连串可进入的影响故事，而不是一张算法公式。",
+    "brand": "Google DeepMind",
+    "creator": "Art&Graft",
+    "duration": "01:50.059",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-00-550.jpg",
+    "embed": "https://player.vimeo.com/video/862179392?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-explainers/",
+    "reportSource": "https://docs.google.com/document/d/1OGwggkPBVYs0YMby5Djpl--A8qj6brfi/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1OGwggkPBVYs0YMby5Djpl--A8qj6brfi",
+    "sha256": "75ed4b7401c67909333a004c9feb2b54e283871e277429d3d17b1156f7f6084e",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 11,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(11 张,按内容需要选取)"
+      },
+      {
+        "id": "section-18",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-19",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-25",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-26",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-27",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-28",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 22,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-10-10_frontify_brand_film",
+    "title": "Frontify — Brand Film",
+    "date": "2026-10-10",
+    "intro": "把品牌规范、字体、资产和团队协作从静态页面释放成一个围绕用户旋转的三维工作空间。",
+    "brand": "Frontify",
+    "creator": "weareseventeen",
+    "duration": "01:25.077",
+    "spec": "1920×1080 / h264 / 30/1 fps",
+    "cover": "assets/keyframes/K01_00-00-550.jpg",
+    "embed": "https://player.vimeo.com/video/882046914?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-explainers/",
+    "reportSource": "https://docs.google.com/document/d/1RVuP8tTqWpo1WiPynwVC0ajtTk0JjHqp/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1RVuP8tTqWpo1WiPynwVC0ajtTk0JjHqp",
+    "sha256": "acd6d51366f740e9d8f6389eba45df913995415d4744d5190beaf8d353d3272d",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 11,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(11 张,按内容需要选取)"
+      },
+      {
+        "id": "section-18",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-19",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-25",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-26",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-27",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-28",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 17,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-09-01_tumblehead_freelance",
+    "title": "Tumblehead — Freelance",
+    "date": "2026-10-09",
+    "intro": "把一位小人物在幻想王国里的连续奔波拍成高速角色喜剧，让‘接任务、闯关、再出发’成为自由职业状态的视觉隐喻。",
+    "brand": "Tumblehead",
+    "creator": "Tumblehead",
+    "duration": "02:40.405",
+    "spec": "2580×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-02-030.jpg",
+    "embed": "https://player.vimeo.com/video/1081605036?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2025-short-films/",
+    "reportSource": "https://docs.google.com/document/d/1N2_8Qbfmaf2qLghzKS6j19ehWQ4X29nd/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1N2_8Qbfmaf2qLghzKS6j19ehWQ4X29nd",
+    "sha256": "853cceb2eb09f0e31538b90da77d464e52cf23facacfad792793da5f0fc56902",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 12,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(12 张,按内容需要选取)"
+      },
+      {
+        "id": "section-19",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-20",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-26",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-27",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-28",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-29",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 61,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-06-01_alo_handbags",
     "title": "Alo Handbags — Tendril",
     "date": "2026-10-06",

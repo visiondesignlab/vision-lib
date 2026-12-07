@@ -1,0 +1,198 @@
+[
+  {
+    "sourcePath": "../contact_sheets/08_mezmo_brand_film_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/08_mezmo_brand_film_selected_keyframes.jpg",
+    "driveFileId": "1NI0bXlvH06NP_ofw_Imn-5iu4caMLHhG",
+    "size": 740914,
+    "sha256": "0acd17ea93b76b4b48c5a353c2fb655cb649d146d1ea2f11b8615d2a7ed9384e"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K01_00-00-550.jpg",
+    "localPath": "assets/keyframes/K01_00-00-550.jpg",
+    "driveFileId": "1vNMo8S2HWVVVZt-9b_4j75gHDt_Cb-xY",
+    "size": 74732,
+    "sha256": "5ca1b1ee1e6543c0ea44516b316ffde4c988d0bbaa8237c6ddbd6e4c94f4c241"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K02_00-18-758.jpg",
+    "localPath": "assets/keyframes/K02_00-18-758.jpg",
+    "driveFileId": "1fvmLWmky9agkz2X5EKkUjBz8GXBhbJDv",
+    "size": 407932,
+    "sha256": "9e0f8d13fcc8feb56af72535bbb39fbb28cba7f8339abb018f9014b9b92c29e6"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K03_00-26-342.jpg",
+    "localPath": "assets/keyframes/K03_00-26-342.jpg",
+    "driveFileId": "1w5GiTUBuAQudITqJLLXChqnk-wrfza7U",
+    "size": 259856,
+    "sha256": "421cc4946d8d758ce78bedfc64ea7961e0eb4eaf5a045c3d7ac4d0ddc9268bab"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K04_00-33-050.jpg",
+    "localPath": "assets/keyframes/K04_00-33-050.jpg",
+    "driveFileId": "1GDI5EM56NLUK3WiVs4B-vjlKj90eWWwb",
+    "size": 355928,
+    "sha256": "2650b656938132a8ee4592c12ecde68c2e4fe7dfca953fb0b92c3b4d99b6ed19"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K05_00-38-142.jpg",
+    "localPath": "assets/keyframes/K05_00-38-142.jpg",
+    "driveFileId": "1PoNu39WO1o7HJ0giLqjkccg1cM7AczkN",
+    "size": 223608,
+    "sha256": "644fc578b47640b03d26e7c17a08db696d976d6c8f6d9135cfe29de0c940e59e"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K06_00-47-467.jpg",
+    "localPath": "assets/keyframes/K06_00-47-467.jpg",
+    "driveFileId": "1PPWORjM7H76zRpRbKRGA1ZLEA0RsCiI4",
+    "size": 674692,
+    "sha256": "512e3f7b958d89c5f4523d83ea1cd237cdb9fb0416490ef1c65fc609a45b4828"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K07_00-50-717.jpg",
+    "localPath": "assets/keyframes/K07_00-50-717.jpg",
+    "driveFileId": "1Bwf49ka5hjZFXEdPVFZjpr5Cn9CAsglc",
+    "size": 403191,
+    "sha256": "f0f955d284b289b560ad3a5a9f4e66342db26822845195fcbfaecf0f8e65e957"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K08_00-59-077.jpg",
+    "localPath": "assets/keyframes/K08_00-59-077.jpg",
+    "driveFileId": "1pqow4wxMfAuo8rsew69qKNqY2wOsNyvU",
+    "size": 501851,
+    "sha256": "a848ac73ba8ca3d9914c92461f134f6a3a94b85a2755fbbdb9faae8fffadab68"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K09_01-02-158.jpg",
+    "localPath": "assets/keyframes/K09_01-02-158.jpg",
+    "driveFileId": "19X1H1xMBzwJd0aEVL46665QhL-7uxhZo",
+    "size": 512184,
+    "sha256": "75f72c14da251b09a7210f5802d0ac45a658a5e0d0993047c1b8de7a4592358d"
+  },
+  {
+    "sourcePath": "../keyframes/08_mezmo_brand_film/K10_01-03-633.jpg",
+    "localPath": "assets/keyframes/K10_01-03-633.jpg",
+    "driveFileId": "158ILEp6BlKhmNfYG8hg68sGSfDWRwsYN",
+    "size": 307389,
+    "sha256": "ff532b7934c966dbf6e2a8b01e6d5a226d26d4dc67f0c3b6770203414d378db0"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1SxUXAP1jbf9Ad90iUb2XdNFuPOMrpRId",
+    "size": 73342,
+    "sha256": "604debb402bca273c177b4064fa6e20beb0055917e75472cc45912dd54973f25"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_002_00-00-18.758.jpg",
+    "localPath": "assets/frames/shot_002_00-00-18.758.jpg",
+    "driveFileId": "1Db0_5ebiEXUgDo6NftWVYJnrVxZS3-2P",
+    "size": 384940,
+    "sha256": "3f634d4e0b55faa61a80e5a895c650eca4b5c7a1292dfa90dc52e33418dc3590"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_003_00-00-26.342.jpg",
+    "localPath": "assets/frames/shot_003_00-00-26.342.jpg",
+    "driveFileId": "11Sfs7F1HhxVOCL_FmJvjUC9795c3zwry",
+    "size": 248426,
+    "sha256": "29d44b59c8b5074e009013096f90f58a05910461ebbcdd1d7dce625531e2eeb8"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_004_00-00-33.050.jpg",
+    "localPath": "assets/frames/shot_004_00-00-33.050.jpg",
+    "driveFileId": "1s1WVfxNYQPf7tbVFWDme5wL9-yBfT5dd",
+    "size": 339157,
+    "sha256": "1fc7d81e2ef4bf3b84b46550de026033c7f058425d33a443214d991c0f432672"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_005_00-00-34.883.jpg",
+    "localPath": "assets/frames/shot_005_00-00-34.883.jpg",
+    "driveFileId": "1X0aka4kggLo4y4GZZFHoNUZhWzqhQcdM",
+    "size": 301545,
+    "sha256": "54b6372793b2fb21f13ce549aada3d8b5ce3313e6cdfd5b28bc398e5e05e9432"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_006_00-00-38.142.jpg",
+    "localPath": "assets/frames/shot_006_00-00-38.142.jpg",
+    "driveFileId": "1j7ZMkBZwwwKnYg7nwhHgUamvnDtb-GY1",
+    "size": 214979,
+    "sha256": "614982cd44ed2c6f581558a621d26ffe1540a91f78656d2a22cf7ff0fa3e9dc0"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_007_00-00-38.925.jpg",
+    "localPath": "assets/frames/shot_007_00-00-38.925.jpg",
+    "driveFileId": "142YZLCeQuo9WauiiLpoLoNQnNS83zrNf",
+    "size": 301777,
+    "sha256": "a2965018f738fd55d347420e5b93ca3dc3eea59b7fa5154371b3ae4a5f74a802"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_008_00-00-47.467.jpg",
+    "localPath": "assets/frames/shot_008_00-00-47.467.jpg",
+    "driveFileId": "1B7z3NbBPcfqSAueXyX_Ae7OgoDPO3vOP",
+    "size": 636860,
+    "sha256": "850fe800ad6f30df098b151d1e68b259908fec421b8923a0eac1a4c87f4968b1"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_009_00-00-50.717.jpg",
+    "localPath": "assets/frames/shot_009_00-00-50.717.jpg",
+    "driveFileId": "1UQ0Vv4ogdP4sWJUnh2vFs57i44LGKyRI",
+    "size": 383026,
+    "sha256": "8ccde7bb1cbaa6de3cba94a72f40ba4124cc9370914ebd312dbff2974f1c4c5c"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_010_00-00-59.077.jpg",
+    "localPath": "assets/frames/shot_010_00-00-59.077.jpg",
+    "driveFileId": "1HxWOlhSQk57e4dzhHFIFLhRKAJGAY7WZ",
+    "size": 475007,
+    "sha256": "72911c7167a705629ed99bc3fc4cedf4c0971b226d6a57c360957dfc0479a81e"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_011_00-00-59.716.jpg",
+    "localPath": "assets/frames/shot_011_00-00-59.716.jpg",
+    "driveFileId": "1MJelGTBNedK6CtRVEviGHULMvOzfbuY-",
+    "size": 533375,
+    "sha256": "e70feb4a7cafa959c6e3c0029696a8e87519d9d6185b6246c51452064c726102"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_012_00-01-00.412.jpg",
+    "localPath": "assets/frames/shot_012_00-01-00.412.jpg",
+    "driveFileId": "1dcuY4kv38xeqcWByQ6SDZnujj6t3X85M",
+    "size": 508939,
+    "sha256": "b2d23205b281898225929ae87da07c4de9d0013ecaf48bc4dda7589b1916e805"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_013_00-01-01.257.jpg",
+    "localPath": "assets/frames/shot_013_00-01-01.257.jpg",
+    "driveFileId": "1NjWfAaX9l7oMR2WNeyQfFNN9OY01Ozpp",
+    "size": 504856,
+    "sha256": "8cac94905bd8c02f82baf9f6b5f66379fdcf3ea236728788045f6cdafedb93f1"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_014_00-01-01.716.jpg",
+    "localPath": "assets/frames/shot_014_00-01-01.716.jpg",
+    "driveFileId": "1um1meJ0COcpjh3Ge3qAQb2hO6C46v50F",
+    "size": 431377,
+    "sha256": "657f669689cfcf47e27c340158a335efc7b092795f2fad958fb29437412f6e51"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_015_00-01-02.158.jpg",
+    "localPath": "assets/frames/shot_015_00-01-02.158.jpg",
+    "driveFileId": "186fxbS8nZYBBVcdmtJSCN-uBSLaojwFZ",
+    "size": 485000,
+    "sha256": "0d73088585d7403125a1ac09672dcc08f7082dea8a957c24d24ef2663a0ea528"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_016_00-01-02.670.jpg",
+    "localPath": "assets/frames/shot_016_00-01-02.670.jpg",
+    "driveFileId": "1AeCEWsrR6hVpAe48FRhGZY0zTLsu91Sq",
+    "size": 557529,
+    "sha256": "431fff72f0085a9d71a7e5dcde91bc77c6c14e99b50c5c60102beb88c95bc13f"
+  },
+  {
+    "sourcePath": "../frames/08_160_23CHAMP_MEZMO_843630778/shot_017_00-01-03.633.jpg",
+    "localPath": "assets/frames/shot_017_00-01-03.633.jpg",
+    "driveFileId": "1VvVyBxHE6i-4qmCJx6bcrT_04IH6N_aI",
+    "size": 289942,
+    "sha256": "4018b9319777cc6b87cbc24d15510ac1d5efa3215bda45ed01e350beb979f607"
+  }
+]
