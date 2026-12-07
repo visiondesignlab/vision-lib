@@ -1,5 +1,5 @@
 const {icon, path} = window.VisionSite;
-const iconPath = path('/static/tools/design-software-icons');
+const softwareIcon = name => path(`/static/tools/design-software-icons/${name}.webp`);
 
 const craftApps = [
   ['PhotoCraft', 'Photoshop', '图层、蒙版、修图与 PSD 编辑'],
@@ -25,7 +25,7 @@ export function designSoftware() {
     </header>
     <div class="design-software-grid">
       <article class="design-software-card">
-        <h3><img class="design-software-icon" src="${iconPath}/affinity.webp" alt="" width="36" height="36">Affinity Designer</h3>
+        <h3><img class="design-software-icon" src="${softwareIcon('affinity')}" alt="" width="36" height="36">Affinity Designer</h3>
         <p>原 Affinity Designer 的矢量工具已并入 Affinity by Canva，与修图和出版排版共用一个文件。适合制作品牌视觉、产品素材、海报与印刷手册。</p>
         <p class="design-software-platforms">macOS、Windows、iPadOS · 个人免费，需 Canva 账号激活</p>
         <div class="design-software-actions">${affinityDownload}</div>
@@ -33,10 +33,10 @@ export function designSoftware() {
       </article>
       <article class="design-software-card">
         <h3><span class="design-software-icon design-software-icon-grid" aria-hidden="true">
-          <img src="${iconPath}/photocraft.webp" alt="" width="17" height="17">
-          <img src="${iconPath}/vectorcraft.webp" alt="" width="17" height="17">
-          <img src="${iconPath}/filmcraft.webp" alt="" width="17" height="17">
-          <img src="${iconPath}/effectcraft.webp" alt="" width="17" height="17">
+          <img src="${softwareIcon('photocraft')}" alt="" width="17" height="17">
+          <img src="${softwareIcon('vectorcraft')}" alt="" width="17" height="17">
+          <img src="${softwareIcon('filmcraft')}" alt="" width="17" height="17">
+          <img src="${softwareIcon('effectcraft')}" alt="" width="17" height="17">
         </span>ArtCraft Crafting Apps</h3>
         <p>免费开源的创作套件，可用 Launcher 统一安装与更新，也可按需下载单个应用。覆盖修图、矢量绘制、排版、剪辑、动效、照片管理和 PDF。</p>
         <p class="design-software-platforms">macOS、Windows、Linux · 多款应用处于 Alpha 或开发阶段</p>

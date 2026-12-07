@@ -92,6 +92,22 @@ assert.equal(s.path('https://app.air.inc/a/test'),'https://app.air.inc/a/test');
 '''
         subprocess.run(['node','-e',script],check=True)
 
+    def test_design_software_images_resolve_complete_object_paths(self):
+        root = Path(__file__).resolve().parents[1]
+        runtime = (root / 'static/site.js').read_text()
+        software = (root / 'static/tools/design-software.js').read_text()
+        script = '''global.location={origin:'https://design.viaim.cn',href:'https://design.viaim.cn/vision-lib/tools/ai-nav'};
+const names=['affinity','photocraft','vectorcraft','filmcraft','effectcraft'];
+global.window={VISION_CONFIG:{basePath:'/vision-lib'},VISION_ASSETS:Object.fromEntries(names.map(n=>['/static/tools/design-software-icons/'+n+'.webp','https://assets.example.com/'+n+'.webp']))};
+''' + runtime + '''
+(async()=>{
+const {designSoftware}=await import('data:text/javascript;base64,'+Buffer.from(''' + json.dumps(software) + ''').toString('base64'));
+const images=[...designSoftware().matchAll(/<img[^>]*src="([^"]+)"/g)].map(m=>m[1]);
+require('node:assert/strict').deepEqual(images,names.map(n=>'https://assets.example.com/'+n+'.webp'));
+})().catch(error=>{console.error(error);process.exitCode=1;});
+'''
+        subprocess.run(['node','-e',script],check=True)
+
     def test_legacy_direct_asset_bookmark_redirects_to_public_object(self):
         runtime=(Path(__file__).resolve().parents[1]/'static/site.js').read_text()
         script='''global.redirected=null;
