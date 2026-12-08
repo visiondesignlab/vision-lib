@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import json
 import re
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -22,8 +23,47 @@ ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / 'static/motion-log'
 
 
+def collection_time(value):
+    parsed = datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if parsed.tzinfo is None:
+        raise ValueError('collectedAt must include a timezone')
+    return parsed
+
+
+def collection_metadata(rows, previous):
+    """Keep first intake immutable, even when reports are edited or renamed."""
+    by_file = {item['reportFileId']: item for item in previous}
+    by_id = {item['id']: item for item in previous}
+    next_order = max([0] + [item.get('collectionOrder', 0) for item in previous + rows])
+    batch_time = datetime.now(timezone.utc).isoformat()
+    result, orders = {}, set()
+    for row in rows:
+        file_id = row['file']['id']
+        slug = row['date'] + '-' + Path(row['file']['title']).stem.lower()
+        old = by_file.get(file_id) or by_id.get(slug)
+        metadata = old if old and old.get('collectedAt') else row
+        collected_at = metadata.get('collectedAt')
+        order = metadata.get('collectionOrder')
+        if not collected_at:
+            if old:
+                raise ValueError(f'Backfill first collection metadata before importing: {slug}')
+            next_order += 1
+            collected_at, order = batch_time, next_order
+        collection_time(collected_at)
+        if type(order) is not int or order <= 0 or order in orders:
+            raise ValueError(f'Invalid or duplicate collectionOrder: {slug}')
+        if file_id in result:
+            raise ValueError(f'Duplicate report file ID: {file_id}')
+        orders.add(order)
+        result[file_id] = {'collectedAt': collected_at, 'collectionOrder': order}
+    return result
+
+
 def import_reports(source):
     rows = json.loads(source.read_text())
+    index = DEST / 'index.json'
+    previous = json.loads(index.read_text()) if index.exists() else []
+    collected = collection_metadata(rows, previous)
     catalog = []
     renderer = MarkdownIt('commonmark', {'html': False}).enable('table')
     for row in rows:
@@ -128,6 +168,7 @@ def import_reports(source):
         (dest / 'report.html').write_text(str(doc))
         catalog.append({
             'id': slug, 'title': title, 'date': row['date'], 'intro': intro,
+            **collected[row['file']['id']],
             'brand': fields.get('品牌方', ''), 'creator': fields.get('制作方', ''),
             'duration': fields.get('时长', ''), 'spec': fields.get('规格', ''),
             'cover': row.get('cover', '').replace('http://', 'https://', 1),
@@ -139,7 +180,7 @@ def import_reports(source):
             'representativeFrameCount': representative_count,
             'externalAttachments': external_count,
         })
-    catalog.sort(key=lambda x: x['date'], reverse=True)
+    catalog.sort(key=lambda x: (collection_time(x['collectedAt']), x['collectionOrder']), reverse=True)
     (DEST / 'index.json').write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({'reports': len(catalog), 'titles': [x['title'] for x in catalog]}, ensure_ascii=False))
 

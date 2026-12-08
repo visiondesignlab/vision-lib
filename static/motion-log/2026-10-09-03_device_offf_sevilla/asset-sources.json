@@ -1,0 +1,653 @@
+[
+  {
+    "sourcePath": "../contact_sheets/03_device_offf_sevilla_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/03_device_offf_sevilla_selected_keyframes.jpg",
+    "driveFileId": "1of3dHbqFFHPfdqm1AJHZNPm4dksZzD3x",
+    "size": 719430,
+    "sha256": "80e79124725de50427e70b05ee992a369499675fd8ef9b63badf7e806f553a5e"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K01_00-05-050.jpg",
+    "localPath": "assets/keyframes/K01_00-05-050.jpg",
+    "driveFileId": "1EcqfkpYUODnw7opvPQe3GGYr3VDXcrop",
+    "size": 102769,
+    "sha256": "9834939bc4bdbddf2a87812102d0716528477ca3f43a383108ef32592983a34c"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K02_00-16-877.jpg",
+    "localPath": "assets/keyframes/K02_00-16-877.jpg",
+    "driveFileId": "1OUhCYHT1bNl-0lhdeuZJgv1HKGBdXfRG",
+    "size": 92525,
+    "sha256": "f925e03f282f80a2d925f84610823d138ab9a23c1d29bef82d13626b1e558cac"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K03_00-27-258.jpg",
+    "localPath": "assets/keyframes/K03_00-27-258.jpg",
+    "driveFileId": "1kLKA5_tlKoD2zPNGkZxgb9bnwgB9bYbo",
+    "size": 50858,
+    "sha256": "daf8fd9beff135acc33dfa649d9ac70d43cc794fdd87d098872e51c16553356c"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K04_00-38-148.jpg",
+    "localPath": "assets/keyframes/K04_00-38-148.jpg",
+    "driveFileId": "11GBB15-XStwJynSEmMi6665aDixFgMYB",
+    "size": 90394,
+    "sha256": "fbd76fcc6749d59402bde3f59a0174827df0a5e737b85a10ce8d632ddc4d27b6"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K05_00-48-050.jpg",
+    "localPath": "assets/keyframes/K05_00-48-050.jpg",
+    "driveFileId": "1js6B8T_w1S0OaPyhK74SofuEoMaMhMyo",
+    "size": 71712,
+    "sha256": "2fcbd9c2c41bc8dcf30f4a07c2e8d835e9e13dbc645288d5f4f9c01c5411ed5f"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K06_00-59-258.jpg",
+    "localPath": "assets/keyframes/K06_00-59-258.jpg",
+    "driveFileId": "15kN9Jsu7fHsZGKAdVO1KfbrHc43MPCIj",
+    "size": 95834,
+    "sha256": "707d97ed779714621d48a9f6c34e3d6a44286876e05a1ade050bb27b3db1362e"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K07_01-10-947.jpg",
+    "localPath": "assets/keyframes/K07_01-10-947.jpg",
+    "driveFileId": "1yNsdoDHMvi1KkhOFraT9I1LJZ9R3-zl1",
+    "size": 117371,
+    "sha256": "0bd9f0ce8698c516e5dd34b4f88e7b057929ed0c07a2a712ade43b53610560f0"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K08_01-22-314.jpg",
+    "localPath": "assets/keyframes/K08_01-22-314.jpg",
+    "driveFileId": "144OFcLwuliZcP2tbZW12K6qtAjjB28XQ",
+    "size": 73549,
+    "sha256": "766f9f0cdff84ef430d75857844686d6e4c1d31b68d2665b6114c28493b5eb4e"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K09_01-32-050.jpg",
+    "localPath": "assets/keyframes/K09_01-32-050.jpg",
+    "driveFileId": "14yIH_8dlepKKAFgKhcPZOdZLRV-9bg5Q",
+    "size": 172815,
+    "sha256": "ffee775b0eadded8318f0bb50a6b72bec222c17c9b7c0ee69241fc871e77d0cb"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K10_01-43-717.jpg",
+    "localPath": "assets/keyframes/K10_01-43-717.jpg",
+    "driveFileId": "1V5_Cos2NZlaV9vV_QEcVRBY_dBhwarWI",
+    "size": 164507,
+    "sha256": "74ed7266bf2a0beb768e2add3b7d01fbc5e6bd291aa99ec59e9bc51600ea72e3"
+  },
+  {
+    "sourcePath": "../keyframes/03_device_offf_sevilla/K11_01-46-717.jpg",
+    "localPath": "assets/keyframes/K11_01-46-717.jpg",
+    "driveFileId": "1nw5921bLjMmyssrE2nRCEv9HOvrSF3GE",
+    "size": 182816,
+    "sha256": "fe48bf77138dbbb06fece90076974c68df0d610104fedee5dfaea3170be81e28"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1mmyYnAHxwtZHbSUXqGi5t8esDVEGwE90",
+    "size": 60764,
+    "sha256": "4c92f833155e94a0ce5e63376e69ffe0832a8fca29f3dd779e473ef6bf267b55"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_002_00-00-05.050.jpg",
+    "localPath": "assets/frames/shot_002_00-00-05.050.jpg",
+    "driveFileId": "15kbAN9tZgdogmaOJOgCzGfOI8zdzFNMD",
+    "size": 96086,
+    "sha256": "cc7f400a63c1e8b59192b9cfe452ff5e309c2f21028d75e8112e68c56ce72572"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_003_00-00-10.143.jpg",
+    "localPath": "assets/frames/shot_003_00-00-10.143.jpg",
+    "driveFileId": "1OMjTXaFxQzVhv7Mao6x96Nkfl_lZt_qE",
+    "size": 103826,
+    "sha256": "d304cf7e6affa936fd3e378dbc3ec56efbf75fb6c636b7bc96129afe933fbf24"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_004_00-00-10.925.jpg",
+    "localPath": "assets/frames/shot_004_00-00-10.925.jpg",
+    "driveFileId": "1cL9cmXpuGarQjRUDnpXKtVyX80jJR-Yy",
+    "size": 99873,
+    "sha256": "d8b794c179bcf1807607d0d72b909bc2d751e1c42b7d92a7b492a974606afc55"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_005_00-00-16.877.jpg",
+    "localPath": "assets/frames/shot_005_00-00-16.877.jpg",
+    "driveFileId": "1yYTt4EKilt4yuXxfxnGCW5ws3RZwLYQW",
+    "size": 86689,
+    "sha256": "4b984555c3e8c253f5729b6cf3a8b00822c62c0db2fa33e433a422a1cd7e5607"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_006_00-00-17.368.jpg",
+    "localPath": "assets/frames/shot_006_00-00-17.368.jpg",
+    "driveFileId": "1yC12pXt0nP69zGMwsUW9XMTTizCEcWmr",
+    "size": 77990,
+    "sha256": "888a9d1a4fe953c8ba3931f34eb5247fd255932429c67ebe03d4b7973b5f95e7"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_007_00-00-17.976.jpg",
+    "localPath": "assets/frames/shot_007_00-00-17.976.jpg",
+    "driveFileId": "1Af53wugjVDDB4_wBAWhX6jh4vFIiNlqw",
+    "size": 34689,
+    "sha256": "3c50e9c4bf15de43bec4dd10442f4a89b64d5569ea1d68b4da3d7d6b50729d36"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_008_00-00-18.758.jpg",
+    "localPath": "assets/frames/shot_008_00-00-18.758.jpg",
+    "driveFileId": "1wVctIFY-ePk69UfslFl59TtQaGRp5dHM",
+    "size": 70303,
+    "sha256": "8dfca97a4e1c8195b59a35f73576290ad342b66e9ea728279cf7ce7fd728c25a"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_009_00-00-19.960.jpg",
+    "localPath": "assets/frames/shot_009_00-00-19.960.jpg",
+    "driveFileId": "1XwjZlbKbvtxs4xkKbXoXur5g-D0UM0I-",
+    "size": 80409,
+    "sha256": "ac150f1bf8dd2dde21861a85326df6e2a02f2308b679a357034e5e502b52a8d0"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_010_00-00-20.278.jpg",
+    "localPath": "assets/frames/shot_010_00-00-20.278.jpg",
+    "driveFileId": "1cnnY3KeotgADfl23R9eas2ZELT6Gt3sc",
+    "size": 85348,
+    "sha256": "6778288dc5b66d47ee7b3f7bcf24920f2ef693a9a95e0cc98759a94e1c9354e1"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_011_00-00-20.838.jpg",
+    "localPath": "assets/frames/shot_011_00-00-20.838.jpg",
+    "driveFileId": "1aV1bXhqcXdQh8q0blAdzt7HDUeZyJUOu",
+    "size": 82885,
+    "sha256": "87ca1613175922013f0971707f0d88c72e26b4bbefc01c0f3846b0b700c3ce43"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_012_00-00-21.886.jpg",
+    "localPath": "assets/frames/shot_012_00-00-21.886.jpg",
+    "driveFileId": "1n5iR9XExVei84E1rTpNs1T0yM3mSmJeq",
+    "size": 53096,
+    "sha256": "e7257f475ec842d0cfe634aeac9eb3f9a815fe41e93c1f1858745756231604c1"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_013_00-00-23.106.jpg",
+    "localPath": "assets/frames/shot_013_00-00-23.106.jpg",
+    "driveFileId": "16QDQGth1qOCqzg5NIb9bQDwJzsYFcUo1",
+    "size": 57652,
+    "sha256": "8a1a7f2764beb67f9c0a8a85360509859ed3dfce268c6ec87bc26482f4e2cad4"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_014_00-00-24.508.jpg",
+    "localPath": "assets/frames/shot_014_00-00-24.508.jpg",
+    "driveFileId": "1b3Lzr24_wOHfQZfYsNkx5YD9890usZ_n",
+    "size": 113805,
+    "sha256": "1cbf440d6216fa263050285b1c1e8ea77454cafe3d2fa98b63fe58b61d771f6c"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_015_00-00-26.166.jpg",
+    "localPath": "assets/frames/shot_015_00-00-26.166.jpg",
+    "driveFileId": "1M1ZFt41-PVFZNbNP1zndCki3syMjb6Ld",
+    "size": 45357,
+    "sha256": "683d8d1ec26dd966c28ab8b5d0c6947347fda8275db5c8fdf2f8cc7d9da1f522"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_016_00-00-27.258.jpg",
+    "localPath": "assets/frames/shot_016_00-00-27.258.jpg",
+    "driveFileId": "1ZGb94I7IYHd2CcGfZdVXcoeQNTm8Xv6i",
+    "size": 47948,
+    "sha256": "555a84990557849968f646a9450ee3cd89b942ae46b151d430cc0ef286a022c3"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_017_00-00-29.818.jpg",
+    "localPath": "assets/frames/shot_017_00-00-29.818.jpg",
+    "driveFileId": "1AFse6jdqSuzZv6xKYBDgfOnHKFxVobOo",
+    "size": 35210,
+    "sha256": "e9824198383de1ce546380e9aaaf42ee50e4751d3bbd7aa2933e8c3b9365fe8c"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_018_00-00-31.092.jpg",
+    "localPath": "assets/frames/shot_018_00-00-31.092.jpg",
+    "driveFileId": "1XhoAmUiezyZP_eAe5bDQK8LTP2zg7S0n",
+    "size": 119694,
+    "sha256": "bd9feaa5c92795365d1be99e17994bf4d2ee38b0be3291fa033146229d5f39d8"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_019_00-00-32.800.jpg",
+    "localPath": "assets/frames/shot_019_00-00-32.800.jpg",
+    "driveFileId": "1PG5c9ZpsGFJmo_dX9tucm2fM7DwZBo3X",
+    "size": 47035,
+    "sha256": "9b5da9b3994ea4747e728b1a4ec9e814e44a9e074d121a444fe4567b13414b93"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_020_00-00-34.383.jpg",
+    "localPath": "assets/frames/shot_020_00-00-34.383.jpg",
+    "driveFileId": "1eG5yNwjhrCDrlPwSpaeJVBHxV00VdyEF",
+    "size": 87453,
+    "sha256": "3f4694625d5eda99d803cdaeeae681ce10afeaebccfe83ad83473cd390d65b52"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_021_00-00-37.134.jpg",
+    "localPath": "assets/frames/shot_021_00-00-37.134.jpg",
+    "driveFileId": "1vLe5eg-lhL6iOp-Dx-ZqQFe339zQ801i",
+    "size": 69631,
+    "sha256": "c5fc8f004bcedfcd540c3560246add57505a1d01a0050258e985949f22f2d8c4"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_022_00-00-38.148.jpg",
+    "localPath": "assets/frames/shot_022_00-00-38.148.jpg",
+    "driveFileId": "1jF4fWWouMV0Tw02GrxtOxKYLWuHuAyoq",
+    "size": 84647,
+    "sha256": "785edabffdc2fa271b565237194c8b661bf79b1f78241ba86826997deefb1096"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_023_00-00-39.142.jpg",
+    "localPath": "assets/frames/shot_023_00-00-39.142.jpg",
+    "driveFileId": "1C1LZNBp_7g-pk0f2fqErPC4I_23mQvYp",
+    "size": 101201,
+    "sha256": "d9443ef413770e44b7b93580418e61135784b94d2b906043841a70ab1e0b84d5"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_024_00-00-39.925.jpg",
+    "localPath": "assets/frames/shot_024_00-00-39.925.jpg",
+    "driveFileId": "1n29lutMiB9necqag6_9icQGROEbE3-hG",
+    "size": 95065,
+    "sha256": "ad6d4c7914e621d98f5663410e779ee9c96b41f5bea52dd041d5a8a63095149d"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_025_00-00-41.861.jpg",
+    "localPath": "assets/frames/shot_025_00-00-41.861.jpg",
+    "driveFileId": "1nfwNBR0jWqzVsUNz-XaAvsr74NFQPJrX",
+    "size": 78791,
+    "sha256": "c58c5e5975de38e538d4d130e4baab77e2f77746ade60efb3043d1e1952ee6e6"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_026_00-00-42.327.jpg",
+    "localPath": "assets/frames/shot_026_00-00-42.327.jpg",
+    "driveFileId": "1OXiyntIuyu57wZuav3x-KSB2L20PKSXv",
+    "size": 84130,
+    "sha256": "3358ff74d75c15f5779ddd6e31641de183a63936b3fe4169453c35dd147fa96a"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_027_00-00-43.342.jpg",
+    "localPath": "assets/frames/shot_027_00-00-43.342.jpg",
+    "driveFileId": "1aPdW_2n90fYhv7c0u9F3xXJDaHmiRI-0",
+    "size": 80250,
+    "sha256": "9ecbd1864eba3d277df81fc1a9f02bfad970ed3624263aec913246339a66bdf7"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_028_00-00-44.844.jpg",
+    "localPath": "assets/frames/shot_028_00-00-44.844.jpg",
+    "driveFileId": "1a28XnMmWNY8eunPAGvKDnx7xVwvu2LG6",
+    "size": 74485,
+    "sha256": "4ddb9990b734c27692c3be76a65d6db9cbfb490e29a8e10b229f1e59c0c7ce95"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_029_00-00-45.732.jpg",
+    "localPath": "assets/frames/shot_029_00-00-45.732.jpg",
+    "driveFileId": "17PIyqSsNTGXArDVbqpRLoaMij_RRWHt6",
+    "size": 33359,
+    "sha256": "90dad8545ebe11128a05000248a1d0a9f66c49b93c461424beee52e3a775265a"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_030_00-00-46.184.jpg",
+    "localPath": "assets/frames/shot_030_00-00-46.184.jpg",
+    "driveFileId": "1k2y3SyR6ZCdDKJdQwSzSA6S-cc8Gk2mP",
+    "size": 102824,
+    "sha256": "668eb00134a4942b5c138f73ae5738f7b10450918341cb0b0d7a1ba65b0ffc62"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_031_00-00-46.638.jpg",
+    "localPath": "assets/frames/shot_031_00-00-46.638.jpg",
+    "driveFileId": "13o4Gfc8U1cCj2QxrQk0Qwb37ZrsmIfJ5",
+    "size": 95696,
+    "sha256": "de7d9d8627c7e75a6ffe3f33313308b7c565c28db06ec61880b9bcc3f86138b3"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_032_00-00-47.190.jpg",
+    "localPath": "assets/frames/shot_032_00-00-47.190.jpg",
+    "driveFileId": "1sWHfPwXTzLouUg_qehffQSFCDEyrEkaz",
+    "size": 67804,
+    "sha256": "0cedf69992b426f50619614fbd4a4a62b9a607ffa5c2d01860ca88fc458705dd"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_033_00-00-48.050.jpg",
+    "localPath": "assets/frames/shot_033_00-00-48.050.jpg",
+    "driveFileId": "1AKzzIzuwhIqWdMAK_kJxzihQzk9ysSg5",
+    "size": 67385,
+    "sha256": "63c13f5a4cf09e6b57bae08a3d8bfbe7be50119673fbe8907f9084f0cb1c48b5"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_034_00-00-50.658.jpg",
+    "localPath": "assets/frames/shot_034_00-00-50.658.jpg",
+    "driveFileId": "1yj56UCmuJJYm96eEt8DmlpL3LyYBBeK6",
+    "size": 90047,
+    "sha256": "d718869822292730a238ccd2c1a05440bab437bd52efeae66e919687b9094ff9"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_035_00-00-51.154.jpg",
+    "localPath": "assets/frames/shot_035_00-00-51.154.jpg",
+    "driveFileId": "1rs0_HzePEq7e81NYbh3piuvyjaw85MKr",
+    "size": 89057,
+    "sha256": "24f0dcd30e931f04590b53bb1850414ff4e40c401f16878a682624272786802f"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_036_00-00-51.684.jpg",
+    "localPath": "assets/frames/shot_036_00-00-51.684.jpg",
+    "driveFileId": "1fg7LcZjraioB2g5hUUp185bQj3b04sA_",
+    "size": 70848,
+    "sha256": "0b943e055f461851b4619b960b1f50674a5297a0aa734003d68e53571677d577"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_037_00-00-52.154.jpg",
+    "localPath": "assets/frames/shot_037_00-00-52.154.jpg",
+    "driveFileId": "1_KXU-TdMdAJvM0n33Vpp2h1YN3m2GL7z",
+    "size": 60084,
+    "sha256": "59fd8e6dc1999109f584069e61af4dfeb88510bcea88f1f0208f3dfb8a4d2b6b"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_038_00-00-52.922.jpg",
+    "localPath": "assets/frames/shot_038_00-00-52.922.jpg",
+    "driveFileId": "1oKenvYcYdV3Qp8YVrXnvpqf17hnkyyz9",
+    "size": 41134,
+    "sha256": "b1b86119d9d8e29d9fdd08d431728817b4bf1d3a30816b08ef109a80ab8430fc"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_039_00-00-53.795.jpg",
+    "localPath": "assets/frames/shot_039_00-00-53.795.jpg",
+    "driveFileId": "13H5e84lem_FLZ8NNHac24GdLnGrEJgVJ",
+    "size": 54697,
+    "sha256": "4ed645cfe7204ef3669fcbbf9993aa30dc94c1365d9540fe296144e22f6fa74d"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_040_00-00-54.758.jpg",
+    "localPath": "assets/frames/shot_040_00-00-54.758.jpg",
+    "driveFileId": "1QqM9AJ2LlEFD4pMGjehzmO4C92C_aFHM",
+    "size": 77097,
+    "sha256": "d237129bea3233ef95718aa2fdf99257be84eca4d293f096e0bab5a6800794da"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_041_00-00-57.508.jpg",
+    "localPath": "assets/frames/shot_041_00-00-57.508.jpg",
+    "driveFileId": "1-a9ayV0K3fgPVenH5itu6WBSrBsdibb_",
+    "size": 65833,
+    "sha256": "44d11a7c151c16937e2526fa36dd2f9a058936ba7745d493914f451481c8487f"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_042_00-00-59.258.jpg",
+    "localPath": "assets/frames/shot_042_00-00-59.258.jpg",
+    "driveFileId": "113MONhrzwGT3r3diM8u55AEPK9tawZ64",
+    "size": 89828,
+    "sha256": "f2c472cd55e2b10f909eb75f09bd2c39692ce80db0d4394a786671f7ba34530c"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_043_00-01-01.333.jpg",
+    "localPath": "assets/frames/shot_043_00-01-01.333.jpg",
+    "driveFileId": "1BUjO52aVPBu28W0tn_gZl1LT-BHW7JBW",
+    "size": 30107,
+    "sha256": "5c119d55d848bdca06a4ed733343a13318d458c3fef7c9ffbe841515ca6195bc"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_044_00-01-02.112.jpg",
+    "localPath": "assets/frames/shot_044_00-01-02.112.jpg",
+    "driveFileId": "1vbjmpbJX-STg-tjnmuFFDI9ujdK1Vahm",
+    "size": 44511,
+    "sha256": "78c0f68ebe4c73b8fb156a329b428ca45540405386f29667be9df344a1dd757d"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_045_00-01-02.785.jpg",
+    "localPath": "assets/frames/shot_045_00-01-02.785.jpg",
+    "driveFileId": "142BgYzb1Y3GXd9HEa5HcFMxBwZGIfQKk",
+    "size": 26835,
+    "sha256": "062ed22509a4163ebe74690d3773c85a02c823128192c0d1cf0f78ba67808222"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_046_00-01-03.630.jpg",
+    "localPath": "assets/frames/shot_046_00-01-03.630.jpg",
+    "driveFileId": "1XF0e7gSfiSub-eZ3-cwSpzExxMp9IXLJ",
+    "size": 56325,
+    "sha256": "5cfafa0320c48ad444647149c99c7be7c473866f5ee668d4d3d77aa64fc676b2"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_047_00-01-04.440.jpg",
+    "localPath": "assets/frames/shot_047_00-01-04.440.jpg",
+    "driveFileId": "1wsrcVM9kw7fk2SxHpw4R_yTjiDt-di-A",
+    "size": 52330,
+    "sha256": "31e207f9a5b5110ea2a9dc591a93bb9cf601dd9f4513f88ada5e75f2d37f39bb"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_048_00-01-04.892.jpg",
+    "localPath": "assets/frames/shot_048_00-01-04.892.jpg",
+    "driveFileId": "196xTDDvQkie9vIIbXYQTLske0UnN5r5w",
+    "size": 32407,
+    "sha256": "c1bf16c8bbc119535eec459421139bca4819c105800b67b058ef5f6121c72a46"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_049_00-01-05.600.jpg",
+    "localPath": "assets/frames/shot_049_00-01-05.600.jpg",
+    "driveFileId": "1Ih6u8GSlapmXW0qsQv2ahb0OcbULDoBy",
+    "size": 78004,
+    "sha256": "9c15be1ae850190e9a3c76a3ac107684063eaecf4498d3d6634d7409834f8ce5"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_050_00-01-06.850.jpg",
+    "localPath": "assets/frames/shot_050_00-01-06.850.jpg",
+    "driveFileId": "1fjQcuT-j7inDTr97cdrjEfo7efUk48EC",
+    "size": 67744,
+    "sha256": "e2e64d7372b22b481a91fa829f12504ad41f89f702b6bb5a951e36a4fb95dc5e"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_051_00-01-07.815.jpg",
+    "localPath": "assets/frames/shot_051_00-01-07.815.jpg",
+    "driveFileId": "1hWnNc3-01lrau4ZK_BlP2ZmMoKMlEsu2",
+    "size": 69180,
+    "sha256": "60f07f2758c1f5497ecbeb9b4b8b8bd084f3694ffd8c127b0e97707e8a7e10a4"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_052_00-01-08.457.jpg",
+    "localPath": "assets/frames/shot_052_00-01-08.457.jpg",
+    "driveFileId": "1BynE4Q0FxUBkPXODt_ufvieLHO9veYCu",
+    "size": 71568,
+    "sha256": "38edd5f1db27bcbf26958afd5a5211e31d4ab786d75504319a378a184d2861eb"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_053_00-01-09.332.jpg",
+    "localPath": "assets/frames/shot_053_00-01-09.332.jpg",
+    "driveFileId": "1-IBRYTqO-b-X2xLwbBX12U9jPb9MFaiL",
+    "size": 63099,
+    "sha256": "e238440017f257bbf5562120f6b7f229b8a2265a4c95dcbeaf1976c6cf3e7297"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_054_00-01-09.986.jpg",
+    "localPath": "assets/frames/shot_054_00-01-09.986.jpg",
+    "driveFileId": "1ABzSNYxymjucx8YNe1T_37Ekg5ZmX4xT",
+    "size": 64766,
+    "sha256": "0117ba05c5bc211ee186c426535bf39a9f81ec6eadd37abd7b2ed352e2d9f429"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_055_00-01-10.325.jpg",
+    "localPath": "assets/frames/shot_055_00-01-10.325.jpg",
+    "driveFileId": "1AzQxO2O-NpWqX7HXYJF-5QF0zxqHiFFC",
+    "size": 120680,
+    "sha256": "cd1cd73c85f8e92ee85b4456590c8053cf3b21d8c8b70a006f1a55a19abaee6a"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_056_00-01-10.947.jpg",
+    "localPath": "assets/frames/shot_056_00-01-10.947.jpg",
+    "driveFileId": "1DA0DoqXMiTBmd9Fg9s0uB14H53xh_7mD",
+    "size": 109816,
+    "sha256": "943f84c71d3b36116e42f6f5490e3d7b1dc41d58e603383ff114f4dc06f898d6"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_057_00-01-11.858.jpg",
+    "localPath": "assets/frames/shot_057_00-01-11.858.jpg",
+    "driveFileId": "16360XBQt3AvCdoEiyEfIAKrB5VzGTOYg",
+    "size": 44404,
+    "sha256": "1d87f9353730ffaef1f6d60f8c2e4f25bfc50703c9f169f7d79d8f9be9de1c83"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_058_00-01-12.771.jpg",
+    "localPath": "assets/frames/shot_058_00-01-12.771.jpg",
+    "driveFileId": "1OpMy3gN6gXXpGa4XSkoAUh0MIn03pZ43",
+    "size": 70558,
+    "sha256": "d46ac76807f055527f1302e5690b9200776f5f9d1fea6887acc5924100847bb7"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_059_00-01-13.559.jpg",
+    "localPath": "assets/frames/shot_059_00-01-13.559.jpg",
+    "driveFileId": "1S4PBLkacXhC9oK1NvfSGtqERN222edyw",
+    "size": 88299,
+    "sha256": "a7a4601fd9b86715736482689d675481ba4c2d17ce8600209678134708d324ed"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_060_00-01-14.013.jpg",
+    "localPath": "assets/frames/shot_060_00-01-14.013.jpg",
+    "driveFileId": "1vSHUiguqebd8JAvtu1VQqNGMiC3FkTc6",
+    "size": 74860,
+    "sha256": "ff121b4b4f4164d744890d603334cf4bd997676cc2dea9530f31d7a1ca68417c"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_061_00-01-14.834.jpg",
+    "localPath": "assets/frames/shot_061_00-01-14.834.jpg",
+    "driveFileId": "1am-GhuXVZT4J2MmjkioFYJgKMe-s1fg5",
+    "size": 83023,
+    "sha256": "878fe7f5abcbe8dd9e60b820901b3a81c6d57ed9650b92aaad85d0673bc9a65a"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_062_00-01-16.133.jpg",
+    "localPath": "assets/frames/shot_062_00-01-16.133.jpg",
+    "driveFileId": "1QDJIj2n9lbhx9A6ZMYmz7tQRnR1nu5UP",
+    "size": 62072,
+    "sha256": "757e6fd3295bb3efcf720689da24f7f141f971c3081488223835411e67b32502"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_063_00-01-17.416.jpg",
+    "localPath": "assets/frames/shot_063_00-01-17.416.jpg",
+    "driveFileId": "127xxVzXSS4QCPt0ppSBj3wMu3VmdSYVZ",
+    "size": 58827,
+    "sha256": "2320712885137bc733a95db5afdda048a7790993f296f896f620a5ec10d06c1d"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_064_00-01-18.508.jpg",
+    "localPath": "assets/frames/shot_064_00-01-18.508.jpg",
+    "driveFileId": "1YdtN5YRMS2bUF4nLm-BvFuw9D29v13B0",
+    "size": 34933,
+    "sha256": "d1021151a6b41ab9800c93779bad5db74edee6fa0e029adc954e680d81014b30"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_065_00-01-19.601.jpg",
+    "localPath": "assets/frames/shot_065_00-01-19.601.jpg",
+    "driveFileId": "1lT3_YJI8h7PJvg4bcaaPWAqnQcJmqPyQ",
+    "size": 45973,
+    "sha256": "72d034aa59421d08fbcd5a88a5eed2a924f7dc1e15b1d38df7e9c193d7a37a50"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_066_00-01-20.150.jpg",
+    "localPath": "assets/frames/shot_066_00-01-20.150.jpg",
+    "driveFileId": "1FKpMwrA0N-nitbRBYx1-tRVRcqxr6ZHq",
+    "size": 65069,
+    "sha256": "fd2a10ad666a0f3ee2c0c73061e023abfa1ca0412e3f0cff360121b51294de54"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_067_00-01-21.094.jpg",
+    "localPath": "assets/frames/shot_067_00-01-21.094.jpg",
+    "driveFileId": "1Bz9eA2GZ5Of4symI1PRQ2HFt49MHca-I",
+    "size": 58294,
+    "sha256": "f00854cbae08b515cb5c9d3e2c75bf11bae8e1b797099fd70e833a766a217609"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_068_00-01-22.314.jpg",
+    "localPath": "assets/frames/shot_068_00-01-22.314.jpg",
+    "driveFileId": "1BYCCg6FguCXCPBWLmFJDzoZVVXtxcTh1",
+    "size": 68947,
+    "sha256": "1c98e3de27dfd11b5f856c89b77919d4f1c590fcf2e27958b8509704c173be06"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_069_00-01-23.547.jpg",
+    "localPath": "assets/frames/shot_069_00-01-23.547.jpg",
+    "driveFileId": "11b1kK9bRyJs1Cl4wUaXu0poGupeDTlwO",
+    "size": 96676,
+    "sha256": "09e168766b73b076973f74200fe31452441e406216fb14a0fbdd45b013c64c57"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_070_00-01-24.717.jpg",
+    "localPath": "assets/frames/shot_070_00-01-24.717.jpg",
+    "driveFileId": "1Gzj5dRzCWzHNVYwTPF5C9Ft2Ec53QLDe",
+    "size": 95106,
+    "sha256": "b9abda1bae23a493a63b1e7c24a6ce02bf03a90532165879798dc54aaca816e3"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_071_00-01-26.219.jpg",
+    "localPath": "assets/frames/shot_071_00-01-26.219.jpg",
+    "driveFileId": "18ie7AKSHaBvmhckd0KxY1CyNFlnBCuAH",
+    "size": 102023,
+    "sha256": "d211398162bca5744f1210ca0dc4895ef639900791da9919f1a93328f53c3991"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_072_00-01-27.467.jpg",
+    "localPath": "assets/frames/shot_072_00-01-27.467.jpg",
+    "driveFileId": "1P-odATyi4DpOOQevbHz02bIdn-LXWedI",
+    "size": 149870,
+    "sha256": "fd1434a898f3f39629bf3d65c2fa9032f1acbf23311296ed6571f201f262893b"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_073_00-01-29.267.jpg",
+    "localPath": "assets/frames/shot_073_00-01-29.267.jpg",
+    "driveFileId": "18jWNxadhs_gsou-iiPnGq2ADqGI4GExS",
+    "size": 68292,
+    "sha256": "61a464244fa7ced6fad5c8070629b5b810ec89e235322d0986e39b1b6be22a68"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_074_00-01-30.216.jpg",
+    "localPath": "assets/frames/shot_074_00-01-30.216.jpg",
+    "driveFileId": "1DndhShjtf8mpRlYZ1JnvCZHMCAHaN_o3",
+    "size": 34635,
+    "sha256": "a9a42df923d22f5bac1896fa50f4a04eacb6a6617f2d760cba853bab0234a0f6"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_075_00-01-30.880.jpg",
+    "localPath": "assets/frames/shot_075_00-01-30.880.jpg",
+    "driveFileId": "1lz-2JNxYfGKEASp1JGqn4HDSUBQrOeK_",
+    "size": 79630,
+    "sha256": "d4a3007480ff983e63e838bd462f1948dc6d6eb8ebce50de148b829305e355ec"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_076_00-01-32.050.jpg",
+    "localPath": "assets/frames/shot_076_00-01-32.050.jpg",
+    "driveFileId": "1F3Q07LfxUoRIV_tsnPd6GKt-uHlZgQv1",
+    "size": 162237,
+    "sha256": "39a29647400ff2a20afaae3c5ecabdb695860f220d8677e52943c841b3bf3280"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_077_00-01-34.217.jpg",
+    "localPath": "assets/frames/shot_077_00-01-34.217.jpg",
+    "driveFileId": "1W2YTbAtbA6lSBHTo7-ByE3Q9z1GDLRER",
+    "size": 96899,
+    "sha256": "4a77aca5bd865bc5b4494c7d4f79f311a5a4c88cb3b4925fdc2a3026f59ee73a"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_078_00-01-37.217.jpg",
+    "localPath": "assets/frames/shot_078_00-01-37.217.jpg",
+    "driveFileId": "1TcvnhMTxuxe8CIvYAD0SnUrbishu1ASQ",
+    "size": 144915,
+    "sha256": "4927dbf77bcf561180b7fca206f393cd2ec6e8175f92f811406b822d47ef4b2d"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_079_00-01-40.717.jpg",
+    "localPath": "assets/frames/shot_079_00-01-40.717.jpg",
+    "driveFileId": "1uZKT9TKn9YCFNST8ICy4yetQe9WcbDZK",
+    "size": 195988,
+    "sha256": "c6d706c199715ff807a462b4d2710c952345f659406756a96a8dc306984e5821"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_080_00-01-43.717.jpg",
+    "localPath": "assets/frames/shot_080_00-01-43.717.jpg",
+    "driveFileId": "1e_eKSUC6Z5uSP-JxxWGTJdCd8c3QbSk5",
+    "size": 153180,
+    "sha256": "9088c8bbd4811a54d5c5148ae2fdcc39af3ef12ec481fd12c14f92fb75ca6ebb"
+  },
+  {
+    "sourcePath": "../frames/03_173_16DEVICE_OFFF_SEVILLA_1114978239/shot_081_00-01-46.717.jpg",
+    "localPath": "assets/frames/shot_081_00-01-46.717.jpg",
+    "driveFileId": "1GN5O6R3dXRiP2CCJfmygZfdtwtqK6YNJ",
+    "size": 171111,
+    "sha256": "ad1742423b88004b0fcdc52972dbfea4f101586b34f9cd12d0e740d531045a4a"
+  }
+]

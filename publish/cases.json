@@ -8877,6 +8877,56 @@
    ],
    "updated_at": "2026-12-02T10:53:25+08:00",
    "published_at": "2026-12-02T10:53:25+08:00"
+  },
+  {
+   "id": "cms-c59edbd070af4c1d",
+   "type": "graphic",
+   "title": "SLAPS｜从创意到制作的品牌影像",
+   "category": "品牌视觉",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "The Brand Identity（@TweetsByTBI）",
+    "author_url": "https://x.com/TweetsByTBI",
+    "url": "https://x.com/TweetsByTBI/status/2130105124811055533",
+    "date": "2026-12-08 09:00（北京时间）"
+   },
+   "media": {
+    "kind": "images",
+    "thumbnail": "/media/eagle-7d9ad476c6e9f67b/A02065D9-7E7A-47F2-8DB6-48CCF2101A8B-94f4eb5d10.jpg",
+    "items": [
+     {
+      "kind": "video",
+      "url": "/media/eagle-7d9ad476c6e9f67b/A02065D9-7E7A-47F2-8DB6-48CCF2101A8B-94f4eb5d10.mp4",
+      "thumbnail": "/media/eagle-7d9ad476c6e9f67b/A02065D9-7E7A-47F2-8DB6-48CCF2101A8B-94f4eb5d10.jpg"
+     },
+     {
+      "kind": "image",
+      "url": "/media/eagle-7d9ad476c6e9f67b/3470BF75-5127-447B-84BA-FDF8D662295B-5cc3c65858.jpg"
+     },
+     {
+      "kind": "image",
+      "url": "/media/eagle-7d9ad476c6e9f67b/CE433A42-5901-4C90-9F8E-9A0EC516D800-edd112744e.jpg"
+     },
+     {
+      "kind": "image",
+      "url": "/media/eagle-7d9ad476c6e9f67b/331143DE-ECA4-4C2A-8636-75D502670D02-1146be3fb0.jpg"
+     }
+    ]
+   },
+   "added_at": "2026-12-08T10:52:23+08:00",
+   "subtitle": "The Brand Identity 介绍 SLAPS 的创意与制作团队，汇集一段视频与三张案例图片。",
+   "description": "SLAPS 是在巴塞罗那、伦敦和纽约开展工作的独立创意工作室，拥有自己的制作团队。创始人兼首席创意官 Sebastien Vandecasteele 在 The Brand Identity 的介绍中强调，制作应自然延续创意过程；团队的全职制片人具有音乐视频、广告和大型品牌项目经验。所附案例涵盖运动服装影像、人像摄影与街头广告，保留原帖的一段视频和三张图片，按原帖顺序纵向浏览。",
+   "tags": [
+    "SLAPS",
+    "创意工作室",
+    "品牌影像",
+    "广告制作",
+    "摄影",
+    "The Brand Identity"
+   ],
+   "updated_at": "2026-12-08T10:52:23+08:00",
+   "published_at": "2026-12-08T10:52:23+08:00"
   }
  ]
 }

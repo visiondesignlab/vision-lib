@@ -1,0 +1,56 @@
+
+<header>
+<h1>Vol.45 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-08 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Wender 把项目里的 Storybook 组件放进设计画布，组件还能操作，本地试改时可以另存副本。Vercel 让人和 Agent 轮流接管同一台 Sandbox 的桌面，Lovable 则刚开放工作区共享 MCP 的连接配置，成员仍用自己的权限接入。做设计评审时，可以直接看组件的空态和错误态，点进画面继续操作。该留档的细节也更清楚了，哪版组件、谁能接管、用哪一套数据，缺一项都会影响别人能不能复现当天的结果。</p>
+<h2>● Products</h2>
+<h3>Wender Desktop</h3>
+<p class="mixed-script">Wender 能从项目的 Storybook 取组件，在画布上改参数、组合成屏，也能进 <strong>Play</strong> 模式点按钮、填表单。想改组件本身可以先做本地副本，官方说明副本和源组件分开。Mac 版要求 macOS 15 或更新版本，支持 Apple 芯片和 Intel。Wender 自身免费、没有席位费，选用的 Agent 可能另订阅，Cloudflare 协作托管和存储按 Cloudflare 账单走。</p>
+<figure><img alt="Wender 官方演示。左侧是 Storybook 组件，画布上是两屏由同一套组件组成的 onboarding" decoding="async" height="708" loading="lazy" src="01.png" width="1360"/><figcaption>Wender 官方演示。左侧是 Storybook 组件，画布上是两屏由同一套组件组成的 onboarding</figcaption></figure>
+<p class="mixed-script">组件库里已经有加载、错误、空数据三套 story 的团队，最适合拿一条表单链路试。能把状态切出来，比多摆两张成功稿有用。用自己的 Storybook 接入和协作还没实测，先不下结论。 Wender 官网与费用说明<a class="source-url" href="https://www.wenderapp.com/" rel="noopener noreferrer" target="_blank">https://www.wenderapp.com/</a></p>
+<h3>premotio</h3>
+<p class="mixed-script">Awwwards 12 月 7 日的 Site of the Day 也是一款浏览器动效工具。把现成设计放进预设后，可以换媒体、再加会动的文字。官网列的游客版和免费账户版都可每月导出 10 次 720p MP4，游客项目留在本机。Pro 月付 <strong>15 美元</strong>，不限导出次数，支持最高 4K、MP4 和 WebM。</p>
+<figure><img alt="premotio 网站实际首屏，把平面图像散排成一组有景深的运动素材" decoding="async" height="1200" loading="lazy" src="02.jpg" width="1600"/><figcaption>premotio 网站实际首屏，把平面图像散排成一组有景深的运动素材</figcaption></figure>
+<p class="mixed-script">做同系列发布视频时，可以先试横屏和竖屏的标题安全区。卡片运动路径一旦把双语标题带出可读区，换一张图也救不回来。实际导出时间和压缩效果还没实测，先不下结论。 premotio 官网与价格<a class="source-url" href="https://premotio.com/#pricing" rel="noopener noreferrer" target="_blank">https://premotio.com/#pricing</a> · Awwwards 案例<a class="source-url" href="https://www.awwwards.com/sites/premotio" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/premotio</a></p>
+<h2>● Design Engineering</h2>
+<h3>screen-relay</h3>
+<p class="mixed-script">12 月 7 日，Vercel 公布了用开源 screen-relay 串流 Sandbox 桌面的做法。浏览器、Blender、游戏和终端都能出现在同一个画面里。Agent 可以操作，评审的人也能接手，每次只有一方控制输入。查看链接带访问令牌，拿到完整链接的人可以看和控制，要把它当共享权限处理。</p>
+<figure><img alt="Vercel 的 screen-relay 官方演示，左侧是串流桌面，右侧显示命令执行" decoding="async" height="720" loading="lazy" src="03.jpg" width="1280"/><figcaption>Vercel 的 screen-relay 官方演示，左侧是串流桌面，右侧显示命令执行</figcaption></figure>
+<p class="mixed-script">这个能力很适合验截图说不清的毛病，比如拖拽途中谁拿走了焦点。等接过鼠标亲手拖一次，问题发生在哪个状态就比对着回放猜更明确。延迟和断线后的接管还没实测，先不下结论。 Vercel 更新说明<a class="source-url" href="https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client</a> · screen-relay 项目<a class="source-url" href="https://github.com/vercel-labs/screen-relay" rel="noopener noreferrer" target="_blank">https://github.com/vercel-labs/screen-relay</a></p>
+<h3>Share a custom MCP server with your workspace</h3>
+<p class="mixed-script">Lovable 在 12 月 7 日的变更记录里，把自定义 MCP 的名称、URL、认证方式和用途说明开放给工作区共享。成员从 Connectors 找到配置后，用自己的访问权限连接。个人连接和凭证仍各自保留。团队如果拿同一份设计规范给原型补上下文，最好留一个成员视角走权限缺失的状态，确认界面能讲清楚缺哪一层授权。 Lovable Changelog<a class="source-url" href="https://docs.lovable.dev/changelog#share-a-custom-mcp-server-with-your-workspace" rel="noopener noreferrer" target="_blank">https://docs.lovable.dev/changelog#share-a-custom-mcp-server-with-your-workspace</a> · 自定义 MCP 文档<a class="source-url" href="https://docs.lovable.dev/integrations/mcp-servers#custom-mcp-servers" rel="noopener noreferrer" target="_blank">https://docs.lovable.dev/integrations/mcp-servers#custom-mcp-servers</a></p>
+<h2>● Articles</h2>
+<h3>Build an Accessible Responsive Header Navigation with HTML and CSS</h3>
+<p class="mixed-script">Michaël Vanderheyden 把宽版链接和紧凑菜单做在同一份导航节点上。容器有空间就横排，窄了再用 Popover API 展开。浏览器缺少支持时，链接保留在页面内，可以换行。文章里的 <code>60ch</code> 是按这组内容选的切换点。</p>
+<p class="mixed-script">常见的测法是缩窗口，这里应该再把同一条导航塞进桌面窄侧栏，然后换一组长译文。最后用键盘开关菜单，顺手看关闭后焦点去了哪里。跨浏览器和读屏组合还没实测，先不下结论。 HTMHell 作者原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/7/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/7/</a></p>
+<h2>● Case Study</h2>
+<h3>KaDeWe</h3>
+<figure><img alt="Studio Chapeaux 的 KaDeWe 金酒标签，立面线稿和产品字号上下分区" decoding="async" height="875" loading="lazy" src="04.jpg" width="1400"/><figcaption>Studio Chapeaux 的 KaDeWe 金酒标签，立面线稿和产品字号上下分区</figcaption></figure>
+<p class="mixed-script">Studio Chapeaux 和 Axel Domke 为 KaDeWe 六楼食品区做自有品牌，将百货主楼立面变成包装网格，从旧字标提炼出两套专用字。看金酒瓶会更明白这套规则，建筑线条留在标签下半部，上半部让给品名和编号。同一张网格能同时管住识别和信息区，换到细瓶或小罐时就有明确的缩减顺序。 Studio Chapeaux 作品页<a class="source-url" href="https://www.studiochapeaux.com/projekt/kadewe/" rel="noopener noreferrer" target="_blank">https://www.studiochapeaux.com/projekt/kadewe/</a></p>
+<h3>Fair Seas General Election Manifesto</h3>
+<figure><img alt="Fair Seas 印刷品的折叠封面与展开内页，纸张边缘保留白边" decoding="async" height="934" loading="lazy" src="05.jpg" width="1400"/><figcaption>Fair Seas 印刷品的折叠封面与展开内页，纸张边缘保留白边</figcaption></figure>
+<p class="mixed-script">这份印刷设计用整张 450 × 320 mm 的 SRA3 纸折三次得到八个面板，保留白边，省掉裁边环节。折起时能先读封面，摊开后用面板组织内容。做可折叠说明单，可以先拿同尺寸废纸折一份，在折线和翻面处写上页序，再把网格填回文件，比按摊平的画面排版更早发现页序错误。 Fonts In Use 项目记录与样张<a class="source-url" href="https://fontsinuse.com/uses/81506/fair-seas-general-election-manifesto" rel="noopener noreferrer" target="_blank">https://fontsinuse.com/uses/81506/fair-seas-general-election-manifesto</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Oylo</h3>
+<p class="mixed-script">Trizz 与 Mucho 合作的 72 秒品牌片，导演 Oriol Puig 在 2019 年上传原片，Stash 于 12 月 6 日重新刊载。制作方把看不见的风险搬进一个深蓝色水下世界。剧照里，可识别的轮廓由一团团粒子组成，画面的浅色高光既能勾出形体，也会在颗粒散开时破掉。制作访谈提到，平静的旁白和躁动的水下世界并置。原片元数据、制作说明和剧照已核对，完整播放未验证，具体剪辑点先留白。</p>
+<figure data-film-source="https://vimeo.com/337779131"><img alt="《Oylo》制作剧照。深蓝水下，亮色气泡聚成一个可识别的轮廓" decoding="async" height="817" loading="lazy" src="06.jpg" width="1920"/><figcaption>《Oylo》制作剧照。深蓝水下，亮色气泡聚成一个可识别的轮廓</figcaption></figure>
+<p class="mixed-script">借到产品里，可以让散乱的粒子停在隔离层外，把正常流动和被拦截的状态放在同一构图对照。下一步先出三张静帧，依次让同事说出哪里出现异常、哪里拦截、接下来去哪里查看。静态顺序说得通，再加一层不盖过状态文案的动效。 Stash 制作记录<a class="source-url" href="https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/</a> · 导演原片<a class="source-url" href="https://vimeo.com/337779131" rel="noopener noreferrer" target="_blank">https://vimeo.com/337779131</a> · Trizz 项目档案<a class="source-url" href="https://www.trizz.tv/portfolio/oylo" rel="noopener noreferrer" target="_blank">https://www.trizz.tv/portfolio/oylo</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li><strong>Threats From the Blue: Trizz Navigates Order &amp; Chaos for Oylo</strong> · CG 品牌片。已升级为今日主卡。 Stash<a class="source-url" href="https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/</a></li>
+<li><strong>Creativity is Alive</strong> · 品牌片 / 动态排版。团队从创作现场的声音累积出集体节奏，同时用高饱和黄字把黑白群像串起来。给活动预告做声音时，可以在前期先录下手作声、敲击声和现场人声，再拿它们找切字的时点。 Stash 制作访谈<a class="source-url" href="https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/</a> · D&amp;AD 原片<a class="source-url" href="https://www.youtube.com/watch?v=D-LHNR8u8ec" rel="noopener noreferrer" target="_blank">https://www.youtube.com/watch?v=D-LHNR8u8ec</a></li>
+<li><strong>One Little Blade</strong> · 逐帧品牌片 / 声音回看。Credits 将 Rohan Malhotra 的叙述与 Brij Dalvi 的音乐及声效分开标注。给自己的品牌片做交付时，可以把旁白、动作声和音乐分别出轨，让短剪或换语言时还能保住动作落点。 Stash 制作记录与 Credits<a class="source-url" href="https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/</a> · 原片<a class="source-url" href="https://vimeo.com/1252503718" rel="noopener noreferrer" target="_blank">https://vimeo.com/1252503718</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Wender 接入带异步数据和自定义字体的 Storybook 后，交互状态和本地副本能否稳定复现。</li>
+<li>screen-relay 的输入交接与断线恢复。响应式导航继续看长译文、缩放和关闭后的焦点。</li>
+<li>Stash 继续找能公开播放、同时有制作拆解的产品片。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期已记 Wender、premotio、Vercel screen-relay、Lovable 工作区 MCP 配置共享、响应式导航、KaDeWe 和 Fair Seas。</li>
+<li>产品动态主卡已记《Oylo》。Stash 已记《Oylo》《Creativity is Alive》和《One Little Blade》的声音分工。上一期的《Recchiuti Confections》《Weekend Characters》《The Rings of Power》和《Spark Prove Better》本期略过。</li>
+</ul>

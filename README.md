@@ -46,6 +46,8 @@ python3 scripts/import_journal.py "../../Design Reports/Vision Design 设计日�
 
 详情顶部与底部可按目录顺序切换上一篇 / 下一篇，并支持方向键。代表帧通过 `frame-viewer.js` 在页内对话框中预览，方向键切换帧，Esc 关闭并返回原阅读位置；预览打开时，方向键不会切换报告。视频控件、输入框和已聚焦的横向表格保留自身的键盘操作。
 
+列表与上一篇 / 下一篇均按首次收录时间 `collectedAt` 倒序，同批次按持久化的 `collectionOrder` 倒序，最新提交的在顶部。页面继续隐藏日期；原报告日期 `date` 仅保留作来源资料。导入器按 Drive 文件 ID 复用已有收录信息，修改正文、报告日期或文件名、调整输入顺序及重复导入都不会将旧报告置顶。新报告自动记录收录时间与递增序号；从备份重建时可在输入中保留这两个字段。历史缺失字段须先依据收录日志补齐，不使用本次运行时间冒充首次收录时间；缺少收录日志的最早一批使用首次发布记录作为回填依据。
+
 `python3 scripts/import_motion_log.py output/motion-log-source.json` 将已读取的 Drive 正文、经核验的原站播放器地址和 `assets` 映射转换为静态内容。输入须包含全部已选报告；`assets` 将原 Markdown 相对路径映射至报告目录中的本地图片，导入时验证路径、文件存在与尺寸；`attachmentLinks` 将分析附件原路径映射至核验过的 HTTPS Google Drive 文件地址。图片使用懒加载，并按当前站点基础路径解析，兼容本地与 Pages。
 
 ## 运行

@@ -1,5 +1,11 @@
 [
   {
+    "volume": 45,
+    "date": "2026-12-08",
+    "headline": "Wender Desktop",
+    "intro": "Wender 把项目里的 Storybook 组件放进设计画布，组件还能操作，本地试改时可以另存副本。Vercel 让人和 Agent 轮流接管同一台 Sandbox 的桌面，Lovable 则刚开放工作区共享 MCP 的连接配置，成员仍用自己的权限接入。做设计评审时，可以直接看组件的空态和错误态，点进画面继续操作。该留档的细节也更清楚了，哪版组件、谁能接管、用哪一套数据，缺一项都会影响别人能不能复现当天的结果。"
+  },
+  {
     "volume": 44,
     "date": "2026-12-06",
     "headline": "Agent-Friendly Comments",

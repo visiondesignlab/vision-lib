@@ -15,7 +15,9 @@ async function loadCatalog() {
   return fetch(sitePath('/static/motion-log/index.json'), {cache:'no-cache'}).then(r => {
     if (!r.ok) throw new Error('无法读取日志');
     return r.json();
-  }).then(rows=>rows.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||String(b.id).localeCompare(String(a.id))));
+  }).then(rows => rows.sort((a, b) =>
+    (Date.parse(b.collectedAt) || 0) - (Date.parse(a.collectedAt) || 0)
+    || (b.collectionOrder || 0) - (a.collectionOrder || 0)));
 }
 const outside = (url, label) => `<a class="pill-btn shadow" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label} ${icon('external')}</a>`;
 function card(item) {
