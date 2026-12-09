@@ -1,5 +1,281 @@
 [
   {
+    "id": "2026-10-09-09_etc_audible",
+    "title": "ETC — Audible",
+    "date": "2026-10-09",
+    "intro": "用冰原、机械巨兽和红衣阵营把声音内容想象成一部可进入的科幻史诗，让 Audible 的‘沉浸’先由世界规模证明。",
+    "collectedAt": "2026-12-09T03:00:07.398429+00:00",
+    "collectionOrder": 124,
+    "brand": "Audible",
+    "creator": "Electric Theatre Collective",
+    "duration": "00:55.061",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-02-950.jpg",
+    "embed": "https://player.vimeo.com/video/979957759?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-vfx/",
+    "reportSource": "https://docs.google.com/document/d/1-J-WbjR88c4Jx7WAOMEoo4-Kurc9ktML/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1-J-WbjR88c4Jx7WAOMEoo4-Kurc9ktML",
+    "sha256": "e9c60898b9e6225b0591b6ca260197c9838854cd80b8447f7e7121b8e5cd1e26",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 9,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(9 张,按内容需要选取)"
+      },
+      {
+        "id": "section-16",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-17",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-23",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-24",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-25",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-26",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 30,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-09-08_etc_riyadh_season_vfx_bts",
+    "title": "ETC — Riyadh Season 视觉效果幕后",
+    "date": "2026-10-09",
+    "intro": "把绿幕演员、动作装置、灰模环境和最终沙漠奇观并排展示，让高强度 VFX 的可信度来自每一步如何解决真实拍摄限制。",
+    "collectedAt": "2026-12-09T03:00:07.398429+00:00",
+    "collectionOrder": 123,
+    "brand": "Riyadh Season",
+    "creator": "Electric Theatre Collective",
+    "duration": "02:00.021",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-05-089.jpg",
+    "embed": "https://player.vimeo.com/video/1028502882?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-vfx/",
+    "reportSource": "https://docs.google.com/document/d/1HWcXmh2pWvuIPF6DU4b5u9ER1rhRY12q/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1HWcXmh2pWvuIPF6DU4b5u9ER1rhRY12q",
+    "sha256": "7fe9e43ff4d68991aed149001de548c29fefe3c46c473a66d48362f5cbb63786",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 11,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(11 张,按内容需要选取)"
+      },
+      {
+        "id": "section-18",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-19",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-25",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-26",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-27",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-28",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 48,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-09-07_symbiotic_fauna_collective_bts",
+    "title": "Symbiotic — The Fauna Collective 制作幕后",
+    "date": "2026-10-09",
+    "intro": "用树蛙、帝企鹅与章鱼的资料板、拓扑和表演测试证明角色不是一次造型，而是一套从生物观察到动画资产的系统。",
+    "collectedAt": "2026-12-09T03:00:07.398429+00:00",
+    "collectionOrder": 122,
+    "brand": "The Fauna Collective",
+    "creator": "Symbiotic",
+    "duration": "00:58.603",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-03-483.jpg",
+    "embed": "https://player.vimeo.com/video/1104457986?badge=0&autopause=0&player_id=0&app_id=58479&dnt=1",
+    "sourcePage": "https://www.stashmedia.tv/symbiotic-latches-onto-the-bpod-for-saes-design-house/",
+    "reportSource": "https://docs.google.com/document/d/1cOYaEyHsLxMi9BUJXjQ6WQgG-fmlFUV6/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1cOYaEyHsLxMi9BUJXjQ6WQgG-fmlFUV6",
+    "sha256": "bd4610bcfd628f19c61fb0815b77d96237f9fbcaae9d2da146f37eb768bbffe5",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 9,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(9 张,按内容需要选取)"
+      },
+      {
+        "id": "section-16",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-17",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-23",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-24",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-25",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-26",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 25,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-09-06_jpmorgan_payments_bts",
+    "title": "NotReal — J.P. Morgan Payments 制作幕后",
+    "date": "2026-10-09",
+    "intro": "把圆形支付符号从概念板一路跟到实拍、CG 和终版，让金融品牌的‘连接与信任’拥有可复核的制作路径。",
+    "collectedAt": "2026-12-09T03:00:07.398429+00:00",
+    "collectionOrder": 121,
+    "brand": "J.P. Morgan Payments",
+    "creator": "NotReal",
+    "duration": "01:01.888",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-03-747.jpg",
+    "embed": "https://player.vimeo.com/video/1125923055?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/notreal-builds-a-global-foundation-for-j-p-morgan-payments/",
+    "reportSource": "https://docs.google.com/document/d/1-E759ameaWa1SQrL7kZUJhzCV8dhU2Mf/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1-E759ameaWa1SQrL7kZUJhzCV8dhU2Mf",
+    "sha256": "8c770bf91ff81817e65ec776a3848e09b7161fb254f66280cab159877d8fb96f",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 10,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(10 张,按内容需要选取)"
+      },
+      {
+        "id": "section-17",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-18",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-24",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-25",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-26",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-27",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 54,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-09-05_millarc_huawei",
     "title": "Millarc — Huawei",
     "date": "2026-10-09",

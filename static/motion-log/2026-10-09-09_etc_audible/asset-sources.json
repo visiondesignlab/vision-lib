@@ -1,0 +1,282 @@
+[
+  {
+    "sourcePath": "../contact_sheets/09_etc_audible_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/09_etc_audible_selected_keyframes.jpg",
+    "driveFileId": "1LKQZEBOBGbhrlkzuyT1UJDIOPIZ__FNy",
+    "size": 620801,
+    "sha256": "21fcad27a0605e5a483416227d1b91c0727f5e53adbdc097124ce3e97bca2a0b"
+  },
+  {
+    "sourcePath": "../keyframes/09_etc_audible/K01_00-02-950.jpg",
+    "localPath": "assets/keyframes/K01_00-02-950.jpg",
+    "driveFileId": "17_E8bHbfBKIgbyJnHELIrrJg1BdXSS4u",
+    "size": 67630,
+    "sha256": "f65566c018b6dc10c7dec44cc120d61e7de47c23158d9371e4d9773b392ed79a"
+  },
+  {
+    "sourcePath": "../keyframes/09_etc_audible/K02_00-09-150.jpg",
+    "localPath": "assets/keyframes/K02_00-09-150.jpg",
+    "driveFileId": "1pyRh7yzdCmbNRzB622yc-_CGvNTwFFgj",
+    "size": 153803,
+    "sha256": "a61577b05fa84fbee871b00e826dcaf183df158c189b2329e9276e7bc8f5134b"
+  },
+  {
+    "sourcePath": "../keyframes/09_etc_audible/K03_00-14-750.jpg",
+    "localPath": "assets/keyframes/K03_00-14-750.jpg",
+    "driveFileId": "15vP1H34qCsCqsph1cfwI_QOD5uSsOvH8",
+    "size": 187984,
+    "sha256": "98f9e8af10b18adff1b397ba00bec6e9b4899b95e93c83ea95a53883825c4fc5"
+  },
+  {
+    "sourcePath": "../keyframes/09_etc_audible/K04_00-21-715.jpg",
+    "localPath": "assets/keyframes/K04_00-21-715.jpg",
+    "driveFileId": "1xdLP0nkm6d99wZjsLfs5VC_Lhzldt5ED",
+    "size": 151542,
+    "sha256": "27483cc5948901e1d81db58c027ad5b111526f8d296de21435620b5e928bbfe2"
+  },
+  {
+    "sourcePath": "../keyframes/09_etc_audible/K05_00-27-990.jpg",
+    "localPath": "assets/keyframes/K05_00-27-990.jpg",
+    "driveFileId": "1fhyenV6OuZGpiejdpISH8VQSt3Loq8o5",
+    "size": 152687,
+    "sha256": "7bdb7d2d84870298a90b7f6b2da984558913d6ecc165dfd90e2ca3aeb43ec35a"
+  },
+  {
+    "sourcePath": "../keyframes/09_etc_audible/K06_00-33-656.jpg",
+    "localPath": "assets/keyframes/K06_00-33-656.jpg",
+    "driveFileId": "1gVyWpzRbCgK_DFogTuvbOaEQP22ZLBGn",
+    "size": 121972,
+    "sha256": "ac81972601ad1fa366179bb74504eb4ae424a974f6ea9454747b4af23f4a67ed"
+  },
+  {
+    "sourcePath": "../keyframes/09_etc_audible/K07_00-39-150.jpg",
+    "localPath": "assets/keyframes/K07_00-39-150.jpg",
+    "driveFileId": "1unA8EVna9GO0wrxoprfTQA_V_YEgbfIO",
+    "size": 76989,
+    "sha256": "d657407f36c65aa349fead7ed2656f3b00bde6e0a773373479ba78c261bf5080"
+  },
+  {
+    "sourcePath": "../keyframes/09_etc_audible/K08_00-46-230.jpg",
+    "localPath": "assets/keyframes/K08_00-46-230.jpg",
+    "driveFileId": "1YcnOvmgae-XKhJHNkscjuYsJXhaDgHe4",
+    "size": 139343,
+    "sha256": "9768d8dfee5cf133dbd10adefcb820b62dd1000680f2fe150ca1af4cdf34d7c3"
+  },
+  {
+    "sourcePath": "../keyframes/09_etc_audible/K09_00-51-390.jpg",
+    "localPath": "assets/keyframes/K09_00-51-390.jpg",
+    "driveFileId": "1q0gue7r-B0V_W5fELQ6y5oN0w3t6vPx2",
+    "size": 156558,
+    "sha256": "736912e2cecf28dab881aca6fe0953eb76607ee6d21a16bcf769e78d07e9cca6"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1EHv2UeE17GvOKmoVmcDUuEtZOb7r2jJl",
+    "size": 186620,
+    "sha256": "5ba468e0bddf3af52505914e0c131781d53db7a10a024341072fdd7fb573e47b"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_002_00-00-02.950.jpg",
+    "localPath": "assets/frames/shot_002_00-00-02.950.jpg",
+    "driveFileId": "1tbu159m-Zb1c5Xd-6g6R8ibDkTJJq7C6",
+    "size": 62426,
+    "sha256": "245769e6bb4592d1b5e6094225eb3ca98485e29528947336eaadf14a21ae0238"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_003_00-00-06.510.jpg",
+    "localPath": "assets/frames/shot_003_00-00-06.510.jpg",
+    "driveFileId": "1rcBRO-PiMCW088zGbl0Z_N0wI4I31Y62",
+    "size": 99124,
+    "sha256": "ce187b7a68e3e0145b15254c60a85601f6fdd39a146bace2cf31bb5337685cb0"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_004_00-00-09.150.jpg",
+    "localPath": "assets/frames/shot_004_00-00-09.150.jpg",
+    "driveFileId": "1S5QUIhJWBCdjNXBrTnSiNFWE6Nw4gi7M",
+    "size": 140077,
+    "sha256": "2bf8858ddd520ff808683e3165acdf372d628150891dcc59fde2aaec08b74753"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_005_00-00-11.030.jpg",
+    "localPath": "assets/frames/shot_005_00-00-11.030.jpg",
+    "driveFileId": "1MuQMSdJaz-ONM55rmsU6A5pygFoVSvjr",
+    "size": 166636,
+    "sha256": "a5385a5dd957d9fc2c35d12b356707593a2f527aaf8d97e70b5acedb9fad923d"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_006_00-00-12.710.jpg",
+    "localPath": "assets/frames/shot_006_00-00-12.710.jpg",
+    "driveFileId": "18K_ymAvGjlHySV2SSDetSA9ROQxWj6gg",
+    "size": 165334,
+    "sha256": "f40ae931cacf37b417494b28b9640fa973301047e57b3f6de89f408dc33864c7"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_007_00-00-14.750.jpg",
+    "localPath": "assets/frames/shot_007_00-00-14.750.jpg",
+    "driveFileId": "1Mi6lWng90vMSX3wQV3NSS_26lwJgCWRX",
+    "size": 170624,
+    "sha256": "9277fc78cb8a4cfbe13f2a279640d89fff08048e469dc082df2d0b60257e60ef"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_008_00-00-16.630.jpg",
+    "localPath": "assets/frames/shot_008_00-00-16.630.jpg",
+    "driveFileId": "1CCJEPzyF6HrzN7Oiy_H-AFFP4sMhO3bk",
+    "size": 181123,
+    "sha256": "ff1bee133149de56e99b22f2fc23f4c779c8ca4d88beb52534239836fffad24b"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_009_00-00-18.230.jpg",
+    "localPath": "assets/frames/shot_009_00-00-18.230.jpg",
+    "driveFileId": "14AvokxQ51ViojvhapuYCD0MOXjsyvqt6",
+    "size": 191354,
+    "sha256": "15e8af3ecd9244f8ef295af84e19feaf2f202baa5f78b8ffe33e4ca1e0ff17da"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_010_00-00-19.630.jpg",
+    "localPath": "assets/frames/shot_010_00-00-19.630.jpg",
+    "driveFileId": "1KWG2BFO4_y3NPTbK7PG1YxNITL7RSmMy",
+    "size": 88032,
+    "sha256": "ac7cd2682b15a0e17a58b399f306b6fbef0a66ccbe493d218fdf6a480e1f2498"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_011_00-00-20.626.jpg",
+    "localPath": "assets/frames/shot_011_00-00-20.626.jpg",
+    "driveFileId": "10NYYMQVvAa6R0s1P-SxqOd5hv2g8Ul0p",
+    "size": 139898,
+    "sha256": "6cb5cc476bc486f6878f9c883522ddf8fae32f1a70a1bdde76d22861c0f7048a"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_012_00-00-21.715.jpg",
+    "localPath": "assets/frames/shot_012_00-00-21.715.jpg",
+    "driveFileId": "1Mzk3eSPhe4yMXadApJ0x4vAdOJKA_tZo",
+    "size": 136809,
+    "sha256": "8f20df43aab6268615c4a0fa292263f4479925ffb29e2984c64af68cd3fd3c67"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_013_00-00-22.801.jpg",
+    "localPath": "assets/frames/shot_013_00-00-22.801.jpg",
+    "driveFileId": "16n_u1wk_DF6tDOze9URgBQZbphScdcue",
+    "size": 217029,
+    "sha256": "6de3963970a7ed49ef09b3c10033b12a70ea7038462b90225691b7059b4e71dc"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_014_00-00-23.961.jpg",
+    "localPath": "assets/frames/shot_014_00-00-23.961.jpg",
+    "driveFileId": "1ERAq0hU47ksUjIDTiwBiVIx01xV037zY",
+    "size": 178490,
+    "sha256": "203785fbbdcf17144b1707e9690dfa50d01ed08c1b293bc1b457eca799004807"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_015_00-00-25.230.jpg",
+    "localPath": "assets/frames/shot_015_00-00-25.230.jpg",
+    "driveFileId": "1DuRbhETvAWClbQHKeHoa_o2XCyQUksZ7",
+    "size": 146220,
+    "sha256": "29e0d9b63d61e7e4326cedea418dc78db86cd8ba4d81e369a21148c8a657001a"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_016_00-00-27.990.jpg",
+    "localPath": "assets/frames/shot_016_00-00-27.990.jpg",
+    "driveFileId": "1MISKGVSgJ2vHVcK-eXTZ1m-8GHDBxQMr",
+    "size": 138027,
+    "sha256": "708fba61b01aeada5df1ef73a36a114fa8518f8c12029c0e9c073e7dc48e3c7a"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_017_00-00-30.258.jpg",
+    "localPath": "assets/frames/shot_017_00-00-30.258.jpg",
+    "driveFileId": "17BGGh1b-GD6zY_NnI_BNsE7Oj_n31rbC",
+    "size": 67445,
+    "sha256": "f89d617d76e991a533797274c1b58705c2a8ad951276e6f51635179f3bc0799c"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_018_00-00-31.230.jpg",
+    "localPath": "assets/frames/shot_018_00-00-31.230.jpg",
+    "driveFileId": "1xnyMOJFonrAEnbMa_tlTcwnc8Dr3QRhQ",
+    "size": 157337,
+    "sha256": "676a9866c9bc0b44f2ef1f360393d7236814d31854587459dd0e343f15cf065a"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_019_00-00-32.605.jpg",
+    "localPath": "assets/frames/shot_019_00-00-32.605.jpg",
+    "driveFileId": "1SG5DM4FY55ZhCcl7nEzy40X1ku3nKTeu",
+    "size": 148194,
+    "sha256": "56929a65a21e36ee2684fa06ce62de200d2b7d49156fdec9289de2f8cbe4b852"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_020_00-00-33.656.jpg",
+    "localPath": "assets/frames/shot_020_00-00-33.656.jpg",
+    "driveFileId": "1M-zrvLauzuKRNJSzMH_sq8RaO3TBJx7Z",
+    "size": 109067,
+    "sha256": "110ef33a4770218748790bd230644a7306d3fbe14cd1007e50c99e7716438c8b"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_021_00-00-34.719.jpg",
+    "localPath": "assets/frames/shot_021_00-00-34.719.jpg",
+    "driveFileId": "1tKV4diTQcJ_dzHoAZOS6uZ0QEEPJsQNS",
+    "size": 74211,
+    "sha256": "5afb9aae38cbe638453200429a188cc9ab1a86695efaf83302efb4827d4f3d77"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_022_00-00-35.790.jpg",
+    "localPath": "assets/frames/shot_022_00-00-35.790.jpg",
+    "driveFileId": "14Xp3gHAJDLetda7nl76lk1VW-xRCoYU_",
+    "size": 114458,
+    "sha256": "4f6b700e4791fb94269b6e836c59d06ec926d54c935e57637513dbc802c25038"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_023_00-00-39.150.jpg",
+    "localPath": "assets/frames/shot_023_00-00-39.150.jpg",
+    "driveFileId": "1IT1YJYgKci71pPyEF4iDUNfUDqicwSuJ",
+    "size": 69083,
+    "sha256": "834a942b684710aa783130d2181533dac86d6bac19aeff28db1d2164255845bd"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_024_00-00-40.736.jpg",
+    "localPath": "assets/frames/shot_024_00-00-40.736.jpg",
+    "driveFileId": "1OcdWIvOUfo6Ggp_cMb7U5kQjMe1sZ5_2",
+    "size": 82118,
+    "sha256": "2238964ac348ca462364ee6d0bb45cc60adf92ee59d93f228aae47532c01ba5a"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_025_00-00-42.030.jpg",
+    "localPath": "assets/frames/shot_025_00-00-42.030.jpg",
+    "driveFileId": "1IVvIWWwUHMCS1_xFCo2QVMK2Nb_DM0l7",
+    "size": 147837,
+    "sha256": "0db7fb46126893bfd5d7275281dcd48524d50d0e184e24752e420be73d1c279b"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_026_00-00-43.822.jpg",
+    "localPath": "assets/frames/shot_026_00-00-43.822.jpg",
+    "driveFileId": "1ppkz02k6knzQaQ6GZCiAHeJmXFLpra7o",
+    "size": 114937,
+    "sha256": "532ec0822781c66087c59a70583cd839206231ae48c52df038ecafacb1f42fb6"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_027_00-00-45.035.jpg",
+    "localPath": "assets/frames/shot_027_00-00-45.035.jpg",
+    "driveFileId": "1Zsgdhv-iDtQKQDnefZk9pvbJqz5JmWu3",
+    "size": 136388,
+    "sha256": "47097d3d381bf782583a1f0964821dc880b170c4ae2bfd21cd8bb08efe902655"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_028_00-00-46.230.jpg",
+    "localPath": "assets/frames/shot_028_00-00-46.230.jpg",
+    "driveFileId": "1cBrDetdfDiQqRIJ1f2ZWCuzOEvK2ROg4",
+    "size": 125273,
+    "sha256": "888367ceb7d57ad673e2a3ab518fccfe711c2ee0b7ccbc726006fc6e7b514d64"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_029_00-00-50.121.jpg",
+    "localPath": "assets/frames/shot_029_00-00-50.121.jpg",
+    "driveFileId": "1JN3M80tWA3jxJfuKOif-9n1EwcIpXbkS",
+    "size": 84020,
+    "sha256": "fbe1baf1b37386b27171d09cc315fad302a7171b1a81abc473fcec3ddbd79f02"
+  },
+  {
+    "sourcePath": "../frames/09_166_03ETC_AUDIBLE_979957759/shot_030_00-00-51.390.jpg",
+    "localPath": "assets/frames/shot_030_00-00-51.390.jpg",
+    "driveFileId": "15qnKW8ZLaPu65jWn8TH5cPHlIw4ZuriO",
+    "size": 142413,
+    "sha256": "0cde7a9b6fbf00c1b23f6c02e5d4845052e764f2f5d94ebbc8944680f01c77e0"
+  }
+]

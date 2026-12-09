@@ -1,0 +1,61 @@
+
+<header>
+<h1>Vol.46 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-09 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Framer 让 Agent 复用工作区规则，管理员和编辑者都能更新。OpenPencil 0.18 能读写 Figma 的演示稿和动效时间线，也能把部分动效交给前端。Claude Design 则提醒用户在 12 月 14 日前迁出独立站项目，旧聊天和评论需要另行保存。交接时，规则原文和能打开的文件都要留，评审决策也得能查到当时的理由。</p>
+<h2>● Products</h2>
+<h3>Workspace Skills</h3>
+<p class="mixed-script">Framer 12 月 8 日把 Skills 放到工作区。管理员和编辑者都能在设置里增改，规则可以默认应用，也可以按需叫出来。品牌语调适合写进共享规则，交接前的检查可以按需调用。两种规则都放在工作区，改一次就可能影响多个项目。</p>
+<figure><img alt="Framer 官方发布图。Workspace Settings 的 Skills 列表包含默认规则、品牌语调、设计系统和交接说明" decoding="async" height="900" loading="lazy" src="01.png" width="1600"/><figcaption>Framer 官方发布图。Workspace Settings 的 Skills 列表包含默认规则、品牌语调、设计系统和交接说明</figcaption></figure>
+<p class="mixed-script">同一个工作区如果有几条产品线，先拿两个项目跑同一条改稿指令，看各自的组件和版式约束还能不能生效。规则冲突顺序还没实测，先不下结论。 Framer 发布说明<a class="source-url" href="https://www.framer.com/updates/workspace-skills" rel="noopener noreferrer" target="_blank">https://www.framer.com/updates/workspace-skills</a> · Framer Skills<a class="source-url" href="https://www.framer.com/skills" rel="noopener noreferrer" target="_blank">https://www.framer.com/skills</a></p>
+<h3>OpenPencil 0.18</h3>
+<p class="mixed-script">0.18 版增加了 Figma Slides 演示稿的打开、编辑和保存，支持 PowerPoint、PDF、自播放 HTML 导出。Figma Motion 的关键帧可以在画布下方调整，也能导出 CSS keyframes，或生成给 React 和 Vue 的 Motion 代码。</p>
+<figure><img alt="OpenPencil 官方文档图。画布下方显示卡片的位置和透明度轨道，以及按钮和徽标的预设" decoding="async" height="1640" loading="lazy" src="02.png" width="2624"/><figcaption>OpenPencil 官方文档图。画布下方显示卡片的位置和透明度轨道，以及按钮和徽标的预设</figcaption></figure>
+<p class="mixed-script">验收时可以挑一段位置、透明度和缓动都在变的动效，记录三个时间点，再看另存文件和代码在相同时间点画了什么。往返保存的时间线保真度还没实测，先不下结论。 OpenPencil 0.18 发布记录<a class="source-url" href="https://github.com/open-pencil/open-pencil/releases/tag/v0.18.0" rel="noopener noreferrer" target="_blank">https://github.com/open-pencil/open-pencil/releases/tag/v0.18.0</a> · Motion 文档<a class="source-url" href="https://openpencil.dev/user-guide/motion" rel="noopener noreferrer" target="_blank">https://openpencil.dev/user-guide/motion</a></p>
+<h3>Claude Design has moved into Claude</h3>
+<p class="mixed-script">离关闭独立站还有五天。Anthropic 给出的日期是 <strong>12 月 14 日</strong>，Claude 内新建的设计、设计系统和演示稿会以 Artifact 形式存在，Free 到 Enterprise 都能使用，组织设置会左右实际权限。已有项目可以移动或下载，旧聊天与评论既不会一起移动，也不在下载包里。</p>
+<p class="mixed-script">正在迭代的原型先把最新版本、评审结论和关键评论落到同一个项目目录。团队版再用普通成员身份核对共享链接和设计系统权限，省得所有者看到文件就算迁完了。组织迁移还没实测，先不下结论。 Claude 更新说明<a class="source-url" href="https://claude.com/changelog/claude-design-has-moved-into-claude" rel="noopener noreferrer" target="_blank">https://claude.com/changelog/claude-design-has-moved-into-claude</a> · 迁移与权限说明<a class="source-url" href="https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude" rel="noopener noreferrer" target="_blank">https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude</a></p>
+<h2>● Articles</h2>
+<h3>A Viewport On The Past</h3>
+<p class="mixed-script">ppk 重测了过去给 iOS 横屏准备的 viewport 写法。按文章的新测试，<code>width=device-width</code> 已能跟随朝向变化。同时移除 <code>initial-scale=1</code> 时，超宽内容仍可能让浏览器缩小整个页面，布局视口和眼睛能看到的范围就会出现落差。</p>
+<figure><img alt="ppk 的历史示意图，手机显示框标出 visual viewport，背后是更宽的页面" decoding="async" height="580" loading="lazy" src="03.png" width="722"/><figcaption>ppk 的历史示意图，手机显示框标出 visual viewport，背后是更宽的页面</figcaption></figure>
+<p class="mixed-script">去掉旧模板那句前，先挑表格、宽图和嵌入内容最多的页面，横竖屏各看一遍。要确认的是正文有没有缩到难读，以及是哪块内容撑开了画面。 HTMHell 作者原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/8/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/8/</a></p>
+<h3>Workflow SDK adds durable rate limits</h3>
+<p class="mixed-script">Vercel 在 Workflow SDK 5.8.0 加了实验性的 <code>experimental_rateLimit()</code>。同一项目和环境中的多个运行可以按 key 共用一个限速额度，排队时暂停运行。文档中的每分钟 60 次示例会将调用按秒放行。</p>
+<p class="mixed-script">原型有批量生成预览时，排队和处理中应该有各自的界面状态。额度在各次运行间共享，离开页面重开后也得能看到等在哪里。实际等待和重试还没实测，先不下结论。 Vercel 更新说明<a class="source-url" href="https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits</a></p>
+<h2>● Case Study</h2>
+<h3>Royal Exchange Theatre</h3>
+<p class="mixed-script">DixonBaxi 为曼彻斯特皇家交易所剧院做的识别系统有三套构图方式，字标、排版以及模块网格。薄荷色手写 Exchange 与紧凑的大写字组成品牌标志，节目标题和剧照有自己的版面。海报换戏时能换色、换字重、换画面，剧院本身还有一个稳定的视觉位置。</p>
+<figure><img alt="DixonBaxi 将字标、排版和模块三套海报构图放在同一张工作图上" decoding="async" height="343" loading="lazy" src="04.jpg" width="1680"/><figcaption>DixonBaxi 将字标、排版和模块三套海报构图放在同一张工作图上</figcaption></figure>
+<p class="mixed-script">多节目网站可以先拿最短和最长的两个剧名排手机票务卡。在主办标志、剧名和购票按钮都清楚的前提下，节目才有空间用自己的语气。 DixonBaxi 作品页<a class="source-url" href="https://www.dixonbaxi.com/case-study/royal-exchange-theatre" rel="noopener noreferrer" target="_blank">https://www.dixonbaxi.com/case-study/royal-exchange-theatre</a></p>
+<h3>Ojala</h3>
+<figure><img alt="Wedge 的 Ojala 冷冻食品系列包装，手绘品名和高饱和底色贯穿多个口味" decoding="async" height="800" loading="lazy" src="05.png" width="1200"/><figcaption>Wedge 的 Ojala 冷冻食品系列包装，手绘品名和高饱和底色贯穿多个口味</figcaption></figure>
+<p class="mixed-script">Wedge 找来瓦哈卡招牌画师 Giovanni Bautista 绘制品名、菜品和食材。工作室拿每轮扫描稿上盒试排，再反馈构图和细节。系列合照一眼能看出手绘字的力量，也能看出高饱和颜色靠得很近。做电商缩略图时，先遮住口味色看看品名是否仍分得开，同色的两个包装才不会在小图里合成一款。 Wedge 作品与制作过程<a class="source-url" href="https://www.wedge.work/projects/ojala" rel="noopener noreferrer" target="_blank">https://www.wedge.work/projects/ojala</a></p>
+<h3>Continuance</h3>
+<figure><img alt="Continuance 的送审截图。黑色界面以发光点阵和边缘文字呈现小说世界" decoding="async" height="1200" loading="lazy" src="06.jpg" width="1600"/><figcaption>Continuance 的送审截图。黑色界面以发光点阵和边缘文字呈现小说世界</figcaption></figure>
+<p class="mixed-script">Chris Bennett 的小说宣传站拿到 12 月 8 日 Awwwards Site of the Day。入口先用脉动的点和短字串建立界面，接着把人物、设备与故事信息变成可浏览的内容。站方说明互动的一部分会用相机，并在入口交代处理方式。把这句说明放在进入前是个干净的决定，读者能先决定要不要把自己的影像带进故事。</p>
+<p class="mixed-script">项目原站<a class="source-url" href="https://continuance.ai/" rel="noopener noreferrer" target="_blank">https://continuance.ai/</a> · Awwwards 案例<a class="source-url" href="https://www.awwwards.com/sites/continuance" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/continuance</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>ArcticStore</h3>
+<p class="mixed-script">A for OX 给 TITAN Containers 做的约 60 秒产品片，Stash 在 12 月 8 日刊载。前半段用贴近箱体的硬光交代制冷机组、逃生设施和光伏。约 28 秒，箱体在蓝色背景里横向接起，32 秒改为垂直叠放，40 秒附近切到打开的箱门和可通行的内部。短句跟着功能出现，背景和镜头在换，观众始终知道眼前卖的是哪一种能力。</p>
+<figure data-film-source="https://vimeo.com/1191146775"><img alt="A for OX 的 ArcticStore 产品片剧照，箱体和技术标签分占画面两侧" decoding="async" height="1080" loading="lazy" src="07.jpg" width="1920"/><figcaption>A for OX 的 ArcticStore 产品片剧照，箱体和技术标签分占画面两侧</figcaption></figure>
+<p class="mixed-script">卖模块化硬件时，可以借它从接口到整机的顺序。先出一张单机特写、一张接口和一张扩容效果，每张只留一条说明。手机上把三张顺着滑一遍，看同事静音时能否说出新增一台后具体多了什么，再决定哪些连接要做成 3D 动效。 A for OX 制作档案<a class="source-url" href="https://aforox.com/projects/ArcticStore" rel="noopener noreferrer" target="_blank">https://aforox.com/projects/ArcticStore</a> · 制作方 Vimeo 原片<a class="source-url" href="https://vimeo.com/1191146775" rel="noopener noreferrer" target="_blank">https://vimeo.com/1191146775</a> · TITAN Containers 完整视频<a class="source-url" href="https://www.youtube.com/watch?v=fXCfsQK0HOY" rel="noopener noreferrer" target="_blank">https://www.youtube.com/watch?v=fXCfsQK0HOY</a> · Stash 制作访谈<a class="source-url" href="https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li><strong>ArcticStore</strong> · 3D 产品说明片。已升级为今日主卡。 Stash<a class="source-url" href="https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/</a></li>
+<li><strong>Unloved 2</strong> · CG 角色动画。Illogic 让上一部的狼以照顾幼崽的身份回来，厨房和餐桌给熟角色安排了新动作。做系列品牌短片时，可以保留角色的招牌表情，让下一集换一种关系或任务，再用动作表现出来。 Stash 制作访谈<a class="source-url" href="https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/</a> · 原片<a class="source-url" href="https://vimeo.com/1253060869" rel="noopener noreferrer" target="_blank">https://vimeo.com/1253060869</a></li>
+<li><strong>The Rings of Power Season 3 Main Title Sequence</strong> · 片头 / CG 合成回看。Plains Of Yonder 说实拍与模拟在不同镜头里的比重可以倒过来，整体仍维持同一种颗粒质感。给团队交接片头时，可以逐镜头保留材质、光位和运动的参考帧，让合成比例跟着画面需要调整。 Stash 制作记录<a class="source-url" href="https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/</a> · 制作过程<a class="source-url" href="https://vimeo.com/1252555241" rel="noopener noreferrer" target="_blank">https://vimeo.com/1252555241</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Framer 的工作区规则遇到项目规则时怎样取舍，OpenPencil 另存后关键帧和缓动曲线的差异。</li>
+<li>Claude 迁移后的普通成员权限、项目链接和旧评论留存。</li>
+<li>ArcticStore 这类重工业产品片，继续找有接口特写和扩容镜头的公开原片。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期记了 Framer Workspace Skills、OpenPencil 0.18、Claude Design 迁出、viewport 回顾、Workflow SDK 限速、Royal Exchange Theatre、Ojala 和 Continuance。</li>
+<li>主卡记 ArcticStore。Stash 另记 Unloved 2 和《The Rings of Power》第三季片头的逐镜头合成。本期略过上期的 Oylo、Creativity is Alive、One Little Blade 及 Wender、premotio、screen-relay。</li>
+</ul>

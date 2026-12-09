@@ -1,5 +1,11 @@
 [
   {
+    "volume": 46,
+    "date": "2026-12-09",
+    "headline": "Workspace Skills",
+    "intro": "Framer 让 Agent 复用工作区规则，管理员和编辑者都能更新。OpenPencil 0.18 能读写 Figma 的演示稿和动效时间线，也能把部分动效交给前端。Claude Design 则提醒用户在 12 月 14 日前迁出独立站项目，旧聊天和评论需要另行保存。交接时，规则原文和能打开的文件都要留，评审决策也得能查到当时的理由。"
+  },
+  {
     "volume": 45,
     "date": "2026-12-08",
     "headline": "Wender Desktop",
