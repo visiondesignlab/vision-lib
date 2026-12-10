@@ -1,5 +1,11 @@
 [
   {
+    "volume": 47,
+    "date": "2026-12-10",
+    "headline": "v0 CMS",
+    "intro": "v0 CMS 公开测试，网页内容保存在项目里的 Markdown，接 Git 后的编辑会进工作分支。Penpot 2.20 加了读取文件 token 的 API，还能把引用的字体 token 拆成本地值。Figma 给管理员提供席位额度、团队订阅和按量上限，Figma Make 也能回看单次提示扣了多少。评审时把这三个入口直接打开，看草稿在哪一层过滤、字号从哪一层继承、生成从哪笔额度扣，比多看一张完成稿省时间。"
+  },
+  {
     "volume": 46,
     "date": "2026-12-09",
     "headline": "Workspace Skills",

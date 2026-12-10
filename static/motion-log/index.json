@@ -1,5 +1,281 @@
 [
   {
+    "id": "2026-10-08-03_espn_nba_finals_package",
+    "title": "Panoply — ESPN NBA Finals 频道包装",
+    "date": "2026-10-08",
+    "intro": "让金色 Shimmer 在奖杯、队徽、篮球和文字之间不断改形，把总决赛的荣誉感变成一套可重复调用的材质语法。",
+    "collectedAt": "2026-12-10T02:34:30.011104+00:00",
+    "collectionOrder": 128,
+    "brand": "ESPN / NBA Finals",
+    "creator": "Panoply",
+    "duration": "00:46.613",
+    "spec": "1920×1080 / h264 / 30/1 fps",
+    "cover": "assets/keyframes/K01_00-01-000.jpg",
+    "embed": "https://player.vimeo.com/video/843622834?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-titles-and-broadcast-design/",
+    "reportSource": "https://docs.google.com/document/d/1_pm_tuF3II7gGg_-jrJJdhxWiiUbLjzb/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1_pm_tuF3II7gGg_-jrJJdhxWiiUbLjzb",
+    "sha256": "de16ce66573e9364f413ac7b854a35a0516fe18c7de3d5eabad2e5eb94187f21",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 10,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(10 张,按内容需要选取)"
+      },
+      {
+        "id": "section-17",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-18",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-24",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-25",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-26",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-27",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 35,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-08-02_fila_kids",
+    "title": "Tomaszewicz — FILA KIDS",
+    "date": "2026-10-08",
+    "intro": "把童鞋丢进一座 Memphis 玩具场，让鞋底、旋钮和配色在碰撞、弹跳与旋转中自己解释功能。",
+    "collectedAt": "2026-12-10T02:34:30.011104+00:00",
+    "collectionOrder": 127,
+    "brand": "FILA Kids",
+    "creator": "TOMASZEWICZ",
+    "duration": "00:43.541",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K01_00-01-000.jpg",
+    "embed": "https://player.vimeo.com/video/862178876?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-product-films/",
+    "reportSource": "https://docs.google.com/document/d/1FRDj1E0Rs-e75Iy8nJCS4GHyXHVMJit8/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1FRDj1E0Rs-e75Iy8nJCS4GHyXHVMJit8",
+    "sha256": "cca5c96eaa55a5a2819d349b2d741c09e47cdb7539eafe73ae682ad0692556cb",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 10,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(10 张,按内容需要选取)"
+      },
+      {
+        "id": "section-17",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-18",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-24",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-25",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-26",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-27",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 12,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-08-01_mercedes_glc_relaunch",
+    "title": "Tendril — Mercedes-Benz GLC 重启",
+    "date": "2026-10-08",
+    "intro": "让一束光、一个晶体和一朵会呼吸的花逐层长成 GLC，把“重生”从广告口号变成车辆材质与空间的连续生成。",
+    "collectedAt": "2026-12-10T02:34:30.011104+00:00",
+    "collectionOrder": 126,
+    "brand": "Mercedes-Benz GLC",
+    "creator": "Tendril",
+    "duration": "00:32.704",
+    "spec": "1920×1080 / h264 / 24000/1001 fps",
+    "cover": "assets/keyframes/K01_00-01-000.jpg",
+    "embed": "https://player.vimeo.com/video/862172515?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-advertising/",
+    "reportSource": "https://docs.google.com/document/d/1iAMcpMF6Y5zJajDzhA3y6bPwWwUcny5t/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1iAMcpMF6Y5zJajDzhA3y6bPwWwUcny5t",
+    "sha256": "b6e266191020adc3a86409ef5f68d14ca79e3858eb9d11523173492276dc1e32",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 10,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(10 张,按内容需要选取)"
+      },
+      {
+        "id": "section-17",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-18",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-24",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-25",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-26",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-27",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 18,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-09-10_minus_plus_multiply",
+    "title": "Lee — Minus Plus Multiply",
+    "date": "2026-10-09",
+    "intro": "把减、加、乘从数学符号变成鞋、花瓶、鱼缸和人物关系的手工拼贴，证明同一规则可以不断生成新的生活叙事。",
+    "collectedAt": "2026-12-10T02:34:30.011104+00:00",
+    "collectionOrder": 125,
+    "brand": "Minus Plus Multiply",
+    "creator": "Lee",
+    "duration": "04:10.048",
+    "spec": "1920×1080 / h264 / 24/1 fps",
+    "cover": "assets/keyframes/K01_00-14-841.jpg",
+    "embed": "https://player.vimeo.com/video/1097968043?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2025-short-films/",
+    "reportSource": "https://docs.google.com/document/d/1YNOS97fXG4JLnqv42NPKDMSj1aMpPK2j/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1YNOS97fXG4JLnqv42NPKDMSj1aMpPK2j",
+    "sha256": "0079d1c22e91356ae85056be3ee1981bfaf7e1ba8763b64e61736ef4c45778e7",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 13,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(13 张,按内容需要选取)"
+      },
+      {
+        "id": "section-20",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-21",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-27",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-28",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-29",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-30",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 66,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-09-09_etc_audible",
     "title": "ETC — Audible",
     "date": "2026-10-09",

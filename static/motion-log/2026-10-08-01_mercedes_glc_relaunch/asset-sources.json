@@ -1,0 +1,205 @@
+[
+  {
+    "sourcePath": "../contact_sheets/01_mercedes_glc_relaunch_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/01_mercedes_glc_relaunch_selected_keyframes.jpg",
+    "driveFileId": "1PUMIZvid4yEYHo-dGuR8jS0IrIn4ub1R",
+    "size": 860413,
+    "sha256": "7f357d302db80002edf768fad163e555e8f03da9c9c6c93e6d997972081a6d7b"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K01_00-01-000.jpg",
+    "localPath": "assets/keyframes/K01_00-01-000.jpg",
+    "driveFileId": "1eFNPO6lysQpg38QceTO2O68z1h2lIzlM",
+    "size": 66541,
+    "sha256": "c8132aa3016f22ea015f451c3cf4b6ced60e0daf9b522dc16c3b7c0cad092693"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K02_00-03-000.jpg",
+    "localPath": "assets/keyframes/K02_00-03-000.jpg",
+    "driveFileId": "16VM5IVedSVs4Q0O5SwCcE240r-eGdm2k",
+    "size": 248334,
+    "sha256": "d05a998d31ff25106b8d00fd5a9b487c7cd1aacd8a64d82cfef94f52a8d3e798"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K03_00-06-000.jpg",
+    "localPath": "assets/keyframes/K03_00-06-000.jpg",
+    "driveFileId": "1uHbINLYPr99T40sUsD35bATGQYoC-coa",
+    "size": 236364,
+    "sha256": "47c46f9fc364da4c3df0417184a1c0c06ea89e8c91511e8fbe0cba75754d19a0"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K04_00-09-000.jpg",
+    "localPath": "assets/keyframes/K04_00-09-000.jpg",
+    "driveFileId": "1A7vJnp15u-sTJvAm3gPpR_4r4Ru_Dxap",
+    "size": 165800,
+    "sha256": "45f74aa48c85b3d1471f5145f81b5994be3c5ccff8a86294a5c0e6c251e2c4b4"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K05_00-12-000.jpg",
+    "localPath": "assets/keyframes/K05_00-12-000.jpg",
+    "driveFileId": "1vSdpwC9BDjLo_SpUyfEOz6LihGiE_Yjy",
+    "size": 224986,
+    "sha256": "b2fd0be0254c324ea058513c4f63780dd88dd034a34f2f315157100732f28979"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K06_00-17-000.jpg",
+    "localPath": "assets/keyframes/K06_00-17-000.jpg",
+    "driveFileId": "1Vt6d5Yj0tsmZfrnBpFqoxuPaMAtnSknU",
+    "size": 259745,
+    "sha256": "bf07eba6522bce8d2b4c110636af52dcf8f1a9ec4227753e8eb1e206f735568d"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K07_00-20-000.jpg",
+    "localPath": "assets/keyframes/K07_00-20-000.jpg",
+    "driveFileId": "11Zd3scBBgJZyK7_rO5M1raOlHpE29eek",
+    "size": 212155,
+    "sha256": "7de32dabd6cd8003d03be5c30c952c944bc76f1191b3acab2aca971807a6c02d"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K08_00-23-000.jpg",
+    "localPath": "assets/keyframes/K08_00-23-000.jpg",
+    "driveFileId": "18KDr5jhfXmrEDS8v2zT6XFNqptGuVfwu",
+    "size": 221930,
+    "sha256": "d682b11b482d0c8f0791dbb0b100f1f33eea93ad8561a6d916d8e6c552b8b6a8"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K09_00-27-000.jpg",
+    "localPath": "assets/keyframes/K09_00-27-000.jpg",
+    "driveFileId": "1nj711I683aC5CYtQWpeNB5FI_QgIoPQk",
+    "size": 114706,
+    "sha256": "ef7e0eb1efda9c41875ee79b8bb808067ebf6f51c10abf14dcfc113d7ce094ac"
+  },
+  {
+    "sourcePath": "../keyframes/01_mercedes_glc_relaunch/K10_00-31-000.jpg",
+    "localPath": "assets/keyframes/K10_00-31-000.jpg",
+    "driveFileId": "1QTRRe7QQbe5OWLt4S0g082QPbhjNZui_",
+    "size": 30432,
+    "sha256": "13f9c009c2374bedc9a26ccd7920629ce4e88ff9b8feda97739604331976e5a8"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_001_00-00-00.507.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.507.jpg",
+    "driveFileId": "1z_S_MKqeGn712Pu7VIqdz9rWPHCmmAzo",
+    "size": 57070,
+    "sha256": "23661956a993edeb2b29b5f6607c869bce1dea15fd6709abf78cf5eb42b021b8"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_002_00-00-01.885.jpg",
+    "localPath": "assets/frames/shot_002_00-00-01.885.jpg",
+    "driveFileId": "1Nvu3k6yfbzlUS9qLmT15UO7lQDj-0Jax",
+    "size": 77739,
+    "sha256": "7603b76477951a8a507fb56f269f1e711578a66ead9a30b05d31f8c78fe5af46"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_003_00-00-05.305.jpg",
+    "localPath": "assets/frames/shot_003_00-00-05.305.jpg",
+    "driveFileId": "1nn9WHC2H8R3AJrk2iSknyg3ZyuCeq5vo",
+    "size": 195516,
+    "sha256": "ffc431e5edbacef85c686c3ecf5b83bf298133ea41e3d7f2d73da57a0d5af7db"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_004_00-00-07.572.jpg",
+    "localPath": "assets/frames/shot_004_00-00-07.572.jpg",
+    "driveFileId": "1tiMIdiSOED13plJ6PBhfbRiY9VyE8Da7",
+    "size": 195678,
+    "sha256": "9b34be89b98cdafb616cffb3021e2a60b80551001741a343daf8d055311eb09c"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_005_00-00-08.964.jpg",
+    "localPath": "assets/frames/shot_005_00-00-08.964.jpg",
+    "driveFileId": "1Qyxrm113ucGvX4imGy8Kfjd7M-JBjG9Y",
+    "size": 150989,
+    "sha256": "9818f6ba1ac5cb8ee51b97f0466422236ee695717d5db2895f78eb70e6aae69b"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_006_00-00-10.393.jpg",
+    "localPath": "assets/frames/shot_006_00-00-10.393.jpg",
+    "driveFileId": "1sYSsrcqREkF050iNG4t6YelnkBy5h0dm",
+    "size": 159067,
+    "sha256": "e78d2c280ba01abd74ad92c3d1f41814577e66f38bc98e2ef45fa5d23bd20f1c"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_007_00-00-12.049.jpg",
+    "localPath": "assets/frames/shot_007_00-00-12.049.jpg",
+    "driveFileId": "1xttw-g0CXnWy1BWH0_zRKPbvIxhgNVeW",
+    "size": 207689,
+    "sha256": "a04faba4fb54ac530e9fbbeb0a1b9d07b298fd19220caa727c5649f9f0325027"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_008_00-00-13.181.jpg",
+    "localPath": "assets/frames/shot_008_00-00-13.181.jpg",
+    "driveFileId": "1pG9ZfaXkoEHdzRw-eIvPTmQHAIpnn3Pg",
+    "size": 178619,
+    "sha256": "099b108a672278d33a4d925bbdadc6c3392f7cae544fbf672c2afbf415acf3e3"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_009_00-00-14.406.jpg",
+    "localPath": "assets/frames/shot_009_00-00-14.406.jpg",
+    "driveFileId": "1gAZ4HFU-wKc1GldrIWgC70AesOO3ZlS8",
+    "size": 209506,
+    "sha256": "bd2de08ee7aea3f257909a8c824c2b0453dd9ea25bc098f5356dbb066a68f015"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_010_00-00-15.732.jpg",
+    "localPath": "assets/frames/shot_010_00-00-15.732.jpg",
+    "driveFileId": "17aS3uMxJ17jICnSeNsX-SA9JfBoZ-agP",
+    "size": 180036,
+    "sha256": "b8ce104ebf6f8767c6c072b8b6d18e47ae255561c3bbce967f70628d77ff2dce"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_011_00-00-17.398.jpg",
+    "localPath": "assets/frames/shot_011_00-00-17.398.jpg",
+    "driveFileId": "1794kb5bbqvtyMDBQuqko-Ytxn3oJNHjz",
+    "size": 181793,
+    "sha256": "6f4a98211a7aeb58c95df65e620c5319dbc08e9f345b619db12e73d811c5c773"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_012_00-00-18.541.jpg",
+    "localPath": "assets/frames/shot_012_00-00-18.541.jpg",
+    "driveFileId": "1-_EWfao7aYWR8cDUl8ARbhZD1kM-PW4A",
+    "size": 229070,
+    "sha256": "7f486bca9a321d3bbbaf3c0eb659846ec1c86d14f694d0ecdcdf3ea4f8771d73"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_013_00-00-19.945.jpg",
+    "localPath": "assets/frames/shot_013_00-00-19.945.jpg",
+    "driveFileId": "1t7Hsd4MeFsH_KJ_B6sTIPIEPjC0Uc4u3",
+    "size": 186789,
+    "sha256": "2b941d97d3c5c72fb96a748cebeeba3c5652ee60e8ec1131f25107a36045632c"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_014_00-00-21.779.jpg",
+    "localPath": "assets/frames/shot_014_00-00-21.779.jpg",
+    "driveFileId": "1qAJIcycV-T9t7TXWARsKs1g27xCNVjMe",
+    "size": 159134,
+    "sha256": "dc4436e8d22fd4d587775adf25820179c257867c3be3198f29f015cb8d2d8f7e"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_015_00-00-23.156.jpg",
+    "localPath": "assets/frames/shot_015_00-00-23.156.jpg",
+    "driveFileId": "1mdh5g2Keqgls79vbm9DqKo7XxT46okx2",
+    "size": 202690,
+    "sha256": "93f201c848d7e0d73d3ef6ca7a57f28733a5892eeec97a5a3b738ab3a37e83e2"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_016_00-00-25.408.jpg",
+    "localPath": "assets/frames/shot_016_00-00-25.408.jpg",
+    "driveFileId": "142yafEhmmyeg-J55qXDUJrrvag7tP2zx",
+    "size": 103489,
+    "sha256": "8fd88475d02a7bd01d3cb3e6a12bc9e0025aed2c54306d6e30eec886d8efae20"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_017_00-00-27.452.jpg",
+    "localPath": "assets/frames/shot_017_00-00-27.452.jpg",
+    "driveFileId": "1BY-rHo6CdJd-uUH_CaRED42wFO_PKiiM",
+    "size": 97302,
+    "sha256": "677b08c2f567b1fa13f4a9afefa5fd0d82f1dda9a3f3cfdff031658e30384bf7"
+  },
+  {
+    "sourcePath": "../frames/01_161_01_TENDRIL_MERCEDES_862172515/shot_018_00-00-30.122.jpg",
+    "localPath": "assets/frames/shot_018_00-00-30.122.jpg",
+    "driveFileId": "1t_IqLsrH6yzgKIm8yiwoNYbhbu7HLyoV",
+    "size": 33778,
+    "sha256": "7bbe0d052f30eef025d5ab81164a6ee789465a36c905349dac33d6dc6bf72fd8"
+  }
+]

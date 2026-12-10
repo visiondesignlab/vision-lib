@@ -100,7 +100,7 @@ def media_row(cells, mode):
     match = re.fullmatch(r'(\d{4})年(\d{1,2})月', released)
     if match:
         released = f'{match[1]}-{int(match[2]):02}'
-    elif released not in {'--','—','暂无'}:
+    elif released not in {'-','--','—','暂无'}:
         released = datetime.strptime(released.replace('Sept ', 'Sep '), '%b %Y').strftime('%Y-%m')
     else:
         released = None

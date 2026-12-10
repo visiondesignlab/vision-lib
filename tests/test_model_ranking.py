@@ -26,6 +26,26 @@ def language_table(legacy=False, missing_header=False, broken_provider=False):
 
 
 class ModelRankingTests(unittest.TestCase):
+    def test_media_release_placeholder_preserves_score_and_price(self):
+        def cells(released):
+            html = ('<tr><td>1</td><td>1-3</td><td>'
+                    '<img alt="Example logo" src="/img/logos/example.svg">'
+                    '<span class="font-medium">Preview Model</span></td>'
+                    '<td>1178 ±13</td><td>6,362</td>'
+                    f'<td>{released}</td><td>$4.80 /分钟</td></tr>')
+            return ranking.BeautifulSoup(html, 'html.parser').find_all('td')
+
+        for released in ('-', '--', '—', '暂无'):
+            with self.subTest(released=released):
+                row = ranking.media_row(cells(released), 'video')
+                self.assertIsNone(row['released'])
+                self.assertEqual(row['score'], 1178)
+                self.assertEqual(row['price'], 4.8)
+                self.assertEqual(row['votes'], 6362)
+        self.assertEqual(ranking.media_row(cells('2026年12月'), 'video')['released'], '2026-12')
+        with self.assertRaises(ValueError):
+            ranking.media_row(cells('unexpected date'), 'video')
+
     def test_legacy_and_merged_developer_layouts_have_identical_metrics(self):
         parsed = []
         for legacy in (True, False):

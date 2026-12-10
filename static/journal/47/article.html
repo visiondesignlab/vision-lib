@@ -1,0 +1,58 @@
+
+<header>
+<h1>Vol.47 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-10 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">v0 CMS 公开测试，网页内容保存在项目里的 Markdown，接 Git 后的编辑会进工作分支。Penpot 2.20 加了读取文件 token 的 API，还能把引用的字体 token 拆成本地值。Figma 给管理员提供席位额度、团队订阅和按量上限，Figma Make 也能回看单次提示扣了多少。评审时把这三个入口直接打开，看草稿在哪一层过滤、字号从哪一层继承、生成从哪笔额度扣，比多看一张完成稿省时间。</p>
+<h2>● Products</h2>
+<h3>v0 CMS</h3>
+<p class="mixed-script">v0 的 Beta CMS 给博客、帮助中心、更新日志这类站点加了个预览旁边的编辑面板。集合字段由 Zod schema 定义，条目存为项目里的 Markdown。接 Git 后，保存会提交并推送到工作分支，部署或合并时内容随代码上线。</p>
+<figure><img alt="v0 CMS 官方博客模板，首页按编辑集合输出文章和作者" decoding="async" height="1286" loading="lazy" src="01.png" width="1885"/><figcaption>v0 CMS 官方博客模板，首页按编辑集合输出文章和作者</figcaption></figure>
+<p class="mixed-script">编辑入口可以先给运营，发布权限继续跟着仓库。<code>status</code> 容易漏。CMS 也会返回草稿，前台列表和直链都得按各自的读取路径过滤。还没实测，先不下结论。接手验收就用一篇已发布和一篇草稿，查工作分支 diff，再直开草稿地址。 v0 CMS 文档<a class="source-url" href="https://v0.app/docs/cms" rel="noopener noreferrer" target="_blank">https://v0.app/docs/cms</a> · 官方博客模板<a class="source-url" href="https://v0.app/templates/blog-with-v0-cms-wPGu4UN8sWi" rel="noopener noreferrer" target="_blank">https://v0.app/templates/blog-with-v0-cms-wPGu4UN8sWi</a></p>
+<h2>● Figma AI</h2>
+<h3>Purchase Figma AI credits</h3>
+<p class="mixed-script">Figma 的 Full seat 在 Professional、Organization、Enterprise 分别含每月 3,000、3,500、4,250 credits。团队可加订阅包，共享余额按月清零。按量计费可以设月度上限，调低上限立刻生效，已经发生的费用进下一期账单。</p>
+<figure><img alt="Figma 管理后台的 AI credits 页面，展示席位消耗和额外购买入口" decoding="async" height="1080" loading="lazy" src="02.png" width="1920"/><figcaption>Figma 管理后台的 AI credits 页面，展示席位消耗和额外购买入口</figcaption></figure>
+<p class="mixed-script">Figma Make 可以回看上一条提示的扣量，管理端看个人消耗。给一轮常见迭代记「初稿、改版、废稿」三笔，再定团队额度。拿一次成功出图来估整周消耗，预算会偏离实际工作量。本期核对了官方计费说明，团队实扣和异常请求还没实测，先不下结论。 管理员购买与上限<a class="source-url" href="https://help.figma.com/hc/en-us/articles/35865276858647-Manage-AI-credits" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/35865276858647-Manage-AI-credits</a> · 单次扣量与席位规则<a class="source-url" href="https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work</a></p>
+<h2>● Design Systems</h2>
+<h3>Penpot 2.20</h3>
+<p class="mixed-script">12 月 3 日发布的 2.20 把 WebGL 设成新账号默认渲染方式。对组件维护更直接的一项是字体 token 能断开引用，Penpot 会把原值复制过来，之后可以单独改。新增的 <code>get-file-tokens</code> API 可以读文件 token，接进现有检查流程。</p>
+<figure><img alt="Penpot 字体 token 编辑窗口与字级样式在同一画布上" decoding="async" height="1468" loading="lazy" src="03.jpg" width="2560"/><figcaption>Penpot 字体 token 编辑窗口与字级样式在同一画布上</figcaption></figure>
+<p class="mixed-script">活动页要一次性覆写字级时，断引用省一步复制。长期共用的组件要在库评审里保留来源关系，免得上游改字号后只有一部分页面跟着更新。跨文件同步还没实测，先不下结论。 Penpot 2.20 发布说明<a class="source-url" href="https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301" rel="noopener noreferrer" target="_blank">https://community.penpot.app/t/penpot-2-20-release-harder-better-faster-stronger/11301</a></p>
+<h2>● Resources</h2>
+<h3>Wonder Icons</h3>
+<p class="mixed-script">Wonder 把自己界面里的 328 个图标开放出来。每个图标有单独绘制的 16、20、24 px 版本，网页能复制 SVG，仓库提供 React 包，MIT 许可可免费商用。</p>
+<figure><img alt="Wonder 官网的 24 px 图标网格与尺寸选择" decoding="async" height="900" loading="lazy" src="04.png" width="1440"/><figcaption>Wonder 官网的 24 px 图标网格与尺寸选择</figcaption></figure>
+<p class="mixed-script">这一套应先盘工具栏。对齐、绝对定位、布尔运算这些图标挤在一起时，边线和负形最容易糊成一团，选同一格图标切三档看一遍，有些细节值得在 16 px 省掉。 官方图标页<a class="source-url" href="https://wonder.design/icons" rel="noopener noreferrer" target="_blank">https://wonder.design/icons</a> · 源码与 MIT 许可<a class="source-url" href="https://github.com/aquila-lab/wonder-icons" rel="noopener noreferrer" target="_blank">https://github.com/aquila-lab/wonder-icons</a></p>
+<h2>● Articles</h2>
+<h3>An accessible product page that still looks good</h3>
+<figure><img alt="HTMHell 商品页尺码状态，选中 M 有对勾，缺货 XL 有文字说明" decoding="async" height="230" loading="lazy" src="05.png" width="1066"/><figcaption>HTMHell 商品页尺码状态，选中 M 有对勾，缺货 XL 有文字说明</figcaption></figure>
+<p class="mixed-script">David Davies 的商品页把颜色和尺码各放进一组原生 radio，方向键和表单语义由浏览器提供。尺码用深色实底加对勾表达选中，再用独立轮廓表达焦点。折扣处写出 “Was”，删线负责视觉层级，旧价的含义由文字说清。加商品变体时，只用键盘切一次码，确认可以识别缺货，再用读屏听完折扣价和原价。 HTMHell 原文与演示<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/9/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/9/</a></p>
+<h3>7 CSS Features for Concise Code</h3>
+<p class="mixed-script">这篇 12 月 9 日的文章里，<code>@starting-style</code> 那段可以直接拿来收掉一个为入场动效临时打上的 class。它给首次显示的元素补上过渡起点，例如让刚出现的提示条从轻微位移和低透明度回到稳态。若还要给 <code>display: none</code> 的退场留时间，额外处理离散过渡与移出时机。先把进入、关闭、减弱动态分别在目标 WebView 走一遍。 CSS-Tricks 示例<a class="source-url" href="https://css-tricks.com/7-css-features-for-concise-code/" rel="noopener noreferrer" target="_blank">https://css-tricks.com/7-css-features-for-concise-code/</a> · MDN 起始样式与兼容性<a class="source-url" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@starting-style" rel="noopener noreferrer" target="_blank">https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@starting-style</a></p>
+<h2>● Case Study</h2>
+<h3>Griflan Labs</h3>
+<p class="mixed-script">Griflan 把自家作品做成一张俯视网格。远处收成一排色块，前景里能读到真实项目的排版和包装。这个视角适合先把品牌、数字产品和动效放在同一个画面里，让新访客快速看出工作跨度。</p>
+<figure><img alt="Griflan Labs 俯视网格，前景与远端的项目缩略图有明确层次" decoding="async" height="1200" loading="lazy" src="06.jpg" width="1600"/><figcaption>Griflan Labs 俯视网格，前景与远端的项目缩略图有明确层次</figcaption></figure>
+<p class="mixed-script">可借的是导航层级。作品墙主负责浏览密度，单项目详情负责讲清交付。小屏只给作品墙留一个缩略图，容易同时丢掉这两个作用，移动端送审图把项目排回纵向双列。 Griflan Labs 官网<a class="source-url" href="https://labs.griflan.com/" rel="noopener noreferrer" target="_blank">https://labs.griflan.com/</a> · Awwwards 项目与两端画面<a class="source-url" href="https://www.awwwards.com/sites/griflan-labs" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/griflan-labs</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>The Altruists</h3>
+<p class="mixed-script">João Vaz Oliveira 和 Sarofsky 的 Duarte Elvas 给 Netflix《The Altruists》做过一版片头提案，最终未获选。团队用磁铁、铁粉和微距实拍表现财富如何聚拢注意力。公开提案片段约十秒。前段贴着黑白颗粒切镜头，到第七秒左右露出完整字标，后面留出近三秒给观众读标题。</p>
+<figure data-film-source="https://framerate.tv/embed/568720d2-51bb-4bf1-9878-d35bca17012d"><img alt="《The Altruists》提案拍摄记录，桌上是铁粉拼出的字形，监视器放大到颗粒" decoding="async" height="1080" loading="lazy" src="07.jpg" width="1920"/><figcaption>《The Altruists》提案拍摄记录，桌上是铁粉拼出的字形，监视器放大到颗粒</figcaption></figure>
+<p class="mixed-script">这条可以拆给做产品首屏的同事。台面上的铁粉有厚薄，侧光一打，字边能看出颗粒在聚集。正视的黑色主标把上一拍的纹理收成轮廓，副标题保持细净，先把材质看明白，再给出可读的字。做网页时保留真实颗粒的预渲染，标题继续用 HTML 承担读屏和断行。先做一支 3 秒静音试片，最后一拍停在字形，手机宽度下确认能读全，减弱动态时直接显示末帧。 制作方的提案片段<a class="source-url" href="https://framerate.tv/embed/568720d2-51bb-4bf1-9878-d35bca17012d" rel="noopener noreferrer" target="_blank">https://framerate.tv/embed/568720d2-51bb-4bf1-9878-d35bca17012d</a> · Stash 的 Vimeo 制作记录<a class="source-url" href="https://vimeo.com/1254021985" rel="noopener noreferrer" target="_blank">https://vimeo.com/1254021985</a> · Stash 制作访谈与剧照<a class="source-url" href="https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li><strong>The Altruists</strong> · 实拍微距 / 片头提案。已升级为今日主卡。 Stash<a class="source-url" href="https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/</a></li>
+<li><strong>Creativity is Alive</strong> · 品牌片 / 动态排版，回看字图层级。大字、群像和重复出现的眼睛图形各占一层，剧照里只有一层负责读信息。做横竖版活动物料时先固定短句所在的安全区，把眼睛图形和肖像作为可以重新裁切的素材。 Stash 制作访谈<a class="source-url" href="https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/</a> · D&amp;AD 原片<a class="source-url" href="https://www.youtube.com/watch?v=D-LHNR8u8ec" rel="noopener noreferrer" target="_blank">https://www.youtube.com/watch?v=D-LHNR8u8ec</a></li>
+<li><strong>Weekend Characters</strong> · 零售品牌片 / 实拍与逐帧动画，回看角色和店面标识的关系。Polyester 在街景里让角色挨着带箭头的 OPEN 立牌，前景直接给出店铺入口。做门店短片时可以先用一块现场指路物定住真实比例，角色再从它的前后穿过。 Stash 制作访谈<a class="source-url" href="https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/retail-personality-polyesters-weekend-characters/</a> · Polyester 成片<a class="source-url" href="https://vimeo.com/1251431109" rel="noopener noreferrer" target="_blank">https://vimeo.com/1251431109</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>v0 CMS 的工作分支有没有把草稿的直链一起挡住，以及团队接手时谁能点发布。</li>
+<li>Penpot 断开字体 token 引用后，用 API 拉出的值能否明确区分源 token 和本地副本。</li>
+<li>Figma Make 记录一轮修改的逐请求扣量，再看它怎么和管理台的月度消耗对上。</li>
+<li>找一条同时留出静态末帧和手机裁切参考的产品动效。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<p class="mixed-script">本期记 v0 CMS、Figma AI credits、Penpot 2.20、Wonder Icons、HTMHell 商品页、CSS 入场过渡、Griflan Labs。动态主卡记《The Altruists》未获选的实拍提案。Stash 另记《Creativity is Alive》的字图层级和《Weekend Characters》的街景标识；昨天的 ArcticStore、Unloved 2 和《The Rings of Power》本期略过。</p>
