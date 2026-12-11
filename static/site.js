@@ -53,22 +53,41 @@
   }
   // Bound the entire response (including its body). Retry only idempotent reads;
   // a truncated/cached response gets one fresh request, never a replayed write.
-  async function readResource(url, {timeout = 10000, retries = 1, format = 'json', ...options} = {}) {
+  async function readResource(url, {timeout = 20000, maxDuration = timeout * 3, retries = 1, format = 'json', ...options} = {}) {
     if (options.method && options.method !== 'GET') throw new Error('Content reads only support GET');
     for (let attempt = 0; ; attempt++) {
       const controller = new AbortController();
       const abort = () => controller.abort(options.signal.reason);
       if (options.signal?.aborted) abort();
       else options.signal?.addEventListener('abort', abort, {once:true});
-      const timer = setTimeout(() => controller.abort(), timeout);
+      let idleTimer;
+      const progress = () => {clearTimeout(idleTimer);idleTimer=setTimeout(() => controller.abort(), timeout);};
+      const totalTimer = setTimeout(() => controller.abort(), maxDuration);
+      progress();
       try {
         const response = await fetch(url, {...options, ...(attempt ? {cache:'reload'} : {}), signal:controller.signal});
-        if (!response.ok) throw Object.assign(new Error('内容暂时无法加载'), {status:response.status});
-        return await response[format]();
+        if (!response.ok) {
+          response.body?.cancel().catch(()=>{});
+          throw Object.assign(new Error('内容暂时无法加载'), {status:response.status});
+        }
+        progress();
+        // Slow but progressing transfers can finish; a silent or endless stream cannot hang the view.
+        if (!response.body) return await response[format]();
+        const reader=response.body.getReader(), decoder=new TextDecoder();
+        let text='';
+        try {
+          for (;;) {
+            const {done,value}=await reader.read();
+            if(done)break;
+            progress();text+=decoder.decode(value,{stream:true});
+          }
+          text+=decoder.decode();
+          return format==='json' ? JSON.parse(text) : text;
+        } finally {reader.releaseLock();}
       } catch (error) {
         if (options.signal?.aborted || attempt >= retries || (error.status && error.status < 500 && ![408,429].includes(error.status))) throw error;
       } finally {
-        clearTimeout(timer);
+        clearTimeout(idleTimer);clearTimeout(totalTimer);
         options.signal?.removeEventListener('abort', abort);
       }
     }
