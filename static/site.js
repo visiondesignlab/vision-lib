@@ -51,6 +51,30 @@
   function icon(name) {
     return `<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="${path('/static/icons/hugeicons.svg')}#${name}"></use></svg>`;
   }
+  // Bound the entire response (including its body). Retry only idempotent reads;
+  // a truncated/cached response gets one fresh request, never a replayed write.
+  async function readResource(url, {timeout = 10000, retries = 1, format = 'json', ...options} = {}) {
+    if (options.method && options.method !== 'GET') throw new Error('Content reads only support GET');
+    for (let attempt = 0; ; attempt++) {
+      const controller = new AbortController();
+      const abort = () => controller.abort(options.signal.reason);
+      if (options.signal?.aborted) abort();
+      else options.signal?.addEventListener('abort', abort, {once:true});
+      const timer = setTimeout(() => controller.abort(), timeout);
+      try {
+        const response = await fetch(url, {...options, ...(attempt ? {cache:'reload'} : {}), signal:controller.signal});
+        if (!response.ok) throw Object.assign(new Error('内容暂时无法加载'), {status:response.status});
+        return await response[format]();
+      } catch (error) {
+        if (options.signal?.aborted || attempt >= retries || (error.status && error.status < 500 && ![408,429].includes(error.status))) throw error;
+      } finally {
+        clearTimeout(timer);
+        options.signal?.removeEventListener('abort', abort);
+      }
+    }
+  }
+  const readJSON = (url, options) => readResource(url, {...options,format:'json'});
+  const readText = (url, options) => readResource(url, {...options,format:'text'});
   // actionsHTML is trusted UI markup authored by the caller, never content from a record.
   function emptyState({title, description, icon: symbol = 'inbox', actionsHTML = '', compact = false, busy = false}) {
     const escape = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[character]));
@@ -82,5 +106,5 @@
     video.removeAttribute('src');
     video.load();
   }
-  window.VisionSite = Object.freeze({path, assetURL, assetRedirect, routePath, icon, emptyState, videoPlayer, releaseVideo, staticMode: config.staticMode === true});
+  window.VisionSite = Object.freeze({path, assetURL, assetRedirect, routePath, icon, emptyState, readJSON, readText, videoPlayer, releaseVideo, staticMode: config.staticMode === true});
 })();

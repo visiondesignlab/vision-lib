@@ -4,7 +4,7 @@ import argparse
 import hashlib
 import json
 import os
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin
 from pathlib import Path
 import re
 import shutil
@@ -50,6 +50,54 @@ def check_media(value, output, storage=None):
         target = (output / value.lstrip('/')).resolve()
         if not target.is_relative_to(output) or not target.is_file():
             raise ValueError(f'Missing published asset: {value}')
+
+
+def bundle_shell(shell, output, base, storage):
+    """Keep CSS order/relative URLs while avoiding one round trip per stylesheet.
+
+    The asset map and its classic consumers execute together before the module
+    entrypoint. No external font, analytics, or upload service gates the shell.
+    """
+    styles = []
+    def css_link(match):
+        tag = match[0]
+        href = re.search(r'href=["\']([^"\']+)["\']', tag)
+        if not href or 'rel="stylesheet"' not in tag or not href[1].startswith(base + '/static/'):
+            return tag
+        source = output / href[1][len(base):].lstrip('/')
+        if not source.is_file():
+            return tag
+        parent = href[1].rsplit('/', 1)[0] + '/'
+        css = re.sub(r'(url\(\s*["\']?)([^)"\']+)(["\']?\s*\))',
+                     lambda m: m[1] + urljoin(parent, m[2]) + m[3] if not m[2].startswith('#') else m[0], source.read_text())
+        styles.append(css)
+        return '__VISION_STYLES__' if len(styles) == 1 else ''
+    shell = re.sub(r'<link\b[^>]*>', css_link, shell)
+    if styles:
+        css = '\n'.join(styles)
+        (output / 'static/site.css').write_text(css)
+        version = hashlib.sha256(css.encode()).hexdigest()[:12]
+        shell = shell.replace('__VISION_STYLES__', f'<link rel="stylesheet" href="{base}/static/site.css?v={version}">')
+    scripts = []
+    if storage.enabled:
+        scripts.append((output / 'static/asset-map.js').read_text())
+    added = False
+    def classic_script(match):
+        nonlocal added
+        if match[1] not in (base + '/static/site.js', base + '/static/menu.js'):
+            return match[0]
+        scripts.append((output / match[1][len(base):].lstrip('/')).read_text())
+        if added:
+            return ''
+        added = True
+        return '__VISION_STARTUP__'
+    shell = re.sub(r'<script\b[^>]*\bsrc=["\']([^"\']+)["\'][^>]*>\s*</script>', classic_script, shell)
+    if added:
+        code = '\n;\n'.join(scripts)
+        (output / 'static/startup.js').write_text(code)
+        version = hashlib.sha256(code.encode()).hexdigest()[:12]
+        shell = shell.replace('__VISION_STARTUP__', f'<script defer data-startup src="{base}/static/startup.js?v={version}"></script>')
+    return shell
 
 
 def build(output, base, prepare_assets=False, preview_oss=False):
@@ -148,21 +196,20 @@ def build(output, base, prepare_assets=False, preview_oss=False):
     for script in (output / 'static').rglob('*.js'):
         version_script(script)
     shell = (output / 'static/index.html').read_text()
-    if storage.enabled and not prepare_assets:
-        # Content versions prevent mixed old/new bootstrap files after deployment.
-        for filename in ('site.js', 'analytics.js', 'app.js', 'cms.css'):
-            if '/static/' + filename + '"' not in shell:
-                continue
-            version = hashlib.sha256((output / 'static' / filename).read_bytes()).hexdigest()[:12]
+    if not prepare_assets:
+        shell = bundle_shell(shell, output, base, storage)
+    # Preloaded modules and their script tags must use exactly the same version.
+    for filename in ('analytics.js', 'app.js', 'submissions.js', 'video-library.js'):
+        target = output / 'static' / filename
+        if target.is_file():
+            version = hashlib.sha256(target.read_bytes()).hexdigest()[:12]
             shell = shell.replace('/static/' + filename + '"', '/static/' + filename + '?v=' + version + '"')
-        version = hashlib.sha256((output / 'static/asset-map.js').read_bytes()).hexdigest()[:12]
-        shell = shell.replace('<script src=', '<script src="' + base + '/static/asset-map.js?v=' + version + '"></script>\n<script src=', 1)
     intake = os.getenv('VISION_INTAKE_URL','').strip().rstrip('/')
     if intake and (urlsplit(intake).scheme!='https' or not urlsplit(intake).hostname or
                    urlsplit(intake).username or urlsplit(intake).password or urlsplit(intake).query or urlsplit(intake).fragment):
         raise ValueError('VISION_INTAKE_URL must be a public HTTPS service URL')
     config = json.dumps({'staticMode': True, 'basePath': base, 'intakeUrl':intake}, ensure_ascii=False)
-    shell = shell.replace('<script src=', '<script>window.VISION_CONFIG = ' + config + ';</script>\n<script src=', 1)
+    shell = shell.replace('<script', '<script>window.VISION_CONFIG = ' + config + ';</script>\n<script', 1)
     (output / 'index.html').write_text(shell)
     (output / '404.html').write_text(shell)
     (output / 'static/index.html').unlink()

@@ -5,13 +5,8 @@ const link = vol => sitePath('/journal' + (vol ? '?vol=' + vol : ''));
 const asset = (vol, file) => /^https?:\/\//.test(file) ? file : sitePath('/static/journal/' + vol + '/' + file);
 let catalog;
 
-async function get(url) {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error('日刊暂时无法读取');
-  return response;
-}
 function issues() {
-  return catalog ||= get(sitePath('/static/journal/issues.json')).then(r => r.json()).then(rows=>rows.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||Number(b.volume)-Number(a.volume))).catch(error => { catalog = null; throw error; });
+  return catalog ||= window.VisionSite.readJSON(sitePath('/static/journal/issues.json')).then(rows=>rows.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||Number(b.volume)-Number(a.volume))).catch(error => { catalog = null; throw error; });
 }
 function card(issue, latest = false) {
   const {volume, headline, date, intro} = issue;
@@ -44,7 +39,7 @@ export async function renderJournal(view, requested, signal) {
   }
   const current = list[index];
   const url = asset(current.volume, 'article.html');
-  const html = await (await get(url)).text();
+  const html = await window.VisionSite.readText(url, {signal});
   if (!view.isConnected) return;
   document.title = `Vol.${current.volume} 有点意思 · Vision Lab`;
   view.innerHTML = `<nav class="journal-toolbar" aria-label="日刊导航">${back()}</nav>

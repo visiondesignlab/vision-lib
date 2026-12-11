@@ -29,7 +29,7 @@ def verify(base, pw, width):
         with r:return r.status,json.load(r)
     _,local_session=local_api('/api/auth/login','POST',{'password':PASSWORD})
     shell=(ROOT/'static/index.html').read_text().replace('href="/','href="/vision-lib/').replace('src="/','src="/vision-lib/')
-    shell=shell.replace('<script src=', '<script>window.VISION_CONFIG={staticMode:true,basePath:"/vision-lib"};</script><script src=',1)
+    shell=shell.replace('<script', '<script>window.VISION_CONFIG={staticMode:true,basePath:"/vision-lib"};</script><script',1)
 
     def site(route):
         path=urlsplit(route.request.url).path.removeprefix('/vision-lib')

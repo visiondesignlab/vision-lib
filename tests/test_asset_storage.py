@@ -175,7 +175,8 @@ class ExternalBuildTests(unittest.TestCase):
         self.assertFalse((self.output/'media/approved.png').exists())
         case=json.loads((self.output/'public/cases.json').read_text())['cases'][0]
         self.assertEqual(case['media']['thumbnail'],storage.url('/media/approved.png'))
-        self.assertIn('/vision-lib/static/asset-map.js',(self.output/'index.html').read_text())
+        self.assertIn('/vision-lib/static/startup.js?v=',(self.output/'index.html').read_text())
+        self.assertIn('window.VISION_ASSETS=',(self.output/'static/startup.js').read_text())
         self.assertTrue((self.root/'publish/media/approved.png').exists())
 
     def test_missing_migrated_source_builds_from_catalog(self):

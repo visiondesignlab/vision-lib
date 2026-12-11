@@ -82,7 +82,7 @@ class PagesTests(unittest.TestCase):
         shell = (self.output / 'c/published-case/index.html').read_text()
         self.assertIn('href="/vision-lib/"', shell)
         self.assertIn('"staticMode": true', shell)
-        self.assertIn('src="/vision-lib/static/site.js"', shell)
+        self.assertIn('src="/vision-lib/static/startup.js?v=', shell)
         data = json.loads((self.output / 'public/cases.json').read_text())
         self.assertEqual(data['cases'][0]['media']['thumbnail'], '/vision-lib/media/approved.png')
         self.assertIn('/vision-lib/static/media-controls.svg#half', (self.output / 'static/style.css').read_text())
@@ -106,11 +106,36 @@ class PagesTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     self.build()
 
+    def test_shell_bundle_preserves_cascade_and_relative_asset_paths(self):
+        (self.root / 'static/nested').mkdir()
+        (self.root / 'static/style.css').write_text('.card{color:red;background:url(./mark.svg)}')
+        (self.root / 'static/nested/tool.css').write_text('.card{color:blue;background:url("../mark.svg");filter:url(#mask)}')
+        (self.root / 'static/menu.js').write_text('/* menu */')
+        (self.root / 'static/index.html').write_text('''
+<link rel="stylesheet" href="https://fonts.example.test/font.css" media="print">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/nested/tool.css">
+<script defer src="/static/site.js"></script><script defer src="/static/menu.js"></script>
+''')
+        self.build()
+        shell = (self.output / 'index.html').read_text()
+        css = (self.output / 'static/site.css').read_text()
+        self.assertLess(css.index('color:red'), css.index('color:blue'))
+        self.assertEqual(css.count('/vision-lib/static/mark.svg'), 2)
+        self.assertIn('url(#mask)', css)
+        self.assertIn('media="print"', shell)
+        self.assertEqual(shell.count('/static/site.css?v='), 1)
+        self.assertNotIn('/static/nested/tool.css', shell)
+        self.assertEqual(shell.count('/static/startup.js?v='), 1)
+        self.assertLess(shell.index('window.VISION_CONFIG'), shell.index('src="/vision-lib/static/startup.js'))
+        startup = (self.output / 'static/startup.js').read_text()
+        self.assertLess(startup.index('/* runtime */'), startup.index('/* menu */'))
+
     def test_custom_domain_root_paths_and_deep_links(self):
         self.build(base='')
         shell = (self.output / 'index.html').read_text()
         self.assertIn('href="/"', shell)
-        self.assertIn('src="/static/site.js"', shell)
+        self.assertIn('src="/static/startup.js?v=', shell)
         self.assertIn('"basePath": ""', shell)
         self.assertNotIn('/vision-lib/', shell)
         for route in ('c/published-case', 'review', 'cms', 'submit', 'journal', 'tools/playground', 'assets/brand'):

@@ -11,7 +11,8 @@ const mobileLayout = matchMedia("(max-width: 900px)"), reducedMotion = matchMedi
 const touchLayout = matchMedia("(hover: none) and (pointer: coarse)");
 let navOpen = false, navAnimation = null, detailExit = null;
 let CASES = [], casesLoaded = false, STATE = {tab: "video", cat: "全部", tag:"", q: "", sort: "new"};
-let localCases = [], uploadedCases = [], cloudError = false, cloudRefreshing = false;
+let localCases = [], uploadedCases = [], cloudError = false, cloudRefreshing = false, uploadsLoaded = false;
+let uploadsRequest = null;
 const tabSort = new Map();
 const randomGalleryTabs = new Set(["video", "showcase"]);
 const latestGalleryTabs = new Set(["video", "showcase", "graphic"]);
@@ -188,7 +189,9 @@ function popularity(c) { const m = c.source?.metrics || {}; return Number(c.heat
 function api(path, opt = {}) {
   const h = Object.assign({"Content-Type": "application/json"}, opt.headers || {});
   // CMS authentication uses HttpOnly sessions.
-  return fetch(sitePath(staticMode && path === "/api/cases" ? "/public/cases.json" : path), Object.assign({}, opt, {headers: h})).then(async r => { const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.error || r.status), {status: r.status}); return j; });
+  const url = sitePath(staticMode && path === "/api/cases" ? "/public/cases.json" : path);
+  if (!opt.method || opt.method === 'GET') return window.VisionSite.readJSON(url, {...opt,headers:h});
+  return fetch(url, Object.assign({}, opt, {headers: h})).then(async r => { const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.error || r.status), {status: r.status}); return j; });
 }
 
 /* ---------------- 使用 targets (verified schemes, see README) */
@@ -311,26 +314,34 @@ function showSectionSummary(tab, title) {
   }
   showStats();
 }
-function load() {
-  const request = Promise.all([api("/api/cases"),cloudVideos().then(rows=>{cloudError=false;return rows;}).catch(()=>{cloudError=true;return uploadedCases;})]).then(([data,uploads]) => {
+function load({refreshTeam = true} = {}) {
+  const request = Promise.all([api("/api/cases"), refreshTeam ? refreshUploads(true) : null]).then(([data]) => {
     // Navigation after a write must see the latest data, even if another tab also triggers a refresh.
     if (request !== latestCasesLoad) return latestCasesLoad;
-    localCases = data.cases; uploadedCases = uploads; CASES = [...uploadedCases,...localCases];
+    if (!Array.isArray(data.cases)) throw new Error('作品列表暂时不可用');
+    localCases = data.cases; CASES = [...uploadedCases,...localCases];
     casesLoaded = true;
     showStats();
   });
   latestCasesLoad = request;
   return request;
 }
-async function refreshUploads() {
-  if(cloudRefreshing || document.hidden)return;
+function refreshUploads(required = false) {
+  if(cloudRefreshing)return uploadsRequest;
+  if(document.hidden && required !== true)return Promise.resolve();
   cloudRefreshing=true;
+  uploadsRequest=(async()=>{
   try {
     const rows=await cloudVideos(), changed=JSON.stringify(rows)!==JSON.stringify(uploadedCases)||cloudError;
     cloudError=false; uploadedCases=rows; CASES=[...uploadedCases,...localCases];showStats();
     if(changed && app.dataset.view==='grid:video' && overlay.hidden && !document.querySelector('dialog[open]') && !document.activeElement?.matches('input,textarea'))renderGrid();
-  } catch {cloudError=true;}
-  finally{cloudRefreshing=false;}
+  } catch {
+    cloudError=true;
+    if(app.dataset.view==='grid:video' && overlay.hidden && !document.querySelector('dialog[open]') && !document.activeElement?.matches('input,textarea'))renderGrid();
+  }
+  finally{cloudRefreshing=false;uploadsLoaded=true;}
+  })();
+  return uploadsRequest;
 }
 setInterval(()=>{if(app.dataset.view==='grid:video' && overlay.hidden && !document.querySelector('dialog[open]'))refreshUploads();},20000);
 window.addEventListener('focus',()=>{if(app.dataset.view==='grid:video')refreshUploads();});
@@ -452,7 +463,7 @@ async function refreshAdminSession() {
     return;
   }
   try {
-    const response = await fetch("/api/auth/session", {credentials:"same-origin", cache:"no-store"});
+    const response = await fetch("/api/auth/session", {credentials:"same-origin", cache:"no-store",signal:AbortSignal.timeout(5000)});
     if (revision === authRevision && (response.ok || response.status === 401)) setAdminSession(response.ok);
   } catch (_) { /* A connection failure does not change the server's session. */ }
 }
@@ -525,6 +536,7 @@ if (authChannel) authChannel.onmessage = e => {
 window.addEventListener("focus", refreshAdminSession);
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) return;
+  if (app.dataset.view === 'loading:uploads') render();
   refreshAdminSession();
   if (!staticMode) { load().catch(()=>{}); cmsView?.refreshCounts(); }
 });
@@ -755,6 +767,7 @@ async function renderModelBoards() {
   const seq = ++modelsRequest;
   setNav('ai-models'); app.dataset.view = 'tool:ai-models';
   document.title = 'AI 大模型 · Vision Lab';
+  app.innerHTML = emptyState({icon:'time', title:'正在读取模型榜单', description:'请稍候，正在准备内容。', busy:true});
   try {
     const module = await import(sitePath('/static/tools/ai-models.js'));
     const dataset = await module.loadModels();
@@ -825,8 +838,26 @@ function render() {
   }
   if (isGuideRoute()) { closeDetail(); return renderGuidePage(); }
   if (isSlicerRoute()) { closeDetail(); return renderImageSlicer(); }
+  if (!casesLoaded) {
+    closeDetail(); app.dataset.view='loading:cases';
+    app.innerHTML=emptyState({icon:'time',title:'正在读取作品',description:'请稍候，正在准备内容。',busy:true});
+    return;
+  }
   if ((m = p.match(/^\/c\/([\w.-]+)\/breakdown\/?$/))) return nav(`/c/${m[1]}`, true);
   if ((m = p.match(/^\/c\/([\w.-]+)$/))) {
+    if (m[1].startsWith('community-') && !uploadedCases.some(c=>c.id===m[1])) {
+      closeDetail(); app.dataset.view='loading:uploads';
+      if (!uploadsLoaded) {
+        app.innerHTML=emptyState({icon:'time',title:'正在读取团队作品',description:'请稍候，正在准备内容。',busy:true});
+        refreshUploads(true).then(()=>{if(routePath()===p && !document.hidden)render();});
+        return;
+      }
+      if (cloudError) {
+        app.innerHTML=emptyState({icon:'folder',title:'团队作品暂时无法加载',description:'请检查网络连接后重试。',actionsHTML:'<button type="button" class="pill-btn shadow">重新加载</button>'});
+        $('button',app).onclick=()=>{uploadsLoaded=false;render();};
+        return;
+      }
+    }
     const c = CASES.find(x => x.id === m[1]);
     if (c && (!app.dataset.view || app.dataset.view !== "grid:" + c.type)) { if(STATE.tab!==c.type){STATE.cat="全部";STATE.tag="";} STATE.tab = c.type; renderGrid(); }
     return openDetail(m[1]);
@@ -1285,11 +1316,16 @@ document.addEventListener("keydown", e => {
 
 
 document.addEventListener('cloud-admin-expired',()=>{if(staticMode)onSessionChange(false);});
-if (routePath()==='/submit' || isCMSRoute() || isGuideRoute() || isDirectoryTool() || routePath() === '/static/README.html' || isSlicerRoute() || isBrandAssetsRoute() || isDesignAssetsRoute() || isDesignFilesRoute() || isJournalRoute()) render();
-Promise.all([load(), refreshAdminSession()]).then(() => { if (!isCMSRoute() && !isDirectoryTool() && !isDesignAssetsRoute() && !isDesignFilesRoute() && !isJournalRoute()) render(); }).catch(e => {
-  if (isCMSRoute() || isDirectoryTool() || isDesignFilesRoute() || isJournalRoute()) return;
-  if (isGuideRoute() || isSlicerRoute() || isBrandAssetsRoute() || isDesignAssetsRoute()) return render();
-  app.innerHTML = emptyState({icon:'folder', title:'内容暂时无法加载', description:'暂时无法获取内容，请检查网络连接后重试。', actionsHTML:'<button type="button">重新加载</button>'});
+// Route content does not depend on sidebar counts, the upload service, or auth.
+render();
+window.VisionBoot?.ready();
+refreshAdminSession();
+load({refreshTeam:false}).then(() => {
+  if (app.dataset.view==='loading:cases' || app.dataset.view?.startsWith('grid:') || isGuideRoute()) render();
+}).catch(() => {
+  if (app.dataset.view!=='loading:cases') return;
+  app.innerHTML = emptyState({icon:'folder', title:'内容暂时无法加载', description:'暂时无法获取内容，请检查网络连接后重试。', actionsHTML:'<button type="button" class="pill-btn shadow">重新加载</button>'});
   $('button', app).onclick = () => location.reload();
 });
+refreshUploads();
 })();

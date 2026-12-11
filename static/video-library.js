@@ -2,7 +2,7 @@ const {path,icon}=window.VisionSite;
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let configPromise;
 async function config() {
-  if(!configPromise)configPromise=fetch(path('/static/video-library-config.json')).then(r=>r.json()).then(c=>{
+  if(!configPromise)configPromise=window.VisionSite.readJSON(path('/static/video-library-config.json'),{timeout:4000,retries:0}).then(c=>{
     const url=new URL(c.apiUrl);if(url.protocol!=='https:' && !['127.0.0.1','localhost'].includes(url.hostname))throw Error('视频服务地址无效。');
     return url.origin;
   }).catch(e=>{configPromise=null;throw e;});

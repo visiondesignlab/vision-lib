@@ -6,7 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vision Lab</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="modulepreload" href="/static/app.js">
+<link rel="modulepreload" href="/static/submissions.js">
+<link rel="modulepreload" href="/static/video-library.js">
 <link rel="stylesheet" href="/static/style.css">
 <link rel="stylesheet" href="/static/tools/image-slicer.css">
 <link rel="stylesheet" href="/static/tools/ai-nav.css">
@@ -72,12 +75,35 @@
     </div>
   </div>
 </aside>
-<main id="app"></main>
+<main id="app"><div class="empty-state empty-state--loading" role="status" aria-busy="true" data-startup-state>
+  <span class="empty-state-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24"><use href="/static/icons/hugeicons.svg#time"></use></svg><span class="loading-dots"><i></i><i></i><i></i></span></span>
+  <h2 class="empty-state-title">正在打开 Vision Lab</h2>
+  <p class="empty-state-description">请稍候，正在准备内容。</p>
+  <div class="empty-state-actions" hidden><button type="button" class="pill-btn shadow" onclick="location.reload()">重新加载</button></div>
+</div></main>
 <div id="overlay" hidden></div>
 <div id="toast" hidden></div>
-<script src="/static/site.js"></script>
-<script src="/static/menu.js"></script>
-<script src="/static/analytics.js"></script>
-<script type="module" src="/static/app.js"></script>
+<script>
+(() => {
+  let ready = false;
+  function unavailable() {
+    const state = document.querySelector('[data-startup-state]');
+    if (ready || !state) return;
+    state.classList.remove('empty-state--loading');
+    state.removeAttribute('aria-busy');
+    state.querySelector('h2').textContent = '页面加载较慢';
+    state.querySelector('p').textContent = '请检查网络连接，或重新加载页面。';
+    state.querySelector('.empty-state-actions').hidden = false;
+  }
+  const timer = setTimeout(unavailable, 15000);
+  window.VisionBoot = {ready() {ready=true;clearTimeout(timer);}};
+  window.addEventListener('error', e => {if(e.target?.matches?.('script[data-startup]'))unavailable();}, true);
+  window.addEventListener('unhandledrejection', unavailable);
+})();
+</script>
+<script defer data-startup src="/static/site.js"></script>
+<script defer data-startup src="/static/menu.js"></script>
+<script defer src="/static/analytics.js"></script>
+<script type="module" data-startup src="/static/app.js"></script>
 </body>
 </html>

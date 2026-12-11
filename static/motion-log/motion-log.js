@@ -12,10 +12,7 @@ function autoplayEmbed(embed) {
   return url.href;
 }
 async function loadCatalog() {
-  return fetch(sitePath('/static/motion-log/index.json'), {cache:'no-cache'}).then(r => {
-    if (!r.ok) throw new Error('无法读取日志');
-    return r.json();
-  }).then(rows => rows.sort((a, b) =>
+  return window.VisionSite.readJSON(sitePath('/static/motion-log/index.json'), {cache:'no-cache'}).then(rows => rows.sort((a, b) =>
     (Date.parse(b.collectedAt) || 0) - (Date.parse(a.collectedAt) || 0)
     || (b.collectionOrder || 0) - (a.collectionOrder || 0)));
 }
@@ -51,9 +48,7 @@ export async function renderMotionLog(view, id, signal) {
   const back = `<a class="pill-btn grey" data-link href="${link()}">${icon('back')} 拉片日志</a>`;
   if (!item) {view.innerHTML = VisionSite.emptyState({icon:'folder',title:'未收录这篇报告',description:'返回报告列表，查看已经收录的拉片日志。',actionsHTML:back}); return;}
   const previous = list[index - 1], next = list[index + 1];
-  const response = await fetch(asset(id, 'report.html'), {signal});
-  if (!response.ok) throw new Error('报告暂时无法读取');
-  const html = await response.text();
+  const html = await window.VisionSite.readText(asset(id, 'report.html'), {signal});
   if (signal.aborted || !view.isConnected) return;
   document.title = item.title + ' · 拉片日志 · Vision Lab';
   view.innerHTML = `<div class="motion-toolbar"><div class="motion-toolbar-start">${back}<nav class="motion-pager" aria-label="切换拉片报告">${reportStep(previous,'prev',true)}<span aria-label="第 ${index + 1} 篇，共 ${list.length} 篇">${index + 1} / ${list.length}</span>${reportStep(next,'next',true)}</nav></div><div>${outside(item.sourcePage, '查看原片')}</div></div>

@@ -30,8 +30,7 @@ const modelMarks = [
 const sortByMode = new Map();
 let dataRequest;
 export function loadModels() {
-  if (!dataRequest) dataRequest = fetch(path('/static/tools/model-rankings.json'),{cache:'no-cache'})
-    .then(res=>{ if (!res.ok) throw new Error('无法读取排行榜'); return res.json(); })
+  if (!dataRequest) dataRequest = window.VisionSite.readJSON(path('/static/tools/model-rankings.json'),{cache:'no-cache'})
     .catch(err=>{ dataRequest = null; throw err; });
   return dataRequest;
 }
