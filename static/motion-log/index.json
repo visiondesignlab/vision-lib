@@ -1,5 +1,281 @@
 [
   {
+    "id": "2026-10-08-07_queen_charlotte_titles",
+    "title": "Studio AKA — Queen Charlotte 片头",
+    "date": "2026-10-08",
+    "intro": "用一道始终改变形状的光把宫殿、门廊与树影切成舞台，让 Queen Charlotte 的权力与孤独在几何阴影里同时出现。",
+    "collectedAt": "2026-12-11T02:25:38.187017+00:00",
+    "collectionOrder": 132,
+    "brand": "Netflix — Queen Charlotte",
+    "creator": "Studio AKA",
+    "duration": "01:00.117",
+    "spec": "3840×2160 / h264 / 24000/1001 fps",
+    "cover": "assets/keyframes/K01_00-01-000.jpg",
+    "embed": "https://player.vimeo.com/video/862175775?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-titles-and-broadcast-design/",
+    "reportSource": "https://docs.google.com/document/d/1aL0W-VF7-JrXcqaAJlkL-J9yzENmD_BW/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1aL0W-VF7-JrXcqaAJlkL-J9yzENmD_BW",
+    "sha256": "ffe58379570ebbb60ff59304bbf1802d2be0a61e2d34b6bf8ac300f37b158ca8",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 11,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(11 张,按内容需要选取)"
+      },
+      {
+        "id": "section-18",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-19",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-25",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-26",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-27",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-28",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 14,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-08-06_pitches_are_dead",
+    "title": "State — Pitches Are Dead",
+    "date": "2026-10-08",
+    "intro": "把客户拒绝语、废案和失败情绪剪成一场一分钟视觉 mixtape，让“落选”反而成为 State 最有说服力的品牌资产。",
+    "collectedAt": "2026-12-11T02:25:38.187017+00:00",
+    "collectionOrder": 131,
+    "brand": "State",
+    "creator": "State",
+    "duration": "00:59.669",
+    "spec": "1920×1080 / h264 / 24/1 fps",
+    "cover": "assets/keyframes/K01_00-01-000.jpg",
+    "embed": "https://player.vimeo.com/video/825201551?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-brand-films/",
+    "reportSource": "https://docs.google.com/document/d/1X6gJ0Kod-dP3xIpH9BKnAp-WxLNcDogm/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1X6gJ0Kod-dP3xIpH9BKnAp-WxLNcDogm",
+    "sha256": "e75b6b56218ef47cf4fab4b430b2fd897e3be07891f89ab007d3b326028bcfa9",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 12,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(12 张,按内容需要选取)"
+      },
+      {
+        "id": "section-19",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-20",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-26",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-27",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-28",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-29",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 85,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-08-05_espn_nba_channel_rebrand",
+    "title": "FutureDeluxe — ESPN NBA Channel 品牌重塑",
+    "date": "2026-10-08",
+    "intro": "让同一个 NBA 频道标识在流体、网格、人物、赛场与球队色之间不断换肤，证明品牌系统可以多变而不失身份。",
+    "collectedAt": "2026-12-11T02:25:38.187017+00:00",
+    "collectionOrder": 130,
+    "brand": "ESPN NBA Channel",
+    "creator": "FutureDeluxe",
+    "duration": "00:56.789",
+    "spec": "1920×1080 / h264 / 30/1 fps",
+    "cover": "assets/keyframes/K01_00-01-000.jpg",
+    "embed": "https://player.vimeo.com/video/800136813?title=0&byline=0&portrait=0",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-brand-films/",
+    "reportSource": "https://docs.google.com/document/d/1AHZHgFUqC9kzhaLae64Lp7YnE4FIPTkq/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1AHZHgFUqC9kzhaLae64Lp7YnE4FIPTkq",
+    "sha256": "02d7b7333dd1f3701b7a00e00346a96487da237fb477193652e9272f4233398f",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 12,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(12 张,按内容需要选取)"
+      },
+      {
+        "id": "section-19",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-20",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-26",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-27",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-28",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-29",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 59,
+    "externalAttachments": 6
+  },
+  {
+    "id": "2026-10-08-04_jordan_reborn_spec",
+    "title": "Stance Studio — Jordan Reborn",
+    "date": "2026-10-08",
+    "intro": "用黑白比赛记忆和金色粒子把失败、训练与胜利压进一双鞋，让 Air Jordan 10 像从传奇履历中重新铸成。",
+    "collectedAt": "2026-12-11T02:25:38.187017+00:00",
+    "collectionOrder": 129,
+    "brand": "Nike / Air Jordan",
+    "creator": "Stance Studio",
+    "duration": "00:47.509",
+    "spec": "1920×1440 / h264 / 24/1 fps",
+    "cover": "assets/keyframes/K01_00-02-000.jpg",
+    "embed": "https://player.vimeo.com/video/825184575?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2023-advertising/",
+    "reportSource": "https://docs.google.com/document/d/12tGUjkvFZpn2Hq0YTX58N6DEQHayVVcT/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "12tGUjkvFZpn2Hq0YTX58N6DEQHayVVcT",
+    "sha256": "6aa5da151dfa9472ac1bcd963fb896cf4800517e723da7b9d486e32720b66233",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 10,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(10 张,按内容需要选取)"
+      },
+      {
+        "id": "section-17",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-18",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-24",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-25",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-26",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-27",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 30,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-08-03_espn_nba_finals_package",
     "title": "Panoply — ESPN NBA Finals 频道包装",
     "date": "2026-10-08",

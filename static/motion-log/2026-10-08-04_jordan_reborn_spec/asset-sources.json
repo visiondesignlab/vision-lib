@@ -1,0 +1,289 @@
+[
+  {
+    "sourcePath": "../contact_sheets/04_jordan_reborn_spec_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/04_jordan_reborn_spec_selected_keyframes.jpg",
+    "driveFileId": "1ZXmrYwNT0JUlhjQGOavCZDskPCxo9kUV",
+    "size": 664408,
+    "sha256": "3858e081837e7bd0b64e8a117682a4b0518cdf8a3835eee36506b6a6c7f1a401"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K01_00-02-000.jpg",
+    "localPath": "assets/keyframes/K01_00-02-000.jpg",
+    "driveFileId": "1L7qvYwS2gQOCcgZ5fBflmLDQd7O8pDvC",
+    "size": 43349,
+    "sha256": "5efde4b39d908a0ac4eae83ddec9bce22a35e7b482662ecec577338bd2e7f4b5"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K02_00-05-000.jpg",
+    "localPath": "assets/keyframes/K02_00-05-000.jpg",
+    "driveFileId": "1E4L8QIlu_nPXdMgHrHnEKrLbNlxuVSbN",
+    "size": 308754,
+    "sha256": "33e037a92709c0a3a10869030cddeb32efd578fd3a3a874f1d67534c795410c7"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K03_00-09-000.jpg",
+    "localPath": "assets/keyframes/K03_00-09-000.jpg",
+    "driveFileId": "1eRL33rrWB5cBBQQATmerHrwXQWzRM-Nw",
+    "size": 184535,
+    "sha256": "3a5a60e0b754e06b5097ec5a4d6c0f72c6d0556f41a0ed481d72ca90798e49c0"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K04_00-14-000.jpg",
+    "localPath": "assets/keyframes/K04_00-14-000.jpg",
+    "driveFileId": "1tJdo_i6NSwi4Hnzllegjf_u3IM983zD6",
+    "size": 281463,
+    "sha256": "c6ccf82914cc52c4bf3adcd958a322dd7bf1f7a453d65fd3c542f4a0d8a30bd6"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K05_00-19-000.jpg",
+    "localPath": "assets/keyframes/K05_00-19-000.jpg",
+    "driveFileId": "1JuVftc5bB0iadWfcu0Zy8yWBt3hbMC54",
+    "size": 230343,
+    "sha256": "77cd153f4de4ec39e3f38f75ac56c5ca037e2b6d899030f6626ed06b306841b9"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K06_00-24-000.jpg",
+    "localPath": "assets/keyframes/K06_00-24-000.jpg",
+    "driveFileId": "1IRbSR8P5y86NWsPmkcV47qUVK-BOfK8G",
+    "size": 984731,
+    "sha256": "2857eb43ab1cc8f7126b5c7367e02f4d8f36763eb4c07b38a8d86e33290df823"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K07_00-31-000.jpg",
+    "localPath": "assets/keyframes/K07_00-31-000.jpg",
+    "driveFileId": "1illdrMEERgryfxp2UJN6Jz8FiKmBfGjB",
+    "size": 363745,
+    "sha256": "06ea7c21610f917501700a735121e017ce387fe4a461e7609b3fcb59315d924e"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K08_00-35-000.jpg",
+    "localPath": "assets/keyframes/K08_00-35-000.jpg",
+    "driveFileId": "1m-bJ5PVjzde9Vw7c5cmBrfGXbRC0UYEK",
+    "size": 1021431,
+    "sha256": "8ff2dfe554efc93f81c53f04cf053ad52c8f2ffadd3d218f968594da1d825822"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K09_00-38-000.jpg",
+    "localPath": "assets/keyframes/K09_00-38-000.jpg",
+    "driveFileId": "1aVlIeV6Tf6jinbh4Defr5QcOeFxkhr76",
+    "size": 32701,
+    "sha256": "16b33565a864084a6c92d49a776ffd0c7748d30dac3f4e3c2eb8c4d89a851156"
+  },
+  {
+    "sourcePath": "../keyframes/04_jordan_reborn_spec/K10_00-42-000.jpg",
+    "localPath": "assets/keyframes/K10_00-42-000.jpg",
+    "driveFileId": "14hJiIBdSdIqdWuvzNlP_77HyP5kl-NIA",
+    "size": 133522,
+    "sha256": "83d8b6b545a5bf241753b7482222960d919d98da0e948d4fb8bb40a7bb526c9f"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1mD-kigpNTlmg3y5ENeW0Wfilibhtm6cn",
+    "size": 16418,
+    "sha256": "f37c955bae5ded9d2bd2c65a2fed8c8793f4b2501ae527ebdb53309ac5be27df"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_002_00-00-05.116.jpg",
+    "localPath": "assets/frames/shot_002_00-00-05.116.jpg",
+    "driveFileId": "1Uh1p9Oa9VBAPbS92_u9_SJCUuz3JOEro",
+    "size": 290404,
+    "sha256": "7da83cd12cb547309f482300dccc00dc1a80fe04ed71d78402120288b766450a"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_003_00-00-05.924.jpg",
+    "localPath": "assets/frames/shot_003_00-00-05.924.jpg",
+    "driveFileId": "1t6ow0kvRql2YTM_yjEGB00VU3snZSC-p",
+    "size": 844253,
+    "sha256": "a29754c30fb9457d50913df074b202d93029d0b59356f30220ea5074059220f2"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_004_00-00-11.110.jpg",
+    "localPath": "assets/frames/shot_004_00-00-11.110.jpg",
+    "driveFileId": "1eufomrcHf-RhvHRR5iAsmqCgsplqhdxt",
+    "size": 325132,
+    "sha256": "edb132d6cdd737059ed4510bc42a4040d9c014940038dd7ca1d70c86d462cdd5"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_005_00-00-11.418.jpg",
+    "localPath": "assets/frames/shot_005_00-00-11.418.jpg",
+    "driveFileId": "1G0tja00xl6xdVhMhdhFeJmLNYvOi3VKv",
+    "size": 190290,
+    "sha256": "af410b2e5d8d51b817fb41c57f23a0531911d8e195ace9e63324a6567abc4a50"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_006_00-00-11.830.jpg",
+    "localPath": "assets/frames/shot_006_00-00-11.830.jpg",
+    "driveFileId": "1F_4CE_3KjIoyCWnBeFwDH0RQb3cunsX_",
+    "size": 263582,
+    "sha256": "3a67c474671340bc86f3d2b66243849b14997a93e41a8489b4f5e729c07e69ca"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_007_00-00-12.673.jpg",
+    "localPath": "assets/frames/shot_007_00-00-12.673.jpg",
+    "driveFileId": "1QlYyZ2x_BObVgbkk0IsItHpAp4Fpszx4",
+    "size": 90802,
+    "sha256": "083d4db3a7c3df1d88a51aec3cf84d5a23c88055523cd1b7b0dada1a18056675"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_008_00-00-14.006.jpg",
+    "localPath": "assets/frames/shot_008_00-00-14.006.jpg",
+    "driveFileId": "1P-oH9wOB5owJufh2E3tY8lrIJ1dnPnbX",
+    "size": 253440,
+    "sha256": "89136a20bbee601a021aa7e77533de8900aeab0c4c03b8f1ceb09cfc388fc2d1"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_009_00-00-15.383.jpg",
+    "localPath": "assets/frames/shot_009_00-00-15.383.jpg",
+    "driveFileId": "1fSpOHoYKY9W72RwnH9iWv99XFIYk-P6h",
+    "size": 526848,
+    "sha256": "163440683d4810cbf3c8a5dcab301da48727b35e9d52b013081b877d856c0b02"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_010_00-00-16.921.jpg",
+    "localPath": "assets/frames/shot_010_00-00-16.921.jpg",
+    "driveFileId": "1-G8YASFXxwRUeYU2UI5n_D9NLYvXCt6h",
+    "size": 250215,
+    "sha256": "52c3e92fec0f84f58df2ebf99274f200ef7f2e4cd4213df0537fdd1cda006053"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_011_00-00-17.715.jpg",
+    "localPath": "assets/frames/shot_011_00-00-17.715.jpg",
+    "driveFileId": "13hapVLOVcvKYuwDapL1qWrCq-F3Mi8G-",
+    "size": 1013279,
+    "sha256": "845162e68a24041e60b5384ec80338528a5a11cd74fb20af431c50363d7ac957"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_012_00-00-18.443.jpg",
+    "localPath": "assets/frames/shot_012_00-00-18.443.jpg",
+    "driveFileId": "13c4G1tPiUuO8PxFE1mPpVnqx7DCEUm0G",
+    "size": 171811,
+    "sha256": "070d40599d64f613b5766b9d82c3105bd727349b8c9cab921371f6b04cda7dda"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_013_00-00-19.293.jpg",
+    "localPath": "assets/frames/shot_013_00-00-19.293.jpg",
+    "driveFileId": "1ZoMMFRwy95FP1zqVxwuPlya_DYS9SSrx",
+    "size": 158223,
+    "sha256": "9d2ef2d08d846c629526cb5b2df41f3cb54d316f3f63e98c915a95316dffee6d"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_014_00-00-19.911.jpg",
+    "localPath": "assets/frames/shot_014_00-00-19.911.jpg",
+    "driveFileId": "1DWQxYDQtfI97dK9tptlYF0duT0lZo1Zb",
+    "size": 476045,
+    "sha256": "9d9a2cc40d741379ad20d1d63a2fe8f00443233f6467598b9f81368b181d2cea"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_015_00-00-21.042.jpg",
+    "localPath": "assets/frames/shot_015_00-00-21.042.jpg",
+    "driveFileId": "132HaxhabZBtsKme2zctc7UZkh6H2sVvM",
+    "size": 235367,
+    "sha256": "dc9fda7f65c37f4e0f5f5f4e5121bd2a20d7fc5891646c70e841922dba2d60aa"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_016_00-00-22.203.jpg",
+    "localPath": "assets/frames/shot_016_00-00-22.203.jpg",
+    "driveFileId": "1Qx5C-CnpM5db4SnUDF9J4yLKDTbJk49z",
+    "size": 332304,
+    "sha256": "3de3ee753283af820640381230d5a25f8ba4c7e9afebb91e124c21eae71d358b"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_017_00-00-23.302.jpg",
+    "localPath": "assets/frames/shot_017_00-00-23.302.jpg",
+    "driveFileId": "1yIVXPVxNIr0k3xBL2_Bc78APigAw2CJX",
+    "size": 348073,
+    "sha256": "a15c91950bf32bd1e50a6908474f9294581c1698bce54fb2e84d6afce233e0b6"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_018_00-00-24.549.jpg",
+    "localPath": "assets/frames/shot_018_00-00-24.549.jpg",
+    "driveFileId": "1isg8FMcsJofeKnyttEtg8fTNMFni0vK8",
+    "size": 821072,
+    "sha256": "6988ed529c828d06f77171fbbb33e710a4cfede71865bca2271b7e9ff8c26ba8"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_019_00-00-25.838.jpg",
+    "localPath": "assets/frames/shot_019_00-00-25.838.jpg",
+    "driveFileId": "1EweHTm4bKSNmv-iSGQl58xiHFcn0Elu7",
+    "size": 250549,
+    "sha256": "b253cd86c55d24ea193bfc1f3cac19ac4f2b3fb7909bf2606385608f44272d8d"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_020_00-00-26.711.jpg",
+    "localPath": "assets/frames/shot_020_00-00-26.711.jpg",
+    "driveFileId": "1shRJc0V52DKpzXGdGZ2ZiFSpCrZM0v4B",
+    "size": 135283,
+    "sha256": "ff85b24cc3076b69db0c6b84f31b8fd03b3b832b33ccc0dfd26070b4b3dfda16"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_021_00-00-27.473.jpg",
+    "localPath": "assets/frames/shot_021_00-00-27.473.jpg",
+    "driveFileId": "1LFs1RCteU8p8AbpzN3eBt3OgILi4FMkm",
+    "size": 235490,
+    "sha256": "8e1863d69079fd8cd359aeed592d532d78515ac8fee35f15c6077323c02deb8a"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_022_00-00-28.405.jpg",
+    "localPath": "assets/frames/shot_022_00-00-28.405.jpg",
+    "driveFileId": "1n7M2Ta6tX-GHn2JXMV2s2GMgfNhQxyu0",
+    "size": 281055,
+    "sha256": "a033c4b8e63525b0930293338c5b66d7a153efc6d410adb2b3f424deee10ca03"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_023_00-00-29.490.jpg",
+    "localPath": "assets/frames/shot_023_00-00-29.490.jpg",
+    "driveFileId": "1IGHHXSvlxtUi7zZ_7AbUhfocgS_whhof",
+    "size": 171924,
+    "sha256": "a0f9cb15f4fcdc4823f0398118ae4485819a31938f4344d23498eb58bc3f7699"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_024_00-00-30.750.jpg",
+    "localPath": "assets/frames/shot_024_00-00-30.750.jpg",
+    "driveFileId": "12Npfyv8rYhso20blhJak55wAwK1upqsr",
+    "size": 274542,
+    "sha256": "7f9fd1712cb0edacc37763d680e67d5b04b18ebf8d867d662a8114d5e418c35a"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_025_00-00-31.959.jpg",
+    "localPath": "assets/frames/shot_025_00-00-31.959.jpg",
+    "driveFileId": "1iJxpIC7c2WHQf3Et6BlN0kZpNoI8hC92",
+    "size": 268241,
+    "sha256": "3842d9238d6ddd488c939de505a9fa6259be41d9a55df29a4677538a5ecb7f89"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_026_00-00-33.258.jpg",
+    "localPath": "assets/frames/shot_026_00-00-33.258.jpg",
+    "driveFileId": "12PvPCiQIgJMK021c12pqkjDgsZL4nPei",
+    "size": 394339,
+    "sha256": "ca06917094b6bd748511c6127c133f1cf62a8b08293d6e87d573259b4bfabea0"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_027_00-00-35.508.jpg",
+    "localPath": "assets/frames/shot_027_00-00-35.508.jpg",
+    "driveFileId": "1B-FiQIvtOFFV1wP7YnJnOa6Cp4X3hkK9",
+    "size": 1119662,
+    "sha256": "20a3ce6ade0baf730842caa802e4eecd65901b7e99f3bd0df2e043705a2d417d"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_028_00-00-38.299.jpg",
+    "localPath": "assets/frames/shot_028_00-00-38.299.jpg",
+    "driveFileId": "1uDwhoaWkTHtdPwbYcEwSrzXT0rMm1uOM",
+    "size": 36227,
+    "sha256": "1e40de916225b01038a11b948b994f05a19c3f6411c8c9be7c326378397e3f3f"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_029_00-00-40.306.jpg",
+    "localPath": "assets/frames/shot_029_00-00-40.306.jpg",
+    "driveFileId": "1uNF38AczavP6bK-uLQiuZYz-bOtpfhON",
+    "size": 347739,
+    "sha256": "18fadf44e6772e63331796c1d96ec2bc2ddbe88fe316ad4df6e8020f56989a75"
+  },
+  {
+    "sourcePath": "../frames/04_159_06STANCE_JORDAN_REBORN_825184575/shot_030_00-00-41.424.jpg",
+    "localPath": "assets/frames/shot_030_00-00-41.424.jpg",
+    "driveFileId": "1nPksp3RgYA5yJqufZ8WIzu-QuPnJU35s",
+    "size": 124829,
+    "sha256": "b4538d7d3711d4c66521a522f60803bf9f516754c40616f5196510ed57901c89"
+  }
+]

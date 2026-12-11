@@ -1,0 +1,688 @@
+[
+  {
+    "sourcePath": "../contact_sheets/06_pitches_are_dead_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/06_pitches_are_dead_selected_keyframes.jpg",
+    "driveFileId": "1-4WsSShSTqfgIKf-QaYY0EyS4VjxK67s",
+    "size": 764939,
+    "sha256": "145ff77de63382b661c232b6b86c3e3c8049394c03735ac4ec5e6b450f1b07d5"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K01_00-01-000.jpg",
+    "localPath": "assets/keyframes/K01_00-01-000.jpg",
+    "driveFileId": "1krbGxSbpIqL_dNJaAyZKfJO8G8F9dQnR",
+    "size": 49424,
+    "sha256": "3c2db77525b7b518df94e524d8d61b7ab36947490350cbcd5ae10f168315ef30"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K02_00-02-000.jpg",
+    "localPath": "assets/keyframes/K02_00-02-000.jpg",
+    "driveFileId": "1XNyQ_EJZZJWOtmKfvcJ9VEsz2zGI8jRI",
+    "size": 87809,
+    "sha256": "9af25c444d144e63ecbe6e70cbeaf9316f6e97ce022c55913c6bf2a5ad39a00b"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K03_00-08-000.jpg",
+    "localPath": "assets/keyframes/K03_00-08-000.jpg",
+    "driveFileId": "1xDxH8YWj4saX2Kl8EMk2S2bn5BG0O2y1",
+    "size": 56097,
+    "sha256": "29721379e99dc6d04c3917796707d3d21a66485658528386abcfbaf464988e42"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K04_00-14-000.jpg",
+    "localPath": "assets/keyframes/K04_00-14-000.jpg",
+    "driveFileId": "1WIgSv2FT3BD2KsqL69szEpCWfeFmbIez",
+    "size": 88595,
+    "sha256": "61b35fe85aba2db3b16c8823fdf47547f931e8667d5d2c09121f81ad88d76593"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K05_00-21-000.jpg",
+    "localPath": "assets/keyframes/K05_00-21-000.jpg",
+    "driveFileId": "1RJd7SsHdftRIgXDRuNiK66skMWm-iPx8",
+    "size": 253309,
+    "sha256": "d216f5e16b70bbdbd6303101f3f6c85a19c443d3e1968d934ea8b4f9264a349b"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K06_00-23-000.jpg",
+    "localPath": "assets/keyframes/K06_00-23-000.jpg",
+    "driveFileId": "1fap_BZjyHCUnf4BmN7bMaxLS_4IS_tkU",
+    "size": 36600,
+    "sha256": "4107303c1187bc3d44a0f8efc31873d33fa88a8adda3f22db5ac7c55331734b5"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K07_00-30-000.jpg",
+    "localPath": "assets/keyframes/K07_00-30-000.jpg",
+    "driveFileId": "1C5ga2Uk7bGNNKZ7GHr-w3TFRftlbCKVc",
+    "size": 108967,
+    "sha256": "75a794e251d5cad6bba05c78d6b96867dd6b26c4e694c756a97d0d8dbddd51e7"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K08_00-37-000.jpg",
+    "localPath": "assets/keyframes/K08_00-37-000.jpg",
+    "driveFileId": "1Kkeu_nDeouXCknXHs6_HI8K0FWYr8c0G",
+    "size": 168786,
+    "sha256": "50f7ad770654077c00cccb3370fbdd8440fd73d9974f60a18b277e5b144e6da6"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K09_00-45-000.jpg",
+    "localPath": "assets/keyframes/K09_00-45-000.jpg",
+    "driveFileId": "1YNIOrS4lSvR8ga6n0vbVACH2mSZ3YfEn",
+    "size": 197220,
+    "sha256": "4e8267fc72e5ab08a89d6f168d22e33fe4eb1a06c09f26a0a554b4681182c37a"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K10_00-53-000.jpg",
+    "localPath": "assets/keyframes/K10_00-53-000.jpg",
+    "driveFileId": "1U-V1DtuE4lqNrvih2epmy10Ojzw_Chnc",
+    "size": 183857,
+    "sha256": "4f6a2e2ca57883f4bf07c85e33b8ee11d2ae4bac06d2653491b4ce0d0a35fdc6"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K11_00-58-000.jpg",
+    "localPath": "assets/keyframes/K11_00-58-000.jpg",
+    "driveFileId": "1nfkhCpDFilwk1F_KEnO-MHSBD2O9nax2",
+    "size": 60371,
+    "sha256": "5fb8105282c17ab768fa584b11d4754a5d1545afdf6ea2fa3b3a2dea59b14ccd"
+  },
+  {
+    "sourcePath": "../keyframes/06_pitches_are_dead/K12_00-59-000.jpg",
+    "localPath": "assets/keyframes/K12_00-59-000.jpg",
+    "driveFileId": "1fPycWNX_OHj9w1l06HP_TOnCxapyr-84",
+    "size": 80360,
+    "sha256": "ac349015fc9bfc1eba39efd595854e7608a4564d4b904d7872807dd4f73fd173"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1LLwTVNb3gDDQXuFrPgiRnM-ozkV9vR7P",
+    "size": 17601,
+    "sha256": "8976cb149f689fad8831c6edf859c83314307a7b3629e46bd69657621aed5ed5"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_002_00-00-03.076.jpg",
+    "localPath": "assets/frames/shot_002_00-00-03.076.jpg",
+    "driveFileId": "1zIH9SLLtraFqCtI0BxB1Fr0bMmV4jo-K",
+    "size": 301857,
+    "sha256": "d06d9c4e5045680d8398e24b78c1135fc81043759bac5721e2bb1cc750380306"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_003_00-00-03.731.jpg",
+    "localPath": "assets/frames/shot_003_00-00-03.731.jpg",
+    "driveFileId": "1qB5ZPn6oBLsaT6JoCvfSDwPX5bshlLiW",
+    "size": 121704,
+    "sha256": "8bcc60f6fa97e2e83124d81c2d5a2ba1d34f28346b3e817ad67952a5e310cb5c"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_004_00-00-04.279.jpg",
+    "localPath": "assets/frames/shot_004_00-00-04.279.jpg",
+    "driveFileId": "12kkkwr3fv4vYHndgIr8ZV8FLW-1I9eA6",
+    "size": 201903,
+    "sha256": "8aa9b01fb069cd9029db6c81bf4289a00724dab0c640fcc6a4c65c7403a37780"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_005_00-00-04.904.jpg",
+    "localPath": "assets/frames/shot_005_00-00-04.904.jpg",
+    "driveFileId": "1y_3hQfAC1dc-kwU_jD4Z54ddgaxCsDGX",
+    "size": 187626,
+    "sha256": "bd27571655f41123ca3970a92eec35f7edbaad49135a690e5734eb3d1721e13f"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_006_00-00-05.624.jpg",
+    "localPath": "assets/frames/shot_006_00-00-05.624.jpg",
+    "driveFileId": "1KAdk5McPNqRPEFz6U3FHxINm_MQVriMx",
+    "size": 104916,
+    "sha256": "303f111cd7abade2eb64d1755c05bd84d379356817563f30748c12444b84a712"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_007_00-00-06.356.jpg",
+    "localPath": "assets/frames/shot_007_00-00-06.356.jpg",
+    "driveFileId": "1C81R1gyaGFch_iuy7cWPzixmYEZ3vYG0",
+    "size": 183252,
+    "sha256": "366a31606f3388890800b7d4ed1978d55659ff85fd05fe8a74b5a55e49566b61"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_008_00-00-06.967.jpg",
+    "localPath": "assets/frames/shot_008_00-00-06.967.jpg",
+    "driveFileId": "1wwg1xwCCSCkwXzHN_yzSXaeFL0W97iX8",
+    "size": 97632,
+    "sha256": "78130a80ca29a8a7463e7fe7eecd3840baca7b8fa1a3298d36330a6b91f4488c"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_009_00-00-08.008.jpg",
+    "localPath": "assets/frames/shot_009_00-00-08.008.jpg",
+    "driveFileId": "17gM7puqo49m7nsuhskW6BqfB3drL5PVx",
+    "size": 52996,
+    "sha256": "91d75b9bc569de6c850da5502af45faca4372e0de9a46c00324768224a84c78b"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_010_00-00-12.059.jpg",
+    "localPath": "assets/frames/shot_010_00-00-12.059.jpg",
+    "driveFileId": "1v056dgohfETtiQgm4dRixzXepPH4qFg2",
+    "size": 149781,
+    "sha256": "393813baa40f42a8dbf793024af51621208e2b672a9f141ee9f33b4df169ac27"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_011_00-00-12.624.jpg",
+    "localPath": "assets/frames/shot_011_00-00-12.624.jpg",
+    "driveFileId": "1TXgR4puS_-RjzzLBWlKHQD_bbYUuJtEi",
+    "size": 342977,
+    "sha256": "19fd78e01f5036ef23d918851292f2d5a77ab964e1d88d5f57fa67ad29eff026"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_012_00-00-13.356.jpg",
+    "localPath": "assets/frames/shot_012_00-00-13.356.jpg",
+    "driveFileId": "1FxmA13AsUV7ekI0YSxevgcICiPTnzvX7",
+    "size": 144694,
+    "sha256": "b3e747ee8c812092f9e63c05e84502c6a345234d292468def1f86c307a9632fa"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_013_00-00-14.216.jpg",
+    "localPath": "assets/frames/shot_013_00-00-14.216.jpg",
+    "driveFileId": "19dkvFaUYEBNObPeD6OcTCBVZnVntprhB",
+    "size": 84768,
+    "sha256": "cff68f23944abab70ed0cea95976e569d04d76a1ad2799eee673f5758c621d65"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_014_00-00-17.902.jpg",
+    "localPath": "assets/frames/shot_014_00-00-17.902.jpg",
+    "driveFileId": "1tlG40l7WvBGuSLIKDEd8QcivSEdoUgAj",
+    "size": 30176,
+    "sha256": "5a614972c82161ecb1b0e130aeb1a3960b68667d67425d880132f2419e848e29"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_015_00-00-18.415.jpg",
+    "localPath": "assets/frames/shot_015_00-00-18.415.jpg",
+    "driveFileId": "1Dg_NzF7ysk2Mmyfh5raU_h0lKR2udpbU",
+    "size": 207641,
+    "sha256": "4e807d57d58eb8dddd51168b4d19a7fbda508a9d71c71c8de13d7b2d28379526"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_016_00-00-19.069.jpg",
+    "localPath": "assets/frames/shot_016_00-00-19.069.jpg",
+    "driveFileId": "11k04iDcOirQhBwp6hjiJAgVc7pAQkzRD",
+    "size": 146743,
+    "sha256": "3c21dee5ce623333d77e27f6db663bfcba2fc206fbdc8ba379e57a2b9ef7493c"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_017_00-00-19.487.jpg",
+    "localPath": "assets/frames/shot_017_00-00-19.487.jpg",
+    "driveFileId": "1LNDlMGt302jikor7wjYXUTxI3orNLAiB",
+    "size": 162666,
+    "sha256": "08e92b3d12691025501f718ed03a0809f513d2229dc5911899e6ba4377753e42"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_018_00-00-20.112.jpg",
+    "localPath": "assets/frames/shot_018_00-00-20.112.jpg",
+    "driveFileId": "1k1Nw2vhLwNCxJoBHwYbCfX71hHHhY698",
+    "size": 149805,
+    "sha256": "891b9bed30a4091d7432b5a928a5fc0ce9269cc78ec311f12bce28482c3eea11"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_019_00-00-20.610.jpg",
+    "localPath": "assets/frames/shot_019_00-00-20.610.jpg",
+    "driveFileId": "1dwNUSY30hPEDSrvzx6rkGy8SSVPmO05H",
+    "size": 249230,
+    "sha256": "5364dd51401be1cabf3f06080d778946233e5287011e05b55b90ef81eb2c03ff"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_020_00-00-20.934.jpg",
+    "localPath": "assets/frames/shot_020_00-00-20.934.jpg",
+    "driveFileId": "1yR9EfSrurJd7Mg-pJN0SZV26nSie_wDs",
+    "size": 260981,
+    "sha256": "1f4de5ee85baf44d865b5361d01638c58ef1fd532a4adb0c9313591e18c5ae5e"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_021_00-00-21.483.jpg",
+    "localPath": "assets/frames/shot_021_00-00-21.483.jpg",
+    "driveFileId": "103Tkf5qbCCyrAnw-FnOsn0UMQZfU7u3g",
+    "size": 34929,
+    "sha256": "66321ed9602df151b9ecde1ff2d53e2b122c1ccfc580bb022252de16cdb4d83f"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_022_00-00-22.549.jpg",
+    "localPath": "assets/frames/shot_022_00-00-22.549.jpg",
+    "driveFileId": "15ZQbpq9SXkd7QjkI4s2dCcRm4MQmu-V1",
+    "size": 53075,
+    "sha256": "150aeed887e4d4f931548faaf27ffc345fbe17e76635fc555ff4af268474a9d5"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_023_00-00-23.799.jpg",
+    "localPath": "assets/frames/shot_023_00-00-23.799.jpg",
+    "driveFileId": "1S-0590vZ0Tev9CFT2JjpcvjR8wGSAIwb",
+    "size": 198381,
+    "sha256": "f76672078f9543587bcf73392adbe952f5f04a65a66845686a05125c8c89f7eb"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_024_00-00-24.257.jpg",
+    "localPath": "assets/frames/shot_024_00-00-24.257.jpg",
+    "driveFileId": "16_xuiQvuwWf4GJndLMPCg-98L6kiXstZ",
+    "size": 270110,
+    "sha256": "4e596d07c3fdffc59527591fd919b59c706b7b6bd9cb3d3cf8a088abf2c1f59d"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_025_00-00-24.715.jpg",
+    "localPath": "assets/frames/shot_025_00-00-24.715.jpg",
+    "driveFileId": "1bn_JS9ZnPGIinYGN1V-R-BtCjCiDBJPg",
+    "size": 181485,
+    "sha256": "560db87e656004124bbb3ed611679c71955923067c588eedba37b49ae8737334"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_026_00-00-25.189.jpg",
+    "localPath": "assets/frames/shot_026_00-00-25.189.jpg",
+    "driveFileId": "1pfyoz50ftO0kgKoPtQ8UaxXVgW0uh2sU",
+    "size": 134195,
+    "sha256": "eb26bde2bd723924d558f1f9dc698cdc17581696e96f662a6a63edde2fbd7541"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_027_00-00-25.674.jpg",
+    "localPath": "assets/frames/shot_027_00-00-25.674.jpg",
+    "driveFileId": "1jtSPwYSzMY1cl5vYSe0PBfdLXEb7DvK3",
+    "size": 207548,
+    "sha256": "8a0c1ac09df8f02164d6ab3821b6dd2fe033a6037c99ad8c3889959d7a806761"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_028_00-00-26.132.jpg",
+    "localPath": "assets/frames/shot_028_00-00-26.132.jpg",
+    "driveFileId": "11gbs9mHm_Tav6iXVdC-KSYDpLQCjVo1K",
+    "size": 90700,
+    "sha256": "87e2dfe8d9c04ec28331a531994fba4fec43efa3c2fe3d74d4245862fc21ef4b"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_029_00-00-26.780.jpg",
+    "localPath": "assets/frames/shot_029_00-00-26.780.jpg",
+    "driveFileId": "1nusGy6A_Hx0i11y9MmqEjvlw48Dcc0B-",
+    "size": 317019,
+    "sha256": "bf2d747ad7eb814821d0fff7df61dde843e2389833f80ca75657fbf316be97e2"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_030_00-00-27.564.jpg",
+    "localPath": "assets/frames/shot_030_00-00-27.564.jpg",
+    "driveFileId": "1uQhV2eiEeND5qXTp9kqM2OszjESou1z1",
+    "size": 399181,
+    "sha256": "96f9cb7bea2f1455c40c5434142aeaa93cf7efb74260bedf1f2c1839ce838f1b"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_031_00-00-28.049.jpg",
+    "localPath": "assets/frames/shot_031_00-00-28.049.jpg",
+    "driveFileId": "1mqCAeyImneGAfju7zeEfd_LNAau1Dn92",
+    "size": 92481,
+    "sha256": "ff9e94cbeb88b6ee67562af2621efcb95e3d0b71a6d51404b238eca579427553"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_032_00-00-28.697.jpg",
+    "localPath": "assets/frames/shot_032_00-00-28.697.jpg",
+    "driveFileId": "1B9LNM6l2bSvtV1Xa24f_VnjEWy-FwhYL",
+    "size": 87710,
+    "sha256": "1ede3a6ce3c94a12bddfe8572795facd3e52c4db92b3803b7750b37eb7b92190"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_033_00-00-29.434.jpg",
+    "localPath": "assets/frames/shot_033_00-00-29.434.jpg",
+    "driveFileId": "13WAg-uC67qaEzdaWgnhOjx2qG25YIyje",
+    "size": 73225,
+    "sha256": "ca8abbc4e94ff597ce89c8468ace09c7878c32253183af1ec841f4439a063dd8"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_034_00-00-29.919.jpg",
+    "localPath": "assets/frames/shot_034_00-00-29.919.jpg",
+    "driveFileId": "1uYm6bIyyNMJFfCFH1sdI1r3Ra7fbBwnr",
+    "size": 279732,
+    "sha256": "d560389279d1a5899f99c2332896a08fa0fbd61d92c5ec86617464e4673f1148"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_035_00-00-30.554.jpg",
+    "localPath": "assets/frames/shot_035_00-00-30.554.jpg",
+    "driveFileId": "1lFvdjIN9-q25B6vIWlmaig8d7wggSa3a",
+    "size": 123917,
+    "sha256": "40edf05bce4d03e9d53c2c7386a674e9fac87ba3b06bf075f7b2146142cd0233"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_036_00-00-31.328.jpg",
+    "localPath": "assets/frames/shot_036_00-00-31.328.jpg",
+    "driveFileId": "1ifY-mcFO_8a9P6t87la_KLe4-tlb1qXZ",
+    "size": 144935,
+    "sha256": "4fda7f5d982a876004b105894300faa75149039447901442d9cb77316fef21e2"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_037_00-00-32.316.jpg",
+    "localPath": "assets/frames/shot_037_00-00-32.316.jpg",
+    "driveFileId": "1G1PmyL6ryahy2uraq37OnM9OvTrGkKwq",
+    "size": 208167,
+    "sha256": "9bf5ceaca341f391d55c468a24bb57a70ee23f182b2c78a175a3d63d1a463bb1"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_038_00-00-32.959.jpg",
+    "localPath": "assets/frames/shot_038_00-00-32.959.jpg",
+    "driveFileId": "14iZE7pU4RZsKlKdXExXk9pGMvDC3t_Au",
+    "size": 128668,
+    "sha256": "335a1049f23992d2a7093e899bf3a471ee789c841db8d6ef15668f17774dc916"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_039_00-00-33.340.jpg",
+    "localPath": "assets/frames/shot_039_00-00-33.340.jpg",
+    "driveFileId": "1-QhoGpdZ98fzGJ8uFZLxOb31Ckg9VgLC",
+    "size": 120570,
+    "sha256": "f5d2a0f56dd3b061ad2b2bb5bb032fa68b93ad3c127b44c86ee89c755f2707a8"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_040_00-00-33.799.jpg",
+    "localPath": "assets/frames/shot_040_00-00-33.799.jpg",
+    "driveFileId": "1e1CkAyKEpzQgRRfCtB5Jxx0rNuPK1eWr",
+    "size": 142301,
+    "sha256": "538dae9e67856cded8d967a56178822afc6ec986779dc67ad7c7b023ad3da5bb"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_041_00-00-34.352.jpg",
+    "localPath": "assets/frames/shot_041_00-00-34.352.jpg",
+    "driveFileId": "1EqgRd4lBcNYHI-nwcXorMGRBn4aMMa8R",
+    "size": 58611,
+    "sha256": "4d9d8780a0292bf94b8e5faead36901aa32c0bd22e50aff7c9bc3aad24cff584"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_042_00-00-34.918.jpg",
+    "localPath": "assets/frames/shot_042_00-00-34.918.jpg",
+    "driveFileId": "17LURFQp2qrcREg3oOO83JvRREzNME2Pl",
+    "size": 83517,
+    "sha256": "26d8631b6f3e03c281165b5804cc30e034b4ba3c74154fdb7c6fb3663b63f2e8"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_043_00-00-35.362.jpg",
+    "localPath": "assets/frames/shot_043_00-00-35.362.jpg",
+    "driveFileId": "189CTcSRlQrtqO8AhUndSITmw4A67HEuB",
+    "size": 97103,
+    "sha256": "f0d739ec530b8f0c50e8028239fde172adec0f2b86aeab3ea3c09263684fb83f"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_044_00-00-36.098.jpg",
+    "localPath": "assets/frames/shot_044_00-00-36.098.jpg",
+    "driveFileId": "1PKLoA5ZbvpE57M9GhMEW7PQx5w-VpmE-",
+    "size": 107548,
+    "sha256": "d14fb2f5d101160597f619c53655fab696421dfeedbc31858213e6be216f3ff9"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_045_00-00-37.216.jpg",
+    "localPath": "assets/frames/shot_045_00-00-37.216.jpg",
+    "driveFileId": "12JEuWStZvxFWEzpL3504nHK37Gl36qLg",
+    "size": 140858,
+    "sha256": "1f7bcb278704042b39bfeda1f9b97dc02c70863bd99f6f68e159664e5fa7a7c7"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_046_00-00-38.713.jpg",
+    "localPath": "assets/frames/shot_046_00-00-38.713.jpg",
+    "driveFileId": "1fz60VE0YH7CZ3OE0Mfmg5aKwGH2fegU3",
+    "size": 62735,
+    "sha256": "f45a45972460b1ab7835dc1be4b3b8f8a916dc6cf6f2bf7a5677853d9f8835e2"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_047_00-00-39.824.jpg",
+    "localPath": "assets/frames/shot_047_00-00-39.824.jpg",
+    "driveFileId": "1CR2p5QyiFi7tD0FmVTbA3lyAQwM833EN",
+    "size": 94566,
+    "sha256": "fd91b1d21cf335c79ed4ab23b439fd44b14f919bd6d9a5a2f2e98555903d8b6f"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_048_00-00-40.751.jpg",
+    "localPath": "assets/frames/shot_048_00-00-40.751.jpg",
+    "driveFileId": "1XnduDDC5BTijlwjx3crE4bOWfcsRotXw",
+    "size": 141481,
+    "sha256": "07dc07f2c1268f43230589ec00ddd091f31e88fe33c410aa1976b7c813675496"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_049_00-00-41.116.jpg",
+    "localPath": "assets/frames/shot_049_00-00-41.116.jpg",
+    "driveFileId": "1AQzYZNKFc7EZb6oo6HkosdncpJwssG3C",
+    "size": 119841,
+    "sha256": "6926bb1ba6849f40d6cbc3f26e043b30aaee68ed5e01a6ea7b260b61c5179b51"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_050_00-00-41.533.jpg",
+    "localPath": "assets/frames/shot_050_00-00-41.533.jpg",
+    "driveFileId": "11vbpbjPyKB6wnZKYh_UH_Vh36Sl6Usl4",
+    "size": 313290,
+    "sha256": "65bc7322b9374ecf4985def39f10c15a6444cc3aedf812dfa6c8672d50d3f80d"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_051_00-00-41.934.jpg",
+    "localPath": "assets/frames/shot_051_00-00-41.934.jpg",
+    "driveFileId": "1eMtVInO5whHVgBNloLKKicqzp4Egf5oP",
+    "size": 30967,
+    "sha256": "efb95a433f5fccec62a9b79ed93d71f8143b4a360fb3e278829f619f12641d3f"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_052_00-00-42.340.jpg",
+    "localPath": "assets/frames/shot_052_00-00-42.340.jpg",
+    "driveFileId": "1bnZkIyFzA8ksIgDCAuJ1Y801NsjCenDC",
+    "size": 146723,
+    "sha256": "2248ff013879d89853fd7376e6b5077697cb05584b0b44c81412009b84cc8739"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_053_00-00-42.814.jpg",
+    "localPath": "assets/frames/shot_053_00-00-42.814.jpg",
+    "driveFileId": "1WxKsDcCucyibHbNVcZsDCN09DvSieKbm",
+    "size": 211655,
+    "sha256": "b405e137222966aa43e71a49117141aad4f5f313fedcf6ccc229af4bea89163a"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_054_00-00-43.314.jpg",
+    "localPath": "assets/frames/shot_054_00-00-43.314.jpg",
+    "driveFileId": "1uXwLVs7jfKrIWFLiakgbIlHLK8oTPfjQ",
+    "size": 175627,
+    "sha256": "fceb8073f56579b7b9816ad99c10db67d12309a36fb42af8266c0f459bd43291"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_055_00-00-43.814.jpg",
+    "localPath": "assets/frames/shot_055_00-00-43.814.jpg",
+    "driveFileId": "19spJWCNg5MW8kGXGO7B9Gf2dcK_HiMzv",
+    "size": 106842,
+    "sha256": "fbad4eba02812e1fa7a9ba6683cdb4d285c3320855bb3a1a74cc87930b994000"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_056_00-00-44.299.jpg",
+    "localPath": "assets/frames/shot_056_00-00-44.299.jpg",
+    "driveFileId": "1pNu5py0MwmHdAoKTt_AV7O4EWHPpWcYU",
+    "size": 270327,
+    "sha256": "d3e78077ae24070803d895783e048eef6b24cfbcd19fb3ec40b99dabc72fd17e"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_057_00-00-44.852.jpg",
+    "localPath": "assets/frames/shot_057_00-00-44.852.jpg",
+    "driveFileId": "1eP-89DshTI-pKmbWlmeB_A6IKV5wktd5",
+    "size": 261855,
+    "sha256": "36c561d908b6e4068d611af1f54bc3ba6918d59d25fe11a14cf0ac1691e14bc7"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_058_00-00-45.465.jpg",
+    "localPath": "assets/frames/shot_058_00-00-45.465.jpg",
+    "driveFileId": "19XsejYqSx4a2ZoALSiz8i2Y3K5acGXqX",
+    "size": 227334,
+    "sha256": "055a61e401ef485db718c540713738a5475252549b8b2d05c1563628935fa3e2"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_059_00-00-45.939.jpg",
+    "localPath": "assets/frames/shot_059_00-00-45.939.jpg",
+    "driveFileId": "1wy3f8KbKZaUjuC6FcjD2esH_2Ml1Q1N5",
+    "size": 95108,
+    "sha256": "479fef663b4c3312e4b467fa987719521b8731500e229f66b538f8eaef504882"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_060_00-00-46.392.jpg",
+    "localPath": "assets/frames/shot_060_00-00-46.392.jpg",
+    "driveFileId": "1bqpRSXgYw9nzyC7NpgziT5HQweZsNHKH",
+    "size": 116394,
+    "sha256": "15b99ff99bb5c9af5c3d6c1597b731a7e4bd0452dd900fd660c7481360b3b7d2"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_061_00-00-46.830.jpg",
+    "localPath": "assets/frames/shot_061_00-00-46.830.jpg",
+    "driveFileId": "1KIeigObUbYoe0JifhKGUg5czo7lTI9Ku",
+    "size": 243810,
+    "sha256": "376f1c291b4e5435307f2e209871e8efef2399e4bdc82f6d55b81abc07ab3f33"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_062_00-00-47.309.jpg",
+    "localPath": "assets/frames/shot_062_00-00-47.309.jpg",
+    "driveFileId": "13Z8yHu1AIZ13fV9p0xIh3coef_FxfHQQ",
+    "size": 156464,
+    "sha256": "7ef4dad6f5d1df3941a96018132076f4663e21c466d6b8194a25d9f58b1bd7e0"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_063_00-00-47.731.jpg",
+    "localPath": "assets/frames/shot_063_00-00-47.731.jpg",
+    "driveFileId": "1uARIEc_vSIMPWjFAQ2fLZ7vJZ-9KCdvR",
+    "size": 184417,
+    "sha256": "c99f8cca56bc77a77bbe2b13c5a37a4db3094064dbe926c81a59335dcf6443c7"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_064_00-00-48.437.jpg",
+    "localPath": "assets/frames/shot_064_00-00-48.437.jpg",
+    "driveFileId": "1GKBReGlSVg3UpFdZkJ9T9iyXdHW1K2Zu",
+    "size": 48300,
+    "sha256": "97a5e9f16dd935b04424c3fbe7a2f197f3e19cc2e3ec6caeaeee4e8985c11332"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_065_00-00-49.336.jpg",
+    "localPath": "assets/frames/shot_065_00-00-49.336.jpg",
+    "driveFileId": "1o_LwlRJVcABbfuz_fhH_w177R0p-ABuK",
+    "size": 104969,
+    "sha256": "1a40f39b7cff5e349b1cb9445ba6bab465ab65853e68be979b5211e50b8260a2"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_066_00-00-50.034.jpg",
+    "localPath": "assets/frames/shot_066_00-00-50.034.jpg",
+    "driveFileId": "1elJBRkD2ivTcxwYnIMhh423JV7GO1FJi",
+    "size": 87901,
+    "sha256": "abf7a80cb2f648563c2d3ca85727ff73081544d3d8bb4cef80b14f794af3466c"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_067_00-00-50.689.jpg",
+    "localPath": "assets/frames/shot_067_00-00-50.689.jpg",
+    "driveFileId": "1mjKDmpZ1HqMl0E7rKB30EwGFvQGzPQst",
+    "size": 227599,
+    "sha256": "e1b2af1d3f788ed252997a9d70274fb37b985e6d3179bd645a1332fb40bb7451"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_068_00-00-51.126.jpg",
+    "localPath": "assets/frames/shot_068_00-00-51.126.jpg",
+    "driveFileId": "10c6ZME4SRYOJR5Ab6Igx_366pZyGEzJE",
+    "size": 245910,
+    "sha256": "6d20037d08af60509026229368476f89670c3da7dd3d291e126bf8192a7687bc"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_069_00-00-51.602.jpg",
+    "localPath": "assets/frames/shot_069_00-00-51.602.jpg",
+    "driveFileId": "1SrpjakUrMXzdvaECJ0zMwYZnXYaCPYbC",
+    "size": 90716,
+    "sha256": "39814ae1bfcbc757204b5930f0f06f74f9c94a7357a046f164c78a887e26e8cb"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_070_00-00-52.199.jpg",
+    "localPath": "assets/frames/shot_070_00-00-52.199.jpg",
+    "driveFileId": "1XVgIer1gUyWElyiNhtth237vtmEl94tZ",
+    "size": 78203,
+    "sha256": "a0f0a2e63ccbd4992c0de19c29626dc7b819802d605fe4dc9bc80e8c799822d4"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_071_00-00-52.727.jpg",
+    "localPath": "assets/frames/shot_071_00-00-52.727.jpg",
+    "driveFileId": "1hWiWG9ABXI8e22NgWG6EXv1-qfVXQ80q",
+    "size": 163205,
+    "sha256": "802fb83ffdacf05a2fd38689fa47b23af9b60be0e75fc566db101ef37b790201"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_072_00-00-53.293.jpg",
+    "localPath": "assets/frames/shot_072_00-00-53.293.jpg",
+    "driveFileId": "12f0MP8kSHV_zuVzEGxWWKpdv7KYA6-xW",
+    "size": 268488,
+    "sha256": "06ea0b60a70417f2a136956b77de1930991594e15fc472770cd03d4a1dfdedf5"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_073_00-00-53.626.jpg",
+    "localPath": "assets/frames/shot_073_00-00-53.626.jpg",
+    "driveFileId": "1H7FVaZIbECcAIObE6SP-nrJFD_IrwUvH",
+    "size": 376045,
+    "sha256": "c1f9645d6ee760505b4c19c7e3e5e64948aa2bb9bb55d6f64bce3fea3a9f9d67"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_074_00-00-54.308.jpg",
+    "localPath": "assets/frames/shot_074_00-00-54.308.jpg",
+    "driveFileId": "1eHtPM4ySXFtwyP7wSUAJ2vmy5vjWYNIu",
+    "size": 176314,
+    "sha256": "b39352fd65d3c72b2a82445c6e52186909f164b843cea1d08e869301efebc606"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_075_00-00-55.336.jpg",
+    "localPath": "assets/frames/shot_075_00-00-55.336.jpg",
+    "driveFileId": "1UAj0rZ7Z0K_cuJSrxfJhjgnLa_Jr_7BE",
+    "size": 307537,
+    "sha256": "2c5573ee0f805cbb429454de8608c8a86cd571b0ba5c65d4f462765063a764aa"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_076_00-00-55.876.jpg",
+    "localPath": "assets/frames/shot_076_00-00-55.876.jpg",
+    "driveFileId": "1wnarW84otxIze7ugHoqI809iU_H9N-SI",
+    "size": 90532,
+    "sha256": "43c1b1e18b17bdb918e142b6bfc38c2a37cc9d0a239183ab48d86c65bdc9f738"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_077_00-00-56.241.jpg",
+    "localPath": "assets/frames/shot_077_00-00-56.241.jpg",
+    "driveFileId": "1GmWpe9-nkamfN4IBFoY4JuZ7J2OqiYsQ",
+    "size": 170225,
+    "sha256": "a1904a6690a81da106eb323c7f17b363d64b5aabcb36efdb312907ca03dbccc7"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_078_00-00-56.610.jpg",
+    "localPath": "assets/frames/shot_078_00-00-56.610.jpg",
+    "driveFileId": "16qPaw2ifQKnY2ZYfnNX4Q1uwY_J3o8cY",
+    "size": 59027,
+    "sha256": "4d909748ba04c13a771f01d650757f3934d74836469454d4b4980c0ccca4e029"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_079_00-00-56.902.jpg",
+    "localPath": "assets/frames/shot_079_00-00-56.902.jpg",
+    "driveFileId": "1r-Ow4w_HtjLgRZ7_T-AyEMc-MctGeeDu",
+    "size": 65463,
+    "sha256": "65ed95152ee4fa203b00e3d03c29d02281b2683bfc1ce5ff1cd05663d4b319ae"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_080_00-00-57.241.jpg",
+    "localPath": "assets/frames/shot_080_00-00-57.241.jpg",
+    "driveFileId": "11_q1DgQfTzPfccqUlzVbs0x34Z34Jyd4",
+    "size": 92352,
+    "sha256": "43e0862d6506f5f9376b4b761aebd0ab1578f1d845cad6664ec41a2f5f19dbf9"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_081_00-00-57.610.jpg",
+    "localPath": "assets/frames/shot_081_00-00-57.610.jpg",
+    "driveFileId": "1URpK60I3xiXHiIiR7pEAEd-OLcaJqDnG",
+    "size": 113347,
+    "sha256": "063f2c2cf44eb58428684b379bf0ec2a36999011761c0fdb1af4df7882027dc8"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_082_00-00-58.044.jpg",
+    "localPath": "assets/frames/shot_082_00-00-58.044.jpg",
+    "driveFileId": "1wg5sdqpzv3ij-_pg3q6K3rS3l-DQCp5A",
+    "size": 57135,
+    "sha256": "a11ff52ac6481a338d8396add03302fcb94b61634a7bd5a4cd4e7d8aee19368e"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_083_00-00-58.727.jpg",
+    "localPath": "assets/frames/shot_083_00-00-58.727.jpg",
+    "driveFileId": "18zorbHJtr0zF3DMsUZAJZ4LJlU3Y2oLr",
+    "size": 73545,
+    "sha256": "7980e375c293220fc325b14c1b96ddebe12a148026200c2a3790be66058860bf"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_084_00-00-59.293.jpg",
+    "localPath": "assets/frames/shot_084_00-00-59.293.jpg",
+    "driveFileId": "1MDNyJHP2yGnmNsDfcJd59WnPS9ceqoYe",
+    "size": 75806,
+    "sha256": "e1e6d3f8631b18a84c07315d85ab63c90ddadb6b6846c4df854e921ce75e0411"
+  },
+  {
+    "sourcePath": "../frames/06_159_26STATE_PITCHES_ARE_DEAD_825201551/shot_085_00-00-59.599.jpg",
+    "localPath": "assets/frames/shot_085_00-00-59.599.jpg",
+    "driveFileId": "1zXVTSat3TFhDZXsJGVZLJvgYTE4C7gKA",
+    "size": 12478,
+    "sha256": "ecfe7a89ebf32ceb799bc0563b8e0ecc1e9497f8a9343c1a42e34be377282cbc"
+  }
+]

@@ -8927,6 +8927,95 @@
    ],
    "updated_at": "2026-12-08T10:52:23+08:00",
    "published_at": "2026-12-08T10:52:23+08:00"
+  },
+  {
+   "id": "cms-928490ecc56b4ab5",
+   "type": "graphic",
+   "title": "FEQ 58｜Baillat 的条纹沙滩球视觉识别",
+   "category": "品牌视觉",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "The Brand Identity（@TweetsByTBI）",
+    "author_url": "https://x.com/TweetsByTBI",
+    "url": "https://x.com/TweetsByTBI/status/2131147022296400316",
+    "date": "2026-12-11 06:00（北京时间）"
+   },
+   "media": {
+    "kind": "images",
+    "thumbnail": "/media/eagle-c94ca7c387788ad8/D24102C1-EE0D-4BCE-BE80-E865FC6CA106-8971752316.jpg",
+    "items": [
+     {
+      "kind": "video",
+      "url": "/media/eagle-c94ca7c387788ad8/D24102C1-EE0D-4BCE-BE80-E865FC6CA106-8971752316.mp4",
+      "thumbnail": "/media/eagle-c94ca7c387788ad8/D24102C1-EE0D-4BCE-BE80-E865FC6CA106-8971752316.jpg"
+     },
+     {
+      "kind": "image",
+      "url": "/media/eagle-c94ca7c387788ad8/C860E51B-8E94-48D7-B11A-17C8D2366917-e5015ddd88.jpg"
+     },
+     {
+      "kind": "video",
+      "url": "/media/eagle-c94ca7c387788ad8/FB62991E-287B-4D11-8CF5-D98C7A2BE0E7-26f9b0c3f3.mp4",
+      "thumbnail": "/media/eagle-c94ca7c387788ad8/FB62991E-287B-4D11-8CF5-D98C7A2BE0E7-26f9b0c3f3.jpg"
+     },
+     {
+      "kind": "image",
+      "url": "/media/eagle-c94ca7c387788ad8/D24C4595-C79E-46F9-8D3F-C4747A0E2A2A-e1a32ab54b.jpg"
+     }
+    ]
+   },
+   "added_at": "2026-12-11T10:29:09+08:00",
+   "subtitle": "Baillat Studio 为第 58 届魁北克夏季音乐节设计的品牌识别，以五条与八条条纹暗示届数。",
+   "description": "The Brand Identity 介绍了 Baillat Studio 为第 58 届 Festival d’été de Québec（魁北克夏季音乐节）设计的视觉识别。核心图形是一颗沙滩球：上半部五条条纹、下半部八条条纹，将第 58 届的信息融入图形结构。本卡保留原帖的两段视频与两张图片，可纵向查看动态和静态呈现。",
+   "tags": [
+    "Baillat Studio",
+    "FEQ",
+    "音乐节",
+    "品牌识别",
+    "图形设计",
+    "动态图形"
+   ],
+   "updated_at": "2026-12-11T10:29:09+08:00",
+   "published_at": "2026-12-11T10:29:09+08:00"
+  },
+  {
+   "id": "cms-bc9cac29e75b494a",
+   "type": "showcase",
+   "title": "Tuyo｜用 Claude Artifact 构建品牌落地页",
+   "category": "网页设计",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "Owi（@owisixseven）",
+    "author_url": "https://x.com/owisixseven",
+    "url": "https://x.com/owisixseven/status/2131046813415170149",
+    "date": "2026-12-10 23:22（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/eagle-b23057da70af9bb8/3C262FB0-F41A-4A22-AC37-BB38D942958C-09c0a1d0e5.jpg",
+    "specs": {
+     "resolution": "1920×1080",
+     "duration_s": 22.9
+    },
+    "embed": "remote",
+    "video": "https://video.twimg.com/amplify_video/2131044781228756992/vid/avc1/1920x1080/xA30iZfQ8VP_Un7U.mp4",
+    "preview": "https://video.twimg.com/amplify_video/2131044781228756992/vid/avc1/1920x1080/xA30iZfQ8VP_Un7U.mp4"
+   },
+   "added_at": "2026-12-11T10:29:10+08:00",
+   "subtitle": "Owi 展示用一周时间在 Claude Artifact 中完成 Tuyo 新落地页的设计过程与交互效果。",
+   "description": "Tuyo 的视觉负责人 Owi 分享了新落地页的制作过程：先梳理产品是什么、为何不同、为何安全和如何开始的叙事，再集中打磨 AI 吉祥物与软盘模板两个视觉重点。软盘滑入电脑后打开模板页面，首屏与手机之间的滚动过渡用来解释产品结构。作者将真实前端界面放入手机模型，让界面元素可以动态呈现；原帖称整个落地页由一位设计师在一周内通过 Claude Artifact 完成。",
+   "tags": [
+    "Tuyo",
+    "Owi",
+    "Claude Artifact",
+    "网页设计",
+    "滚动交互",
+    "产品演示"
+   ],
+   "updated_at": "2026-12-11T10:29:10+08:00",
+   "published_at": "2026-12-11T10:29:10+08:00"
   }
  ]
 }

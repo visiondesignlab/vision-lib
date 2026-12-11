@@ -1,0 +1,59 @@
+
+<header>
+<h1>Vol.48 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-11 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Figma 12 月 10 日把时长、延迟和缓动变量接进原型过渡，同一天，shadcndesign 给它的 Figma Kit 加了 21 个可对照代码的 AI 界面样式。Brad Woods 公开了一个两页微站的 StyleX 迁移账单，最终改了 794 个文件，模型用量 612.62 美元。生成连线和借用套件都能少做重复工作，交付前还得看看原来的状态是否走得通。先把「用户确认时发生什么」和「哪部分跟着动」写清楚，评审才有东西可以对。</p>
+<h2>● Figma AI</h2>
+<h3>Prototypes with more creative control</h3>
+<p class="mixed-script">Figma agent 现在能连接已有画板、调整原型交互和创建可交互的组件集。外部 agent 可以经 MCP 读写原型连线。手动编辑时，过渡的 duration、easing、delay 可以直接绑动效变量，原型里的 Motion 实例也有自动播放和循环选项。调用 Figma agent 消耗 AI credits。</p>
+<figure><img alt="Figma 官方交互设置示意，标出触发器、动作和过渡的检查位置" decoding="async" height="2850" loading="lazy" src="01.png" width="3800"/><figcaption>Figma 官方交互设置示意，标出触发器、动作和过渡的检查位置</figcaption></figure>
+<p class="mixed-script">统一改一组动效的时长，原型里终于有可复查的入口。先拿同一条确认流程检查去程和返回，再切到较弱的动效设定看是否仍保留反馈。跨画布和代码的变量映射还没实测，先不下结论。 Figma 发布说明<a class="source-url" href="https://forum.figma.com/product-updates-3/prototypes-with-more-creative-control-60888" rel="noopener noreferrer" target="_blank">https://forum.figma.com/product-updates-3/prototypes-with-more-creative-control-60888</a> · 原型与变量指南<a class="source-url" href="https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma</a> · agent 权限与 credits<a class="source-url" href="https://help.figma.com/hc/en-us/articles/24004778051479-Make-interactions-with-AI" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/24004778051479-Make-interactions-with-AI</a></p>
+<h2>● Design Systems</h2>
+<h3>AI Elements in the shadcn/ui Figma kit</h3>
+<p class="mixed-script">shadcndesign 的 12 月更新在 Pro Figma 文件里加了一页 AI Elements。21 个样式覆盖对话、agent 活动和开发工具，用现有套件组件组合，再对照 shadcn/ui 的代码示例。该 Figma Kit 的个人 Plus 和 Premium 页面当前分别标 199、399 美元，一次付费。公开的代码文档可以直接读。</p>
+<figure><img alt="套件官方截图，显示生成过程、失败信息和右栏文件改动" decoding="async" height="1260" loading="lazy" src="02.png" width="2400"/><figcaption>套件官方截图，显示生成过程、失败信息和右栏文件改动</figcaption></figure>
+<p class="mixed-script">拿来对齐 Tool、Confirmation 和 Test Results 的结构很合适。一个会修改文件的 agent，最好能在同一条记录里看见用户在哪一步批准、改了哪些文件、哪条测试失败。套件的图层和代码是否逐状态对得上，还没实测，先不下结论。 套件更新说明<a class="source-url" href="https://www.shadcndesign.com/blog/ai-elements-update-december-2026" rel="noopener noreferrer" target="_blank">https://www.shadcndesign.com/blog/ai-elements-update-december-2026</a> · 个人许可价格<a class="source-url" href="https://www.shadcndesign.com/figma-kit#pricing" rel="noopener noreferrer" target="_blank">https://www.shadcndesign.com/figma-kit#pricing</a> · shadcn/ui 的 AI Elements<a class="source-url" href="https://ui.shadcn.com/docs/ai-elements" rel="noopener noreferrer" target="_blank">https://ui.shadcn.com/docs/ai-elements</a></p>
+<h2>● Articles</h2>
+<h3>CSS migration using AI</h3>
+<p class="mixed-script">Brad Woods 把一个两页带表单的 React 微站从 CSS Modules 迁到 StyleX。按他的记录，从首份方案到最后一次合并共 8 天、794 个文件、5.52 亿 token，Cursor 用量账单 612.62 美元。其中一次视觉回归把优先级问题照了出来。原来靠选择器特殊性取胜的样式，改成原子类后产生了不同结果。</p>
+<p class="mixed-script">这笔费用来自一次具体迁移。最可复用的是他先冻结 Storybook 截图基线，再要求每个改动批次对照它。保留主题切换、滚动联动和错误态这三种基线，比只比首页更容易抓到这类差异。 Brad Woods 的迁移复盘<a class="source-url" href="https://garden.bradwoods.io/notes/ai/css-migration-using-ai" rel="noopener noreferrer" target="_blank">https://garden.bradwoods.io/notes/ai/css-migration-using-ai</a></p>
+<h3>Mind the gap – how a div can make or break a layout</h3>
+<p class="mixed-script">表单只用一层统一的 gap，错误消息上下留白相等，看起来容易归到下一个输入框。HTMHell 的办法是先把标签、输入和错误消息包成一组，组内用小间距，组与组之间留大间距。实现时，再把错误说明关联到对应的输入框。</p>
+<figure><img alt="HTMHell 原图，错误消息跟在字段下方，组之间由更大间距分隔" decoding="async" height="1124" loading="lazy" src="03.png" width="1280"/><figcaption>HTMHell 原图，错误消息跟在字段下方，组之间由更大间距分隔</figcaption></figure>
+<p class="mixed-script">一套 spacing token 可以很整齐，归属得靠分组表达。最能看出区别的是同时给两个相邻字段报错，再把第一条提示换成两行。 HTMHell 原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/10/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/10/</a></p>
+<h2>● Resources</h2>
+<h3>CSS Wrapped 2026</h3>
+<p class="mixed-script">Chrome 年度回顾收了 33 项已在 Chrome 落地的 Web 能力。里面的 Element-Scoped View Transitions 可以把视图过渡限制在某个元素下面。在官方例子里，滚动列表自己重排，过渡层留在列表区域，顶部的 popover 仍盖在上面。</p>
+<figure><img alt="Chrome 官方演示的列表作用域、溢出裁切和触发按钮" decoding="async" height="1360" loading="lazy" src="04.png" width="1920"/><figcaption>Chrome 官方演示的列表作用域、溢出裁切和触发按钮</figcaption></figure>
+<p class="mixed-script">筛选结果、看板或折叠侧栏可以先试局部过渡。按目标环境检测 <code>element.startViewTransition</code>，不支持时直接提交状态更新。自家 WebView 还没实测，先不下结论。 Chrome 年度清单<a class="source-url" href="https://developer.chrome.com/blog/css-wrapped-2026" rel="noopener noreferrer" target="_blank">https://developer.chrome.com/blog/css-wrapped-2026</a> · 列表重排演示<a class="source-url" href="https://chrome.dev/css-wrapped-2026/#element-scoped-view-transitions" rel="noopener noreferrer" target="_blank">https://chrome.dev/css-wrapped-2026/#element-scoped-view-transitions</a></p>
+<h2>● Design Trends</h2>
+<h3>Gagneur Fine</h3>
+<figure><img alt="Tiny Type Co 官方字样，突出大标题里的粗细反差和花饰字形" decoding="async" height="662" loading="lazy" src="05.png" width="1200"/><figcaption>Tiny Type Co 官方字样，突出大标题里的粗细反差和花饰字形</figcaption></figure>
+<p class="mixed-script">Tiny Type Co 的展示字族 Gagneur Fine 有六个字重，另有斜体。它把法式旧体衬线里的弧形和收笔放大，Light 的轮廓轻薄，Black 留下粗细反差，部分大写还可以选花饰字形。做联合署名时，可以把花饰留给单个首字母，先用实际品牌名检验两侧字距。站点的小字号正文另试同门的 Gagneur。 Tiny Type Co 字样和技术信息<a class="source-url" href="https://tinytype.co/type/gagneur-fine" rel="noopener noreferrer" target="_blank">https://tinytype.co/type/gagneur-fine</a></p>
+<h2>● Case Study</h2>
+<h3>Monument</h3>
+<p class="mixed-script">盐湖城制作公司 Monument 的官网拿到 12 月 10 日的 Awwwards Site of the Day。作品页的送审画面用《The Piece Maker》的拼图占满主体，节目名、提名信息和播放入口落在底部，给影片保留了足够的可见面积。</p>
+<figure><img alt="Monument 作品页送审画面，节目名称、提名与播放按钮叠在节目剧照上" decoding="async" height="1200" loading="lazy" src="06.jpg" width="1600"/><figcaption>Monument 作品页送审画面，节目名称、提名与播放按钮叠在节目剧照上</figcaption></figure>
+<p class="mixed-script">这版先让人看见节目长什么样，再决定点不点预告，很适合没有品牌认知的新访客。首页在本次浏览器环境里一度停在载入画面，作品页细节以送审材料为准。做同类网站时，首张图、名称和播放入口可以跟首屏内容一起交付，动效慢一点也还有得看。 Monument 官网<a class="source-url" href="https://monument.tv/" rel="noopener noreferrer" target="_blank">https://monument.tv/</a> · Awwwards 项目档案<a class="source-url" href="https://www.awwwards.com/sites/monument" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/monument</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>PRNDL</h3>
+<p class="mixed-script">Kelly Meador 和 Daniel Elwing 用金属箔、Blackwrap 和底材做平面画格，逐帧拍成约 90 秒的赛车短片。片名本身就是自动挡的字母序列。制作方把高 BPM 和挤在一起的高频做成发动机转速的听觉联想。这里的镜头观察来自官网两段无声循环，声音依据创作访谈，完整 Vimeo 版本未核验播放。</p>
+<figure data-film-source="https://vimeo.com/1252978275"><img alt="《PRNDL》制作方剧照，银色 7 号头盔与深蓝金属褶皱" decoding="async" height="1542" loading="lazy" src="07.jpg" width="2056"/><figcaption>《PRNDL》制作方剧照，银色 7 号头盔与深蓝金属褶皱</figcaption></figure>
+<p class="mixed-script">字标先在起皱的银条上停一下，随后接车手的正面头盔、椭圆赛道和 7 号车。短切先靠剪影交代对象，车身转向时再用随角度变化的高光给出体积。做硬件首屏可以用静态清楚的字和零件轮廓承载信息，把箔面颤动限制在局部。先在手机做一段 2 秒无声循环，再截一帧给减弱动态模式，确认型号和按钮两版都可读。 Impactist 项目、循环样片与剧照<a class="source-url" href="https://www.impactist.com/prndl.html" rel="noopener noreferrer" target="_blank">https://www.impactist.com/prndl.html</a> · Vimeo 原片<a class="source-url" href="https://vimeo.com/1252978275" rel="noopener noreferrer" target="_blank">https://vimeo.com/1252978275</a> · Stash 制作访谈<a class="source-url" href="https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li><strong>PRNDL</strong> · 金属箔逐帧动画。已升级为今日主卡。 Stash<a class="source-url" href="https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/</a></li>
+<li><strong>Unloved 2</strong> · CG 品牌片，回看光线。厨房里的暖光与结冰瀑布旁的冷光把两种场景一眼分开。做节日活动的一组插画，可以把同一角色的基础色固定，只给场景光换色。 Stash<a class="source-url" href="https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/</a> · Illogic 成片<a class="source-url" href="https://vimeo.com/1253060869" rel="noopener noreferrer" target="_blank">https://vimeo.com/1253060869</a></li>
+<li><strong>Oylo</strong> · CG 品牌片，回看介质。水面投下的光纹和漂浮颗粒给深蓝背景提供了前后层次。网页低性能版本可以留一层光纹慢移、用静图固定远景，避免所有颗粒都实时更新。 Stash<a class="source-url" href="https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/</a> · 原片<a class="source-url" href="https://vimeo.com/1253135689" rel="noopener noreferrer" target="_blank">https://vimeo.com/1253135689</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Figma 的 easing、duration、delay 在复制和切换模式后是否保留绑定。</li>
+<li>AI Elements 的 Confirmation 从未批准到取消、失败的状态，在设计稿和代码示例里各覆盖到哪一步。</li>
+<li>局部视图过渡在移动 WebView 的裁切、键盘焦点和减弱动态表现。</li>
+<li>有可核对移动裁切与播放回退的产品发布片。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<p class="mixed-script">本期记 Figma 原型过渡变量、shadcndesign AI Elements、StyleX 迁移账单、HTMHell 表单分组、Chrome 局部视图过渡、Gagneur Fine、Monument 与《PRNDL》。Stash 另记《Unloved 2》的场景光和《Oylo》的水下层次。略过上期的《The Altruists》《Creativity is Alive》《Weekend Characters》。</p>

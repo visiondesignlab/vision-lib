@@ -1,5 +1,11 @@
 [
   {
+    "volume": 48,
+    "date": "2026-12-11",
+    "headline": "Prototypes with more creative control",
+    "intro": "Figma 12 月 10 日把时长、延迟和缓动变量接进原型过渡，同一天，shadcndesign 给它的 Figma Kit 加了 21 个可对照代码的 AI 界面样式。Brad Woods 公开了一个两页微站的 StyleX 迁移账单，最终改了 794 个文件，模型用量 612.62 美元。生成连线和借用套件都能少做重复工作，交付前还得看看原来的状态是否走得通。先把「用户确认时发生什么」和「哪部分跟着动」写清楚，评审才有东西可以对。"
+  },
+  {
     "volume": 47,
     "date": "2026-12-10",
     "headline": "v0 CMS",
