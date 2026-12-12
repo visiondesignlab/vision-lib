@@ -1,5 +1,11 @@
 [
   {
+    "volume": 49,
+    "date": "2026-12-12",
+    "headline": "HappyWan and HappyWan Prime",
+    "intro": "Vercel 在 12 月 10 日接入 HappyWan，生成成片和输入参考视频都按秒计费。JVG 给 Audi 做《Apexhale》时，每个镜头先从可控的 3D 静帧起步，约一半镜头再交给 AI 做动画。Textures 则把可互动的纹理交付为代码，免费素材用 MIT，Pro 有单独的客户项目许可。做产品视觉时，形体、字标和品牌色适合先锁在能反复用的资产里。真正要花钱反复试的是运动，先把这笔预算和静帧制作拆开。"
+  },
+  {
     "volume": 48,
     "date": "2026-12-11",
     "headline": "Prototypes with more creative control",
