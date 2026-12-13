@@ -9016,6 +9016,44 @@
    ],
    "updated_at": "2026-12-11T10:29:10+08:00",
    "published_at": "2026-12-11T10:29:10+08:00"
+  },
+  {
+   "id": "cms-ca238143258643a4",
+   "type": "showcase",
+   "title": "Truffle¹｜一台由你塑造的电脑",
+   "category": "硬件",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "truffle（@itsalltruffles）",
+    "author_url": "https://x.com/itsalltruffles",
+    "url": "https://x.com/itsalltruffles/status/2127462674107859063",
+    "date": "2026-12-01 02:00（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/x-2127462674107859063/thumb.jpg",
+    "images": [],
+    "specs": {
+     "duration_s": 292.3,
+     "resolution": "1484×1080"
+    },
+    "embed": "remote",
+    "video": "https://video.twimg.com/amplify_video/2127289650301779969/vid/avc1/1484x1080/4yxdh175VEyItc4t.mp4",
+    "preview": "https://video.twimg.com/amplify_video/2127289650301779969/vid/avc1/1484x1080/4yxdh175VEyItc4t.mp4"
+   },
+   "added_at": "2026-12-13T16:45:50+08:00",
+   "subtitle": "truffle 的个人 AI 电脑发布短片",
+   "brand": "truffle",
+   "description": "truffle 发布 Truffle¹ 电脑，围绕“由你塑造的电脑”介绍产品理念：连接日常使用的工具，并在夜间根据一天的使用经历训练专属模型。原帖附完整发布视频，展示产品外观与个人 AI 的使用想象。",
+   "tags": [
+    "Truffle¹",
+    "AI 硬件",
+    "产品发布",
+    "个人 AI"
+   ],
+   "updated_at": "2026-12-13T16:45:50+08:00",
+   "published_at": "2026-12-13T16:45:50+08:00"
   }
  ]
 }
