@@ -1,0 +1,282 @@
+[
+  {
+    "sourcePath": "../contact_sheets/03_decameron_main_titles_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/03_decameron_main_titles_selected_keyframes.jpg",
+    "driveFileId": "1o3gj18ue4fGKAGzDzaVgtMghkgettfv6",
+    "size": 892863,
+    "sha256": "81625e58b6b80c52e2eb35a054db0434256de42c2e28d1093982134eada6ac49"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K01_00-01-000.jpg",
+    "localPath": "assets/keyframes/K01_00-01-000.jpg",
+    "driveFileId": "1TYpkSjjdTO7QK2oHI00yymlLOPTbYTnY",
+    "size": 94110,
+    "sha256": "373e15b1ca21226e5b880e6947529f145f5b777df5aa793ed300b5e9afaf4a28"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K02_00-07-000.jpg",
+    "localPath": "assets/keyframes/K02_00-07-000.jpg",
+    "driveFileId": "1Iwr9ymXSNRGbDB6VU0ZhYEuTHgnTiDhd",
+    "size": 118607,
+    "sha256": "48e1a2bf9697d5b05a0525505876507fec8f3afbcf1f02c8c594d387a305b6ac"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K03_00-13-000.jpg",
+    "localPath": "assets/keyframes/K03_00-13-000.jpg",
+    "driveFileId": "10FNu8YMhZpeoK6Ajp1xPTCVBf-QqXGmD",
+    "size": 82514,
+    "sha256": "df58777cbaeae37e71d85ee8c70dbe9c89e78c98f545ff893a8de8e056dcc580"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K04_00-20-000.jpg",
+    "localPath": "assets/keyframes/K04_00-20-000.jpg",
+    "driveFileId": "1AqGIkMjgGqWkD6e0XD9B7ek0pVH3VZ4F",
+    "size": 728790,
+    "sha256": "b0d1eaee5ce0bd164e2105253b04900916bdec4df0b63261124a81eeac3aa78d"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K05_00-27-000.jpg",
+    "localPath": "assets/keyframes/K05_00-27-000.jpg",
+    "driveFileId": "10ngne1hozWVdEVMP0MYy93_cEFyfL2zQ",
+    "size": 148182,
+    "sha256": "2aa8df1a038fffc3099b634887d021939de999b3e9ef7ccfaee1cce96741c6eb"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K06_00-35-000.jpg",
+    "localPath": "assets/keyframes/K06_00-35-000.jpg",
+    "driveFileId": "1YS7aqYKrHwWnI3XVBnZPSG2gOqavSJxf",
+    "size": 82000,
+    "sha256": "e4dfea65fd922b7af0a673c12cfa1b58a7d309fa65d2a6864ea275f78714180d"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K07_00-43-000.jpg",
+    "localPath": "assets/keyframes/K07_00-43-000.jpg",
+    "driveFileId": "16dl9ct1igJCCmwifVWWymbUJMuuFKd78",
+    "size": 85532,
+    "sha256": "39ce3565d5f9af0800e3013781d2f49cecebd5957a43e730f54f7fb61482774b"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K08_00-50-000.jpg",
+    "localPath": "assets/keyframes/K08_00-50-000.jpg",
+    "driveFileId": "1GZrt4N1JW0-refWwcmDPNbXfyvUFP22Y",
+    "size": 404087,
+    "sha256": "ff3e6e808d4484342dcd0d847c799265fb1e84ae7025f45fac676aaf53816478"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K09_00-58-000.jpg",
+    "localPath": "assets/keyframes/K09_00-58-000.jpg",
+    "driveFileId": "1TXgo2UG8as_R10i2CYiwxSoPS7EFD_wi",
+    "size": 222468,
+    "sha256": "eba02a1e4f1471d76d541a23cfeae4d8690b3c880c6782c7117ce5d9b4f1398b"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K10_01-06-000.jpg",
+    "localPath": "assets/keyframes/K10_01-06-000.jpg",
+    "driveFileId": "1O5YMR_2Cj0J6YX3KBNnYnPrQDN4XNnRv",
+    "size": 282231,
+    "sha256": "b804392d8695d423cb88787beca12cc97b33efb09b7bd4f323f6c82768aeb2ed"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K11_01-15-000.jpg",
+    "localPath": "assets/keyframes/K11_01-15-000.jpg",
+    "driveFileId": "1CGrp0nGRS2zhv7fN4CWIlKB1M8WRfGMd",
+    "size": 284344,
+    "sha256": "8e63b517736925dce76eac3903db409649a719e46b5a4b93eef68ef668755775"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K12_01-24-000.jpg",
+    "localPath": "assets/keyframes/K12_01-24-000.jpg",
+    "driveFileId": "1KIgJg8n-q9yAQE5MODqSPcFtRRM8x6r8",
+    "size": 139373,
+    "sha256": "c8dca220d585774532fa3e2ef62441a2ab26422dde3d1cbaf14b482ec087744b"
+  },
+  {
+    "sourcePath": "../keyframes/03_decameron_main_titles/K13_01-30-000.jpg",
+    "localPath": "assets/keyframes/K13_01-30-000.jpg",
+    "driveFileId": "1Axgj_AMDj58u1YdgBq1-KjK1PZSZ9qMe",
+    "size": 18268,
+    "sha256": "20e150c75896ac0ccea7b0ef595bd731a8201568050905dc90377460d3df70d6"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1IblpZ0NElO6A4WbJBhHmj2Oq_NzRLEDp",
+    "size": 52676,
+    "sha256": "d631107abf4d1ec1394765eae5e2c6226c63f4d816f0abb9cfb10014d0094711"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_002_00-00-13.591.jpg",
+    "localPath": "assets/frames/shot_002_00-00-13.591.jpg",
+    "driveFileId": "18tJsQSBMwUQ1ty8-gUG9f5VQWXXzP8Vj",
+    "size": 81891,
+    "sha256": "83c207546b85267e17e09b5e15e8d30951413d8e64039053120d7d6605a0b480"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_003_00-00-17.924.jpg",
+    "localPath": "assets/frames/shot_003_00-00-17.924.jpg",
+    "driveFileId": "1ncpn97aTU8IkQVftBJuWAxuXulBfh3ik",
+    "size": 166303,
+    "sha256": "f58f686b5e5ec4f2bf564bc691a1ece095ae9c4eb8cd0a59aff91be3bd1fe8a1"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_004_00-00-20.591.jpg",
+    "localPath": "assets/frames/shot_004_00-00-20.591.jpg",
+    "driveFileId": "1QRpzKyiIUnB7SDOFpoVSJhiIP_-vPZyL",
+    "size": 699850,
+    "sha256": "a002183cd83e4ef1de2722b7c64ca9584e76285d279c65af670baff6ae796e71"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_005_00-00-22.927.jpg",
+    "localPath": "assets/frames/shot_005_00-00-22.927.jpg",
+    "driveFileId": "1LA3FR_fBY6zz9_1X-3pHslenB3ejNoE2",
+    "size": 442506,
+    "sha256": "2cf7ccfa6d6393f3e84d2c18bb9638367f6e964fb538b74f13bf55bfa78f4816"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_006_00-00-24.174.jpg",
+    "localPath": "assets/frames/shot_006_00-00-24.174.jpg",
+    "driveFileId": "1ynygTblugQWmx3qeHW9bMyDNm28dh6wy",
+    "size": 194358,
+    "sha256": "da448f02cfef99a0a233295268097a72d5e296bc842f260030e3b942019f98ac"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_007_00-00-26.258.jpg",
+    "localPath": "assets/frames/shot_007_00-00-26.258.jpg",
+    "driveFileId": "1RQDpjqqxRah_4C5Pn6Dd9kTqYeizU8vN",
+    "size": 115910,
+    "sha256": "4bf3d14732ff3e9e7b0af359408a332bb762ab905f825b30b61d5b636f265670"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_008_00-00-28.466.jpg",
+    "localPath": "assets/frames/shot_008_00-00-28.466.jpg",
+    "driveFileId": "1F1if4WZ7ZbuNDBaVNQVQFj8OsbvH-lPB",
+    "size": 102470,
+    "sha256": "a9943d99b36e4fd8fd1c71261b6c4d781c30a4b884aab4575882b16123ddbf0c"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_009_00-00-30.549.jpg",
+    "localPath": "assets/frames/shot_009_00-00-30.549.jpg",
+    "driveFileId": "1X_GgnLfUoOUx7W9c0NGX1Fz6Q9JXF2Do",
+    "size": 80732,
+    "sha256": "ebb07818c0bc99b09edf96b5279e0e672b214b5a7e86956b7c7d15456457464f"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_010_00-00-38.008.jpg",
+    "localPath": "assets/frames/shot_010_00-00-38.008.jpg",
+    "driveFileId": "1C_VO2nULgn963meZKhOPr9LFWtCZQVeA",
+    "size": 154116,
+    "sha256": "061480d1669e42a191612e678c7851ce4bd6b8defd920c3ab8b7e42bdaf3d5b1"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_011_00-00-43.466.jpg",
+    "localPath": "assets/frames/shot_011_00-00-43.466.jpg",
+    "driveFileId": "1uMu3pp1dvmVLKtr8WGPJoteSq2l7h3_y",
+    "size": 82431,
+    "sha256": "fda4c192f651f6b22876c712a264255633ae82d3d4abea47354940a5a7413de3"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_012_00-00-46.341.jpg",
+    "localPath": "assets/frames/shot_012_00-00-46.341.jpg",
+    "driveFileId": "1IAquMRDz2re2CnGstitqFYanKF1YfXYN",
+    "size": 337621,
+    "sha256": "8d76db015a160205eb0073853d83e61901f18d4af742b528f54636a66befb3f6"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_013_00-00-51.743.jpg",
+    "localPath": "assets/frames/shot_013_00-00-51.743.jpg",
+    "driveFileId": "1E5XNiN8hTDEvy2jueWncG6-YyyWlZ_BQ",
+    "size": 82957,
+    "sha256": "26f55aa78226aad2b4c3addff5652223fb7e1d4c3e7db038747db1c203abbe57"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_014_00-00-52.334.jpg",
+    "localPath": "assets/frames/shot_014_00-00-52.334.jpg",
+    "driveFileId": "1rpcWyVSpBXKpNPrjgAdio8YEGpWjr9Zd",
+    "size": 185893,
+    "sha256": "3bd9c73548de82ec57ea37fcd148b303351144b09fad95d6710a1401706ece3d"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_015_00-00-53.091.jpg",
+    "localPath": "assets/frames/shot_015_00-00-53.091.jpg",
+    "driveFileId": "1UdlralA40qQBfE09ZZwhEMDasW3UjuJE",
+    "size": 195053,
+    "sha256": "9b007642d423a866fb92d44755fa166e967056048c1bc0cd77161ebc475d6e5d"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_016_00-00-54.924.jpg",
+    "localPath": "assets/frames/shot_016_00-00-54.924.jpg",
+    "driveFileId": "16oVpl_29CCNuQtITedEYBD8GRzjWZdkO",
+    "size": 239655,
+    "sha256": "2683dc38f398ef3d8f341820342f72e5d573974d2198dae9cc6cbadaaf099df0"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_017_00-00-57.049.jpg",
+    "localPath": "assets/frames/shot_017_00-00-57.049.jpg",
+    "driveFileId": "1F92G48zZMAF1o3tSdUJ7uvQHeMod-E3J",
+    "size": 200678,
+    "sha256": "3a219b4699635c78c107aaa59b2744165c5237115aa2a71a8f512ab1f2de4827"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_018_00-01-00.299.jpg",
+    "localPath": "assets/frames/shot_018_00-01-00.299.jpg",
+    "driveFileId": "1OhYDDC_lCoDbXP5kS0kSjvlbrQLrSBv5",
+    "size": 304802,
+    "sha256": "4e64cfcf45fa148cacfe54d1c8c52a5ae973258a5772961906833a5da6a98c3a"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_019_00-01-05.716.jpg",
+    "localPath": "assets/frames/shot_019_00-01-05.716.jpg",
+    "driveFileId": "1IJA215RoEhuKzq0k2CxFQRmJxLayAUhg",
+    "size": 259002,
+    "sha256": "5f20e5e3ec04f9b5a245483af9bc687b23b77c8e7d4f1e470b9033e7472b173e"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_020_00-01-08.716.jpg",
+    "localPath": "assets/frames/shot_020_00-01-08.716.jpg",
+    "driveFileId": "1j4S2LWNWIFRvjz4meKI16SiYAoaj7yA8",
+    "size": 421650,
+    "sha256": "1c463f28ce0e6744a2bc06a3250346ff21089dbf462379e777f378fefee521cc"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_021_00-01-11.174.jpg",
+    "localPath": "assets/frames/shot_021_00-01-11.174.jpg",
+    "driveFileId": "1OlRAfDp4lMWdX-c2UqXmYwRwg6DKQ45o",
+    "size": 484728,
+    "sha256": "6c1abf53a3fc009582f9a739aae825a47c4d0edb5b1560d5345351ed8165d8c7"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_022_00-01-13.883.jpg",
+    "localPath": "assets/frames/shot_022_00-01-13.883.jpg",
+    "driveFileId": "1S9SS-m2IcZcn7iF6yJB8rnvBjdfzmUQP",
+    "size": 304811,
+    "sha256": "b2f51971bd6a6ac1ac7e58052bd33661a1466a10b2229d2cdec348d54ef811f0"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_023_00-01-17.924.jpg",
+    "localPath": "assets/frames/shot_023_00-01-17.924.jpg",
+    "driveFileId": "14h5imYAfeiGDxwW6Lna7wm4FrFVPgjoN",
+    "size": 69759,
+    "sha256": "730b0d282cddb6a3792ad5f21399f624d65e5ff52f80051c65ca81408ac207f6"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_024_00-01-26.466.jpg",
+    "localPath": "assets/frames/shot_024_00-01-26.466.jpg",
+    "driveFileId": "17RInV3ZLQpr7G7vJETRcMtynU4-qPBRD",
+    "size": 68224,
+    "sha256": "418196bc41350411e077146b0ddde2f706d3dd205be99d26a86574a1ebac6e94"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_025_00-01-28.694.jpg",
+    "localPath": "assets/frames/shot_025_00-01-28.694.jpg",
+    "driveFileId": "1X87jv04wr6atPut9I03ONzyDTPeKdF9j",
+    "size": 417926,
+    "sha256": "3e01c616bd8a5cfe5f3b26ae05d455c8110e5b607d5eaa7b7dbfd9ddbde3dd59"
+  },
+  {
+    "sourcePath": "../frames/03_167_12PLAINS_OF_YONDER_THE_DECAMERON_1007243219/shot_026_00-01-29.424.jpg",
+    "localPath": "assets/frames/shot_026_00-01-29.424.jpg",
+    "driveFileId": "12vAFxgwSQtcyYm0Cu9kQVd-sk1Jxfp1t",
+    "size": 18209,
+    "sha256": "e98f42311411f9a1397b77a03a8ba80b2718d64e847300b043fd22ab620644ab"
+  }
+]

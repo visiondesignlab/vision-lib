@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "providerLogos": {
   "Alibaba": "providers/alibaba.svg",
   "Alibaba-ATH": "providers/alibaba.svg",
@@ -84,8 +84,8 @@
      "score": 65.0,
      "contextTokens": 1000000,
      "costUSD": 26.54,
-     "durationMinutes": 41.8,
-     "firstAnswerSeconds": 241.01
+     "durationMinutes": 42.2,
+     "firstAnswerSeconds": 273.56
     },
     {
      "model": "GPT-6.3 Astra Max",
@@ -94,8 +94,8 @@
      "score": 64.0,
      "contextTokens": 1000000,
      "costUSD": 6.13,
-     "durationMinutes": 12.9,
-     "firstAnswerSeconds": 113.29
+     "durationMinutes": 12.5,
+     "firstAnswerSeconds": 134.32
     },
     {
      "model": "Gemini 4 Neon Xhigh",
@@ -104,8 +104,8 @@
      "score": 62.0,
      "contextTokens": 1000000,
      "costUSD": 6.44,
-     "durationMinutes": 20.6,
-     "firstAnswerSeconds": 52.37
+     "durationMinutes": 21.2,
+     "firstAnswerSeconds": 55.08
     },
     {
      "model": "Gemini 4 Carbon High",
@@ -114,8 +114,8 @@
      "score": 60.0,
      "contextTokens": 1000000,
      "costUSD": 7.76,
-     "durationMinutes": 26.8,
-     "firstAnswerSeconds": 56.59
+     "durationMinutes": 25.7,
+     "firstAnswerSeconds": 64.96
     },
     {
      "model": "Claude Opus 5.5 Max, Default Fallback",
@@ -124,8 +124,8 @@
      "score": 59.0,
      "contextTokens": 1000000,
      "costUSD": 10.04,
-     "durationMinutes": 24.9,
-     "firstAnswerSeconds": 331.85
+     "durationMinutes": 25.1,
+     "firstAnswerSeconds": 372.09
     },
     {
      "model": "GPT-6.2 Sol Max",
@@ -134,8 +134,8 @@
      "score": 57.0,
      "contextTokens": 1000000,
      "costUSD": 1.01,
-     "durationMinutes": 11.0,
-     "firstAnswerSeconds": 117.74
+     "durationMinutes": 10.2,
+     "firstAnswerSeconds": 105.42
     },
     {
      "model": "Claude Sonnet 5.5 Max, Default Fallback",
@@ -144,8 +144,8 @@
      "score": 55.0,
      "contextTokens": 1000000,
      "costUSD": 10.02,
-     "durationMinutes": 32.3,
-     "firstAnswerSeconds": 266.64
+     "durationMinutes": 31.1,
+     "firstAnswerSeconds": 291.23
     },
     {
      "model": "Gemini 4 Hydrogen Xhigh",
@@ -154,8 +154,8 @@
      "score": 54.0,
      "contextTokens": 1000000,
      "costUSD": 3.16,
-     "durationMinutes": 13.7,
-     "firstAnswerSeconds": 37.93
+     "durationMinutes": 13.1,
+     "firstAnswerSeconds": 39.92
     },
     {
      "model": "GPT-6.1 Terra Max",
@@ -164,8 +164,8 @@
      "score": 51.0,
      "contextTokens": 1000000,
      "costUSD": 0.96,
-     "durationMinutes": 15.8,
-     "firstAnswerSeconds": 187.91
+     "durationMinutes": 15.1,
+     "firstAnswerSeconds": 196.27
     },
     {
      "model": "Gemini 4 Argon High",
@@ -174,8 +174,8 @@
      "score": 51.0,
      "contextTokens": 1000000,
      "costUSD": 7.06,
-     "durationMinutes": 32.8,
-     "firstAnswerSeconds": 38.06
+     "durationMinutes": 31.5,
+     "firstAnswerSeconds": 38.32
     },
     {
      "model": "Muse Wonder Full Max",
@@ -194,8 +194,8 @@
      "score": 47.0,
      "contextTokens": 1000000,
      "costUSD": 1.74,
-     "durationMinutes": 32.8,
-     "firstAnswerSeconds": 112.06
+     "durationMinutes": 32.4,
+     "firstAnswerSeconds": 126.13
     },
     {
      "model": "Kimi K3.1 Pro",
@@ -204,8 +204,8 @@
      "score": 47.0,
      "contextTokens": 1000000,
      "costUSD": 3.68,
-     "durationMinutes": 41.3,
-     "firstAnswerSeconds": 172.32
+     "durationMinutes": 42.3,
+     "firstAnswerSeconds": 193.53
     },
     {
      "model": "Muse Wonder Max",
@@ -214,8 +214,8 @@
      "score": 44.0,
      "contextTokens": 1000000,
      "costUSD": 6.95,
-     "durationMinutes": 14.8,
-     "firstAnswerSeconds": 22.19
+     "durationMinutes": 13.7,
+     "firstAnswerSeconds": 22.22
     },
     {
      "model": "Qwen4 Max",
@@ -224,8 +224,8 @@
      "score": 43.0,
      "contextTokens": 984000,
      "costUSD": 3.27,
-     "durationMinutes": 19.0,
-     "firstAnswerSeconds": 69.58
+     "durationMinutes": 18.3,
+     "firstAnswerSeconds": 78.01
     },
     {
      "model": "GLM-5.4 Max",
@@ -234,8 +234,8 @@
      "score": 42.0,
      "contextTokens": 1000000,
      "costUSD": 5.08,
-     "durationMinutes": 13.4,
-     "firstAnswerSeconds": 36.51
+     "durationMinutes": 13.0,
+     "firstAnswerSeconds": 43.21
     },
     {
      "model": "Muse Ember 1.1 Max",
@@ -244,8 +244,8 @@
      "score": 41.0,
      "contextTokens": 1000000,
      "costUSD": 0.0773,
-     "durationMinutes": 7.9,
-     "firstAnswerSeconds": 15.07
+     "durationMinutes": 9.2,
+     "firstAnswerSeconds": 18.87
     },
     {
      "model": "Step 5",
@@ -255,7 +255,7 @@
      "contextTokens": 1000000,
      "costUSD": 1.48,
      "durationMinutes": 6.9,
-     "firstAnswerSeconds": 26.33
+     "firstAnswerSeconds": 28.58
     },
     {
      "model": "Amazon Ergo",
@@ -265,7 +265,7 @@
      "contextTokens": 1000000,
      "costUSD": 1.67,
      "durationMinutes": 7.1,
-     "firstAnswerSeconds": 14.65
+     "firstAnswerSeconds": 16.27
     },
     {
      "model": "Claude Haiku 5.5 Max",
@@ -274,8 +274,8 @@
      "score": 37.0,
      "contextTokens": 1000000,
      "costUSD": 1.87,
-     "durationMinutes": 14.6,
-     "firstAnswerSeconds": 168.0
+     "durationMinutes": 14.8,
+     "firstAnswerSeconds": 174.58
     },
     {
      "model": "Grok 4.7 Xhigh",
@@ -284,8 +284,8 @@
      "score": 35.0,
      "contextTokens": 500000,
      "costUSD": 12.43,
-     "durationMinutes": 18.0,
-     "firstAnswerSeconds": 37.04
+     "durationMinutes": 17.5,
+     "firstAnswerSeconds": 36.69
     },
     {
      "model": "Tencent Hy4",
@@ -294,8 +294,8 @@
      "score": 35.0,
      "contextTokens": 1000000,
      "costUSD": 1.03,
-     "durationMinutes": 13.4,
-     "firstAnswerSeconds": 59.58
+     "durationMinutes": 13.5,
+     "firstAnswerSeconds": 59.51
     },
     {
      "model": "Ling 3.2 Flash",
@@ -304,8 +304,8 @@
      "score": 33.0,
      "contextTokens": 1000000,
      "costUSD": 0.76,
-     "durationMinutes": 28.5,
-     "firstAnswerSeconds": 32.67
+     "durationMinutes": 27.9,
+     "firstAnswerSeconds": 31.74
     },
     {
      "model": "DeepSeek V4.1 Flash 1017 Max",
@@ -314,8 +314,8 @@
      "score": 32.0,
      "contextTokens": 1000000,
      "costUSD": 0.6,
-     "durationMinutes": 11.4,
-     "firstAnswerSeconds": 34.58
+     "durationMinutes": 11.0,
+     "firstAnswerSeconds": 35.98
     },
     {
      "model": "Beam 2.0 (Pre-RL Checkpoint)",
@@ -334,8 +334,8 @@
      "score": 31.0,
      "contextTokens": 1000000,
      "costUSD": 1.14,
-     "durationMinutes": 13.2,
-     "firstAnswerSeconds": 8.73
+     "durationMinutes": 13.0,
+     "firstAnswerSeconds": 10.5
     },
     {
      "model": "Inkling 2 Small",
@@ -344,8 +344,8 @@
      "score": 31.0,
      "contextTokens": 1000000,
      "costUSD": 1.18,
-     "durationMinutes": 19.6,
-     "firstAnswerSeconds": 34.07
+     "durationMinutes": 19.3,
+     "firstAnswerSeconds": 34.04
     },
     {
      "model": "Nex N3-Flash-Preview max",
@@ -364,8 +364,8 @@
      "score": 30.0,
      "contextTokens": 1000000,
      "costUSD": 0.26,
-     "durationMinutes": 44.9,
-     "firstAnswerSeconds": 30.72
+     "durationMinutes": 45.0,
+     "firstAnswerSeconds": 26.71
     },
     {
      "model": "MiniMax-M3.1-Flash",
@@ -374,8 +374,8 @@
      "score": 29.0,
      "contextTokens": 1000000,
      "costUSD": 0.49,
-     "durationMinutes": 18.3,
-     "firstAnswerSeconds": 51.56
+     "durationMinutes": 17.8,
+     "firstAnswerSeconds": 59.32
     },
     {
      "model": "Qwen3.8-Flash-Next",
@@ -384,8 +384,8 @@
      "score": 28.0,
      "contextTokens": 256000,
      "costUSD": 0.57,
-     "durationMinutes": 27.9,
-     "firstAnswerSeconds": 50.81
+     "durationMinutes": 27.7,
+     "firstAnswerSeconds": 61.33
     },
     {
      "model": "JoyAI-VL-Preview",
@@ -404,8 +404,8 @@
      "score": 28.0,
      "contextTokens": 1000000,
      "costUSD": 0.2,
-     "durationMinutes": 8.4,
-     "firstAnswerSeconds": 46.44
+     "durationMinutes": 8.2,
+     "firstAnswerSeconds": 58.05
     },
     {
      "model": "GLM-5.3-Flash Max",
@@ -414,8 +414,8 @@
      "score": 28.0,
      "contextTokens": 1000000,
      "costUSD": 0.58,
-     "durationMinutes": 37.7,
-     "firstAnswerSeconds": 90.92
+     "durationMinutes": 36.7,
+     "firstAnswerSeconds": 104.82
     },
     {
      "model": "MiMo-V2.6-Flash",
@@ -424,8 +424,8 @@
      "score": 27.0,
      "contextTokens": 1000000,
      "costUSD": 0.13,
-     "durationMinutes": 59.1,
-     "firstAnswerSeconds": 37.29
+     "durationMinutes": 56.3,
+     "firstAnswerSeconds": 35.28
     },
     {
      "model": "Mistral Large 4 High",
@@ -434,8 +434,8 @@
      "score": 26.0,
      "contextTokens": 1000000,
      "costUSD": 2.06,
-     "durationMinutes": 17.0,
-     "firstAnswerSeconds": 47.79
+     "durationMinutes": 15.2,
+     "firstAnswerSeconds": 47.2
     },
     {
      "model": "Muse Spark Open Xhigh",
@@ -445,7 +445,7 @@
      "contextTokens": 1000000,
      "costUSD": 1.77,
      "durationMinutes": 5.7,
-     "firstAnswerSeconds": 8.7
+     "firstAnswerSeconds": 8.33
     },
     {
      "model": "Qwen4 35B A3B Xhigh",
@@ -454,8 +454,8 @@
      "score": 25.0,
      "contextTokens": 984000,
      "costUSD": 0.55,
-     "durationMinutes": 29.6,
-     "firstAnswerSeconds": 32.57
+     "durationMinutes": 28.5,
+     "firstAnswerSeconds": 40.56
     },
     {
      "model": "Solar Mini 4.5",
@@ -465,7 +465,7 @@
      "contextTokens": 524000,
      "costUSD": 1.02,
      "durationMinutes": 11.4,
-     "firstAnswerSeconds": 16.7
+     "firstAnswerSeconds": 19.22
     },
     {
      "model": "Tencent Hy4 Flash",
@@ -474,8 +474,8 @@
      "score": 24.0,
      "contextTokens": 1000000,
      "costUSD": 0.0562,
-     "durationMinutes": 4.9,
-     "firstAnswerSeconds": 24.58
+     "durationMinutes": 5.0,
+     "firstAnswerSeconds": 27.43
     },
     {
      "model": "Agnes 2.5 Pro Theta",
@@ -484,8 +484,8 @@
      "score": 24.0,
      "contextTokens": 1000000,
      "costUSD": 0.45,
-     "durationMinutes": 33.7,
-     "firstAnswerSeconds": 11.45
+     "durationMinutes": 34.9,
+     "firstAnswerSeconds": 12.07
     },
     {
      "model": "Ling-3.2-air",
@@ -504,8 +504,8 @@
      "score": 23.0,
      "contextTokens": 1000000,
      "costUSD": 0.13,
-     "durationMinutes": 20.7,
-     "firstAnswerSeconds": 48.91
+     "durationMinutes": 19.9,
+     "firstAnswerSeconds": 50.88
     },
     {
      "model": "DeepSeek V4 Pro 0813 Max",
@@ -515,7 +515,7 @@
      "contextTokens": 1000000,
      "costUSD": 1.77,
      "durationMinutes": 17.4,
-     "firstAnswerSeconds": 53.02
+     "firstAnswerSeconds": 51.71
     },
     {
      "model": "Nanbeige4.3-33B",
@@ -534,8 +534,8 @@
      "score": 20.0,
      "contextTokens": 1000000,
      "costUSD": 0.59,
-     "durationMinutes": 17.5,
-     "firstAnswerSeconds": 25.85
+     "durationMinutes": 16.2,
+     "firstAnswerSeconds": 26.56
     },
     {
      "model": "JT-4.1 Flash 236B A21B",
@@ -554,8 +554,8 @@
      "score": 18.0,
      "contextTokens": 524000,
      "costUSD": 0.0,
-     "durationMinutes": 4.0,
-     "firstAnswerSeconds": 12.07
+     "durationMinutes": 4.2,
+     "firstAnswerSeconds": 12.12
     },
     {
      "model": "Beam 1.0",
@@ -564,8 +564,8 @@
      "score": 18.0,
      "contextTokens": 1000000,
      "costUSD": 0.28,
-     "durationMinutes": 1.5,
-     "firstAnswerSeconds": 5.51
+     "durationMinutes": 1.6,
+     "firstAnswerSeconds": 5.67
     },
     {
      "model": "Nanbeige4.3-3B",
@@ -1038,29 +1038,38 @@
    "source": "https://artificialanalysis.ai/zh/video/leaderboard/text-to-video",
    "rows": [
     {
+     "model": "HappyWan",
+     "provider": "Alibaba",
+     "score": 1197.0,
+     "votes": 4053,
+     "range": "1",
+     "released": "2026-12",
+     "price": 12.0
+    },
+    {
      "model": "Agnes Video 3.0 Preview",
      "provider": "Sapiens AI",
-     "score": 1175.0,
-     "votes": 7030,
-     "range": "1-4",
+     "score": 1173.0,
+     "votes": 7146,
+     "range": "2-5",
      "released": "2026-12",
      "price": 4.8
     },
     {
      "model": "Utopai X",
      "provider": "Utopai Studios",
-     "score": 1173.0,
-     "votes": 9928,
-     "range": "1-4",
+     "score": 1172.0,
+     "votes": 10069,
+     "range": "2-5",
      "released": "2026-09",
      "price": null
     },
     {
      "model": "Wan 3.0",
      "provider": "Alibaba",
-     "score": 1171.0,
-     "votes": 10551,
-     "range": "1-5",
+     "score": 1170.0,
+     "votes": 10671,
+     "range": "2-6",
      "released": "2026-08",
      "price": 12.0
     },
@@ -1068,17 +1077,17 @@
      "model": "Kung Fu Santa Preview",
      "provider": "Kung Fu Santa",
      "score": 1170.0,
-     "votes": 5560,
-     "range": "1-5",
+     "votes": 5706,
+     "range": "2-6",
      "released": null,
      "price": null
     },
     {
      "model": "MiniMax H3 (768p)",
      "provider": "MiniMax",
-     "score": 1162.0,
-     "votes": 10643,
-     "range": "3-7",
+     "score": 1161.0,
+     "votes": 10771,
+     "range": "4-8",
      "released": "2026-07",
      "price": 4.8
     },
@@ -1086,8 +1095,8 @@
      "model": "Hyperflow H3",
      "provider": "Video Rebirth",
      "score": 1155.0,
-     "votes": 7302,
-     "range": "5-11",
+     "votes": 7411,
+     "range": "6-12",
      "released": "2026-09",
      "price": null
     },
@@ -1095,35 +1104,26 @@
      "model": "Dreamina Seedance 2.5",
      "provider": "ByteDance Seed",
      "score": 1152.0,
-     "votes": 10576,
-     "range": "6-12",
+     "votes": 10705,
+     "range": "6-13",
      "released": "2026-07",
      "price": 34.12
     },
     {
      "model": "FLUX 3 Max",
      "provider": "Fal",
-     "score": 1150.0,
-     "votes": 6996,
-     "range": "6-13",
+     "score": 1149.0,
+     "votes": 7120,
+     "range": "7-14",
      "released": "2026-10",
      "price": 8.7
     },
     {
-     "model": "Gemini Omni Flash 1.2",
-     "provider": "Google",
-     "score": 1149.0,
-     "votes": 8078,
-     "range": "6-13",
-     "released": "2026-11",
-     "price": 6.26
-    },
-    {
      "model": "MiniMax H3 Max",
      "provider": "Fal",
-     "score": 1148.0,
-     "votes": 6997,
-     "range": "6-13",
+     "score": 1149.0,
+     "votes": 7130,
+     "range": "7-14",
      "released": "2026-08",
      "price": 9.6
     },
@@ -1131,35 +1131,44 @@
      "model": "MAGI-2",
      "provider": "Sand.ai",
      "score": 1148.0,
-     "votes": 6775,
-     "range": "6-14",
+     "votes": 6890,
+     "range": "7-14",
      "released": "2026-11",
      "price": 4.8
+    },
+    {
+     "model": "Gemini Omni Flash 1.2",
+     "provider": "Google",
+     "score": 1148.0,
+     "votes": 8233,
+     "range": "7-14",
+     "released": "2026-11",
+     "price": 6.26
     },
     {
      "model": "HeyGen Video 1",
      "provider": "HeyGen",
      "score": 1147.0,
-     "votes": 9641,
-     "range": "7-13",
+     "votes": 9766,
+     "range": "7-14",
      "released": "2026-10",
      "price": 2.4
     },
     {
      "model": "Kling 4.0",
      "provider": "KlingAI",
-     "score": 1143.0,
-     "votes": 5280,
-     "range": "7-16",
+     "score": 1142.0,
+     "votes": 5401,
+     "range": "8-17",
      "released": "2026-10",
      "price": 12.6
     },
     {
      "model": "Dreamina Seedance 2.0",
      "provider": "ByteDance Seed",
-     "score": 1135.0,
-     "votes": 9630,
-     "range": "12-17",
+     "score": 1136.0,
+     "votes": 9763,
+     "range": "13-18",
      "released": "2026-03",
      "price": 22.45
     },
@@ -1167,98 +1176,98 @@
      "model": "FLUX 3",
      "provider": "Black Forest Labs",
      "score": 1135.0,
-     "votes": 9679,
-     "range": "13-17",
+     "votes": 9793,
+     "range": "13-18",
      "released": "2026-07",
      "price": 14.4
     },
     {
      "model": "SkyReels V4",
      "provider": "Skywork AI",
-     "score": 1134.0,
-     "votes": 7994,
-     "range": "13-17",
+     "score": 1133.0,
+     "votes": 8099,
+     "range": "14-18",
      "released": "2026-03",
      "price": 21.0
     },
     {
      "model": "P-Video-2-Pro",
      "provider": "Pruna AI",
-     "score": 1127.0,
-     "votes": 6520,
-     "range": "15-19",
+     "score": 1126.0,
+     "votes": 6646,
+     "range": "16-21",
      "released": "2026-09",
      "price": 5.7
-    },
-    {
-     "model": "Pika H3 Flex",
-     "provider": "Pika Art",
-     "score": 1120.0,
-     "votes": 7565,
-     "range": "17-20",
-     "released": "2026-10",
-     "price": 2.1
     },
     {
      "model": "Gemini Omni Flash 1.1",
      "provider": "Google",
      "score": 1120.0,
-     "votes": 11008,
-     "range": "17-20",
+     "votes": 11124,
+     "range": "18-21",
      "released": "2026-08",
      "price": 9.12
     },
     {
+     "model": "Pika H3 Flex",
+     "provider": "Pika Art",
+     "score": 1120.0,
+     "votes": 7698,
+     "range": "18-21",
+     "released": "2026-10",
+     "price": 2.1
+    },
+    {
      "model": "Dreamina Seedance 2.5 Flash (720p)",
      "provider": "ByteDance Seed",
-     "score": 1116.0,
-     "votes": 4627,
-     "range": "17-20",
+     "score": 1118.0,
+     "votes": 4741,
+     "range": "18-21",
      "released": "2026-11",
      "price": 9.0
     },
     {
      "model": "Agnes-Video-2.5",
      "provider": "Sapiens AI",
-     "score": 1067.0,
-     "votes": 8454,
-     "range": "21",
+     "score": 1068.0,
+     "votes": 8567,
+     "range": "22",
      "released": "2026-08",
      "price": 2.4
     },
     {
      "model": "Grok Imagine Video 1.5",
      "provider": "SpaceXAI",
-     "score": 1050.0,
-     "votes": 8551,
-     "range": "22-24",
+     "score": 1049.0,
+     "votes": 8672,
+     "range": "23-25",
      "released": "2026-05",
      "price": 15.0
     },
     {
      "model": "HappyHorse-1.1",
      "provider": "Alibaba-ATH",
-     "score": 1046.0,
-     "votes": 9972,
-     "range": "22-24",
+     "score": 1045.0,
+     "votes": 10103,
+     "range": "23-26",
      "released": "2026-06",
      "price": 10.8
     },
     {
      "model": "PixVerse V6 Max",
      "provider": "PixVerse",
-     "score": 1041.0,
-     "votes": 4834,
-     "range": "22-26",
+     "score": 1042.0,
+     "votes": 4955,
+     "range": "23-27",
      "released": "2026-10",
      "price": 7.47
     },
     {
      "model": "MAGI-2 Preview",
      "provider": "Sand.ai",
-     "score": 1035.0,
-     "votes": 10123,
-     "range": "24-27",
+     "score": 1034.0,
+     "votes": 10252,
+     "range": "25-28",
      "released": "2026-09",
      "price": null
     },
@@ -1266,8 +1275,8 @@
      "model": "Wan2.7-260612",
      "provider": "Alibaba",
      "score": 1031.0,
-     "votes": 9200,
-     "range": "24-27",
+     "votes": 9328,
+     "range": "25-28",
      "released": "2026-06",
      "price": 9.0
     },
@@ -1275,8 +1284,8 @@
      "model": "HappyHorse-1.0",
      "provider": "Alibaba-ATH",
      "score": 1029.0,
-     "votes": 8385,
-     "range": "25-27",
+     "votes": 8485,
+     "range": "26-28",
      "released": "2026-04",
      "price": 14.4
     },
@@ -1284,8 +1293,8 @@
      "model": "Kling 3.0 Omni 1080p (Pro)",
      "provider": "KlingAI",
      "score": 1012.0,
-     "votes": 8104,
-     "range": "28-29",
+     "votes": 8229,
+     "range": "29-30",
      "released": "2026-02",
      "price": 8.4
     },
@@ -1293,53 +1302,53 @@
      "model": "Kling 3.0 1080p (Pro)",
      "provider": "KlingAI",
      "score": 1000.0,
-     "votes": 9323,
-     "range": "28-29",
+     "votes": 9449,
+     "range": "29-30",
      "released": "2026-02",
      "price": 10.08
     },
     {
      "model": "Grok Imagine Video 1.5 Lite",
      "provider": "SpaceXAI",
-     "score": 988.0,
-     "votes": 10753,
-     "range": "30-31",
+     "score": 987.0,
+     "votes": 10892,
+     "range": "31",
      "released": "2026-08",
      "price": 8.4
     },
     {
      "model": "PixVerse V6",
      "provider": "PixVerse",
-     "score": 975.0,
-     "votes": 4985,
-     "range": "30-32",
+     "score": 974.0,
+     "votes": 5138,
+     "range": "32-33",
      "released": "2026-03",
      "price": 6.13
     },
     {
      "model": "Veo 3.1",
      "provider": "Google",
-     "score": 964.0,
-     "votes": 7814,
-     "range": "31-33",
+     "score": 963.0,
+     "votes": 7934,
+     "range": "32-34",
      "released": "2026-01",
      "price": 24.0
     },
     {
      "model": "Veo 3.1 Fast",
      "provider": "Google",
-     "score": 952.0,
-     "votes": 8705,
-     "range": "32-34",
+     "score": 951.0,
+     "votes": 8844,
+     "range": "33-35",
      "released": "2026-01",
      "price": 7.2
     },
     {
      "model": "Veo 3.1 Lite",
      "provider": "Google",
-     "score": 951.0,
-     "votes": 7716,
-     "range": "32-34",
+     "score": 950.0,
+     "votes": 7831,
+     "range": "34-35",
      "released": "2026-03",
      "price": 4.8
     },
@@ -1347,8 +1356,8 @@
      "model": "LTX-2.5 Fast",
      "provider": "Lightricks",
      "score": 933.0,
-     "votes": 7612,
-     "range": "35-37",
+     "votes": 7722,
+     "range": "36-38",
      "released": "2026-08",
      "price": 7.8
     },
@@ -1356,8 +1365,8 @@
      "model": "LTX-2.5 Pro",
      "provider": "Lightricks",
      "score": 932.0,
-     "votes": 7472,
-     "range": "35-37",
+     "votes": 7602,
+     "range": "36-38",
      "released": "2026-08",
      "price": 10.2
     },
@@ -1365,17 +1374,17 @@
      "model": "Vidu Q3 Pro",
      "provider": "Vidu",
      "score": 929.0,
-     "votes": 8421,
-     "range": "35-37",
+     "votes": 8556,
+     "range": "36-38",
      "released": "2026-01",
      "price": 7.2
     },
     {
      "model": "Vidu Q3 Turbo",
      "provider": "Vidu",
-     "score": 902.0,
-     "votes": 8019,
-     "range": "38",
+     "score": 901.0,
+     "votes": 8154,
+     "range": "39",
      "released": "2026-02",
      "price": 3.9
     },
@@ -1383,8 +1392,8 @@
      "model": "LTX-2.3 Pro",
      "provider": "Lightricks",
      "score": 878.0,
-     "votes": 8110,
-     "range": "39",
+     "votes": 8212,
+     "range": "40",
      "released": "2026-03",
      "price": 4.8
     },
@@ -1392,8 +1401,8 @@
      "model": "LTX-2.3 Fast",
      "provider": "Lightricks",
      "score": 827.0,
-     "votes": 7820,
-     "range": "40-41",
+     "votes": 7942,
+     "range": "41-42",
      "released": "2026-03",
      "price": 3.6
     },
@@ -1401,8 +1410,8 @@
      "model": "Boreal",
      "provider": "Creatify",
      "score": 824.0,
-     "votes": 7490,
-     "range": "40-41",
+     "votes": 7623,
+     "range": "41-42",
      "released": "2026-09",
      "price": 2.69
     }

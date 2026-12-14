@@ -1,0 +1,54 @@
+
+<header>
+<h1>Vol.50 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-14 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Wonderblok 0.6.0 给 Agent 改图加了可逐项审阅的入口，本地文件也能手动开启。Figma Code Connect 2.2.0 开始在单条代码片段渲染失败时让预览命令返回失败。做组团地图的 Pascal Cauhepe 则把数据分组直接做进图例，键盘用户可以沿着原来的分组读。今天可以拿这三个例子回看自己的交付件。先让别人找到究竟改了哪一层、哪一个属性、哪一组信息，再决定自动化能接走多少活。</p>
+<h2>● Products</h2>
+<h3>Wonderblok 0.6.0</h3>
+<p class="mixed-script">Wonderblok 是能让外部 Agent 经 MCP 改图的设计画布。0.6.0 把改动审阅放到画布底部，可逐项撤销或保留，也可一次保留全部。云文件带版本历史，本地文件可以手动开启审阅。发布记录列出了按角色协作的 Team 工作区，当前价目页仍写开放候补。免费档有 500 MB 云存储和每月 100 万次 MCP 调用，印尼盾报价的个人 Pro 月付 Rp 149,000，年付折算 Rp 119,200/月。</p>
+<figure><img alt="Wonderblok 官网演示，命令行和设计画布并排呈现" decoding="async" height="741" loading="lazy" src="01.png" width="1328"/><figcaption>Wonderblok 官网演示，命令行和设计画布并排呈现</figcaption></figure>
+<p class="mixed-script">值得先试的是改一张已经评完的页面，故意留一条「不许改」的约束，看 Agent 触碰到它时能否单独退回那一笔。多人同时改文件和团队权限还没实测，先不下结论。 0.6.0 发版记录<a class="source-url" href="https://github.com/Reka-ID/wonderblok-releases/releases/tag/v0.6.0" rel="noopener noreferrer" target="_blank">https://github.com/Reka-ID/wonderblok-releases/releases/tag/v0.6.0</a> · Wonderblok 官网<a class="source-url" href="https://www.wonderblok.app/" rel="noopener noreferrer" target="_blank">https://www.wonderblok.app/</a> · 价格与配额<a class="source-url" href="https://www.wonderblok.app/pricing" rel="noopener noreferrer" target="_blank">https://www.wonderblok.app/pricing</a></p>
+<h2>● Design Systems</h2>
+<h3>Code Connect 2.2.0</h3>
+<p class="mixed-script"><code>figma connect preview</code> 可检查和调整嵌套实例的属性，也会带上片段所用的导入和辅助函数。任一片段渲染失败，现在默认以退出码 1 结束。<code>--allow-failures</code> 可以对模板失败仅作报告，Figma 请求失败仍会使检查失败。旧库第一次接 CI，先跑一次报告，找出已经改名的图层和属性。对已经稳定的映射保留默认失败行为，一处坏模板就会在发布前被抓住。 Figma 官方发版记录<a class="source-url" href="https://github.com/figma/code-connect/releases/tag/v2.2.0" rel="noopener noreferrer" target="_blank">https://github.com/figma/code-connect/releases/tag/v2.2.0</a> · CLI 用法和示例<a class="source-url" href="https://developers.figma.com/docs/code-connect/cli-reference/" rel="noopener noreferrer" target="_blank">https://developers.figma.com/docs/code-connect/cli-reference/</a></p>
+<h2>● Articles</h2>
+<h3>Accessible interactive SVG maps</h3>
+<figure><img alt="HTMHell 第一张 SVG 地图的键盘聚焦示例，英国链接显示同一条提示" decoding="async" height="1054" loading="lazy" src="02.png" width="808"/><figcaption>HTMHell 第一张 SVG 地图的键盘聚焦示例，英国链接显示同一条提示</figcaption></figure>
+<p class="mixed-script">同一张地图里，国家链接可用 Tab 遍历，聚焦和鼠标悬停会显示同一条提示。Pascal Cauhepe 接着做分级着色图，用 <code>details</code> 把图例做成带数值区间与国家数量的分组入口。展开一个组时，CSS <code>:has()</code> 会让其余组变淡。各国按区间归类后，读表的人也能读出作者的比较思路，补一份字母排序表会少掉这一层。 HTMHell 原文及交互示例<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/13/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/13/</a></p>
+<h2>● Case Study</h2>
+<h3>Fine Acts</h3>
+<figure><img alt="Holographik 的 Fine Acts 项目图，手机菜单保留直排导航文字和清晰当前位置" decoding="async" height="1200" loading="lazy" src="03.png" width="1600"/><figcaption>Holographik 的 Fine Acts 项目图，手机菜单保留直排导航文字和清晰当前位置</figcaption></figure>
+<p class="mixed-script">Holographik 的 Fine Acts 官网获 Awwwards 12 月 13 日 Site of the Day。首页用会变色的 Hero、黑色粗体和高饱和黄蓝粉建立编辑语气，作品筛选和分类组合轮盘各有独立入口。手机导航收成一列短词，读者可以直接去找作品、服务和文章。颜色尽管跳，分类和位置继续靠文字说清楚，这个组合比让每个区块都发明一套导航耐用。 Fine Acts 官网<a class="source-url" href="https://fineacts.co/" rel="noopener noreferrer" target="_blank">https://fineacts.co/</a> · Awwwards 分镜与交互索引<a class="source-url" href="https://www.awwwards.com/sites/fine-acts" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/fine-acts</a></p>
+<h3>SMCC</h3>
+<p class="mixed-script">Pentagram 为三井住友卡做定制拉丁字体，配合品牌既有的日文字体 Tazugane Gothic。Headline 和 Text 各三种字重，另有用于字标组合的专用字重。字形的前进感来自笔画走势和很小的结构调整，能在标题里认出来，也能留足正文的阅读空间。</p>
+<figure><img alt="Pentagram 的 SMCC 案例图，深色粗体 payz 字标和高亮圆点" decoding="async" height="548" loading="lazy" src="04.jpg" width="880"/><figcaption>Pentagram 的 SMCC 案例图，深色粗体 payz 字标和高亮圆点</figcaption></figure>
+<p class="mixed-script">这次回看可以把卡片字标、App 的金额和日英混排正文排在同一页评。卡面上的紧凑字距可以保留到字标层，正文还得单独判断数字和假名挤在一起时认不认得清。 Pentagram 项目档案<a class="source-url" href="https://www.pentagram.com/work/smcc" rel="noopener noreferrer" target="_blank">https://www.pentagram.com/work/smcc</a></p>
+<h2>● Design Trends</h2>
+<h3>ANGELCODE</h3>
+<figure><img alt="Yellowcyan 的 ANGELCODE 系列产品图，镜面瓶采用一致版式，以数字和香型区分" decoding="async" height="1875" loading="lazy" src="05.jpg" width="1500"/><figcaption>Yellowcyan 的 ANGELCODE 系列产品图，镜面瓶采用一致版式，以数字和香型区分</figcaption></figure>
+<p class="mixed-script">Yellowcyan 为小众香氛做了命名、包装和发布视觉。银色镜面瓶配白盒，品牌名里嵌了一颗星，单品靠 111、555、777 等数字与香型命名区分。工作室说，发布用的产品图、原料静物和人像由 AI 制作，团队负责设定布景、灯光和构图。最稳的识别来自几项容易检查的包装约束。复核生成图时，先对实物表查数字、瓶肩和标签位置，镜面高光可以留给构图。 Yellowcyan 项目档案与发布图<a class="source-url" href="https://www.yellowcyan.it/work/angelcode/" rel="noopener noreferrer" target="_blank">https://www.yellowcyan.it/work/angelcode/</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Adobe Creative Cloud Pro x Coat of Arms</h3>
+<p class="mixed-script">Coat of Arms 为 Adobe 做的导演剪辑，Vimeo 标注 17 秒。团队在 Stash 说明里把实拍、AI 辅助构思、素材、2D 插画、3D 和合成放进同一个制作流程，贯穿它们的是一只悠悠球。</p>
+<figure data-film-source="https://vimeo.com/1205514709"><img alt="Coat of Arms 的红色悠悠球和手部剪影，球绳及光轨保留清楚的运动方向" decoding="async" height="1080" loading="lazy" src="06.jpg" width="1080"/><figcaption>Coat of Arms 的红色悠悠球和手部剪影，球绳及光轨保留清楚的运动方向</figcaption></figure>
+<p class="mixed-script">公开分镜里，一格是手和绕球的橙色光轨，另一格把红色球体变成带手绘线条的角色。还有一格把鞋和重复的手部轮廓摞在纸面质感里。球的颜色、轮廓和绳线够清楚，画面才容得下这些媒介交换。正片播放器回读返回 401，节拍细节暂以制作方释出的画面为限。做下一版产品 Hero 时可以只画三个关键帧，把握住、放开、回弹都交给同一个物件，分别设定实拍参考、2D 轨迹和 3D 形体，再拿手机竖裁，看最小一帧能不能认出产品。 Vimeo 导演剪辑<a class="source-url" href="https://vimeo.com/1205514709" rel="noopener noreferrer" target="_blank">https://vimeo.com/1205514709</a> · Stash 制作说明与分镜<a class="source-url" href="https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/</a> · 制作花絮入口<a class="source-url" href="https://framerate.tv/embed/c18e1416-636f-404e-9207-77cca994e63a" rel="noopener noreferrer" target="_blank">https://framerate.tv/embed/c18e1416-636f-404e-9207-77cca994e63a</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">首页和 WordPress 最新列表里，12 月 13 日的新片已进主卡。其余近几日条目优先去重，今天从年度选集另捞两条制作参考。 Stash Annual 2026 Playlist<a class="source-url" href="https://www.stashmedia.tv/annual2026/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/annual2026/</a></p>
+<ul>
+<li><strong>Yo Collage!</strong>｜产品宣传片 · 已升级为今日主卡。拿悠悠球串起多种素材和绘制方式。预演时先固定道具轮廓和轨迹。 Stash<a class="source-url" href="https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/</a></li>
+<li><strong>Precision in Motion</strong>｜年度回看 · 3D 概念品牌片。Solve Studios 用受控灯光读出 RIMOWA 铝壳的起伏。给硬件动效留一镜固定机位，单调灯位观察倒角与筋线怎么显形。 Stash 个案<a class="source-url" href="https://www.stashmedia.tv/solve-studios-spec-up-precision-in-motion-for-rimowa/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/solve-studios-spec-up-precision-in-motion-for-rimowa/</a> · Vimeo 原片<a class="source-url" href="https://vimeo.com/1181936712" rel="noopener noreferrer" target="_blank">https://vimeo.com/1181936712</a></li>
+<li><strong>Wind Turbine &amp; Sand Battery</strong>｜年度回看 · CG 概念片。János Nyujtó 为虚构品牌 Festein 做了风电与储能设备，用流体和烟尘建立重工业尺度。首屏只留设备亮相时可以借它的环境层次，流程说明则适合另做带标签的剖面。 Stash 个案<a class="source-url" href="https://www.stashmedia.tv/the-power-of-wind-sand-new-spec-spot-by-janos-nyujto/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/the-power-of-wind-sand-new-spec-spot-by-janos-nyujto/</a> · Vimeo 原片<a class="source-url" href="https://vimeo.com/1129351373" rel="noopener noreferrer" target="_blank">https://vimeo.com/1129351373</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Wonderblok Team 的开放范围、审阅记录以及版本回退之间怎么接。</li>
+<li>Code Connect 预览对隐藏实例、未连接插槽和失效映射如何报错，CI 能不能报出改动落在哪个组件上。</li>
+<li>有公开分镜和竖裁证据的产品片，以及 SVG 分组图例在键盘和移动读屏下的状态提示。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期覆盖 Wonderblok、Code Connect、可访问 SVG 地图、Fine Acts、SMCC、ANGELCODE，以及 Adobe Creative Cloud Pro x Coat of Arms 导演剪辑。</li>
+<li>Stash 已记入 Yo Collage!、Precision in Motion 与 Wind Turbine &amp; Sand Battery。保留 12 月 12 日的 Audi、ArcticStore 和 One Little Blade，以及 12 月 11 日的 PRNDL、Unloved 2 和 Oylo 为近期去重项。</li>
+</ul>

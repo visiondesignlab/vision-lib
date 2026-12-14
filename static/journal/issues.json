@@ -1,5 +1,11 @@
 [
   {
+    "volume": 50,
+    "date": "2026-12-14",
+    "headline": "Wonderblok 0.6.0",
+    "intro": "Wonderblok 0.6.0 给 Agent 改图加了可逐项审阅的入口，本地文件也能手动开启。Figma Code Connect 2.2.0 开始在单条代码片段渲染失败时让预览命令返回失败。做组团地图的 Pascal Cauhepe 则把数据分组直接做进图例，键盘用户可以沿着原来的分组读。今天可以拿这三个例子回看自己的交付件。先让别人找到究竟改了哪一层、哪一个属性、哪一组信息，再决定自动化能接走多少活。"
+  },
+  {
     "volume": 49,
     "date": "2026-12-12",
     "headline": "HappyWan and HappyWan Prime",
