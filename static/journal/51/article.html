@@ -1,0 +1,62 @@
+
+<header>
+<h1>Vol.51 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-15 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Framer 现在能从一个分支里挑出几项改动，单独丢弃或移到新分支。Figma 已把转场的时长、缓动和延迟接进变量，画布内外的 Agent 都能编辑连线。Vercel 的新检查则用生产记录判断旧开关是否到了清理的时候。把讨论落到交付件上，最好能当场回答三件事：这次发哪几项、各个状态怎么动、旧版本何时退场。这样即使改稿、走查和发布分给不同人，交接也还有据可查。</p>
+<h2>● Products</h2>
+<h3>Branching Update</h3>
+<p class="mixed-script">Framer 12 月 14 日更新了分支的 changelog。选中改动后可以批量丢弃，也能把它们移到新分支，剩下的继续留在原分支。已有分支可生成独立预览，应用改动到 main 后还要再发布主站。官网把分支预览列在 Pro，按年付显示为 30 美元/月。</p>
+<figure><img alt="Framer 官方更新图，选中两项改动后可移到新分支或一并丢弃" decoding="async" height="900" loading="lazy" src="01.png" width="1600"/><figcaption>Framer 官方更新图，选中两项改动后可移到新分支或一并丢弃</figcaption></figure>
+<p class="mixed-script">首页文案已经过审，CMS 改版还卡着，就把后者移出去，让前者按原计划发。共用组件与 CMS 字段有依赖时，单独挪一组改动会怎样，还没实测，先不下结论。 Framer 更新<a class="source-url" href="https://www.framer.com/updates/branching-update" rel="noopener noreferrer" target="_blank">https://www.framer.com/updates/branching-update</a> · 分支使用说明<a class="source-url" href="https://www.framer.com/help/articles/how-to-use-branches-in-framer/" rel="noopener noreferrer" target="_blank">https://www.framer.com/help/articles/how-to-use-branches-in-framer/</a> · 价格<a class="source-url" href="https://www.framer.com/pricing" rel="noopener noreferrer" target="_blank">https://www.framer.com/pricing</a></p>
+<h2>● Figma AI</h2>
+<h3>Prototype with more creative control</h3>
+<p class="mixed-script">Figma 12 月 10 日开放了用画布内 Agent 给现有 Frame 连线、改交互和建交互组件集的入口，外部 Agent 可通过 Figma MCP 创建、读取和编辑原型。原型转场支持时长、缓动和延迟变量，放进原型的 Motion 实例也能自动播放和循环。画布内给 Agent 下指令会用 AI credits，官方列的是按实际任务浮动，撤销已执行的改动也不会退回 credits。</p>
+<figure><img alt="Figma 发布演示中的储蓄原型，画面示意如何在 Prototype 面板使用时序变量" decoding="async" height="900" loading="lazy" src="02.jpg" width="1600"/><figcaption>Figma 发布演示中的储蓄原型，画面示意如何在 Prototype 面板使用时序变量</figcaption></figure>
+<p class="mixed-script">先只给三类互动定值会比较好评。弹层用哪条曲线，状态回执停多久，哪种情况跳过动画。原型连好以后让两个人各走一次返回和取消，漏掉的连线比继续加动效更影响决策。变量继承和单次实际消耗还没实测，先不下结论。 Figma 发布记录<a class="source-url" href="https://www.figma.com/release-notes/" rel="noopener noreferrer" target="_blank">https://www.figma.com/release-notes/</a> · Agent 原型帮助<a class="source-url" href="https://help.figma.com/hc/en-us/articles/24004778051479-Prototype-with-the-Figma-agent" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/24004778051479-Prototype-with-the-Figma-agent</a> · 积分规则<a class="source-url" href="https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work</a> · 演示截图出处<a class="source-url" href="https://www.designduniya.in/figma-agent-prototyping.html" rel="noopener noreferrer" target="_blank">https://www.designduniya.in/figma-agent-prototyping.html</a></p>
+<h2>● AI Coding</h2>
+<h3>Vercel Agent can now clean up Vercel Flags</h3>
+<figure><img alt="Vercel 控制台的清理检查，列出生产环境单值持续时间、部署包含情况与三天求值记录" decoding="async" height="2048" loading="lazy" src="03.png" width="2048"/><figcaption>Vercel 控制台的清理检查，列出生产环境单值持续时间、部署包含情况与三天求值记录</figcaption></figure>
+<p class="mixed-script">Vercel Agent 可以为已经全量的功能开关开一条移除代码的 PR。控制台在开关生产单值持续三天后提供清理入口，PR 由团队评审合并。公开测试面向 Pro 和 Enterprise，需要关联 GitHub 仓库和 Vercel Agent，按 Agent 用量照常收费，这项操作没有免费额度。给新版结账页排验收时，可以顺手定好旧页的删线条件。模型少写几行代码是一回事，埋点、回退期和旧组件的负责人得一起交代清楚。 Vercel 更新与费用说明<a class="source-url" href="https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags</a> · 功能开关清理文档<a class="source-url" href="https://vercel.com/docs/flags/vercel-flags/cli/clean-up-after-rollout" rel="noopener noreferrer" target="_blank">https://vercel.com/docs/flags/vercel-flags/cli/clean-up-after-rollout</a></p>
+<h2>● Articles</h2>
+<h3>Cross-Origin Storage</h3>
+<p class="mixed-script">Thomas Steiner 在 HTMHell 用两个站点加载同一份 Tailwind 脚本，演示按内容哈希查找和共享精确资源的 Cross-Origin Storage 提案。文章用浏览器扩展或实验版 Chromium 演示，普通上线仍要按现行缓存行为算首屏预算。</p>
+<figure><img alt="HTMHell 的 DevTools 网络面板，对照正常网络加载和实验性的跨站缓存命中" decoding="async" height="177" loading="lazy" src="04.png" width="1238"/><figcaption>HTMHell 的 DevTools 网络面板，对照正常网络加载和实验性的跨站缓存命中</figcaption></figure>
+<p class="mixed-script">多入口共用大字体、Wasm 或浏览器端模型的团队可以先记下两组实测数字，同站二次访问和跨站首次访问各花多少。以后试验提案时有基线，比较才说得清有没有省下一次下载。 HTMHell 演示<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/14/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/14/</a> · Chrome Developers 提案说明<a class="source-url" href="https://developer.chrome.com/blog/introducing-cross-origin-storage" rel="noopener noreferrer" target="_blank">https://developer.chrome.com/blog/introducing-cross-origin-storage</a></p>
+<h2>● Case Study</h2>
+<h3>Garo</h3>
+<p class="mixed-script">Garo 是一门数组语言，用一个韩文字块拼出操作、作用方向和收尾动作。首页把 <code>닫</code> 拆成蓝、紫、粉三块，分别说明归约、按行和求和。点网页示例的 Try it，实测会把表达式填进编辑框并给出结果，均值示例显示 5.0。</p>
+<figure><img alt="Garo 官网实测画面，字块结构和配色对应下方的可运行示例" decoding="async" height="970" loading="lazy" src="05.png" width="1440"/><figcaption>Garo 官网实测画面，字块结构和配色对应下方的可运行示例</figcaption></figure>
+<p class="mixed-script">这页讲得清楚，是因为示例、字符和词表用了同一套颜色和顺序。复杂筛选器也可以做一个带结果的最小例子，把作用对象、条件和输出怎样变化当场展示出来。 Garo 官网与演示<a class="source-url" href="https://garo-lang.interjectedfuture.com/" rel="noopener noreferrer" target="_blank">https://garo-lang.interjectedfuture.com/</a> · 12 月网站奖项档案<a class="source-url" href="https://websitedesignawards.com/archive/2026/12" rel="noopener noreferrer" target="_blank">https://websitedesignawards.com/archive/2026/12</a></p>
+<h3>Frank Bach</h3>
+<figure><img alt="Frank Bach 项目列表，Anthropic 和 Headspace 的作品各有一张图、一行项目命题" decoding="async" height="970" loading="lazy" src="06.png" width="1440"/><figcaption>Frank Bach 项目列表，Anthropic 和 Headspace 的作品各有一张图、一行项目命题</figcaption></figure>
+<p class="mixed-script">Frank Bach 的作品索引把公司名缩成小标签，标题留给当时要解决的问题。Headspace 写扩大正念服务的触达，DoorDash 写重做用户进门的那段。配图负责让相邻项目一眼分开，点进去才讲各自的过程。作品集如果有一排大厂字标，保留标签就够了，把大字留给你实际上做了什么。 Frank Bach 作品索引<a class="source-url" href="https://francoisbach.com/projects" rel="noopener noreferrer" target="_blank">https://francoisbach.com/projects</a></p>
+<h2>● Resources</h2>
+<h3>The best website inspiration sites in 2026</h3>
+<p class="mixed-script">A1 更新了自己的参考站对比，给出 13 个站各自覆盖什么。12 月 14 日刷新的 A1 自家数据是 1,500 多个网站与 9,500 多个区段，其他站的数据沿用 10 月 29 日核对结果。浏览与筛选免费，免费档有 30 个保存位置与两块板，Pro 年付页面显示 60 美元，整页截图和更高的 MCP 配额列在 Pro。</p>
+<figure><img alt="A1 自家的图库截图，顶部分类筛选，下方是不同站点卡片" decoding="async" height="1000" loading="lazy" src="07.webp" width="1600"/><figcaption>A1 自家的图库截图，顶部分类筛选，下方是不同站点卡片</figcaption></figure>
+<p class="mixed-script">找「定价页怎样交代附加费」时，直接翻区段比刷整站快。到了比较两种阅读路径的时候，再回原站看从上一屏到这里发生了什么。 A1 对照表<a class="source-url" href="https://www.a1.gallery/blog/best-website-inspiration-sites-2026" rel="noopener noreferrer" target="_blank">https://www.a1.gallery/blog/best-website-inspiration-sites-2026</a> · 当前价格与配额<a class="source-url" href="https://www.a1.gallery/pricing" rel="noopener noreferrer" target="_blank">https://www.a1.gallery/pricing</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Rising Legacy</h3>
+<p class="mixed-script">里斯本数字艺术家 André Pires 的全 CG 个人作品，Vimeo 标注 2 分 33 秒，以 Supra MK4、NSX NA1、Skyline GT-R 和 Lancer Evolution 四款车型为线索。画面在车身细部、赛道动作和人物之间换尺度。Stash 公布的剧照里，灯带和轮拱靠近景读形体，漂移远一点靠尾翼剪影定住车的位置，烟雾把视线沿弯道往后带。人物画面则把名字压在底部，用小号字给镜头一个纪录片式的停顿。</p>
+<figure data-film-source="https://vimeo.com/1254746471"><img alt="Rising Legacy 中车辆过弯的宽画幅剧照，尾翼、车灯和烟迹在低机位里保持各自的轮廓" decoding="async" height="798" loading="lazy" src="08.jpg" width="1920"/><figcaption>Rising Legacy 中车辆过弯的宽画幅剧照，尾翼、车灯和烟迹在低机位里保持各自的轮廓</figcaption></figure>
+<p class="mixed-script">正片播放器返回 401，以上基于制作方页面与公开剧照，具体剪接长短还有待核对。给硬件做下一版开场时，可以先排出两秒认形、两秒看动作和一帧文字停留，用 9:16 裁一遍。横画幅里负责解释方向的烟、光轨和底部小字，最容易在这一步发现留错了位置。 制作方项目页<a class="source-url" href="https://andrefguedespires.com/rising-legacy-japanese-automotive-culture" rel="noopener noreferrer" target="_blank">https://andrefguedespires.com/rising-legacy-japanese-automotive-culture</a> · Vimeo 原片<a class="source-url" href="https://vimeo.com/1254746471" rel="noopener noreferrer" target="_blank">https://vimeo.com/1254746471</a> · Stash 个案与剧照<a class="source-url" href="https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">首页与 WordPress 最新列表新增了《Rising Legacy》。其余几条近期消息已读过，今天从年度选集补两条此前没展开的制作参考。 Stash Annual 2026 Playlist<a class="source-url" href="https://www.stashmedia.tv/annual2026/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/annual2026/</a></p>
+<ul>
+<li><strong>Rising Legacy</strong>｜全 CG 短片 · 已升级为今日主卡。轮廓和烟雾分别交代是谁和往哪开。产品动态草图可以给形体与方向各留一层。 Stash<a class="source-url" href="https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/</a></li>
+<li><strong>LUDENS X</strong>｜年度回看 · 产品宣传片。Morning Giants 用概念性的 X 光转场把宇航服结构带到手表上。做同类合成时，先给两边找一个真能对齐的结构节点。 Stash 个案<a class="source-url" href="https://www.stashmedia.tv/morning-giants-helps-hideo-kojima-mark-10th-anniversary/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/morning-giants-helps-hideo-kojima-mark-10th-anniversary/</a> · 制作方原片<a class="source-url" href="https://vimeo.com/1216374716" rel="noopener noreferrer" target="_blank">https://vimeo.com/1216374716</a></li>
+<li><strong>Shaping New Futures</strong>｜年度回看 · 品牌片。UNVEIL 和 Loveboat 把实拍、AI 和后期合进 Salomon 的雪山叙事。遇到保真要求高的装备，适合先定实拍人物和器材，再试有多少环境变化可以交给合成。 Stash 个案<a class="source-url" href="https://www.stashmedia.tv/unveil-loveboat-unveil-new-futures-film-for-salomon/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/unveil-loveboat-unveil-new-futures-film-for-salomon/</a> · Salomon 原片<a class="source-url" href="https://www.youtube.com/watch?v=bRBx0iPPkq8" rel="noopener noreferrer" target="_blank">https://www.youtube.com/watch?v=bRBx0iPPkq8</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Framer 拆移改动时，共用组件与 CMS 字段怎样提示依赖。</li>
+<li>Figma Motion 变量跨模式继承、返回动效及实际积分消耗。</li>
+<li>Vercel 清理 PR 对旧曝光埋点的处理，以及有公开 9:16 构图对照的产品片。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>已覆盖 Framer 分支、Figma 原型更新、Vercel Flags 清理、Cross-Origin Storage、Garo、Frank Bach 和 A1。</li>
+<li>动态主卡《Rising Legacy》与 Stash 观察《LUDENS X》《Shaping New Futures》已记入。近期继续避开 Adobe《Yo Collage!》、RIMOWA《Precision in Motion》、Festein《Wind Turbine &amp; Sand Battery》与 Audi《Apexhale》。</li>
+</ul>

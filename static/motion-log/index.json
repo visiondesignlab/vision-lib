@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-07-06_beekeeper_main_titles",
+    "title": "Filmograph — The Beekeeper 养蜂人片头",
+    "date": "2026-10-07",
+    "intro": "沿着蜂在神话、宗教、国家与秘密组织中的符号迁徙，建立一份琥珀色视觉档案，让阴谋网络看起来既古老又现代。",
+    "collectedAt": "2026-12-15T02:28:52.124990+00:00",
+    "collectionOrder": 141,
+    "brand": "The Beekeeper",
+    "creator": "Filmograph",
+    "duration": "01:43.595",
+    "spec": "1920×1080 / h264 / 24/1 fps",
+    "cover": "assets/keyframes/K04_00-23-000.jpg",
+    "embed": "https://player.vimeo.com/video/921320689?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-title-design/",
+    "reportSource": "https://docs.google.com/document/d/1wW9E4dmEX_uUsYAkKm0rAtMpI-f3JmfP/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1wW9E4dmEX_uUsYAkKm0rAtMpI-f3JmfP",
+    "sha256": "ee0a51253003c197a073abd9c223326285301b4d90b27d5cb14f1e81316da656",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 13,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(13 张,按内容需要选取)"
+      },
+      {
+        "id": "section-20",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-21",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-27",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-28",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-29",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-30",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 78,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-07-05_three_body_problem_titles",
     "title": "Antibody — 3 Body Problem 三体片头",
     "date": "2026-10-07",
