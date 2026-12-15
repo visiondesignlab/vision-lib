@@ -268,9 +268,13 @@ function casePrompt(c) {
 }
 function breakdownPrompt(c) {
   const vid = abs(c.media?.video) || c.media?.remote_video || "";
-  return `请对这支视频做专业的拉片分析，结果用中文。
+  const clips = caseMediaItems(c).flatMap((item, i) =>
+    item.kind === 'video' ? [`素材 ${i + 1} 视频地址：${abs(item.url)}`] : []);
+  const address = clips.length ? clips.join("\n") + "\n" : vid ? "视频地址：" + vid + "\n" : "";
+  const task = clips.length ? "请按素材顺序逐段拉片，每段视频独立计时，静态图只作视觉参考" : "请对这支视频做专业的拉片分析";
+  return `${task}，结果用中文。
 标题：${c.title}${c.brand ? "（" + c.brand + "）" : ""}
-${vid ? "视频地址：" + vid + "\n" : ""}原帖 / 来源：${c.source?.url || "未提供"}
+${address}原帖 / 来源：${c.source?.url || "未提供"}
 案例页面：${abs("/c/" + c.id)}
 
 请先读取真实视频和音轨。若你具备本机工具能力，可用 yt-dlp 或 curl 获取视频，再用 ffmpeg 检测切点、抽取关键帧，结合完整播放分析；如已安装拉片相关 Skill，可优先使用。
@@ -932,8 +936,8 @@ function cardHTML(c) {
   const aspect = dimensions ? `${Number(dimensions[1])}/${Number(dimensions[2])}` : c.type === "skill_repo" ? "2/1" : "16/9";
   // Reuse the detail video's quality; the 480px preview blurs on dense displays.
   // playPreview still loads on demand and limits touch playback to two cards.
-  const playback = m.video || m.preview || "";
-  const label = c.type === "showcase" ? (c.brand || "") + " · " + c.title : c.title;
+  const playback = m.video || m.preview || (c.type === "showcase" && m.items?.find(item => item.kind === "video")?.url);
+  const label = c.type === "showcase" && c.brand ? c.brand + " · " + c.title : c.title;
   const target = selectedTarget();
   const tr = c.type === "showcase" ? `<span class="pill-btn" data-act="bd" title="${esc(target.hint)}">${esc(targetButtonLabel(target, "一键拉片", "复制拉片 Prompt"))}</span>` : (hasCaseAction(c) ? `<span class="pill-btn" data-act="use">使用</span>` : "");
   const isRepo = c.type === "skill_repo";
@@ -1120,6 +1124,9 @@ function metricsRows(c) {
 function caseMediaItems(c) {
   return c.media?.items?.length ? c.media.items : (c.media?.images || []).map(url => ({kind:'image', url}));
 }
+function hasMediaGallery(c) {
+  return ['graphic', 'showcase'].includes(c.type) && caseMediaItems(c).length > 1;
+}
 function stageHTML(c) {
   if (c.type === "brand_skill" && c.brand_repository) {
     const samples = c.brand_repository.samples;
@@ -1130,7 +1137,7 @@ function stageHTML(c) {
   }
   const m = c.media || {};
   const items = caseMediaItems(c);
-  if (c.type === 'graphic' && items.length > 1) return `<div class="media-stack" aria-label="作品素材">${items.map((item, i) => `<figure><div class="frame${item.kind === 'video' ? ' video-frame' : ''}">${item.kind === 'video' ? window.VisionSite.videoPlayer(item.url, item.thumbnail || '', {detail:true}) : `<img src="${esc(item.url)}" alt="${esc(c.title)} · 素材 ${i + 1}" loading="lazy">`}</div><figcaption>${i + 1} / ${items.length}</figcaption></figure>`).join('')}</div>`;
+  if (hasMediaGallery(c)) return `<div class="media-stack" aria-label="作品素材">${items.map((item, i) => `<figure><div class="frame${item.kind === 'video' ? ' video-frame' : ''}">${item.kind === 'video' ? window.VisionSite.videoPlayer(item.url, item.thumbnail || '', {detail:true}) : `<img src="${esc(item.url)}" alt="${esc(c.title)} · 素材 ${i + 1}" loading="lazy">`}</div><figcaption>${i + 1} / ${items.length}</figcaption></figure>`).join('')}</div>`;
   if (items.length === 1 && items[0].kind === 'video') return `<div class="frame video-frame">${window.VisionSite.videoPlayer(items[0].url, items[0].thumbnail || m.thumbnail, {detail:true})}</div>`;
   if (m.video) return `<div class="frame video-frame">${window.VisionSite.videoPlayer(m.video, m.thumbnail, {detail:true})}</div>`;
   if (m.embed === 'remote' && c.source?.url) return '<div class="frame video-frame" data-online-video></div>';
@@ -1217,6 +1224,7 @@ function openDetail(id) {
   const back='/?'+backParams;
   const s = c.source || {};
   const isShow = c.type === "showcase";
+  const isGallery = hasMediaGallery(c);
   const isBrandRepo = c.type === "brand_skill" && c.brand_repository;
   const trust = `<span class="trust ${c.trust === "官方" ? "" : "c"}">${esc(c.trust || "社区")}</span>`;
   let body = "";
@@ -1251,7 +1259,7 @@ function openDetail(id) {
       <div class="when">${esc((s.date || "").slice(0, 10))}${c.version && !isShow ? (isBrandRepo ? " · " : " · v") + esc(c.version) : ""} ${isShow ? "" : trust}</div></div>
     ${!isShow && !isBrandRepo ? `<div class="kv">${metricsRows(c)}</div>` : ""}
     ${body}${ownsUpload(c)?'<div class="sec"><button class="pill-btn shadow" id="removeOwnUpload">撤回我的上传</button></div>':''}</div>
-    <div class="stage${c.type === 'graphic' && caseMediaItems(c).length > 1 ? ' is-gallery' : ''}"${c.type === 'graphic' && caseMediaItems(c).length > 1 ? ' tabindex="0" role="region" aria-label="作品素材，向下滚动浏览"' : ''}>${stageHTML(c)}${videoShortcuts(c,prev,next)}</div>`;
+    <div class="stage${isGallery ? ' is-gallery' : ''}"${isGallery ? ' tabindex="0" role="region" aria-label="作品素材，向下滚动浏览"' : ''}>${stageHTML(c)}${isGallery ? "" : videoShortcuts(c,prev,next)}</div>`;
   const gallery = $('.stage.is-gallery', overlay);
   const players = [...overlay.querySelectorAll('.stage video')];
   const player=$('.stage video',overlay);
@@ -1265,6 +1273,11 @@ function openDetail(id) {
   }
   detailCleanup=()=>{ disposed = true; disposeOnline?.(); players.forEach(video => window.VisionSite.releaseVideo(video)); };
   if ($('[data-online-video]',overlay)) originalPlayer();
+  if (gallery) {
+    for (const current of players) current.addEventListener('play', () => {
+      for (const other of players) if (other !== current) other.pause();
+    });
+  }
   if (player && !gallery) {
     player.volume=0.5;
     player.muted=false;

@@ -8066,9 +8066,9 @@
   },
   {
    "id": "cms-cd410456baaa4af9",
-   "type": "graphic",
+   "type": "showcase",
    "title": "Peeps｜高饱和字体动效与社交品牌视觉",
-   "category": "品牌视觉",
+   "category": "动效设计",
    "status": "published",
    "source": {
     "platform": "X",
@@ -8110,8 +8110,8 @@
     "社交产品"
    ],
    "brand": "Peeps",
-   "updated_at": "2026-11-13T10:53:56+08:00",
-   "published_at": "2026-11-13T10:53:56+08:00"
+   "updated_at": "2026-12-15T11:15:51+08:00",
+   "published_at": "2026-12-15T11:15:51+08:00"
   },
   {
    "id": "cms-4f164842d317469f",
@@ -8306,9 +8306,9 @@
   },
   {
    "id": "cms-724c099e0ed64397",
-   "type": "graphic",
+   "type": "showcase",
    "title": "OpenOn｜持续变化的圆环品牌识别",
-   "category": "品牌视觉",
+   "category": "动效设计",
    "status": "published",
    "source": {
     "platform": "Threads",
@@ -8386,8 +8386,8 @@
     "视觉识别",
     "Motion Design"
    ],
-   "updated_at": "2026-11-17T10:25:29+08:00",
-   "published_at": "2026-11-17T10:25:29+08:00"
+   "updated_at": "2026-12-15T11:15:51+08:00",
+   "published_at": "2026-12-15T11:15:51+08:00"
   },
   {
    "id": "cms-626906c20b984584",
@@ -8559,9 +8559,9 @@
   },
   {
    "id": "cms-428abbf8a5ea42c2",
-   "type": "graphic",
+   "type": "showcase",
    "title": "Rayon｜anagram 打造室内设计平台新识别",
-   "category": "品牌视觉",
+   "category": "动效设计",
    "status": "published",
    "source": {
     "platform": "X",
@@ -8607,8 +8607,8 @@
     "品牌动效",
     "室内设计"
    ],
-   "updated_at": "2026-11-19T10:31:48+08:00",
-   "published_at": "2026-11-19T10:31:48+08:00"
+   "updated_at": "2026-12-15T11:15:51+08:00",
+   "published_at": "2026-12-15T11:15:51+08:00"
   },
   {
    "id": "cms-c4db8151359e4d55",
@@ -8827,9 +8827,9 @@
   },
   {
    "id": "cms-7ab3e92878c34236",
-   "type": "graphic",
+   "type": "showcase",
    "title": "Ilia｜四组生成式动态海报探索",
-   "category": "海报设计",
+   "category": "动效设计",
    "status": "published",
    "source": {
     "platform": "X",
@@ -8875,14 +8875,14 @@
     "网格",
     "字体排版"
    ],
-   "updated_at": "2026-12-02T10:53:25+08:00",
-   "published_at": "2026-12-02T10:53:25+08:00"
+   "updated_at": "2026-12-15T11:15:51+08:00",
+   "published_at": "2026-12-15T11:15:51+08:00"
   },
   {
    "id": "cms-c59edbd070af4c1d",
-   "type": "graphic",
+   "type": "showcase",
    "title": "SLAPS｜从创意到制作的品牌影像",
-   "category": "品牌视觉",
+   "category": "品牌",
    "status": "published",
    "source": {
     "platform": "X",
@@ -8925,8 +8925,8 @@
     "摄影",
     "The Brand Identity"
    ],
-   "updated_at": "2026-12-08T10:52:23+08:00",
-   "published_at": "2026-12-08T10:52:23+08:00"
+   "updated_at": "2026-12-15T11:15:51+08:00",
+   "published_at": "2026-12-15T11:15:51+08:00"
   },
   {
    "id": "cms-928490ecc56b4ab5",
@@ -9054,6 +9054,163 @@
    ],
    "updated_at": "2026-12-13T16:45:50+08:00",
    "published_at": "2026-12-13T16:45:50+08:00"
+  },
+  {
+   "id": "cms-6adced6918f74eb4",
+   "type": "showcase",
+   "title": "ChatGPT Skydive｜用语音或文字操控电脑",
+   "category": "AI",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "OpenAI（@OpenAI）",
+    "author_url": "https://x.com/OpenAI",
+    "url": "https://x.com/OpenAI/status/2132557293476823050",
+    "date": "2026-12-15 03:24（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/eagle-b476a53f640565a1/CEA09BA4-CE11-43C7-9038-D67A778F0247-fde06fe10a.jpg",
+    "specs": {
+     "resolution": "1920×1080",
+     "duration_s": 139.8
+    },
+    "embed": "remote",
+    "video": "https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1920x1080/WpqRcTCI1GySuUgT.mp4",
+    "preview": "https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1920x1080/WpqRcTCI1GySuUgT.mp4"
+   },
+   "added_at": "2026-12-15T11:06:20+08:00",
+   "subtitle": "OpenAI 演示如何在 ChatGPT 桌面端说出或输入任务，让 Skydive 操作电脑。",
+   "description": "OpenAI 用一段桌面演示介绍 Skydive。用户说出或打字描述要做的事，屏幕随即展示操作过程。可以对照指令与界面的变化，观察短片如何让观众看懂任务从提出到执行的过程。",
+   "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Skydive",
+    "语音交互",
+    "产品演示"
+   ],
+   "updated_at": "2026-12-15T11:06:20+08:00",
+   "published_at": "2026-12-15T11:06:20+08:00"
+  },
+  {
+   "id": "cms-eb4238b187be4266",
+   "type": "graphic",
+   "title": "Maowoo｜藏在「毛兀」里的猫脸",
+   "category": "品牌视觉",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "Fabio - abduzeedo（@abduzeedo）",
+    "author_url": "https://x.com/abduzeedo",
+    "url": "https://x.com/abduzeedo/status/2132607713167446172",
+    "date": "2026-12-15 06:44（北京时间）"
+   },
+   "media": {
+    "kind": "images",
+    "thumbnail": "/media/eagle-b3a2be1ee7dc9e78/E48516CE-0EF5-4FC3-BE5D-5D0F0885FAE6-e85bcd4397.jpg",
+    "images": [
+     "/media/eagle-b3a2be1ee7dc9e78/E48516CE-0EF5-4FC3-BE5D-5D0F0885FAE6-e85bcd4397.jpg",
+     "/media/eagle-b3a2be1ee7dc9e78/82B6F772-C2C5-41DC-AA36-2E95C4CE09F4-06c4feaf6a.jpg",
+     "/media/eagle-b3a2be1ee7dc9e78/D0348D97-93C8-4AB6-A345-E5BAAB6CCB5B-1a5a8a9fb2.jpg"
+    ]
+   },
+   "added_at": "2026-12-15T11:06:20+08:00",
+   "subtitle": "Fabio 分享 DXD Studio 为 Maowoo 设计的标志与包装。",
+   "description": "DXD Studio 把「毛兀」两个汉字组合成一张面无表情的猫脸。包装借用了烘焙店提盒的造型，罐盖则展示罐内食物的样子。",
+   "tags": [
+    "Maowoo",
+    "DXD Studio",
+    "汉字标志",
+    "包装设计"
+   ],
+   "updated_at": "2026-12-15T11:06:20+08:00",
+   "published_at": "2026-12-15T11:06:20+08:00"
+  },
+  {
+   "id": "cms-2cbe4cb4d3304808",
+   "type": "showcase",
+   "title": "Grok Bot｜从搭建应用到部署上线",
+   "category": "开发者工具",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "Grok Bot（@bot）",
+    "author_url": "https://x.com/bot",
+    "url": "https://x.com/bot/status/2132582066567123369",
+    "date": "2026-12-15 05:02（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/eagle-d73115eff8464c3a/B423887D-A279-4E95-B4AF-AD0DBF794FFB-be36c45281.jpg",
+    "specs": {
+     "resolution": "1920×1080",
+     "duration_s": 23.4
+    },
+    "embed": "remote",
+    "video": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/1920x1080/XcYLBJhZf4SOnE3p.mp4",
+    "preview": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/1920x1080/XcYLBJhZf4SOnE3p.mp4"
+   },
+   "added_at": "2026-12-15T11:06:21+08:00",
+   "subtitle": "Grok Bot 展示从创建应用到部署上线的功能。",
+   "description": "Grok Bot 将应用搭建和部署放进同一套流程。短片用约 23 秒介绍新功能，包括应用托管、数据库和用户登录。",
+   "tags": [
+    "Grok Bot",
+    "应用开发",
+    "部署",
+    "产品演示"
+   ],
+   "updated_at": "2026-12-15T11:06:21+08:00",
+   "published_at": "2026-12-15T11:06:21+08:00"
+  },
+  {
+   "id": "cms-180c921093a24672",
+   "type": "showcase",
+   "title": "Spotify Wrapped 2026｜让听众的音乐驱动图形",
+   "category": "动效设计",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "The Brand Identity（@TweetsByTBI）",
+    "author_url": "https://x.com/TweetsByTBI",
+    "url": "https://x.com/TweetsByTBI/status/2132596569786696097",
+    "date": "2026-12-15 06:00（北京时间）"
+   },
+   "media": {
+    "kind": "images",
+    "thumbnail": "/media/eagle-4aca3bae3b9662f1/04C398F2-C3E6-4507-BED4-88C19A28D007-a2679d3387.jpg",
+    "items": [
+     {
+      "kind": "video",
+      "url": "/media/eagle-4aca3bae3b9662f1/04C398F2-C3E6-4507-BED4-88C19A28D007-a2679d3387.mp4",
+      "thumbnail": "/media/eagle-4aca3bae3b9662f1/04C398F2-C3E6-4507-BED4-88C19A28D007-a2679d3387.jpg"
+     },
+     {
+      "kind": "video",
+      "url": "/media/eagle-4aca3bae3b9662f1/328DFAFB-3007-4482-9A0B-FBB4A02DD714-52834cddae.mp4",
+      "thumbnail": "/media/eagle-4aca3bae3b9662f1/328DFAFB-3007-4482-9A0B-FBB4A02DD714-52834cddae.jpg"
+     },
+     {
+      "kind": "image",
+      "url": "/media/eagle-4aca3bae3b9662f1/7F27DCBB-060D-434A-B9FE-C5E1993AB46A-b6642dc570.jpg"
+     },
+     {
+      "kind": "video",
+      "url": "/media/eagle-4aca3bae3b9662f1/90B5BE7A-85AA-45BE-ACEB-149457E95358-83ba63d0f0.mp4",
+      "thumbnail": "/media/eagle-4aca3bae3b9662f1/90B5BE7A-85AA-45BE-ACEB-149457E95358-83ba63d0f0.jpg"
+     }
+    ]
+   },
+   "added_at": "2026-12-15T11:06:21+08:00",
+   "subtitle": "The Brand Identity 分享 Spotify 年度回顾的动态视觉设计。",
+   "description": "Spotify Wrapped 2026 采用带有虹彩光泽的有机形状。每位听众回看这一年的音乐时，图形运动由自己的音频驱动。",
+   "tags": [
+    "Spotify",
+    "Wrapped 2026",
+    "声音可视化",
+    "动态视觉"
+   ],
+   "updated_at": "2026-12-15T11:15:51+08:00",
+   "published_at": "2026-12-15T11:15:51+08:00"
   }
  ]
 }

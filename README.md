@@ -120,9 +120,9 @@ API：`POST /api/auth/login`、`GET /api/auth/session`、`POST /api/auth/logout|
 
 ### Eagle 素材同步
 
-每天 10:15 的同一聊天心跳也读取 `Sync to Vision Lab.library`。单个视频进入灵感库；单张图片进入平面视觉；同源多素材合成一张平面视觉卡片，详情右侧按顺序纵向浏览，图片和视频可以混排。Eagle 源库保持只读。
+每天 10:15 的同一聊天心跳也读取 `Sync to Vision Lab.library`。按原帖分组，阅读原文并查看图片、视频片段后判断作品重点。动态叙事、音画节奏、交互过程与产品演示归灵感库（showcase），标志、图形、版式、包装及其应用归平面视觉（graphic）。素材数量和格式不决定栏目。两个栏目都按同一来源一张卡片处理，详情右侧按原帖顺序纵向浏览，图片和视频可以混排。Eagle 源库保持只读。
 
-先运行 `python3 scripts/import_eagle.py "<library 路径>" --output output/eagle-intake/<日期>` 保存扫描清单，再抓取原帖准备编辑清单。清单包含 `groups`，每组填写 `sourceUrl`、有序 `eagleIds`、保存的来源 `evidence` 文件路径，以及 `fields`（标题、介绍、分类、标签、作者与来源信息）；已验证的 X 原站视频可填 `remoteVideo`。原帖不可读时保留待补全状态，不用文件名猜作者。
+先运行 `python3 scripts/import_eagle.py "<library 路径>" --output output/eagle-intake/<日期>` 保存扫描清单，再抓取原帖准备编辑清单。清单包含 `groups`，每组填写 `sourceUrl`、有序 `eagleIds`、保存的来源 `evidence` 文件路径，以及 `fields`（填写 `type` 为 `showcase` 或 `graphic`，以及标题、介绍、分类、标签、作者与来源信息）。将判断理由记在组内的 `classificationReason`，仅供本地复核。已验证的 X 原站单视频可填 `remoteVideo`。原帖不可读时保留待补全状态，不用文件名猜作者。
 
 扫描会先检查 macOS 的 iCloud 占位标记，尚未下载的元数据或素材记录为失败，不触发阻塞下载。不完整扫描保存到 `inventory.partial.json` 并返回退出码 2，保留最近的 `inventory.json`；`--apply` 拒绝不完整扫描，避免同源卡片丢失素材。仍保留外层 120 秒进程超时，防止检查后文件状态改变。需要长期稳定读取时，可在 Finder 为此 Library 设置「保留下载」；脚本不会修改 iCloud 策略或源库。
 

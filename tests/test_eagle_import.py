@@ -89,6 +89,16 @@ class EagleTests(unittest.TestCase):
             store.save_rejected([store.norm_url(group['sourceUrl'])])
             self.assertEqual(apply_manifest(scan(library), {'groups':[group]}, state)[0]['status'], 'skipped_rejected')
 
+    def test_same_media_can_have_different_editorial_purposes(self):
+        items = [{'kind':'video'}, {'kind':'image'}]
+        for choice in ('showcase', 'graphic'):
+            self.assertEqual(import_eagle.editorial_type({'type':choice}, items, None), choice)
+            self.assertEqual(import_eagle.editorial_type({}, items, {'autoType':choice}), choice)
+            self.assertEqual(import_eagle.editorial_type({'type':choice}, items[:1], None), choice)
+        for fields in ({}, {'type':'video'}):
+            with self.assertRaisesRegex(ValueError, 'fields.type'):
+                import_eagle.editorial_type(fields, items, None)
+
     def test_mixed_media_validation(self):
         value = {'media':{'kind':'images','items':[{'kind':'image','url':'/media/test/1.png'},
                 {'kind':'video','url':'/media/test/2.mp4','thumbnail':'/media/test/cover.jpg'}]}}

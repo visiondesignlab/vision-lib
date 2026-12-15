@@ -142,6 +142,20 @@ def copy_media(items, key):
     return media
 
 
+def editorial_type(fields, items, previous):
+    """Use the editor's decision, retaining compatibility with older manifests."""
+    decision = fields.get('type') or (previous or {}).get('autoType')
+    if decision:
+        if decision not in ('showcase', 'graphic'):
+            raise ValueError('Eagle fields.type must be showcase or graphic')
+        return decision
+    if all(item['kind'] == 'image' for item in items):
+        return 'graphic'
+    if len(items) == 1:
+        return 'showcase'
+    raise ValueError('Review this collection and set fields.type to showcase or graphic')
+
+
 def apply_manifest(inventory, manifest, state_path):
     if inventory.get('failures') or inventory.get('complete') is False:
         return [{'sourceKey': source_key(group['sourceUrl']), 'status': 'failed',
@@ -203,15 +217,20 @@ def apply_manifest(inventory, manifest, state_path):
             if not all(fields.get(k) for k in ('title', 'description', 'category', 'tags')) or not fields.get('source', {}).get('author'):
                 raise ValueError('Title, description, category, tags and verified author are required')
             fields['source']['url'] = group['sourceUrl']
-            fields['type'] = 'showcase' if len(items) == 1 and items[0]['kind'] == 'video' else 'graphic'
+            fields['type'] = editorial_type(fields, items, previous)
             fields['media'] = copy_media(items, key)
-            if group.get('remoteVideo') and fields['type'] == 'showcase':
+            if group.get('remoteVideo') and fields['type'] == 'showcase' and fields['media'].get('video'):
                 cms_content.safe_url(group['remoteVideo'])
                 fields['media']['remote_video'] = group['remoteVideo']
             if existing:
                 # Preserve manual moves even when a later scan adds or replaces media.
-                target_type = fields['type'] if existing[0]['type'] == previous.get('autoType') else existing[0]['type']
-                patch = {'type': target_type, 'media': fields['media'], '_version': existing[0]['_version']}
+                patch = {'media': fields['media'], '_version': existing[0]['_version']}
+                if existing[0]['type'] == previous.get('autoType'):
+                    patch['type'] = fields['type']
+                else:
+                    # Remember the last automated choice, even if today's suggestion
+                    # happens to agree with a manual move.
+                    fields['type'] = previous.get('autoType')
                 current = cms_content.change(existing[0]['id'], 'edit', patch)
             else:
                 current = cms_content.create(fields)

@@ -98,6 +98,10 @@ def fixture():
                          'items':[{'kind':'image','url':rows[0]['media']['thumbnail']},
                                   {'kind':'video','url':rows[0]['media']['video']},
                                   {'kind':'image','url':rows[0]['media']['thumbnail']}]}))
+        gallery = rows[-1]["media"]
+        rows.append(dict(rows[-1], id="qa-showcase-mixed", type="showcase", title="Motion collection",
+                         source={"url":"https://example.org/motion"},
+                         media=dict(gallery, items=gallery["items"] + [gallery["items"][1]])))
         for width in (390,1440):
             for n in range(4):
                 rows.append(dict(id=f"transfer-{width}-{n}", type="video", title=f"Clip {n}",
@@ -338,9 +342,9 @@ def verify(base, pw, width):
         master = form.get_by_role("checkbox", name="全选", exact=True)
         master.uncheck()
         expect(form.get_by_role("button", name="确认迁移")).to_be_disabled()
-        expect(form.locator("[data-count]")).to_have_text("已选 0 / 2 条")
+        expect(form.locator("[data-count]")).to_have_text("已选 0 / 3 条")
         form.locator('[data-pick="qa-showcase"]').check()
-        expect(form.locator("[data-count]")).to_have_text("已选 1 / 2 条")
+        expect(form.locator("[data-count]")).to_have_text("已选 1 / 3 条")
         expect(form.get_by_text("疑似重复", exact=True)).to_be_visible()
         form.get_by_text("疑似重复", exact=True).click()
         expect(form.get_by_role("link", name="QA video 0")).to_be_visible()
@@ -422,21 +426,30 @@ def verify(base, pw, width):
         expect(search).to_be_focused()
         expect(page).to_have_url(base + "/tools/ai-models?type=speech")
         verify_detail_actions(page,base,width)
-        go('/c/qa-graphic')
-        stack = page.locator('#overlay .stage.is-gallery')
-        assert stack.evaluate('e=>getComputedStyle(e).position') != 'sticky'
-        expect(stack.locator('figure')).to_have_count(3)
-        expect(stack.locator('video')).to_have_count(1)
-        stack.locator('img').evaluate_all("images=>images.forEach(i=>i.loading='eager')")
-        page.wait_for_function("[...document.querySelectorAll('.media-stack img')].every(i=>i.naturalWidth>0)")
-        assert stack.evaluate('e=>e.scrollHeight>e.clientHeight')
-        stack.evaluate('e=>e.scrollTop=e.scrollHeight')
-        assert stack.evaluate('e=>e.scrollTop>0')
-        stack.locator('video').evaluate('v=>{v.muted=true;v.play()}')
-        page.wait_for_function("document.querySelector('.media-stack video').currentTime>0")
-        go('/?tab=graphic')
-        expect(page.locator('#overlay')).to_be_hidden()
-        assert page.evaluate("[...document.querySelectorAll('video')].every(v=>v.paused)")
+        for section in ('graphic', 'showcase'):
+            go('/c/qa-graphic' if section == 'graphic' else '/c/qa-showcase-mixed')
+            if section == 'showcase':
+                expect(page.locator('#overlay .prompt')).to_contain_text('素材 2 视频地址')
+                expect(page.locator('#overlay .prompt')).to_contain_text('素材 4 视频地址')
+                expect(page.locator('#overlay .prompt')).not_to_contain_text('素材 1 视频地址')
+            stack = page.locator('#overlay .stage.is-gallery')
+            assert stack.evaluate('e=>getComputedStyle(e).position') != 'sticky'
+            expect(stack.locator('figure')).to_have_count(4 if section == 'showcase' else 3)
+            expect(stack.locator('video')).to_have_count(2 if section == 'showcase' else 1)
+            stack.locator('img').evaluate_all("images=>images.forEach(i=>i.loading='eager')")
+            page.wait_for_function("[...document.querySelectorAll('.media-stack img')].every(i=>i.naturalWidth>0)")
+            assert stack.evaluate('e=>e.scrollHeight>e.clientHeight')
+            stack.evaluate('e=>e.scrollTop=e.scrollHeight')
+            assert stack.evaluate('e=>e.scrollTop>0')
+            players = stack.locator('video').element_handles()
+            for player in players:
+                player.evaluate('v=>{v.muted=true;return v.play()}')
+                page.wait_for_function("v=>v.currentTime>0", arg=player)
+                assert all(other.evaluate('v=>v.paused') for other in players if other != player)
+            page.locator('#overlay a[aria-label="关闭详情"]').click()
+            expect(page.locator('#overlay')).to_be_hidden()
+            # Muted list previews may autoplay after closing the detail on mobile.
+            assert all(player.evaluate('v=>v.paused') for player in players)
         go("/guide")
         expect(page.get_by_role("heading", name="常见问题")).to_be_visible()
         expect(page.locator("body")).not_to_contain_text("输入管理员 token")
