@@ -9211,6 +9211,112 @@
    ],
    "updated_at": "2026-12-15T11:15:51+08:00",
    "published_at": "2026-12-15T11:15:51+08:00"
+  },
+  {
+   "id": "cms-3f3df9416d794e8a",
+   "type": "showcase",
+   "title": "Nuevo.Tokyo｜把欧元纸币留给大家画",
+   "category": "动效设计",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "Nuevo.Tokyo™（@nuevo_tokyo）",
+    "author_url": "https://x.com/nuevo_tokyo",
+    "url": "https://x.com/nuevo_tokyo/status/2132832963163472317",
+    "date": "2026-12-15 21:39（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/eagle-445a288f4a1fee46/6BE47B44-7B05-4F0C-8F34-217BBD47A525-f72a95e581.jpg",
+    "specs": {
+     "resolution": "2160×2700",
+     "duration_s": 19.3
+    },
+    "embed": "remote",
+    "video": "https://video.twimg.com/amplify_video/2132831704083812352/vid/avc1/1080x1350/_6joP-4OWxDZElCH.mp4",
+    "preview": "https://video.twimg.com/amplify_video/2132831704083812352/vid/avc1/1080x1350/_6joP-4OWxDZElCH.mp4"
+   },
+   "added_at": "2026-12-16T10:18:50+08:00",
+   "subtitle": "一张空白票面，邀请每个人接着画。",
+   "description": "Nuevo.Tokyo 设想了一套可以共同创作的欧元纸币。面额和色块固定在票面两端，中间留给人们画画、分享或接续别人的作品。短片从作品墙切入单张票面，再把不同面额依次展开，展示涂鸦怎样融入同一套版式。",
+   "tags": [
+    "Nuevo.Tokyo",
+    "参与式设计",
+    "网页交互",
+    "动态排版"
+   ],
+   "updated_at": "2026-12-16T10:18:50+08:00",
+   "published_at": "2026-12-16T10:18:50+08:00"
+  },
+  {
+   "id": "cms-1ec810c2fcc94e06",
+   "type": "graphic",
+   "title": "中国近代商业印章的三次变貌",
+   "category": "字体设计",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "yingh 應（@Eonway_Ying）",
+    "author_url": "https://x.com/Eonway_Ying",
+    "url": "https://x.com/Eonway_Ying/status/2132993860888371317",
+    "date": "2026-12-16 08:19（北京时间）"
+   },
+   "media": {
+    "kind": "images",
+    "thumbnail": "/media/eagle-ca9464bac0848904/73662033-BC84-44DE-900A-CCFDBBE9925C-4555cd840c.jpg",
+    "images": [
+     "/media/eagle-ca9464bac0848904/73662033-BC84-44DE-900A-CCFDBBE9925C-4555cd840c.jpg",
+     "/media/eagle-ca9464bac0848904/CD0DAA22-6154-4E98-9540-9602674EDD69-2d8751fa2a.jpg",
+     "/media/eagle-ca9464bac0848904/7230FDB1-E99C-4500-87A7-40ADC19A35D5-94bc811b9e.jpg"
+    ]
+   },
+   "added_at": "2026-12-16T10:18:50+08:00",
+   "subtitle": "从清末民初到 20 世纪 70 年代，对照三组商业印章中的文字和图案。",
+   "description": "yingh 應 将近代商业印章分成三个阶段。第一组以传统纹样和文字为主，第二组出现中西文字并置的印面，第三组展示改造后的商号和机构印章。沿着三张图比较边框、字形和文字走向，可以看到印面如何安排名称、用途与日期。",
+   "tags": [
+    "印章",
+    "中文字体",
+    "商业美术",
+    "图文编排"
+   ],
+   "updated_at": "2026-12-16T10:18:50+08:00",
+   "published_at": "2026-12-16T10:18:50+08:00"
+  },
+  {
+   "id": "cms-1d3e165bb4314565",
+   "type": "showcase",
+   "title": "ElevenLabs Dubbing v2.5｜让同一幕换一种语言",
+   "category": "AI",
+   "status": "published",
+   "source": {
+    "platform": "X",
+    "author": "Nev Flynn（@NevFlynn）",
+    "author_url": "https://x.com/NevFlynn",
+    "url": "https://x.com/NevFlynn/status/2132904392193900642",
+    "date": "2026-12-16 02:23（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/eagle-473e3d50dc4978d5/C0EB7B49-59F4-44BE-865A-36B5711D5ED8-ab344fd5d4.jpg",
+    "specs": {
+     "resolution": "1920×1080",
+     "duration_s": 60.9
+    },
+    "embed": "remote",
+    "video": "https://video.twimg.com/amplify_video/2132866464495566848/vid/avc1/1920x1080/eejUNWq_hLuhqVkm.mp4",
+    "preview": "https://video.twimg.com/amplify_video/2132866464495566848/vid/avc1/1920x1080/eejUNWq_hLuhqVkm.mp4"
+   },
+   "added_at": "2026-12-16T10:18:50+08:00",
+   "subtitle": "Nev Flynn 分享 ElevenLabs 的多语言配音演示。",
+   "description": "这支由 ElevenLabs 制作的短片把语言名称做成滚动列表，在真人访谈、幕后拍摄和动画片段之间切换。随着语言变化，观众可以在同一段表演中比较不同配音的语气和节奏。Nev Flynn 在原帖中回顾了他加入团队时对这项技术的兴趣。",
+   "tags": [
+    "ElevenLabs",
+    "AI 配音",
+    "多语言",
+    "产品演示"
+   ],
+   "updated_at": "2026-12-16T10:18:50+08:00",
+   "published_at": "2026-12-16T10:18:50+08:00"
   }
  ]
 }

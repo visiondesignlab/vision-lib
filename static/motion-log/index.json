@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-07-07_masters_of_the_air_titles",
+    "title": "Imaginary Forces — Masters of the Air 空战群英片头",
+    "date": "2026-10-07",
+    "intro": "用真实剧集影像、飞行器、地图与人物凝视组成一份空战记忆簿，让史诗规模始终落回飞行员的身体和友谊。",
+    "collectedAt": "2026-12-16T02:16:07.020469+00:00",
+    "collectionOrder": 142,
+    "brand": "Apple TV+ — Masters of the Air",
+    "creator": "Imaginary Forces",
+    "duration": "02:20.949",
+    "spec": "1920×1080 / h264 / 24000/1001 fps",
+    "cover": "assets/keyframes/K04_00-23-000.jpg",
+    "embed": "https://player.vimeo.com/video/921320711?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-title-design/",
+    "reportSource": "https://docs.google.com/document/d/1hUCeuervgFsE8NZjJ2HUL9byO9vbRsR_/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1hUCeuervgFsE8NZjJ2HUL9byO9vbRsR_",
+    "sha256": "d9a29202427d0e28c90db83cfc3bc26246957c1e59d4cfe6a7a44b6034f5b058",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 15,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(15 张,按内容需要选取)"
+      },
+      {
+        "id": "section-22",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-23",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-29",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-30",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-31",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-32",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 32,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-07-06_beekeeper_main_titles",
     "title": "Filmograph — The Beekeeper 养蜂人片头",
     "date": "2026-10-07",

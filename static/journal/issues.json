@@ -1,5 +1,11 @@
 [
   {
+    "volume": 52,
+    "date": "2026-12-16",
+    "headline": "December updates to the Figma agent",
+    "intro": "Figma 这次把排队、视频参考和单文件记忆带进 Agent，部分能力还在逐步开放。Kite 的工作原型可以导出成离线 HTML 或 React，QuiverAI 则把续画图标交付成可编辑的 SVG。三项更新都能少做几轮转述，最后怎么验收仍得先讲清楚。参考视频里哪一段要保留、图标在 16 px 时要认出什么、原型关网后还能走到哪个状态，这三句话比再补一段长提示更有用。"
+  },
+  {
     "volume": 51,
     "date": "2026-12-15",
     "headline": "Branching Update",

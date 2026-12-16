@@ -1,0 +1,338 @@
+[
+  {
+    "sourcePath": "../contact_sheets/07_masters_of_the_air_titles_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/07_masters_of_the_air_titles_selected_keyframes.jpg",
+    "driveFileId": "18HhEUvBl_3galWGXzJ_Xa3XD13kAjkQt",
+    "size": 877927,
+    "sha256": "3a13ac90516cb3e35d508ff0fd99318e3301e54832397fdf96e0ed7adf98be12"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K01_00-01-000.jpg",
+    "localPath": "assets/keyframes/K01_00-01-000.jpg",
+    "driveFileId": "1eRYaoXQOtkTsFFLjjpZIXxJ6awNFSURX",
+    "size": 28850,
+    "sha256": "0dad4c4b567583aa1bdffb745fc9ca37de5117ee5c63cf30f487dfdce09488e2"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K02_00-07-000.jpg",
+    "localPath": "assets/keyframes/K02_00-07-000.jpg",
+    "driveFileId": "1R212c2fJdyNxWFDSpZgurx-qBSakCc8B",
+    "size": 68243,
+    "sha256": "95617c3e81648bed5138471d7c05e8901b693476b436a9b34f448291285efd94"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K03_00-15-000.jpg",
+    "localPath": "assets/keyframes/K03_00-15-000.jpg",
+    "driveFileId": "1oNGlNS-Chbbdx_B0VVu1WskVW807dtZL",
+    "size": 103607,
+    "sha256": "76cab10bca0c5fa2050976b81a7c4daab0d003728757ef68d72fee6e2536699b"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K04_00-23-000.jpg",
+    "localPath": "assets/keyframes/K04_00-23-000.jpg",
+    "driveFileId": "11zoxkMaMiQ5SgaxujelSbKFO4fZ9FwLn",
+    "size": 92695,
+    "sha256": "9c5dfc02bf0dd09e64ea0a0ca20959c999a0efc6acdbf41d0f6b559021153431"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K05_00-31-000.jpg",
+    "localPath": "assets/keyframes/K05_00-31-000.jpg",
+    "driveFileId": "1YQcxVRmLhi3czZMFIzSOF7hdvI2i9uVn",
+    "size": 132445,
+    "sha256": "8681d179dd57e151b2136bee07e3485d63f03d5d2ac1374020bfbaae591b8e2d"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K06_00-39-000.jpg",
+    "localPath": "assets/keyframes/K06_00-39-000.jpg",
+    "driveFileId": "1U6-5spXeQ46sOSI3lSgRVq1CurLWABgj",
+    "size": 58097,
+    "sha256": "22ee1d7f66e8e45d6c2f5bfff5ce41ef85d360bbcbf9b27c5416902171341404"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K07_00-52-000.jpg",
+    "localPath": "assets/keyframes/K07_00-52-000.jpg",
+    "driveFileId": "17cZuysxsTALrxrOVEDQ2wEVGFrDBnVux",
+    "size": 136274,
+    "sha256": "b331e1817e960e2e388655731f1d01a66140aed95e691818693f1b8bd72fdd96"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K08_00-54-000.jpg",
+    "localPath": "assets/keyframes/K08_00-54-000.jpg",
+    "driveFileId": "1qLhjmnyjf__8H4uoFaPeW87z96EI2Fn7",
+    "size": 72743,
+    "sha256": "0d0c32ab4ed2feff14b6b083a63add8a69b2be45e8ce1c8bd98ee4a41a3da798"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K09_01-05-000.jpg",
+    "localPath": "assets/keyframes/K09_01-05-000.jpg",
+    "driveFileId": "1AmfxCOBdB8LFHgZ-_jXdAJVjGVTUHxUO",
+    "size": 218215,
+    "sha256": "2fe5f6ebc977394caf69303e5d9bb745fc783eba06e706912d1bdf73244dbcae"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K10_01-18-000.jpg",
+    "localPath": "assets/keyframes/K10_01-18-000.jpg",
+    "driveFileId": "108Ff6tIFFgmncfyLuiRv8MQMSHQeL6Sb",
+    "size": 100545,
+    "sha256": "c972e6ae51d05520a72cfcd4b06f2e99dda50d0ea618eeab853d6d25f70bd0d2"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K11_01-31-000.jpg",
+    "localPath": "assets/keyframes/K11_01-31-000.jpg",
+    "driveFileId": "1-LIeF4l3TR3D95h_5nN7WUcjf7s8JZyz",
+    "size": 102084,
+    "sha256": "8553d6b2cf5c50a359526499218903c35c4439d38eb875bd84aaedc211cc88ae"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K12_01-45-000.jpg",
+    "localPath": "assets/keyframes/K12_01-45-000.jpg",
+    "driveFileId": "1dvlzWR5fYszltzEJLTCH0erlAFPmHqzI",
+    "size": 211065,
+    "sha256": "6c0d2648cc8f55641ee1f114d1eae59b7af9d39144fe2c6aaf6230f18b0933e3"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K13_02-00-000.jpg",
+    "localPath": "assets/keyframes/K13_02-00-000.jpg",
+    "driveFileId": "16RbF_kgl8pIQdD-f3vuAEprxgr_20V3K",
+    "size": 145826,
+    "sha256": "8274a45aaa1989b6f4a7ad5e0d9c9f43228987d475d57dec1b5bcffd8f198570"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K14_02-13-000.jpg",
+    "localPath": "assets/keyframes/K14_02-13-000.jpg",
+    "driveFileId": "1zQ2zvBUUTMY6U0Dfy1EY0x6i5HxGswy0",
+    "size": 151804,
+    "sha256": "0992e050c4471588fd877796d1d721b45d7d7aac5db248f79b0d39adc35f1b40"
+  },
+  {
+    "sourcePath": "../keyframes/07_masters_of_the_air_titles/K15_02-18-000.jpg",
+    "localPath": "assets/keyframes/K15_02-18-000.jpg",
+    "driveFileId": "1FtfwNO0G5pb3xwcFjkDt8SQsOtsYs-gs",
+    "size": 141274,
+    "sha256": "31594969be9d014ff793960581ff381f5202d60a6c07d712ad31752258c460b0"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_001_00-00-00.550.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.550.jpg",
+    "driveFileId": "1y8Wi81u3f-yrVN67pUMWhnHGncw8ZpuL",
+    "size": 20199,
+    "sha256": "c2ba09f5a7b2d832a4752f552c298c5abff9c67d93eea0c9a51c60758a8afc3f"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_002_00-00-06.473.jpg",
+    "localPath": "assets/frames/shot_002_00-00-06.473.jpg",
+    "driveFileId": "1bT5my0mwHQuulTP7H2shnI8ZkJhiPrAl",
+    "size": 66179,
+    "sha256": "480c7ca839317d3acacc664ac4a5bda8f42a46824c6671019fd99f69109308e4"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_003_00-00-21.863.jpg",
+    "localPath": "assets/frames/shot_003_00-00-21.863.jpg",
+    "driveFileId": "1jGZ0bvvt5S283kec-CEkE5_Cld6qckzG",
+    "size": 87556,
+    "sha256": "8fce8d8609658aa6b9dac4d11e12977e7b597fbcda44b97af8a587f4711d754e"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_004_00-00-23.949.jpg",
+    "localPath": "assets/frames/shot_004_00-00-23.949.jpg",
+    "driveFileId": "16360QTrzu0yR49250nf81rCBxYaS-fEm",
+    "size": 159606,
+    "sha256": "42e7d995aa3e520137503e60ea492775da619e48634cf42e37ee69962e1d5190"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_005_00-00-27.410.jpg",
+    "localPath": "assets/frames/shot_005_00-00-27.410.jpg",
+    "driveFileId": "1SB2k0Je2dvAhkQwuaxm60rcnnGwHVAV4",
+    "size": 62407,
+    "sha256": "725fdb751649695c0d77bc1e9c54c6c04f21e0511433c5422a25da83202464a7"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_006_00-00-38.213.jpg",
+    "localPath": "assets/frames/shot_006_00-00-38.213.jpg",
+    "driveFileId": "1zZDc5IU-CDYWNVwW_cN5j97YM_8YfBjk",
+    "size": 46461,
+    "sha256": "dd9304b35183198214a01942b24caa775e8ca0b619cf99461b781eaf51f3e615"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_007_00-00-44.719.jpg",
+    "localPath": "assets/frames/shot_007_00-00-44.719.jpg",
+    "driveFileId": "1s7CxYgattrWJG7V8KolK7XnVTAXz9XTz",
+    "size": 56939,
+    "sha256": "25f7cfa6606504f3c9d0792bc98eba9351da067db79f681e48dff3e4f02e4d62"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_008_00-00-47.722.jpg",
+    "localPath": "assets/frames/shot_008_00-00-47.722.jpg",
+    "driveFileId": "1zE6hNdc90XKpH6eTyEuHO-6xbOzNyIj7",
+    "size": 78028,
+    "sha256": "73384d15cdd10c02d6f46f42f09d5384fbe7410ce035aace0e1973e9b9230475"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_009_00-00-49.474.jpg",
+    "localPath": "assets/frames/shot_009_00-00-49.474.jpg",
+    "driveFileId": "1Tpd0p4v8IUoYncPD8QkYwoHvAMhLwqW-",
+    "size": 97452,
+    "sha256": "0a8bc53c86e665314da14b010b3cc74769a0c15842fb45f0a059ba5534b2911c"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_010_00-00-51.120.jpg",
+    "localPath": "assets/frames/shot_010_00-00-51.120.jpg",
+    "driveFileId": "1Hq5peeF7IVkRRmAZt5QV7Kyc4CmQqdyZ",
+    "size": 154132,
+    "sha256": "eb7ebe57ee0dfacdc19f5c9db1dd7aa40fae47ab6ad8b4872c2a073d6fd5cd60"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_011_00-00-52.383.jpg",
+    "localPath": "assets/frames/shot_011_00-00-52.383.jpg",
+    "driveFileId": "1f2mhmjTCCSH8QrfE_O0i8ZAuJhoadW0M",
+    "size": 119510,
+    "sha256": "d029a7f8dfc9ec42affeddebd77c1423d10238ae50e757867d09784a47d70645"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_012_00-00-53.753.jpg",
+    "localPath": "assets/frames/shot_012_00-00-53.753.jpg",
+    "driveFileId": "1ynK8tS03-bEBzs3AkuhPgzva239zmHw6",
+    "size": 69334,
+    "sha256": "cf40c5c94c8a1b80cf589f40b09f1958716a3fa7567d2d3f4ad9e0c4f2ae9135"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_013_00-00-55.105.jpg",
+    "localPath": "assets/frames/shot_013_00-00-55.105.jpg",
+    "driveFileId": "1R7fqJQhlBTxq69XZoIkkcbk3iE_xZ15F",
+    "size": 60574,
+    "sha256": "9f9f978f04a173a64097b8bb63b757fb8a09705f56d58ab7ee24b7cf7a630554"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_014_00-01-00.527.jpg",
+    "localPath": "assets/frames/shot_014_00-01-00.527.jpg",
+    "driveFileId": "1mSANVjVbOahaEKx2iWJJ4ZZ2BxdH_TOa",
+    "size": 67560,
+    "sha256": "ea6aaba83d0575e20b4da86b5b38227f74295a11cda9634f51d03c95b14a469c"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_015_00-01-15.132.jpg",
+    "localPath": "assets/frames/shot_015_00-01-15.132.jpg",
+    "driveFileId": "1Vlb2OGHHRo98s39t7HyecVJmXDrNCEic",
+    "size": 86275,
+    "sha256": "5762f7180d8088f3ff75364443e695f8461ff6344f61ac5f14ea7bdaa257ca3b"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_016_00-01-16.251.jpg",
+    "localPath": "assets/frames/shot_016_00-01-16.251.jpg",
+    "driveFileId": "1m4f4FFCGdeDJagClPsyEUIh7x_VTqJ5t",
+    "size": 89632,
+    "sha256": "1829c553b8aeeb76401b4fbc76fdaa325819e0b1b100b97cfa25860d0c72f848"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_017_00-01-18.712.jpg",
+    "localPath": "assets/frames/shot_017_00-01-18.712.jpg",
+    "driveFileId": "1v8ktLFHSENKOKAkKCzlKYK0_Ym25ruLM",
+    "size": 117508,
+    "sha256": "8d1bcd28b69e354db74bfc753bb3ee345cc52efb8f6de557905ec5164cd7fcfa"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_018_00-01-20.310.jpg",
+    "localPath": "assets/frames/shot_018_00-01-20.310.jpg",
+    "driveFileId": "1gdvw8up_W2QsaJLfGbFH9reuG68mEwk-",
+    "size": 155204,
+    "sha256": "e1878824ae06ec7bfc2f772e90798ca7c0049c7a25032e0208fc7ffc3ee576c9"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_019_00-01-21.194.jpg",
+    "localPath": "assets/frames/shot_019_00-01-21.194.jpg",
+    "driveFileId": "1qWYNMGe8hQssGDUgnLxjqygnDE2OTvgm",
+    "size": 122409,
+    "sha256": "8fff3038be3c6ebc3c1de8f2fb09b0b1ea41c7bdf5cb71bc2066d02d6c524618"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_020_00-01-22.132.jpg",
+    "localPath": "assets/frames/shot_020_00-01-22.132.jpg",
+    "driveFileId": "1QVMOVGVtj7RVc_sMyld1Tds3zSjK5ai7",
+    "size": 114070,
+    "sha256": "dc09f44edb0161fe2a88532f8c1a3d4ddbebfcdf857df1cf71f56dd9128677df"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_021_00-01-25.563.jpg",
+    "localPath": "assets/frames/shot_021_00-01-25.563.jpg",
+    "driveFileId": "1ApqjKiu8_ySUjoa-f6xuMP_DJ1ibYwDb",
+    "size": 155259,
+    "sha256": "f9dff919155fef9b9cd39e9ab8ba9d0d10aaa664a7f81cf8f128826bc3869833"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_022_00-01-26.553.jpg",
+    "localPath": "assets/frames/shot_022_00-01-26.553.jpg",
+    "driveFileId": "1qMn8trdT5ISSRpBSRFdWxjj-MVvWnL8Y",
+    "size": 116672,
+    "sha256": "7b20ad47acc7d1003a39f1829b420bacad7a776b77e198ae21fa99b0a6a17366"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_023_00-01-37.250.jpg",
+    "localPath": "assets/frames/shot_023_00-01-37.250.jpg",
+    "driveFileId": "19qas5okjTcazbpXOsrcezHetfuJi3TWa",
+    "size": 42984,
+    "sha256": "7ff95f5157cc365ba14f43a949ae76ec2742d8ac2ec069601142d9469d460337"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_024_00-01-37.716.jpg",
+    "localPath": "assets/frames/shot_024_00-01-37.716.jpg",
+    "driveFileId": "13tP1a5nhPpdU_BbxLtq4tCpwa8wO19Tr",
+    "size": 121849,
+    "sha256": "43506131955a74d9a1969062531a54d4a08a15a73d04b01bcff83ddc7edcba2f"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_025_00-01-38.689.jpg",
+    "localPath": "assets/frames/shot_025_00-01-38.689.jpg",
+    "driveFileId": "1xUIk9bbosYblHFNCPHUDVFwBronaz5Pk",
+    "size": 106872,
+    "sha256": "ca34995922bde6ef74b5b5c14e9d8c6a300526c7868de3d5afcd437630650e08"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_026_00-01-40.066.jpg",
+    "localPath": "assets/frames/shot_026_00-01-40.066.jpg",
+    "driveFileId": "1Nup2boclmsJHAWyuuDPDTaSo8DC4J_SU",
+    "size": 106188,
+    "sha256": "c9847364267334c077cb089f018abe9c84396a1d04c376baa1c7bf9430d27d22"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_027_00-01-49.784.jpg",
+    "localPath": "assets/frames/shot_027_00-01-49.784.jpg",
+    "driveFileId": "15XE4Iu3sQ3mwp-gPLARa2fyuBZiD7bhb",
+    "size": 67541,
+    "sha256": "c06dc30d6643fd7014afd47d17fcc359175b49c7c03723e550622d4486884944"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_028_00-01-51.453.jpg",
+    "localPath": "assets/frames/shot_028_00-01-51.453.jpg",
+    "driveFileId": "1FSTSkkLBWAI7nqAL5CGD9vzgT_e2Niq3",
+    "size": 70002,
+    "sha256": "6151e90f15786101a4e65729938170039658590ea54b79ebb92ffb5f2d4e4108"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_029_00-01-56.625.jpg",
+    "localPath": "assets/frames/shot_029_00-01-56.625.jpg",
+    "driveFileId": "1WL7SlRtBWfIQeu9mRfkyHMzRUxD0Xs7s",
+    "size": 94142,
+    "sha256": "e2d66f72f86e769b9740c8b8277e2ae12511f5486ef0249e5347cd288aa835a2"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_030_00-02-03.340.jpg",
+    "localPath": "assets/frames/shot_030_00-02-03.340.jpg",
+    "driveFileId": "11B79tfkxEqxz8HOQOY0oWsa4Dmnz2ZUR",
+    "size": 121159,
+    "sha256": "13b1817ea5f3314f468582bb805aee974ea5c487b5866d575d438b74a69634eb"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_031_00-02-09.638.jpg",
+    "localPath": "assets/frames/shot_031_00-02-09.638.jpg",
+    "driveFileId": "1cFHdSRNY2Po4A62FpNnQNi3OKUbEa_Ko",
+    "size": 47615,
+    "sha256": "4eadbf4fcb19eed3e1bf6809c30adf5afbe0edc644f84db8a3c721c320898d1b"
+  },
+  {
+    "sourcePath": "../frames/07_164_11IF_MASTERS_OF_THE_SKY_921320711/shot_032_00-02-16.937.jpg",
+    "localPath": "assets/frames/shot_032_00-02-16.937.jpg",
+    "driveFileId": "1OZthxDlW17x0oKIBhZQvEXgY-NwrMlg2",
+    "size": 128064,
+    "sha256": "991d2bf7d9a9714012dc9cc184f867de20430cdbb17ba70cc9f8f9498ea0b66d"
+  }
+]

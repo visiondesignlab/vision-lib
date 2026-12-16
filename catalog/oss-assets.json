@@ -84270,6 +84270,642 @@
    "sha256": "ed4c53f2329b587d4ebec44423bd61fb9d24c5b74f9ec75c516a65c8b29e9c47",
    "bytes": 19000,
    "sourceSha256": "ed4c53f2329b587d4ebec44423bd61fb9d24c5b74f9ec75c516a65c8b29e9c47"
+  },
+  "/media/eagle-445a288f4a1fee46/6BE47B44-7B05-4F0C-8F34-217BBD47A525-f72a95e581.jpg": {
+   "key": "vision-lib/assets/10/10a01647e8e88f1a97eab6e028571c2caaafe5bb2ee6a0c02bf76356dd92b3d5/6BE47B44-7B05-4F0C-8F34-217BBD47A525-f72a95e581.jpg",
+   "sha256": "10a01647e8e88f1a97eab6e028571c2caaafe5bb2ee6a0c02bf76356dd92b3d5",
+   "bytes": 157587,
+   "sourceSha256": "10a01647e8e88f1a97eab6e028571c2caaafe5bb2ee6a0c02bf76356dd92b3d5"
+  },
+  "/media/eagle-473e3d50dc4978d5/C0EB7B49-59F4-44BE-865A-36B5711D5ED8-ab344fd5d4.jpg": {
+   "key": "vision-lib/assets/76/76c65a07dde94de7d8d36a7b15efdca20a1dd720399401fc918bb79b6c7c1040/C0EB7B49-59F4-44BE-865A-36B5711D5ED8-ab344fd5d4.jpg",
+   "sha256": "76c65a07dde94de7d8d36a7b15efdca20a1dd720399401fc918bb79b6c7c1040",
+   "bytes": 6201,
+   "sourceSha256": "76c65a07dde94de7d8d36a7b15efdca20a1dd720399401fc918bb79b6c7c1040"
+  },
+  "/media/eagle-ca9464bac0848904/7230FDB1-E99C-4500-87A7-40ADC19A35D5-94bc811b9e.jpg": {
+   "key": "vision-lib/assets/94/94bc811b9ea48957faee69ea3d7c9277492c7bd87553cd5a554ef1df032db039/7230FDB1-E99C-4500-87A7-40ADC19A35D5-94bc811b9e.jpg",
+   "sha256": "94bc811b9ea48957faee69ea3d7c9277492c7bd87553cd5a554ef1df032db039",
+   "bytes": 1341228,
+   "sourceSha256": "94bc811b9ea48957faee69ea3d7c9277492c7bd87553cd5a554ef1df032db039"
+  },
+  "/media/eagle-ca9464bac0848904/73662033-BC84-44DE-900A-CCFDBBE9925C-4555cd840c.jpg": {
+   "key": "vision-lib/assets/45/4555cd840c3b33e6250be6ccb353d4c9def1ce3791f8eb51fa5da30323a203cb/73662033-BC84-44DE-900A-CCFDBBE9925C-4555cd840c.jpg",
+   "sha256": "4555cd840c3b33e6250be6ccb353d4c9def1ce3791f8eb51fa5da30323a203cb",
+   "bytes": 1816422,
+   "sourceSha256": "4555cd840c3b33e6250be6ccb353d4c9def1ce3791f8eb51fa5da30323a203cb"
+  },
+  "/media/eagle-ca9464bac0848904/CD0DAA22-6154-4E98-9540-9602674EDD69-2d8751fa2a.jpg": {
+   "key": "vision-lib/assets/2d/2d8751fa2aeac357a6c00798ed2622dca5cfcddf841d52bdcd37accdb3858595/CD0DAA22-6154-4E98-9540-9602674EDD69-2d8751fa2a.jpg",
+   "sha256": "2d8751fa2aeac357a6c00798ed2622dca5cfcddf841d52bdcd37accdb3858595",
+   "bytes": 1493360,
+   "sourceSha256": "2d8751fa2aeac357a6c00798ed2622dca5cfcddf841d52bdcd37accdb3858595"
+  },
+  "/static/journal/52/01.lossless.webp": {
+   "key": "vision-lib/assets/2e/2edcd1a3a2c378ece23c9bc4b7ca00b95f76279cf8e48d9c4361c640e79237ae/01.lossless.webp",
+   "sha256": "2edcd1a3a2c378ece23c9bc4b7ca00b95f76279cf8e48d9c4361c640e79237ae",
+   "bytes": 217630
+  },
+  "/static/journal/52/01.png": {
+   "key": "vision-lib/assets/2e/2edcd1a3a2c378ece23c9bc4b7ca00b95f76279cf8e48d9c4361c640e79237ae/01.lossless.webp",
+   "sha256": "2edcd1a3a2c378ece23c9bc4b7ca00b95f76279cf8e48d9c4361c640e79237ae",
+   "bytes": 217630,
+   "sourceSha256": "b3fc9837bf37c0e2bca4a5a6f066c712542ffed1e29626b983824341d7ee4e0e"
+  },
+  "/static/journal/52/02.lossless.webp": {
+   "key": "vision-lib/assets/9a/9a2de5517b6f497884b648878788c90e56892096aa1b3b710b4bdfcad2896261/02.lossless.webp",
+   "sha256": "9a2de5517b6f497884b648878788c90e56892096aa1b3b710b4bdfcad2896261",
+   "bytes": 317056
+  },
+  "/static/journal/52/02.png": {
+   "key": "vision-lib/assets/9a/9a2de5517b6f497884b648878788c90e56892096aa1b3b710b4bdfcad2896261/02.lossless.webp",
+   "sha256": "9a2de5517b6f497884b648878788c90e56892096aa1b3b710b4bdfcad2896261",
+   "bytes": 317056,
+   "sourceSha256": "fb8096cb68da9190cdfc380a273e1ae30afb71468d2eeafab832b7ea50d761e2"
+  },
+  "/static/journal/52/03.lossless.webp": {
+   "key": "vision-lib/assets/2e/2ecc5bccb65691c4094958b42382c537d5629b52f536f5e4297576ed20126ecf/03.lossless.webp",
+   "sha256": "2ecc5bccb65691c4094958b42382c537d5629b52f536f5e4297576ed20126ecf",
+   "bytes": 173074
+  },
+  "/static/journal/52/03.png": {
+   "key": "vision-lib/assets/2e/2ecc5bccb65691c4094958b42382c537d5629b52f536f5e4297576ed20126ecf/03.lossless.webp",
+   "sha256": "2ecc5bccb65691c4094958b42382c537d5629b52f536f5e4297576ed20126ecf",
+   "bytes": 173074,
+   "sourceSha256": "6f8bfdea95f5aae7feb9259f032718d420ccbbcce281a1f8445f2f0234460124"
+  },
+  "/static/journal/52/04.lossless.webp": {
+   "key": "vision-lib/assets/49/495ff2dee2549de610b9ff1246c4adf4f41715959a7cbc20a4a72b346049d369/04.lossless.webp",
+   "sha256": "495ff2dee2549de610b9ff1246c4adf4f41715959a7cbc20a4a72b346049d369",
+   "bytes": 36690
+  },
+  "/static/journal/52/04.png": {
+   "key": "vision-lib/assets/49/495ff2dee2549de610b9ff1246c4adf4f41715959a7cbc20a4a72b346049d369/04.lossless.webp",
+   "sha256": "495ff2dee2549de610b9ff1246c4adf4f41715959a7cbc20a4a72b346049d369",
+   "bytes": 36690,
+   "sourceSha256": "98e6da61f34c9f64802afd7ac781118a807fa54e3322b4eb095dce869b9fe446"
+  },
+  "/static/journal/52/05.lossless.webp": {
+   "key": "vision-lib/assets/39/39db0b99093747dea66c6d4d164a865c05064c926c8d4ebdee705e95be3b8408/05.lossless.webp",
+   "sha256": "39db0b99093747dea66c6d4d164a865c05064c926c8d4ebdee705e95be3b8408",
+   "bytes": 25060
+  },
+  "/static/journal/52/05.png": {
+   "key": "vision-lib/assets/39/39db0b99093747dea66c6d4d164a865c05064c926c8d4ebdee705e95be3b8408/05.lossless.webp",
+   "sha256": "39db0b99093747dea66c6d4d164a865c05064c926c8d4ebdee705e95be3b8408",
+   "bytes": 25060,
+   "sourceSha256": "e321841bf6bd73832229e94e2701b32952ebb0fd44ad7233bc2bce4184784386"
+  },
+  "/static/journal/52/06.lossless.webp": {
+   "key": "vision-lib/assets/70/70e385962601ed682a85b33f4aade51776f4cb6da27c3adab073208fb083cff3/06.lossless.webp",
+   "sha256": "70e385962601ed682a85b33f4aade51776f4cb6da27c3adab073208fb083cff3",
+   "bytes": 85620
+  },
+  "/static/journal/52/06.png": {
+   "key": "vision-lib/assets/70/70e385962601ed682a85b33f4aade51776f4cb6da27c3adab073208fb083cff3/06.lossless.webp",
+   "sha256": "70e385962601ed682a85b33f4aade51776f4cb6da27c3adab073208fb083cff3",
+   "bytes": 85620,
+   "sourceSha256": "2609fb964a24a83317e2156501d7619d35ca069df102484bb35d0c76fcac2995"
+  },
+  "/static/journal/52/07.jpg": {
+   "key": "vision-lib/assets/e0/e01dc9c767f71bd54e12d7ef8c44abcf89f6fac37fc7f8196f487dc90f9efbe5/07.jpg",
+   "sha256": "e01dc9c767f71bd54e12d7ef8c44abcf89f6fac37fc7f8196f487dc90f9efbe5",
+   "bytes": 273914,
+   "sourceSha256": "e01dc9c767f71bd54e12d7ef8c44abcf89f6fac37fc7f8196f487dc90f9efbe5"
+  },
+  "/static/journal/52/cover.webp": {
+   "key": "vision-lib/assets/e0/e05031aa72bbb37a67dfc34171b3904b39d338c2b6171959f214201bc6b1a23f/cover.webp",
+   "sha256": "e05031aa72bbb37a67dfc34171b3904b39d338c2b6171959f214201bc6b1a23f",
+   "bytes": 29618,
+   "sourceSha256": "e05031aa72bbb37a67dfc34171b3904b39d338c2b6171959f214201bc6b1a23f"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/contact_sheets/07_masters_of_the_air_titles_selected_keyframes.webp": {
+   "key": "vision-lib/assets/13/132105e6b72153c2eb21c6fe2db42020d2b0d0ddd19f2c734399a0c58d177b2b/07_masters_of_the_air_titles_selected_keyframes.webp",
+   "sha256": "132105e6b72153c2eb21c6fe2db42020d2b0d0ddd19f2c734399a0c58d177b2b",
+   "bytes": 323662
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/contact_sheets/07_masters_of_the_air_titles_selected_keyframes.jpg": {
+   "key": "vision-lib/assets/13/132105e6b72153c2eb21c6fe2db42020d2b0d0ddd19f2c734399a0c58d177b2b/07_masters_of_the_air_titles_selected_keyframes.webp",
+   "sha256": "132105e6b72153c2eb21c6fe2db42020d2b0d0ddd19f2c734399a0c58d177b2b",
+   "bytes": 323662,
+   "sourceSha256": "3a13ac90516cb3e35d508ff0fd99318e3301e54832397fdf96e0ed7adf98be12"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_001_00-00-00.550.webp": {
+   "key": "vision-lib/assets/77/77ccca85d391e5b0d4506026568cff5f2a7dae0650b1c6b4879f0d2feddfd646/shot_001_00-00-00.550.webp",
+   "sha256": "77ccca85d391e5b0d4506026568cff5f2a7dae0650b1c6b4879f0d2feddfd646",
+   "bytes": 10968
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_001_00-00-00.550.jpg": {
+   "key": "vision-lib/assets/77/77ccca85d391e5b0d4506026568cff5f2a7dae0650b1c6b4879f0d2feddfd646/shot_001_00-00-00.550.webp",
+   "sha256": "77ccca85d391e5b0d4506026568cff5f2a7dae0650b1c6b4879f0d2feddfd646",
+   "bytes": 10968,
+   "sourceSha256": "c2ba09f5a7b2d832a4752f552c298c5abff9c67d93eea0c9a51c60758a8afc3f"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_002_00-00-06.473.webp": {
+   "key": "vision-lib/assets/d8/d89cc89357294448b7dcc46bb1990c2d517337e75ec5eb60f539739a39570b1e/shot_002_00-00-06.473.webp",
+   "sha256": "d89cc89357294448b7dcc46bb1990c2d517337e75ec5eb60f539739a39570b1e",
+   "bytes": 39588
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_002_00-00-06.473.jpg": {
+   "key": "vision-lib/assets/d8/d89cc89357294448b7dcc46bb1990c2d517337e75ec5eb60f539739a39570b1e/shot_002_00-00-06.473.webp",
+   "sha256": "d89cc89357294448b7dcc46bb1990c2d517337e75ec5eb60f539739a39570b1e",
+   "bytes": 39588,
+   "sourceSha256": "480c7ca839317d3acacc664ac4a5bda8f42a46824c6671019fd99f69109308e4"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_003_00-00-21.863.webp": {
+   "key": "vision-lib/assets/53/5339580d622d01e2c9c4344d0c970a0264e3cbc292a6ed9b7e44f4507ca020ba/shot_003_00-00-21.863.webp",
+   "sha256": "5339580d622d01e2c9c4344d0c970a0264e3cbc292a6ed9b7e44f4507ca020ba",
+   "bytes": 55542
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_003_00-00-21.863.jpg": {
+   "key": "vision-lib/assets/53/5339580d622d01e2c9c4344d0c970a0264e3cbc292a6ed9b7e44f4507ca020ba/shot_003_00-00-21.863.webp",
+   "sha256": "5339580d622d01e2c9c4344d0c970a0264e3cbc292a6ed9b7e44f4507ca020ba",
+   "bytes": 55542,
+   "sourceSha256": "8fce8d8609658aa6b9dac4d11e12977e7b597fbcda44b97af8a587f4711d754e"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_004_00-00-23.949.webp": {
+   "key": "vision-lib/assets/b0/b060cecc446298d5f06c852ee8a60ce3dc778b91b9a6a7e75d311f3c361205d2/shot_004_00-00-23.949.webp",
+   "sha256": "b060cecc446298d5f06c852ee8a60ce3dc778b91b9a6a7e75d311f3c361205d2",
+   "bytes": 106870
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_004_00-00-23.949.jpg": {
+   "key": "vision-lib/assets/b0/b060cecc446298d5f06c852ee8a60ce3dc778b91b9a6a7e75d311f3c361205d2/shot_004_00-00-23.949.webp",
+   "sha256": "b060cecc446298d5f06c852ee8a60ce3dc778b91b9a6a7e75d311f3c361205d2",
+   "bytes": 106870,
+   "sourceSha256": "42e7d995aa3e520137503e60ea492775da619e48634cf42e37ee69962e1d5190"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_005_00-00-27.410.webp": {
+   "key": "vision-lib/assets/10/101d5d1171f9c8087d51fc7f586eb679ab8a5e40a5238c61be3f5a7211cf0269/shot_005_00-00-27.410.webp",
+   "sha256": "101d5d1171f9c8087d51fc7f586eb679ab8a5e40a5238c61be3f5a7211cf0269",
+   "bytes": 41282
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_005_00-00-27.410.jpg": {
+   "key": "vision-lib/assets/10/101d5d1171f9c8087d51fc7f586eb679ab8a5e40a5238c61be3f5a7211cf0269/shot_005_00-00-27.410.webp",
+   "sha256": "101d5d1171f9c8087d51fc7f586eb679ab8a5e40a5238c61be3f5a7211cf0269",
+   "bytes": 41282,
+   "sourceSha256": "725fdb751649695c0d77bc1e9c54c6c04f21e0511433c5422a25da83202464a7"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_006_00-00-38.213.webp": {
+   "key": "vision-lib/assets/02/026f1188405ed412a48c8885c2dc97e71c7869a4a10bc2edf211ff6bfa53b30c/shot_006_00-00-38.213.webp",
+   "sha256": "026f1188405ed412a48c8885c2dc97e71c7869a4a10bc2edf211ff6bfa53b30c",
+   "bytes": 29978
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_006_00-00-38.213.jpg": {
+   "key": "vision-lib/assets/02/026f1188405ed412a48c8885c2dc97e71c7869a4a10bc2edf211ff6bfa53b30c/shot_006_00-00-38.213.webp",
+   "sha256": "026f1188405ed412a48c8885c2dc97e71c7869a4a10bc2edf211ff6bfa53b30c",
+   "bytes": 29978,
+   "sourceSha256": "dd9304b35183198214a01942b24caa775e8ca0b619cf99461b781eaf51f3e615"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_007_00-00-44.719.webp": {
+   "key": "vision-lib/assets/6b/6b88c3bf3e89ed0d6e593913380b5d5ea70dec239d32762b2f4c456b5b3a0e3d/shot_007_00-00-44.719.webp",
+   "sha256": "6b88c3bf3e89ed0d6e593913380b5d5ea70dec239d32762b2f4c456b5b3a0e3d",
+   "bytes": 32348
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_007_00-00-44.719.jpg": {
+   "key": "vision-lib/assets/6b/6b88c3bf3e89ed0d6e593913380b5d5ea70dec239d32762b2f4c456b5b3a0e3d/shot_007_00-00-44.719.webp",
+   "sha256": "6b88c3bf3e89ed0d6e593913380b5d5ea70dec239d32762b2f4c456b5b3a0e3d",
+   "bytes": 32348,
+   "sourceSha256": "25f7cfa6606504f3c9d0792bc98eba9351da067db79f681e48dff3e4f02e4d62"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_008_00-00-47.722.webp": {
+   "key": "vision-lib/assets/f7/f756ab236b5e194781c57c30430a3e40cc0ceee6dc36d3b737ee788cee7725cd/shot_008_00-00-47.722.webp",
+   "sha256": "f756ab236b5e194781c57c30430a3e40cc0ceee6dc36d3b737ee788cee7725cd",
+   "bytes": 50502
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_008_00-00-47.722.jpg": {
+   "key": "vision-lib/assets/f7/f756ab236b5e194781c57c30430a3e40cc0ceee6dc36d3b737ee788cee7725cd/shot_008_00-00-47.722.webp",
+   "sha256": "f756ab236b5e194781c57c30430a3e40cc0ceee6dc36d3b737ee788cee7725cd",
+   "bytes": 50502,
+   "sourceSha256": "73384d15cdd10c02d6f46f42f09d5384fbe7410ce035aace0e1973e9b9230475"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_009_00-00-49.474.webp": {
+   "key": "vision-lib/assets/7a/7a822630c660a4f2e22f7d40b6f27653d2dba47c09e436aed6bbe260afd108df/shot_009_00-00-49.474.webp",
+   "sha256": "7a822630c660a4f2e22f7d40b6f27653d2dba47c09e436aed6bbe260afd108df",
+   "bytes": 61378
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_009_00-00-49.474.jpg": {
+   "key": "vision-lib/assets/7a/7a822630c660a4f2e22f7d40b6f27653d2dba47c09e436aed6bbe260afd108df/shot_009_00-00-49.474.webp",
+   "sha256": "7a822630c660a4f2e22f7d40b6f27653d2dba47c09e436aed6bbe260afd108df",
+   "bytes": 61378,
+   "sourceSha256": "0a8bc53c86e665314da14b010b3cc74769a0c15842fb45f0a059ba5534b2911c"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_010_00-00-51.120.webp": {
+   "key": "vision-lib/assets/bf/bf0d36557ccc0ad6ce64e01147dd30c9eca6da3bf44afe2c954b310f6cc3a741/shot_010_00-00-51.120.webp",
+   "sha256": "bf0d36557ccc0ad6ce64e01147dd30c9eca6da3bf44afe2c954b310f6cc3a741",
+   "bytes": 104142
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_010_00-00-51.120.jpg": {
+   "key": "vision-lib/assets/bf/bf0d36557ccc0ad6ce64e01147dd30c9eca6da3bf44afe2c954b310f6cc3a741/shot_010_00-00-51.120.webp",
+   "sha256": "bf0d36557ccc0ad6ce64e01147dd30c9eca6da3bf44afe2c954b310f6cc3a741",
+   "bytes": 104142,
+   "sourceSha256": "eb7ebe57ee0dfacdc19f5c9db1dd7aa40fae47ab6ad8b4872c2a073d6fd5cd60"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_011_00-00-52.383.webp": {
+   "key": "vision-lib/assets/f2/f295fb2b0580bcdea68c98605b9a51c90838d11b76319eac09d968acc71d0aac/shot_011_00-00-52.383.webp",
+   "sha256": "f295fb2b0580bcdea68c98605b9a51c90838d11b76319eac09d968acc71d0aac",
+   "bytes": 82202
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_011_00-00-52.383.jpg": {
+   "key": "vision-lib/assets/f2/f295fb2b0580bcdea68c98605b9a51c90838d11b76319eac09d968acc71d0aac/shot_011_00-00-52.383.webp",
+   "sha256": "f295fb2b0580bcdea68c98605b9a51c90838d11b76319eac09d968acc71d0aac",
+   "bytes": 82202,
+   "sourceSha256": "d029a7f8dfc9ec42affeddebd77c1423d10238ae50e757867d09784a47d70645"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_012_00-00-53.753.webp": {
+   "key": "vision-lib/assets/1e/1e53da69bedc8da6b10ae7c3e148650305676c06f47e0cbf4c7785b976aad4d7/shot_012_00-00-53.753.webp",
+   "sha256": "1e53da69bedc8da6b10ae7c3e148650305676c06f47e0cbf4c7785b976aad4d7",
+   "bytes": 48556
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_012_00-00-53.753.jpg": {
+   "key": "vision-lib/assets/1e/1e53da69bedc8da6b10ae7c3e148650305676c06f47e0cbf4c7785b976aad4d7/shot_012_00-00-53.753.webp",
+   "sha256": "1e53da69bedc8da6b10ae7c3e148650305676c06f47e0cbf4c7785b976aad4d7",
+   "bytes": 48556,
+   "sourceSha256": "cf40c5c94c8a1b80cf589f40b09f1958716a3fa7567d2d3f4ad9e0c4f2ae9135"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_013_00-00-55.105.webp": {
+   "key": "vision-lib/assets/a9/a96b3e3b733dfd6cd5732d4ae92ffac8a3b2eac006e215ac2fbad9218dcc35f9/shot_013_00-00-55.105.webp",
+   "sha256": "a96b3e3b733dfd6cd5732d4ae92ffac8a3b2eac006e215ac2fbad9218dcc35f9",
+   "bytes": 32564
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_013_00-00-55.105.jpg": {
+   "key": "vision-lib/assets/a9/a96b3e3b733dfd6cd5732d4ae92ffac8a3b2eac006e215ac2fbad9218dcc35f9/shot_013_00-00-55.105.webp",
+   "sha256": "a96b3e3b733dfd6cd5732d4ae92ffac8a3b2eac006e215ac2fbad9218dcc35f9",
+   "bytes": 32564,
+   "sourceSha256": "9f9f978f04a173a64097b8bb63b757fb8a09705f56d58ab7ee24b7cf7a630554"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_014_00-01-00.527.webp": {
+   "key": "vision-lib/assets/40/40191d108b96783061fed6d60489f9e289db7b72196c9e35e283c9d0357d43ed/shot_014_00-01-00.527.webp",
+   "sha256": "40191d108b96783061fed6d60489f9e289db7b72196c9e35e283c9d0357d43ed",
+   "bytes": 43972
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_014_00-01-00.527.jpg": {
+   "key": "vision-lib/assets/40/40191d108b96783061fed6d60489f9e289db7b72196c9e35e283c9d0357d43ed/shot_014_00-01-00.527.webp",
+   "sha256": "40191d108b96783061fed6d60489f9e289db7b72196c9e35e283c9d0357d43ed",
+   "bytes": 43972,
+   "sourceSha256": "ea6aaba83d0575e20b4da86b5b38227f74295a11cda9634f51d03c95b14a469c"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_015_00-01-15.132.webp": {
+   "key": "vision-lib/assets/d4/d4af165ab875b262c6a98247c721a3321ffd64a51d98ce9c5216d7703e3075b1/shot_015_00-01-15.132.webp",
+   "sha256": "d4af165ab875b262c6a98247c721a3321ffd64a51d98ce9c5216d7703e3075b1",
+   "bytes": 56254
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_015_00-01-15.132.jpg": {
+   "key": "vision-lib/assets/d4/d4af165ab875b262c6a98247c721a3321ffd64a51d98ce9c5216d7703e3075b1/shot_015_00-01-15.132.webp",
+   "sha256": "d4af165ab875b262c6a98247c721a3321ffd64a51d98ce9c5216d7703e3075b1",
+   "bytes": 56254,
+   "sourceSha256": "5762f7180d8088f3ff75364443e695f8461ff6344f61ac5f14ea7bdaa257ca3b"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_016_00-01-16.251.webp": {
+   "key": "vision-lib/assets/cb/cb7e620d530099a7b567db816c18af5f1cb97b0288fb6ecb19c750cbc811a2ed/shot_016_00-01-16.251.webp",
+   "sha256": "cb7e620d530099a7b567db816c18af5f1cb97b0288fb6ecb19c750cbc811a2ed",
+   "bytes": 58764
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_016_00-01-16.251.jpg": {
+   "key": "vision-lib/assets/cb/cb7e620d530099a7b567db816c18af5f1cb97b0288fb6ecb19c750cbc811a2ed/shot_016_00-01-16.251.webp",
+   "sha256": "cb7e620d530099a7b567db816c18af5f1cb97b0288fb6ecb19c750cbc811a2ed",
+   "bytes": 58764,
+   "sourceSha256": "1829c553b8aeeb76401b4fbc76fdaa325819e0b1b100b97cfa25860d0c72f848"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_017_00-01-18.712.webp": {
+   "key": "vision-lib/assets/a1/a10b22fc0e21e913c156c8d002dd2e4d559b3c605450bec33f158e5dd1dbecfe/shot_017_00-01-18.712.webp",
+   "sha256": "a10b22fc0e21e913c156c8d002dd2e4d559b3c605450bec33f158e5dd1dbecfe",
+   "bytes": 78618
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_017_00-01-18.712.jpg": {
+   "key": "vision-lib/assets/a1/a10b22fc0e21e913c156c8d002dd2e4d559b3c605450bec33f158e5dd1dbecfe/shot_017_00-01-18.712.webp",
+   "sha256": "a10b22fc0e21e913c156c8d002dd2e4d559b3c605450bec33f158e5dd1dbecfe",
+   "bytes": 78618,
+   "sourceSha256": "8d1bcd28b69e354db74bfc753bb3ee345cc52efb8f6de557905ec5164cd7fcfa"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_018_00-01-20.310.webp": {
+   "key": "vision-lib/assets/65/6502997ae62e058d65ed0b5a49f997964495f18d90d3b5a91da6de7d4b8405b9/shot_018_00-01-20.310.webp",
+   "sha256": "6502997ae62e058d65ed0b5a49f997964495f18d90d3b5a91da6de7d4b8405b9",
+   "bytes": 103904
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_018_00-01-20.310.jpg": {
+   "key": "vision-lib/assets/65/6502997ae62e058d65ed0b5a49f997964495f18d90d3b5a91da6de7d4b8405b9/shot_018_00-01-20.310.webp",
+   "sha256": "6502997ae62e058d65ed0b5a49f997964495f18d90d3b5a91da6de7d4b8405b9",
+   "bytes": 103904,
+   "sourceSha256": "e1878824ae06ec7bfc2f772e90798ca7c0049c7a25032e0208fc7ffc3ee576c9"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_019_00-01-21.194.webp": {
+   "key": "vision-lib/assets/33/338dcd2d043ffc37b5feddb767e74dad7d6212770a3853e865d1cbacb6dde8ff/shot_019_00-01-21.194.webp",
+   "sha256": "338dcd2d043ffc37b5feddb767e74dad7d6212770a3853e865d1cbacb6dde8ff",
+   "bytes": 79438
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_019_00-01-21.194.jpg": {
+   "key": "vision-lib/assets/33/338dcd2d043ffc37b5feddb767e74dad7d6212770a3853e865d1cbacb6dde8ff/shot_019_00-01-21.194.webp",
+   "sha256": "338dcd2d043ffc37b5feddb767e74dad7d6212770a3853e865d1cbacb6dde8ff",
+   "bytes": 79438,
+   "sourceSha256": "8fff3038be3c6ebc3c1de8f2fb09b0b1ea41c7bdf5cb71bc2066d02d6c524618"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_020_00-01-22.132.webp": {
+   "key": "vision-lib/assets/70/70c59bac8c6bfe3f8ddce96aa209214e8a5e6ba12a2e66b57b0d101b5bab554b/shot_020_00-01-22.132.webp",
+   "sha256": "70c59bac8c6bfe3f8ddce96aa209214e8a5e6ba12a2e66b57b0d101b5bab554b",
+   "bytes": 74060
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_020_00-01-22.132.jpg": {
+   "key": "vision-lib/assets/70/70c59bac8c6bfe3f8ddce96aa209214e8a5e6ba12a2e66b57b0d101b5bab554b/shot_020_00-01-22.132.webp",
+   "sha256": "70c59bac8c6bfe3f8ddce96aa209214e8a5e6ba12a2e66b57b0d101b5bab554b",
+   "bytes": 74060,
+   "sourceSha256": "dc09f44edb0161fe2a88532f8c1a3d4ddbebfcdf857df1cf71f56dd9128677df"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_021_00-01-25.563.webp": {
+   "key": "vision-lib/assets/81/81283b12fe4116a2f3896da5936f7ef5234b3634da7a9436ab709ba65b216977/shot_021_00-01-25.563.webp",
+   "sha256": "81283b12fe4116a2f3896da5936f7ef5234b3634da7a9436ab709ba65b216977",
+   "bytes": 108254
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_021_00-01-25.563.jpg": {
+   "key": "vision-lib/assets/81/81283b12fe4116a2f3896da5936f7ef5234b3634da7a9436ab709ba65b216977/shot_021_00-01-25.563.webp",
+   "sha256": "81283b12fe4116a2f3896da5936f7ef5234b3634da7a9436ab709ba65b216977",
+   "bytes": 108254,
+   "sourceSha256": "f9dff919155fef9b9cd39e9ab8ba9d0d10aaa664a7f81cf8f128826bc3869833"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_022_00-01-26.553.webp": {
+   "key": "vision-lib/assets/8b/8b0f027e45e7de34afebf901d42c755205c9f891277674418ea64cbb3605332f/shot_022_00-01-26.553.webp",
+   "sha256": "8b0f027e45e7de34afebf901d42c755205c9f891277674418ea64cbb3605332f",
+   "bytes": 83068
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_022_00-01-26.553.jpg": {
+   "key": "vision-lib/assets/8b/8b0f027e45e7de34afebf901d42c755205c9f891277674418ea64cbb3605332f/shot_022_00-01-26.553.webp",
+   "sha256": "8b0f027e45e7de34afebf901d42c755205c9f891277674418ea64cbb3605332f",
+   "bytes": 83068,
+   "sourceSha256": "7b20ad47acc7d1003a39f1829b420bacad7a776b77e198ae21fa99b0a6a17366"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_023_00-01-37.250.webp": {
+   "key": "vision-lib/assets/4d/4dd86238fadad5f6f589c09bd3f4dff9408524f231e000c68b10905d7f676898/shot_023_00-01-37.250.webp",
+   "sha256": "4dd86238fadad5f6f589c09bd3f4dff9408524f231e000c68b10905d7f676898",
+   "bytes": 26780
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_023_00-01-37.250.jpg": {
+   "key": "vision-lib/assets/4d/4dd86238fadad5f6f589c09bd3f4dff9408524f231e000c68b10905d7f676898/shot_023_00-01-37.250.webp",
+   "sha256": "4dd86238fadad5f6f589c09bd3f4dff9408524f231e000c68b10905d7f676898",
+   "bytes": 26780,
+   "sourceSha256": "7ff95f5157cc365ba14f43a949ae76ec2742d8ac2ec069601142d9469d460337"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_024_00-01-37.716.webp": {
+   "key": "vision-lib/assets/c4/c4416e005380400b5257313dc35b3cd26a47a36ba32868af401e37b1015fa2bd/shot_024_00-01-37.716.webp",
+   "sha256": "c4416e005380400b5257313dc35b3cd26a47a36ba32868af401e37b1015fa2bd",
+   "bytes": 78376
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_024_00-01-37.716.jpg": {
+   "key": "vision-lib/assets/c4/c4416e005380400b5257313dc35b3cd26a47a36ba32868af401e37b1015fa2bd/shot_024_00-01-37.716.webp",
+   "sha256": "c4416e005380400b5257313dc35b3cd26a47a36ba32868af401e37b1015fa2bd",
+   "bytes": 78376,
+   "sourceSha256": "43506131955a74d9a1969062531a54d4a08a15a73d04b01bcff83ddc7edcba2f"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_025_00-01-38.689.webp": {
+   "key": "vision-lib/assets/bc/bcb90b702e79107da3088f6acb9a8b2d9b60ce2e56ba674f29a28e22da702096/shot_025_00-01-38.689.webp",
+   "sha256": "bcb90b702e79107da3088f6acb9a8b2d9b60ce2e56ba674f29a28e22da702096",
+   "bytes": 70666
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_025_00-01-38.689.jpg": {
+   "key": "vision-lib/assets/bc/bcb90b702e79107da3088f6acb9a8b2d9b60ce2e56ba674f29a28e22da702096/shot_025_00-01-38.689.webp",
+   "sha256": "bcb90b702e79107da3088f6acb9a8b2d9b60ce2e56ba674f29a28e22da702096",
+   "bytes": 70666,
+   "sourceSha256": "ca34995922bde6ef74b5b5c14e9d8c6a300526c7868de3d5afcd437630650e08"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_026_00-01-40.066.webp": {
+   "key": "vision-lib/assets/0d/0dcf9eb3e9a53569b285a3279b26c410c092fa49fc93fc1b698011a9d3d0b693/shot_026_00-01-40.066.webp",
+   "sha256": "0dcf9eb3e9a53569b285a3279b26c410c092fa49fc93fc1b698011a9d3d0b693",
+   "bytes": 72448
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_026_00-01-40.066.jpg": {
+   "key": "vision-lib/assets/0d/0dcf9eb3e9a53569b285a3279b26c410c092fa49fc93fc1b698011a9d3d0b693/shot_026_00-01-40.066.webp",
+   "sha256": "0dcf9eb3e9a53569b285a3279b26c410c092fa49fc93fc1b698011a9d3d0b693",
+   "bytes": 72448,
+   "sourceSha256": "c9847364267334c077cb089f018abe9c84396a1d04c376baa1c7bf9430d27d22"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_027_00-01-49.784.webp": {
+   "key": "vision-lib/assets/c3/c3000db0e82584c38158ceac3b0a1e84f53a8ab82aa2a97a78b69d36ec483e0c/shot_027_00-01-49.784.webp",
+   "sha256": "c3000db0e82584c38158ceac3b0a1e84f53a8ab82aa2a97a78b69d36ec483e0c",
+   "bytes": 40444
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_027_00-01-49.784.jpg": {
+   "key": "vision-lib/assets/c3/c3000db0e82584c38158ceac3b0a1e84f53a8ab82aa2a97a78b69d36ec483e0c/shot_027_00-01-49.784.webp",
+   "sha256": "c3000db0e82584c38158ceac3b0a1e84f53a8ab82aa2a97a78b69d36ec483e0c",
+   "bytes": 40444,
+   "sourceSha256": "c06dc30d6643fd7014afd47d17fcc359175b49c7c03723e550622d4486884944"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_028_00-01-51.453.webp": {
+   "key": "vision-lib/assets/fc/fc7ef6e7809d62006ee15442d4a0c93426ed11430da1714819dac4bc6f9ba2ee/shot_028_00-01-51.453.webp",
+   "sha256": "fc7ef6e7809d62006ee15442d4a0c93426ed11430da1714819dac4bc6f9ba2ee",
+   "bytes": 43664
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_028_00-01-51.453.jpg": {
+   "key": "vision-lib/assets/fc/fc7ef6e7809d62006ee15442d4a0c93426ed11430da1714819dac4bc6f9ba2ee/shot_028_00-01-51.453.webp",
+   "sha256": "fc7ef6e7809d62006ee15442d4a0c93426ed11430da1714819dac4bc6f9ba2ee",
+   "bytes": 43664,
+   "sourceSha256": "6151e90f15786101a4e65729938170039658590ea54b79ebb92ffb5f2d4e4108"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_029_00-01-56.625.webp": {
+   "key": "vision-lib/assets/c6/c67ac93ea7c3cbbc9d4b9bc4f35f2f23576e5741bce896a8ed1b5252b1d58fad/shot_029_00-01-56.625.webp",
+   "sha256": "c67ac93ea7c3cbbc9d4b9bc4f35f2f23576e5741bce896a8ed1b5252b1d58fad",
+   "bytes": 64382
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_029_00-01-56.625.jpg": {
+   "key": "vision-lib/assets/c6/c67ac93ea7c3cbbc9d4b9bc4f35f2f23576e5741bce896a8ed1b5252b1d58fad/shot_029_00-01-56.625.webp",
+   "sha256": "c67ac93ea7c3cbbc9d4b9bc4f35f2f23576e5741bce896a8ed1b5252b1d58fad",
+   "bytes": 64382,
+   "sourceSha256": "e2d66f72f86e769b9740c8b8277e2ae12511f5486ef0249e5347cd288aa835a2"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_030_00-02-03.340.webp": {
+   "key": "vision-lib/assets/ac/ac8b407f329ad012f3fff11b63e13797d3b41e3e763553d37b2599de29d91154/shot_030_00-02-03.340.webp",
+   "sha256": "ac8b407f329ad012f3fff11b63e13797d3b41e3e763553d37b2599de29d91154",
+   "bytes": 84268
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_030_00-02-03.340.jpg": {
+   "key": "vision-lib/assets/ac/ac8b407f329ad012f3fff11b63e13797d3b41e3e763553d37b2599de29d91154/shot_030_00-02-03.340.webp",
+   "sha256": "ac8b407f329ad012f3fff11b63e13797d3b41e3e763553d37b2599de29d91154",
+   "bytes": 84268,
+   "sourceSha256": "13b1817ea5f3314f468582bb805aee974ea5c487b5866d575d438b74a69634eb"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_031_00-02-09.638.webp": {
+   "key": "vision-lib/assets/e4/e4d381b6fe3ec2597810e888e78dc02925829b29dbf59cb1a9a8c6165232a161/shot_031_00-02-09.638.webp",
+   "sha256": "e4d381b6fe3ec2597810e888e78dc02925829b29dbf59cb1a9a8c6165232a161",
+   "bytes": 30634
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_031_00-02-09.638.jpg": {
+   "key": "vision-lib/assets/e4/e4d381b6fe3ec2597810e888e78dc02925829b29dbf59cb1a9a8c6165232a161/shot_031_00-02-09.638.webp",
+   "sha256": "e4d381b6fe3ec2597810e888e78dc02925829b29dbf59cb1a9a8c6165232a161",
+   "bytes": 30634,
+   "sourceSha256": "4eadbf4fcb19eed3e1bf6809c30adf5afbe0edc644f84db8a3c721c320898d1b"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_032_00-02-16.937.webp": {
+   "key": "vision-lib/assets/bf/bf0974dcec5f5c75200e5b461a94d445d416130b23fade1cd98f0841393a341b/shot_032_00-02-16.937.webp",
+   "sha256": "bf0974dcec5f5c75200e5b461a94d445d416130b23fade1cd98f0841393a341b",
+   "bytes": 80696
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/frames/shot_032_00-02-16.937.jpg": {
+   "key": "vision-lib/assets/bf/bf0974dcec5f5c75200e5b461a94d445d416130b23fade1cd98f0841393a341b/shot_032_00-02-16.937.webp",
+   "sha256": "bf0974dcec5f5c75200e5b461a94d445d416130b23fade1cd98f0841393a341b",
+   "bytes": 80696,
+   "sourceSha256": "991d2bf7d9a9714012dc9cc184f867de20430cdbb17ba70cc9f8f9498ea0b66d"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K01_00-01-000.webp": {
+   "key": "vision-lib/assets/de/dec11d23230dd12e2db440589a194e9050fa986ff533dea5c125d8821e0bc71d/K01_00-01-000.webp",
+   "sha256": "dec11d23230dd12e2db440589a194e9050fa986ff533dea5c125d8821e0bc71d",
+   "bytes": 16498
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K01_00-01-000.jpg": {
+   "key": "vision-lib/assets/de/dec11d23230dd12e2db440589a194e9050fa986ff533dea5c125d8821e0bc71d/K01_00-01-000.webp",
+   "sha256": "dec11d23230dd12e2db440589a194e9050fa986ff533dea5c125d8821e0bc71d",
+   "bytes": 16498,
+   "sourceSha256": "0dad4c4b567583aa1bdffb745fc9ca37de5117ee5c63cf30f487dfdce09488e2"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K02_00-07-000.webp": {
+   "key": "vision-lib/assets/e2/e2bbb72abeea442ba189053912062cf1bb4dc6be415fbd00bea9aa5256be76a4/K02_00-07-000.webp",
+   "sha256": "e2bbb72abeea442ba189053912062cf1bb4dc6be415fbd00bea9aa5256be76a4",
+   "bytes": 42070
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K02_00-07-000.jpg": {
+   "key": "vision-lib/assets/e2/e2bbb72abeea442ba189053912062cf1bb4dc6be415fbd00bea9aa5256be76a4/K02_00-07-000.webp",
+   "sha256": "e2bbb72abeea442ba189053912062cf1bb4dc6be415fbd00bea9aa5256be76a4",
+   "bytes": 42070,
+   "sourceSha256": "95617c3e81648bed5138471d7c05e8901b693476b436a9b34f448291285efd94"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K03_00-15-000.webp": {
+   "key": "vision-lib/assets/cd/cd967d208f910fb3fa71eead458367173f7e60fe45594dfed6aab6a19452770e/K03_00-15-000.webp",
+   "sha256": "cd967d208f910fb3fa71eead458367173f7e60fe45594dfed6aab6a19452770e",
+   "bytes": 66092
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K03_00-15-000.jpg": {
+   "key": "vision-lib/assets/cd/cd967d208f910fb3fa71eead458367173f7e60fe45594dfed6aab6a19452770e/K03_00-15-000.webp",
+   "sha256": "cd967d208f910fb3fa71eead458367173f7e60fe45594dfed6aab6a19452770e",
+   "bytes": 66092,
+   "sourceSha256": "76cab10bca0c5fa2050976b81a7c4daab0d003728757ef68d72fee6e2536699b"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K04_00-23-000.webp": {
+   "key": "vision-lib/assets/dd/dd2b2954b14d249d79d6f1ae587858135112e84569246102504bacb41204fed3/K04_00-23-000.webp",
+   "sha256": "dd2b2954b14d249d79d6f1ae587858135112e84569246102504bacb41204fed3",
+   "bytes": 61550
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K04_00-23-000.jpg": {
+   "key": "vision-lib/assets/dd/dd2b2954b14d249d79d6f1ae587858135112e84569246102504bacb41204fed3/K04_00-23-000.webp",
+   "sha256": "dd2b2954b14d249d79d6f1ae587858135112e84569246102504bacb41204fed3",
+   "bytes": 61550,
+   "sourceSha256": "9c5dfc02bf0dd09e64ea0a0ca20959c999a0efc6acdbf41d0f6b559021153431"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K05_00-31-000.webp": {
+   "key": "vision-lib/assets/b4/b47e0929f0950949b23d63b64a48e2381fafdc273fa421794f88eec61a918d86/K05_00-31-000.webp",
+   "sha256": "b47e0929f0950949b23d63b64a48e2381fafdc273fa421794f88eec61a918d86",
+   "bytes": 88784
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K05_00-31-000.jpg": {
+   "key": "vision-lib/assets/b4/b47e0929f0950949b23d63b64a48e2381fafdc273fa421794f88eec61a918d86/K05_00-31-000.webp",
+   "sha256": "b47e0929f0950949b23d63b64a48e2381fafdc273fa421794f88eec61a918d86",
+   "bytes": 88784,
+   "sourceSha256": "8681d179dd57e151b2136bee07e3485d63f03d5d2ac1374020bfbaae591b8e2d"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K06_00-39-000.webp": {
+   "key": "vision-lib/assets/be/bed77264c84bc331c7dfa352c657de71711cefdc6c5da4f374759f410c52f512/K06_00-39-000.webp",
+   "sha256": "bed77264c84bc331c7dfa352c657de71711cefdc6c5da4f374759f410c52f512",
+   "bytes": 38342
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K06_00-39-000.jpg": {
+   "key": "vision-lib/assets/be/bed77264c84bc331c7dfa352c657de71711cefdc6c5da4f374759f410c52f512/K06_00-39-000.webp",
+   "sha256": "bed77264c84bc331c7dfa352c657de71711cefdc6c5da4f374759f410c52f512",
+   "bytes": 38342,
+   "sourceSha256": "22ee1d7f66e8e45d6c2f5bfff5ce41ef85d360bbcbf9b27c5416902171341404"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K07_00-52-000.webp": {
+   "key": "vision-lib/assets/69/6940cb42d901feb1624e47f07f4aa5013b9c759bc7ee3dc3b2cfa40f0fd0344e/K07_00-52-000.webp",
+   "sha256": "6940cb42d901feb1624e47f07f4aa5013b9c759bc7ee3dc3b2cfa40f0fd0344e",
+   "bytes": 92030
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K07_00-52-000.jpg": {
+   "key": "vision-lib/assets/69/6940cb42d901feb1624e47f07f4aa5013b9c759bc7ee3dc3b2cfa40f0fd0344e/K07_00-52-000.webp",
+   "sha256": "6940cb42d901feb1624e47f07f4aa5013b9c759bc7ee3dc3b2cfa40f0fd0344e",
+   "bytes": 92030,
+   "sourceSha256": "b331e1817e960e2e388655731f1d01a66140aed95e691818693f1b8bd72fdd96"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K08_00-54-000.webp": {
+   "key": "vision-lib/assets/e3/e3f2ffc393f272a6a70c8a5a6e99d5b2dca77892f8ecb5d36a60e3a530735eca/K08_00-54-000.webp",
+   "sha256": "e3f2ffc393f272a6a70c8a5a6e99d5b2dca77892f8ecb5d36a60e3a530735eca",
+   "bytes": 51230
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K08_00-54-000.jpg": {
+   "key": "vision-lib/assets/e3/e3f2ffc393f272a6a70c8a5a6e99d5b2dca77892f8ecb5d36a60e3a530735eca/K08_00-54-000.webp",
+   "sha256": "e3f2ffc393f272a6a70c8a5a6e99d5b2dca77892f8ecb5d36a60e3a530735eca",
+   "bytes": 51230,
+   "sourceSha256": "0d0c32ab4ed2feff14b6b083a63add8a69b2be45e8ce1c8bd98ee4a41a3da798"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K09_01-05-000.webp": {
+   "key": "vision-lib/assets/54/54d5d8fcf24f009ee36c88e72ee54e936609c523b7bf43ce2e3b1260a3548207/K09_01-05-000.webp",
+   "sha256": "54d5d8fcf24f009ee36c88e72ee54e936609c523b7bf43ce2e3b1260a3548207",
+   "bytes": 158140
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K09_01-05-000.jpg": {
+   "key": "vision-lib/assets/54/54d5d8fcf24f009ee36c88e72ee54e936609c523b7bf43ce2e3b1260a3548207/K09_01-05-000.webp",
+   "sha256": "54d5d8fcf24f009ee36c88e72ee54e936609c523b7bf43ce2e3b1260a3548207",
+   "bytes": 158140,
+   "sourceSha256": "2fe5f6ebc977394caf69303e5d9bb745fc783eba06e706912d1bdf73244dbcae"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K10_01-18-000.webp": {
+   "key": "vision-lib/assets/2b/2ba7d435d15cce31320469493aa79f289796cd808456e82f9916cee019032ff0/K10_01-18-000.webp",
+   "sha256": "2ba7d435d15cce31320469493aa79f289796cd808456e82f9916cee019032ff0",
+   "bytes": 70092
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K10_01-18-000.jpg": {
+   "key": "vision-lib/assets/2b/2ba7d435d15cce31320469493aa79f289796cd808456e82f9916cee019032ff0/K10_01-18-000.webp",
+   "sha256": "2ba7d435d15cce31320469493aa79f289796cd808456e82f9916cee019032ff0",
+   "bytes": 70092,
+   "sourceSha256": "c972e6ae51d05520a72cfcd4b06f2e99dda50d0ea618eeab853d6d25f70bd0d2"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K11_01-31-000.webp": {
+   "key": "vision-lib/assets/28/288dadf533c2ca724b0cc43a320be1f45c0783bd747471a0a8501b604dae18c8/K11_01-31-000.webp",
+   "sha256": "288dadf533c2ca724b0cc43a320be1f45c0783bd747471a0a8501b604dae18c8",
+   "bytes": 70132
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K11_01-31-000.jpg": {
+   "key": "vision-lib/assets/28/288dadf533c2ca724b0cc43a320be1f45c0783bd747471a0a8501b604dae18c8/K11_01-31-000.webp",
+   "sha256": "288dadf533c2ca724b0cc43a320be1f45c0783bd747471a0a8501b604dae18c8",
+   "bytes": 70132,
+   "sourceSha256": "8553d6b2cf5c50a359526499218903c35c4439d38eb875bd84aaedc211cc88ae"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K12_01-45-000.webp": {
+   "key": "vision-lib/assets/c8/c8b0e15332685afd2b50c4111d1187499110ffc55f37c8803b0aa48a95d4da22/K12_01-45-000.webp",
+   "sha256": "c8b0e15332685afd2b50c4111d1187499110ffc55f37c8803b0aa48a95d4da22",
+   "bytes": 151496
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K12_01-45-000.jpg": {
+   "key": "vision-lib/assets/c8/c8b0e15332685afd2b50c4111d1187499110ffc55f37c8803b0aa48a95d4da22/K12_01-45-000.webp",
+   "sha256": "c8b0e15332685afd2b50c4111d1187499110ffc55f37c8803b0aa48a95d4da22",
+   "bytes": 151496,
+   "sourceSha256": "6c0d2648cc8f55641ee1f114d1eae59b7af9d39144fe2c6aaf6230f18b0933e3"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K13_02-00-000.webp": {
+   "key": "vision-lib/assets/93/936d0729ea08521c0d9802d5b2b9a0f0e04b7b127ca7a5b8a15634f822410b82/K13_02-00-000.webp",
+   "sha256": "936d0729ea08521c0d9802d5b2b9a0f0e04b7b127ca7a5b8a15634f822410b82",
+   "bytes": 100470
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K13_02-00-000.jpg": {
+   "key": "vision-lib/assets/93/936d0729ea08521c0d9802d5b2b9a0f0e04b7b127ca7a5b8a15634f822410b82/K13_02-00-000.webp",
+   "sha256": "936d0729ea08521c0d9802d5b2b9a0f0e04b7b127ca7a5b8a15634f822410b82",
+   "bytes": 100470,
+   "sourceSha256": "8274a45aaa1989b6f4a7ad5e0d9c9f43228987d475d57dec1b5bcffd8f198570"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K14_02-13-000.webp": {
+   "key": "vision-lib/assets/87/87197ad864f5a31a6e0200ef53c73fed0227e3e95d704c77a6870c741b0517c3/K14_02-13-000.webp",
+   "sha256": "87197ad864f5a31a6e0200ef53c73fed0227e3e95d704c77a6870c741b0517c3",
+   "bytes": 105514
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K14_02-13-000.jpg": {
+   "key": "vision-lib/assets/87/87197ad864f5a31a6e0200ef53c73fed0227e3e95d704c77a6870c741b0517c3/K14_02-13-000.webp",
+   "sha256": "87197ad864f5a31a6e0200ef53c73fed0227e3e95d704c77a6870c741b0517c3",
+   "bytes": 105514,
+   "sourceSha256": "0992e050c4471588fd877796d1d721b45d7d7aac5db248f79b0d39adc35f1b40"
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K15_02-18-000.webp": {
+   "key": "vision-lib/assets/c9/c9168a8258efb23f20a0b68a1783ae0333a95e6d0874745151c6f89aebe66f4a/K15_02-18-000.webp",
+   "sha256": "c9168a8258efb23f20a0b68a1783ae0333a95e6d0874745151c6f89aebe66f4a",
+   "bytes": 90012
+  },
+  "/static/motion-log/2026-10-07-07_masters_of_the_air_titles/assets/keyframes/K15_02-18-000.jpg": {
+   "key": "vision-lib/assets/c9/c9168a8258efb23f20a0b68a1783ae0333a95e6d0874745151c6f89aebe66f4a/K15_02-18-000.webp",
+   "sha256": "c9168a8258efb23f20a0b68a1783ae0333a95e6d0874745151c6f89aebe66f4a",
+   "bytes": 90012,
+   "sourceSha256": "31594969be9d014ff793960581ff381f5202d60a6c07d712ad31752258c460b0"
   }
  }
 }

@@ -1,0 +1,57 @@
+
+<header>
+<h1>Vol.52 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-16 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Figma 这次把排队、视频参考和单文件记忆带进 Agent，部分能力还在逐步开放。Kite 的工作原型可以导出成离线 HTML 或 React，QuiverAI 则把续画图标交付成可编辑的 SVG。三项更新都能少做几轮转述，最后怎么验收仍得先讲清楚。参考视频里哪一段要保留、图标在 16 px 时要认出什么、原型关网后还能走到哪个状态，这三句话比再补一段长提示更有用。</p>
+<h2>● Figma AI</h2>
+<h3>December updates to the Figma agent</h3>
+<p class="mixed-script">Figma Agent 可以在当前任务还没结束时排入后续指令，也能拖动调整执行顺序。视频可作界面修改或 Motion 参考，记忆只在同一个设计文件里跨聊天保留。模型和工作强度选择、记忆、视频附件与评论里的 @Figma 等能力按官方论坛口径逐步开放，同组的人可能在不同时间看到。Agent 的 credits 按任务浮动，撤销改动也不会退回已用额度。</p>
+<figure><img alt="Figma 发布图中的任务示例，包括给画布标注、审阅组件与添加动效" decoding="async" height="900" loading="lazy" src="01.png" width="1600"/><figcaption>Figma 发布图中的任务示例，包括给画布标注、审阅组件与添加动效</figcaption></figure>
+<p class="mixed-script">先排可以独立验收的活，例如批量改图层名。涉及画面层级的改动，先看第一步的结果再继续排手机稿，否则后续指令会接着前一版的偏差做下去。记忆在换人接手时能带过去多少、视频参考能保留多细的节奏，还没实测，先不下结论。 Figma 更新详解<a class="source-url" href="https://www.figma.com/blog/9-figma-agent-updates/" rel="noopener noreferrer" target="_blank">https://www.figma.com/blog/9-figma-agent-updates/</a> · 官方论坛的开放范围<a class="source-url" href="https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059" rel="noopener noreferrer" target="_blank">https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059</a> · 积分规则<a class="source-url" href="https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work</a></p>
+<h2>● Products</h2>
+<h3>Working prototypes</h3>
+<p class="mixed-script">Kite 12 月 14 日的 Mac 更新可把画板旁边的流程做成能点击、有状态的原型。还在 Beta，可在 Preferences 开启。原型页面能回收到可编辑图层，导出可选 React 项目、单个 React 文件或离线 HTML。Kite 的免费层给三个文件与每周 100 次 Agent 操作，Pro 每编辑者月付 20 美元，年付折算 16 美元/月，外接 Agent 的费用仍按其原套餐走。</p>
+<figure><img alt="Kite 官方发版图，Float 原始画板与可运行原型并排，中间显示流程连线" decoding="async" height="900" loading="lazy" src="02.png" width="1600"/><figcaption>Kite 官方发版图，Float 原始画板与可运行原型并排，中间显示流程连线</figcaption></figure>
+<p class="mixed-script">离线 HTML 有个很实际的用法。评审人拿到单个文件就能走一遍流程，反馈可以直接报「切换后返回，开关状态还在不在」。导出物里的字体、键盘交互和实际断网可用性还没实测，先不下结论。 Kite 发版记录<a class="source-url" href="https://kite.new/changelog" rel="noopener noreferrer" target="_blank">https://kite.new/changelog</a> · 原型文档<a class="source-url" href="https://kite.new/docs/editor/prototypes" rel="noopener noreferrer" target="_blank">https://kite.new/docs/editor/prototypes</a> · Kite 定价<a class="source-url" href="https://kite.new/pricing" rel="noopener noreferrer" target="_blank">https://kite.new/pricing</a></p>
+<h3>Arrow 2.5 and QuiverAI Icons</h3>
+<figure><img alt="QuiverAI 的图标续画示例，放大展示路障图标的轮廓、节点和端点" decoding="async" height="1333" loading="lazy" src="03.png" width="2400"/><figcaption>QuiverAI 的图标续画示例，放大展示路障图标的轮廓、节点和端点</figcaption></figure>
+<p class="mixed-script">QuiverAI 的 Arrow 2.5 可以参考几枚现有 SVG 继续画图标，复杂插图可选 Telos。Vercel AI Gateway 公告写明标准 Arrow 2.5 免费试用至 12 月 18 日。按 QuiverAI 自家 API 的常规定价，标准版每百万输入、输出 token 为 4、20 美元，Telos 为 6、30 美元。先把同组图标缩到 16 px 看转角和负空间，单枚图的细节越多，越容易在这一关露出线宽不齐。官方样例已核对，接入现有图标库的返工率还没实测，先不下结论。 QuiverAI 发布说明<a class="source-url" href="https://quiver.ai/blog/introducing-arrow-2-5-and-icons" rel="noopener noreferrer" target="_blank">https://quiver.ai/blog/introducing-arrow-2-5-and-icons</a> · Vercel 试用<a class="source-url" href="https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free</a> · 标准版费率<a class="source-url" href="https://quiver.ai/models/arrow-2.5" rel="noopener noreferrer" target="_blank">https://quiver.ai/models/arrow-2.5</a> · Telos 费率<a class="source-url" href="https://quiver.ai/models/arrow-2.5-telos" rel="noopener noreferrer" target="_blank">https://quiver.ai/models/arrow-2.5-telos</a></p>
+<h2>● Articles</h2>
+<h3>Making complex numerical tables accessible in HTML</h3>
+<p class="mixed-script">复杂表格里，读屏用户读到一个数字，还得知道它是哪一年、哪一列、哪一组人。Renato Mancuso 拆开两层表头和行组，讨论怎么给数字补足上下文。他还举了统计表里的横杠，建议给只显示为符号的单元格提供可读的实际含义。正文列了 Windows 上的 JAWS、NVDA 和 macOS 上的 VoiceOver 测试组合。</p>
+<figure><img alt="HTMHell 的数值表格示例，按家庭成员人数分组，组内再按年龄段分行" decoding="async" height="1060" loading="lazy" src="04.png" width="1638"/><figcaption>HTMHell 的数值表格示例，按家庭成员人数分组，组内再按年龄段分行</figcaption></figure>
+<p class="mixed-script">财务或分析页可以拿一格跨组的数字做验收。遮住视觉表头，只听单元格读出来的时间、单位和组名是否够用。能读出数字只是第一步。 HTMHell 个案和代码<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/15/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/15/</a> · W3C 不规则表头教程<a class="source-url" href="https://www.w3.org/WAI/tutorials/tables/irregular/" rel="noopener noreferrer" target="_blank">https://www.w3.org/WAI/tutorials/tables/irregular/</a></p>
+<h2>● Design Systems</h2>
+<h3>Liquid Glass UI</h3>
+<p class="mixed-script">Liquid Glass UI 把 React 控件的折射交给 WebGL2，键盘、焦点、表单和 ARIA 行为由它使用的 UI SDK 处理。源码采用 MIT，官网用 shadcn registry 把文件复制到项目。文档还给了纯 CSS 的回退，减少动态设置下停掉弹簧等运动。打算放进后台时，从吞吐量最小的一块试起，比如一处确认控件。文字要能在明暗背景和焦点态读清楚，低端手机的实际渲染和完整键盘链路还没实测，先不下结论。</p>
+<figure><img alt="Liquid Glass UI 官网的滑动控件，玻璃按钮、轨道和文案同时可见" decoding="async" height="980" loading="lazy" src="05.png" width="1440"/><figcaption>Liquid Glass UI 官网的滑动控件，玻璃按钮、轨道和文案同时可见</figcaption></figure>
+<p class="mixed-script">组件文档<a class="source-url" href="https://liquidglass.onemorethink.dev/docs" rel="noopener noreferrer" target="_blank">https://liquidglass.onemorethink.dev/docs</a> · 公开仓库和许可<a class="source-url" href="https://github.com/bilalgursen/liquid-glass" rel="noopener noreferrer" target="_blank">https://github.com/bilalgursen/liquid-glass</a></p>
+<h2>● Resources</h2>
+<h3>EXHIBITA</h3>
+<figure><img alt="EXHIBITA 的趋势页把最新 120 个获奖站与此前 595 个并列" decoding="async" height="1000" loading="lazy" src="06.png" width="1440"/><figcaption>EXHIBITA 的趋势页把最新 120 个获奖站与此前 595 个并列</figcaption></figure>
+<p class="mixed-script">EXHIBITA 把 715 个获奖站拆成可查案例的设计标签。12 月 15 日更新里，标签为 Storytelling 的站在最新 120 个样本中约占 33%，此前 595 个约 23%。这个样本适合找「分段讲故事的网站怎么排」，评奖样本和实际访客的转化数据各有用途。点标签对应的作品，比把百分比贴进趋势页多一步解释。 EXHIBITA 获奖档案与趋势<a class="source-url" href="https://awards.exhibita.design/index.html" rel="noopener noreferrer" target="_blank">https://awards.exhibita.design/index.html</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>HABITACULUM</h3>
+<p class="mixed-script">导演 Samir Fennane 与 MUBDI Studio、Raise 为虚构香水做了这支 50 秒概念片。制作方用实拍、CG 和生成式 AI 组织画面，由 Allen Ginsberg 的《Song》串起声音。公开图里，同一只方形瓶一会儿嵌进植物浮雕，一会儿只剩瓶盖和瓶肩的一道反光。另有骑马人物被压进石面，人物、器物、背景都能跟着石纹进入同一个视觉体系。</p>
+<figure data-film-source="https://vimeo.com/1227039819"><img alt="HABITACULUM 制作剧照，方形香水瓶作为浮雕的一部分，四周有花与叶" decoding="async" height="1080" loading="lazy" src="07.jpg" width="1436"/><figcaption>HABITACULUM 制作剧照，方形香水瓶作为浮雕的一部分，四周有花与叶</figcaption></figure>
+<p class="mixed-script">最能借的是把轮廓留给产品，把材质变化留给叙事。方盖和瓶肩跨过石、玻璃和黑底还能被认出，片名也能等到瓶身浮现后再读。播放器回读为 401，具体剪接和音画对点待正片可播时核对。要给实体硬件做这种主视觉，先画石刻、侧光、包装三帧，统一机位和轮廓，分别只换材质与光位，再给竖屏裁一遍。 Stash 制作说明和剧照<a class="source-url" href="https://www.stashmedia.tv/classical-form-meets-fantasy-fragrance-in-habitaculum/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/classical-form-meets-fantasy-fragrance-in-habitaculum/</a> · Raise 上传的 Vimeo 原片<a class="source-url" href="https://vimeo.com/1227039819" rel="noopener noreferrer" target="_blank">https://vimeo.com/1227039819</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">首页和 WordPress 列表新入选《HABITACULUM》，此前几条近期内容已覆盖。再从年度选集补两条和产品展示直接相关的制作参考。 Stash 年度选集<a class="source-url" href="https://www.stashmedia.tv/annual2026/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/annual2026/</a></p>
+<ul>
+<li><strong>HABITACULUM</strong>｜概念产品片 · 已升级为今日主卡。瓶形穿过浮雕和玻璃两个材质仍认得出。做材质变体先锁瓶肩和方盖。 Stash<a class="source-url" href="https://www.stashmedia.tv/classical-form-meets-fantasy-fragrance-in-habitaculum/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/classical-form-meets-fantasy-fragrance-in-habitaculum/</a></li>
+<li><strong>Braun Series 7 Homage</strong>｜年度回看 · 3D 产品概念片。Studio Trench 用对称、受控打光和近似 X 光的画面揭开剃须刀的内部。做交互爆炸图时，可固定装配轴线，把可选的零件说明放到画面之外。 Stash 个案<a class="source-url" href="https://www.stashmedia.tv/cornel-swoboda-dennis-weyel-launch-studio-trench-with-homage-to-the-braun-series-7/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/cornel-swoboda-dennis-weyel-launch-studio-trench-with-homage-to-the-braun-series-7/</a> · Studio Trench 制作页<a class="source-url" href="https://www.studiotrench.com/project-braun" rel="noopener noreferrer" target="_blank">https://www.studiotrench.com/project-braun</a></li>
+<li><strong>Artifex Creatura</strong>｜年度回看 · 3D 品牌片。Joan Moreno 把同一只昆虫切成线框、半透明和完整渲染三种观察方式。产品剖面也可以保留固定视角，把模式切换交给阅读者。 Stash 个案<a class="source-url" href="https://www.stashmedia.tv/joan-morenos-artifex-creatura-looks-to-upgrade-your-perception-firmware/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/joan-morenos-artifex-creatura-looks-to-upgrade-your-perception-firmware/</a> · Joan Moreno 原片<a class="source-url" href="https://vimeo.com/1178491365" rel="noopener noreferrer" target="_blank">https://vimeo.com/1178491365</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Figma 单文件记忆和模型选择的开放范围，继续核对团队内两位编辑是否一致。</li>
+<li>Kite 离线原型的字体、断网和返回状态，QuiverAI 续画图标的小尺寸一致性。</li>
+<li>移动端 WebGL 回退、读屏表头关系，以及有公开分镜和竖裁对照的产品片。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>已覆盖 Figma Agent 12 月更新、Kite 工作原型、Arrow 2.5、HTMHell 复杂表格、Liquid Glass UI 与 EXHIBITA。</li>
+<li>动态主卡《HABITACULUM》与 Stash 回看《Braun Series 7 Homage》《Artifex Creatura》记为已覆盖。继续对《Rising Legacy》《LUDENS X》《Shaping New Futures》《Yo Collage!》去重。</li>
+</ul>
