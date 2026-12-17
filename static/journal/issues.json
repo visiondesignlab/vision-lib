@@ -1,5 +1,11 @@
 [
   {
+    "volume": 53,
+    "date": "2026-12-17",
+    "headline": "More ways to manage guidelines",
+    "intro": "Figma 的库指南现在能在编辑器里改，也能经 Agent 或 MCP 批量维护，更新要随库发布才生效。Lovable 会在高消耗的媒体生成前报出估价并等待确认。Vercel 推出的 Agent Plugins 1.1 则让几个客户端能在同一种文件操作后跑同一项检查。做设计交付时，可以直接把三件事写进流程。规则读哪个版本，费用在哪一步确认，生成结果出了问题由哪项检查指出。"
+  },
+  {
     "volume": 52,
     "date": "2026-12-16",
     "headline": "December updates to the Figma agent",

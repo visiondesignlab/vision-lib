@@ -1,0 +1,55 @@
+
+<header>
+<h1>Vol.53 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-17 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Figma 的库指南现在能在编辑器里改，也能经 Agent 或 MCP 批量维护，更新要随库发布才生效。Lovable 会在高消耗的媒体生成前报出估价并等待确认。Vercel 推出的 Agent Plugins 1.1 则让几个客户端能在同一种文件操作后跑同一项检查。做设计交付时，可以直接把三件事写进流程。规则读哪个版本，费用在哪一步确认，生成结果出了问题由哪项检查指出。</p>
+<h2>● Design Systems</h2>
+<h3>More ways to manage guidelines</h3>
+<p class="mixed-script">Figma 12 月 16 日把三种编辑方式补到库指南里。已有文件可以在编辑器打开，交给 Figma Agent 修改，或通过 MCP 批量添加、修改和移除。需要库文件编辑权限，指南总量每库上限 200 KB。更新随库发布后，Agent 才会拿到新版规则。</p>
+<figure><img alt="Figma 官方帮助里的 Guidelines 菜单与 Publish 按钮，显示指南文件可单独管理" decoding="async" height="1080" loading="lazy" src="01.png" width="1920"/><figcaption>Figma 官方帮助里的 Guidelines 菜单与 Publish 按钮，显示指南文件可单独管理</figcaption></figure>
+<p class="mixed-script">权限和发布在这里是两步。把「弹窗取消回到哪里」这样的规则写成能核对的一条，随组件一起过审。发完用一份新文件复跑同一句提示，看 Agent 读的是新规则还是旧规则。跨库冲突还没实测，先不下结论。 Figma 12 月 16 日更新<a class="source-url" href="https://www.figma.com/release-notes/" rel="noopener noreferrer" target="_blank">https://www.figma.com/release-notes/</a> · 官方操作与权限<a class="source-url" href="https://help.figma.com/hc/en-us/articles/43509372175511-Add-guidelines-files-to-a-design-library" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/43509372175511-Add-guidelines-files-to-a-design-library</a></p>
+<h2>● Products</h2>
+<h3>Approve the cost before Lovable creates images, video, or audio</h3>
+<figure><img alt="Lovable 官方更新记录，列出生成媒体前的积分估价、确认和缩减建议" decoding="async" height="950" loading="lazy" src="02.png" width="1440"/><figcaption>Lovable 官方更新记录，列出生成媒体前的积分估价、确认和缩减建议</figcaption></figure>
+<p class="mixed-script">Lovable 现在会在预计用掉至少 5 个 build credits，或费用难以预估时，先说明要生成什么、预计扣多少，再等确认。余额不够时会建议缩短视频等更便宜的版本。视频和音频原先的账户权限行由这次确认接替。这个弹窗最有用的信息是改短后会失去哪一段，评审才知道该减秒数还是删一个镜头。失败请求的实际扣费还没实测，先不下结论。 Lovable 发版记录<a class="source-url" href="https://docs.lovable.dev/changelog#approve-the-cost-before-lovable-creates-images-video-or-audio" rel="noopener noreferrer" target="_blank">https://docs.lovable.dev/changelog#approve-the-cost-before-lovable-creates-images-video-or-audio</a> · 积分说明<a class="source-url" href="https://docs.lovable.dev/introduction/credits-and-usage" rel="noopener noreferrer" target="_blank">https://docs.lovable.dev/introduction/credits-and-usage</a></p>
+<h2>● AI Coding</h2>
+<h3>Agent Plugins 1.1</h3>
+<p class="mixed-script">Vercel 发布的 1.1 规范把可执行 hooks 加进可携带的插件包，和 skills、MCP 配置一起分发。编辑文件的客户端各有自己的参数，<code>file.modify</code> 给 hook 一个可共同识别的操作。公告列出首发支持的客户端包括 ChatGPT、Codex 和 GitHub Copilot。</p>
+<figure><img alt="Vercel 官方文章中的 hooks.json 示例，文件操作结束后触发检查" decoding="async" height="950" loading="lazy" src="03.png" width="1440"/><figcaption>Vercel 官方文章中的 hooks.json 示例，文件操作结束后触发检查</figcaption></figure>
+<p class="mixed-script">设计工程可以拿已有的 token 检查做试点，只扫这次改过的文件，把违规变量和行号交回 Agent。第一次接入只报告发现，等两种客户端的触发范围对齐，再决定哪些错误要拦住提交。客户端间的结果一致性还没实测，先不下结论。 Vercel 更新<a class="source-url" href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents</a> · Agent Plugins hooks 规范指南<a class="source-url" href="https://agent-plugins.org/plugin-authors/hooks" rel="noopener noreferrer" target="_blank">https://agent-plugins.org/plugin-authors/hooks</a></p>
+<h2>● Articles</h2>
+<h3>IMG sizes=auto end of lies</h3>
+<p class="mixed-script">Michal Matuška 在 HTMHell 拆解了 <code>sizes="auto"</code>。延迟加载的图片可以用布局后的实际宽度选择 <code>srcset</code> 候选，后面仍可写兼容的尺寸规则。给 <code>img</code> 写足宽高，可以在文件回来前留好空间。用本地 Chromium 做了个小对照，在 1200 px 窗口里放一张 360 px 宽的图，<code>auto, 100vw</code> 选了 400 px 文件，只写 <code>100vw</code> 时选了 1200 px 文件。网格里若有跨两栏的大图，最适合拿它和普通卡片一起核对 <code>currentSrc</code>。首屏图则按它自己的加载需求单独验收。 HTMHell 原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/16/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/16/</a> · MDN 的 img 参考<a class="source-url" href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img" rel="noopener noreferrer" target="_blank">https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img</a></p>
+<h2>● Case Study</h2>
+<h3>Kai Tamaki</h3>
+<figure><img alt="田巻海作品站的照片查看页，边缘标注作品与阅读线索，中间留给照片本身" decoding="async" height="950" loading="lazy" src="04.png" width="1440"/><figcaption>田巻海作品站的照片查看页，边缘标注作品与阅读线索，中间留给照片本身</figcaption></figure>
+<p class="mixed-script">东京摄影师田巻海把作品做成一个可逐张浏览的档案。独立作品与连载都有年月、编号和注记。网站还列出相似照片、随机走访和回到索引等入口，阅读方式可以在「按项目走」和「沿画面找」之间切换。首屏把编号、日期和图像留在一起，社交账号与联系信息退到信息页，查找作品时少一次离开当前照片的动作。 田巻海官网<a class="source-url" href="https://kaitamaki.com/" rel="noopener noreferrer" target="_blank">https://kaitamaki.com/</a> · Website Design Awards 个案<a class="source-url" href="https://websitedesignawards.com/site/kai-tamaki" rel="noopener noreferrer" target="_blank">https://websitedesignawards.com/site/kai-tamaki</a></p>
+<h3>2007.mobile</h3>
+<p class="mixed-script">这个实验项目用 WebAssembly 在浏览器里模拟原版 iPhone OS 1.0。官网说明，侧键、Home 键和离线存档有各自的入口，网络、蜂窝和相机仍未开放。走查时浏览器显示首次下载约 101 MB，首轮停在 99%，后续下载完成后的操作还没实测，先不下结论。</p>
+<figure><img alt="2007.mobile 的首次启动，下载进度直接显示在设备画面里" decoding="async" height="950" loading="lazy" src="05.png" width="1440"/><figcaption>2007.mobile 的首次启动，下载进度直接显示在设备画面里</figcaption></figure>
+<p class="mixed-script">老系统的等待本身也会被读成体验的一部分。做历史产品的互动展件，可以把首次启动和回访分别录一遍。大体积资源的进度、下次离线可用的条件，都适合放在等待发生的地方。 2007.mobile 官网<a class="source-url" href="https://2007.mobile/" rel="noopener noreferrer" target="_blank">https://2007.mobile/</a> · Website Design Awards 个案<a class="source-url" href="https://websitedesignawards.com/site/2007-mobile" rel="noopener noreferrer" target="_blank">https://websitedesignawards.com/site/2007-mobile</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Windborne</h3>
+<p class="mixed-script">Media.Work 的第八支内部动效研究用室外和展厅两套场景观察风。原片在 Vimeo 标注 60 秒，Stash 的帧图里有彩纸风车、充气体、蓝白织物和一架描线装置。制作方页面抽查了五支短片，五支均可播放。绘图装置里，固定的透明板给了观众参照，竖杆摆动时，细蓝线留在纸带上。另一段把文字排成弯弧，随后被风吹散，读字和看运动发生在不同的时刻。</p>
+<figure data-film-source="https://vimeo.com/1254197433"><img alt="Media.Work 的 Windborne 剧照，透明框架、悬杆和蓝色笔迹把看不见的风变成轨迹" decoding="async" height="1080" loading="lazy" src="06.jpg" width="1920"/><figcaption>Media.Work 的 Windborne 剧照，透明框架、悬杆和蓝色笔迹把看不见的风变成轨迹</figcaption></figure>
+<p class="mixed-script">这个处理适合借到硬件发布页。先让固定的外壳或网格把方向交代清楚，再让粒子或织物去说明气流。拿一张开场、一张动势最强和一张回落静帧作三帧验收，减弱动态版也能沿用同一套说明。Vimeo 嵌入返回 401，完整影片的剪接节奏仍待核对。 Media.Work 制作页与可播放短片<a class="source-url" href="https://media.work/project/workout-008-windborne" rel="noopener noreferrer" target="_blank">https://media.work/project/workout-008-windborne</a> · Stash 制作说明<a class="source-url" href="https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/</a> · Vimeo 原片<a class="source-url" href="https://vimeo.com/1254197433" rel="noopener noreferrer" target="_blank">https://vimeo.com/1254197433</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">今天取首页和 WordPress 列表中三条新信号。 Stash 首页<a class="source-url" href="https://www.stashmedia.tv/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/</a></p>
+<ul>
+<li><strong>Windborne</strong>｜CG 动效研究 · 已升级为今日主卡。不同材质让同一阵风留下不同痕迹。演示不可见的流动时可以先选一个固定参照。 Stash<a class="source-url" href="https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/</a></li>
+<li><strong>Spare a Thought for Santa</strong>｜品牌短片与制作拆解。Framestore 用生成工具给出角色基础形体，再手工修模、绑定和表演。若要同一角色跨镜头复用，先把轮廓与绑定交回动画团队验收。 Stash 个案<a class="source-url" href="https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/</a> · Framestore 制作页<a class="source-url" href="https://www.framestore.com/work/spare-thought-santa" rel="noopener noreferrer" target="_blank">https://www.framestore.com/work/spare-thought-santa</a></li>
+<li><strong>Toyota Gazoo Racing</strong>｜汽车品牌片。Ole Peters 与 The Gardening Club 用 CG、VFX 和 AI 讲车在测试中怎么暴露弱点。产品叙事可以先给一个具体的受力或失效画面，再展示改动。 Stash 个案<a class="source-url" href="https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/</a> · Stash 上传的 Vimeo 原片<a class="source-url" href="https://vimeo.com/1255676194" rel="noopener noreferrer" target="_blank">https://vimeo.com/1255676194</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Figma 库指南随版本发布后，跨库冲突和新版生效如何验证。</li>
+<li>Lovable 的媒体估价、失败扣费与余额不足提示，Agent Plugins 首发客户端的文件检查差异。</li>
+<li>压缩后的动效素材如何交代气流、力和方向，继续找带同场景静态版的产品片。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期已记 Figma 指南、Lovable 媒体费用确认、Agent Plugins 1.1、响应式图片、Kai Tamaki 和 2007.mobile。</li>
+<li>动态主卡为 Windborne，Stash 观察另记 Spare a Thought for Santa 和 Toyota Gazoo Racing。继续对近期的 HABITACULUM、Braun Series 7 Homage、Artifex Creatura 和 Rising Legacy 去重。</li>
+</ul>
