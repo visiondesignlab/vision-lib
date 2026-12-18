@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-07-09_lol_worlds_heavy_crown",
+    "title": "Eddy — 英雄联盟 2024 全球总决赛主题曲《Heavy Is the Crown》",
+    "date": "2026-10-07",
+    "intro": "把电竞冠军争夺画成一场中世纪王冠保卫战，让真实选手、英雄能力与 Linkin Park 的歌曲结构共同推动四分钟史诗。",
+    "collectedAt": "2026-12-18T02:16:29.239974+00:00",
+    "collectionOrder": 144,
+    "brand": "Riot Games / League of Legends Worlds 2024",
+    "creator": "Eddy",
+    "duration": "04:00.043",
+    "spec": "3840×2160 / h264 / 24/1 fps",
+    "cover": "assets/keyframes/K04_00-35-000.jpg",
+    "embed": "https://player.vimeo.com/video/1028490337?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-game-films/",
+    "reportSource": "https://docs.google.com/document/d/1XP6ikhMG70bAYNCoQCuhvtjyh1M_cmGL/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1XP6ikhMG70bAYNCoQCuhvtjyh1M_cmGL",
+    "sha256": "e0336bcde020cfaa426f5373fa5b7322947bfa743e582f23026bfd038414f0c2",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 17,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(17 张,按内容需要选取)"
+      },
+      {
+        "id": "section-24",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-25",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-31",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-32",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-33",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-34",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 134,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-07-08_ahs_daphne_titles",
     "title": "Elastic — American Horror Stories《Daphne》片头",
     "date": "2026-10-07",

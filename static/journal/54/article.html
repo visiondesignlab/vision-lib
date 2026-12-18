@@ -1,0 +1,60 @@
+
+<header>
+<h1>Vol.54 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-18 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Figma Sites 将在 2027 年 2 月 1 日结束测试，旧站届时下线，官方提供免费迁移工具在 Make 重建站点。迁移不扣 credits，迁移后用提示词修改按常规消耗，转移域名会下线旧站。Safari 27.3 也加了一层接管，用户打开 Adaptive Dark Mode 后，浏览器能替没有深色主题的网站变暗。两件事都提醒设计团队把验收放到实际交付上，先确认同一个 URL、表单、窄屏版式和可读性，再签字切站。</p>
+<h2>● Products</h2>
+<h3>Figma Sites beta coming to a close</h3>
+<figure><img alt="Figma 工程图解，浏览器内编辑通过共享场景图同步，Vite 沙箱负责预览" decoding="async" height="2176" loading="lazy" src="01.jpg" width="3264"/><figcaption>Figma 工程图解，浏览器内编辑通过共享场景图同步，Vite 沙箱负责预览</figcaption></figure>
+<p class="mixed-script">Figma 会在 Make 里重新生成页面、资产和 CMS 内容。新文件先进入 Drafts，团队能否打开取决于组织的草稿权限。后台内容编辑免费，Payload 驱动站点的托管在测试阶段也免费。官方已列出多图、多视频站点可能迁移失败的问题。还没实测，先不下结论。</p>
+<p class="mixed-script">迁移后的发布与域名转移是两个动作。可以先用临时地址验一遍旧站的深层链接、SEO、断点、CMS 和表单，再点不可逆的 Transfer domain。工程复盘里还有一段交接团队值得看，Make 已从浏览器内构建转向托管 Linux 沙箱，Vite 热更新和组织私有 npm 包都是为了让原型用上真的组件库。</p>
+<p class="mixed-script">Figma 帮助中心<a class="source-url" href="https://help.figma.com/hc/en-us/articles/45691199003799-Figma-Sites-beta-coming-to-a-close" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/45691199003799-Figma-Sites-beta-coming-to-a-close</a> · Figma 工程复盘<a class="source-url" href="https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/" rel="noopener noreferrer" target="_blank">https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/</a></p>
+<h3>Workflow SDK now supports unlimited events per run</h3>
+<p class="mixed-script">Vercel 的 Workflow SDK 可以选用 QuickJS。运行暂停后保存快照，下次从快照恢复并重放后续事件。在 Vercel 上解除默认 25,000 事件上限需要 Workflow 5.2.3 或更新版本，按单次运行选 runtime 则从 5.9.0 起。旧任务保留启动时的 runtime。官方也提到部分全局对象缺失，短任务可能更慢。</p>
+<p>产品界面最容易忽略的是恢复后的状态。对一边等用户确认、一边在后台工作的编辑器，回到页面能看到上次批准了哪一步，比多一条「正在处理」有用。还没实测，先不下结论。</p>
+<p class="mixed-script">Vercel 更新说明<a class="source-url" href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run</a></p>
+<h2>● Articles</h2>
+<h3>WebKit Features for Safari 27.3</h3>
+<figure><img alt="WebKit 官方对照，浏览器把同一组地图、表单和列表由浅色转成深色" decoding="async" height="1462" loading="lazy" src="02.png" width="2290"/><figcaption>WebKit 官方对照，浏览器把同一组地图、表单和列表由浅色转成深色</figcaption></figure>
+<p class="mixed-script">Safari 27.3 的 Adaptive Dark Mode 在开启后可以把只提供浅色主题的网站转成深色。WebKit 说已有深色主题的网站会保留作者样式。这版也支持给真正的列表标记写 <code>::marker { content: … }</code>，自定义编号可以继续对齐列表项。</p>
+<p class="mixed-script">品牌官网以前可能只验一套浅色稿。现在最好在真实 Safari 里看一次浏览器转换后的价格标签、透明 Logo 和图表图例，尤其是信息靠颜色区分的地方。还没实测，先不下结论。</p>
+<p class="mixed-script">WebKit 发布说明<a class="source-url" href="https://webkit.org/blog/18661/webkit-features-for-safari-27-3/" rel="noopener noreferrer" target="_blank">https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</a></p>
+<h3>[Tap tap] Uhm... is this thing on?</h3>
+<p class="mixed-script">Nadja Zollo 做语音辅导网页时，在两台运行不同系统版本的 iPad 上遇到同一个故障。用 <code>HTMLAudioElement</code> 播完 AI 答复，再开 <code>SpeechRecognition</code>，系统录音指示出现，应用却收不到转写。她在该项目里用 <code>AudioContext</code> 解码并调度音频块后绕开了故障，根因仍未确认。还没实测，先不下结论。</p>
+<p>这个案例可以直接改成验收题。连续做两轮「听完再说」，分别记下系统麦克风图标、应用录音状态和第一段转写是否出现。</p>
+<p class="mixed-script">HTMHell 原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/17/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/17/</a></p>
+<h2>● Case Study</h2>
+<h3>Yogi Suria — One Thread</h3>
+<figure><img alt="Awwwards 收录的 One Thread 首屏，红线穿过暗色三维空间和岩块" decoding="async" height="1200" loading="lazy" src="03.jpg" width="1600"/><figcaption>Awwwards 收录的 One Thread 首屏，红线穿过暗色三维空间和岩块</figcaption></figure>
+<p class="mixed-script">Yogi Suria 把作品集合写成六章滚动叙事，红线从太空里的岩块穿到苏醒起飞的人物。Awwwards 的作品拆解更有用，第四章用项目窗口把作品详情从三维场景里单独拎出来，读完再回到滚动轨道。</p>
+<p class="mixed-script">红线负责把人带到下一幕，项目窗口负责让人读完这一幕。计划用 WebGL 做作品集时，把项目索引在无动效条件下单独走一遍，就能看出这两件事有没有互相拖累。</p>
+<p class="mixed-script">作品官网<a class="source-url" href="https://ysuriadesign.co/" rel="noopener noreferrer" target="_blank">https://ysuriadesign.co/</a> · Awwwards 案例与交互片段<a class="source-url" href="https://www.awwwards.com/sites/yogi-suria-one-thread" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/yogi-suria-one-thread</a></p>
+<h3>HUXLEY Saga</h3>
+<figure><img alt="HUXLEY 官网角色卡原图，Max 的护目镜、锈色护甲和阴影交代了世界设定" decoding="async" height="1348" loading="lazy" src="04.png" width="1368"/><figcaption>HUXLEY 官网角色卡原图，Max 的护目镜、锈色护甲和阴影交代了世界设定</figcaption></figure>
+<p class="mixed-script">Ben Mauro 的科幻系列官网从世界观开场，往下是角色索引、出版物、媒体和活动。书卡把平装、精装和限量套装放在一起，连缺货也写在对应版本旁边。限定 500 套的 HUXLEY Deluxe Edition 已显示售罄。</p>
+<p>角色图有电影海报的密度，买书区却保留页数、版本和库存这些朴素字段。做内容型产品时，能沿着角色逛下去，也能跳到一本书的具体版本，才算把两条访问路径接通。</p>
+<p class="mixed-script">HUXLEY 官网<a class="source-url" href="https://www.huxleysaga.com/" rel="noopener noreferrer" target="_blank">https://www.huxleysaga.com/</a> · Feature 出版案例<a class="source-url" href="https://www.feature.io/case/huxley" rel="noopener noreferrer" target="_blank">https://www.feature.io/case/huxley</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Christmas Made Just Right</h3>
+<p class="mixed-script">Morrisons 的 90 秒节日广告围绕一场家庭晚餐展开。备菜时，Nick Ball 让熊爸爸戴着眼镜进店，柜台、玻璃反光和肉品先把画面压在一个可信的尺度上。Animated Extras 做实体熊，Untold Studios 再修眼神和脸部表演。商店里的冷光与餐桌暖光承担了场景切换，观众能顺着买菜到上桌的动作认出超市服务。</p>
+<p>幕后片可以拿来验自己的角色动效。选一个固定机位的近景，先把头部运动和视线做成两条轨，再单独加入表情。把三个版本静音并排，看看用户能否从停顿和视线读出角色在挑选东西。</p>
+<p class="mixed-script">Stash 制作拆解<a class="source-url" href="https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/</a> · Vimeo 制作幕后<a class="source-url" href="https://vimeo.com/1256240101" rel="noopener noreferrer" target="_blank">https://vimeo.com/1256240101</a> · Time Based Arts 正片<a class="source-url" href="https://www.time-based-arts.com/cases/morrisons-just-right" rel="noopener noreferrer" target="_blank">https://www.time-based-arts.com/cases/morrisons-just-right</a> · Morrisons 官方发布<a class="source-url" href="https://morrisons-corporate.com/media-centre/corporate-news/morrisons-gets-christmas-just-right-with-a-modern-take-on-goldilocks-and-the-three-bears/" rel="noopener noreferrer" target="_blank">https://morrisons-corporate.com/media-centre/corporate-news/morrisons-gets-christmas-just-right-with-a-modern-take-on-goldilocks-and-the-three-bears/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li>Christmas Made Just Right<a class="source-url" href="https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/</a> · 品牌片 / VFX · 已升级为今日主卡。实体套装与数字表情的分工有制作说明可对照。角色评审可以分开验体态与眼神。</li>
+<li>Ferrari Hypersail<a class="source-url" href="https://www.stashmedia.tv/futuredeluxe-ferrari-set-sail-at-milan-design-week/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/futuredeluxe-ferrari-set-sail-at-milan-design-week/</a> · 发布片 / 年度回看。FutureDeluxe 把还未造出的帆船与 Ferrari WEC 赛车放到同一套镜头里，给陌生物体找到了尺度参照。产品规格片也可以先给一件熟悉物体，再切材料和结构特写。制作方案<a class="source-url" href="https://futuredeluxe.com/work/ferrari" rel="noopener noreferrer" target="_blank">https://futuredeluxe.com/work/ferrari</a></li>
+<li>UNFOLD<a class="source-url" href="https://www.stashmedia.tv/choreography-of-becoming-fabian-aerts-releases-unfold/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/choreography-of-becoming-fabian-aerts-releases-unfold/</a> · CG 短片 / 年度回看。Fabian Aerts 用 AI 辅助寻找形态过渡，一段变化可以停留在轮廓刚能辨认的时刻。做交互材质实验时，记下轮廓从哪一帧开始读得出来，便于确定过渡时长。Fabian Aerts 原片<a class="source-url" href="https://vimeo.com/1167319971" rel="noopener noreferrer" target="_blank">https://vimeo.com/1167319971</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Figma Sites 的重媒体迁移修复和 CMS、断点、域名验收。</li>
+<li>Safari 自动转深色后的透明素材与图表，iPad 浏览器里连续录音两轮的处理。</li>
+<li>能拿到制作拆解的产品片，优先能看清灯光、材质和尺度是怎么交代的。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期已收录 Figma Sites 收尾、Workflow SDK 快照、Safari 27.3、HTMHell 语音案例、One Thread 与 HUXLEY Saga。</li>
+<li>动态主卡是《Christmas Made Just Right》。Stash 同期记入该片幕后与两项年度回看《Ferrari Hypersail》《UNFOLD》。近期已收录的《Windborne》《Spare a Thought for Santa》与 GAZOO Racing 本期跳过。</li>
+</ul>

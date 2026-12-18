@@ -1,5 +1,11 @@
 [
   {
+    "volume": 54,
+    "date": "2026-12-18",
+    "headline": "Figma Sites beta coming to a close",
+    "intro": "Figma Sites 将在 2027 年 2 月 1 日结束测试，旧站届时下线，官方提供免费迁移工具在 Make 重建站点。迁移不扣 credits，迁移后用提示词修改按常规消耗，转移域名会下线旧站。Safari 27.3 也加了一层接管，用户打开 Adaptive Dark Mode 后，浏览器能替没有深色主题的网站变暗。两件事都提醒设计团队把验收放到实际交付上，先确认同一个 URL、表单、窄屏版式和可读性，再签字切站。"
+  },
+  {
     "volume": 53,
     "date": "2026-12-17",
     "headline": "More ways to manage guidelines",

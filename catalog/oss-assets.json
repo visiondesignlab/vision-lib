@@ -85435,6 +85435,1718 @@
    "sha256": "3f758e76a8f97fceb3449f73912d97e4e345ff3eed4e39f66862400b32656aab",
    "bytes": 71284,
    "sourceSha256": "79142c45488fb287d3b8c93a1d150409a563c2f9c8e61ffec2885dbf15d7c8b5"
+  },
+  "/static/journal/54/01.jpg": {
+   "key": "vision-lib/assets/49/496612baa7f15cae3a03988210a4d78b9f9f2afd96fba2f1c049f347843b682b/01.jpg",
+   "sha256": "496612baa7f15cae3a03988210a4d78b9f9f2afd96fba2f1c049f347843b682b",
+   "bytes": 286843,
+   "sourceSha256": "496612baa7f15cae3a03988210a4d78b9f9f2afd96fba2f1c049f347843b682b"
+  },
+  "/static/journal/54/02.lossless.webp": {
+   "key": "vision-lib/assets/84/84fc23583254c62c6b24b051360b1c94ed890598cef68401416eb58fcb4cacee/02.lossless.webp",
+   "sha256": "84fc23583254c62c6b24b051360b1c94ed890598cef68401416eb58fcb4cacee",
+   "bytes": 883324
+  },
+  "/static/journal/54/02.png": {
+   "key": "vision-lib/assets/84/84fc23583254c62c6b24b051360b1c94ed890598cef68401416eb58fcb4cacee/02.lossless.webp",
+   "sha256": "84fc23583254c62c6b24b051360b1c94ed890598cef68401416eb58fcb4cacee",
+   "bytes": 883324,
+   "sourceSha256": "8b10f0601aa3481538463bb49720e5a14644dc6e5b8c6d71d73c3ec4f47886c6"
+  },
+  "/static/journal/54/03.jpg": {
+   "key": "vision-lib/assets/b1/b1d21665a785cd1fd89af1e090131c019c71d624acad812927418f9223b4c251/03.jpg",
+   "sha256": "b1d21665a785cd1fd89af1e090131c019c71d624acad812927418f9223b4c251",
+   "bytes": 421359,
+   "sourceSha256": "b1d21665a785cd1fd89af1e090131c019c71d624acad812927418f9223b4c251"
+  },
+  "/static/journal/54/04.lossless.webp": {
+   "key": "vision-lib/assets/2f/2fb0eb3d99969958013888d4c00a3abd9d13cdd44910bc127c125a3ae0111621/04.lossless.webp",
+   "sha256": "2fb0eb3d99969958013888d4c00a3abd9d13cdd44910bc127c125a3ae0111621",
+   "bytes": 623884
+  },
+  "/static/journal/54/04.png": {
+   "key": "vision-lib/assets/2f/2fb0eb3d99969958013888d4c00a3abd9d13cdd44910bc127c125a3ae0111621/04.lossless.webp",
+   "sha256": "2fb0eb3d99969958013888d4c00a3abd9d13cdd44910bc127c125a3ae0111621",
+   "bytes": 623884,
+   "sourceSha256": "6cb69a2851ba719182ea811f5ced352d7d2e7ff2fc5c398d57ff3a8c93c208b0"
+  },
+  "/static/journal/54/cover.webp": {
+   "key": "vision-lib/assets/be/bedf3a7d203237026d93cead10768e56f96336510a939b1e2fd3cc40e7cebbf6/cover.webp",
+   "sha256": "bedf3a7d203237026d93cead10768e56f96336510a939b1e2fd3cc40e7cebbf6",
+   "bytes": 30096,
+   "sourceSha256": "bedf3a7d203237026d93cead10768e56f96336510a939b1e2fd3cc40e7cebbf6"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/contact_sheets/09_lol_worlds_heavy_crown_selected_keyframes.webp": {
+   "key": "vision-lib/assets/4b/4bf7007f004f403573865f9f3f35d9a041cc5774d715f78848f376d2dd19e51c/09_lol_worlds_heavy_crown_selected_keyframes.webp",
+   "sha256": "4bf7007f004f403573865f9f3f35d9a041cc5774d715f78848f376d2dd19e51c",
+   "bytes": 386454
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/contact_sheets/09_lol_worlds_heavy_crown_selected_keyframes.jpg": {
+   "key": "vision-lib/assets/4b/4bf7007f004f403573865f9f3f35d9a041cc5774d715f78848f376d2dd19e51c/09_lol_worlds_heavy_crown_selected_keyframes.webp",
+   "sha256": "4bf7007f004f403573865f9f3f35d9a041cc5774d715f78848f376d2dd19e51c",
+   "bytes": 386454,
+   "sourceSha256": "fec7e0a1343c055ff1b2bd80724c6803add23a03879ed900e36b2a3b373fd63c"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_001_00-00-00.411.webp": {
+   "key": "vision-lib/assets/3c/3c11e0b8fad84ea05e56752be204ee1f2c79357997c4ee9ed582e780f509e1b4/shot_001_00-00-00.411.webp",
+   "sha256": "3c11e0b8fad84ea05e56752be204ee1f2c79357997c4ee9ed582e780f509e1b4",
+   "bytes": 40690
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_001_00-00-00.411.jpg": {
+   "key": "vision-lib/assets/3c/3c11e0b8fad84ea05e56752be204ee1f2c79357997c4ee9ed582e780f509e1b4/shot_001_00-00-00.411.webp",
+   "sha256": "3c11e0b8fad84ea05e56752be204ee1f2c79357997c4ee9ed582e780f509e1b4",
+   "bytes": 40690,
+   "sourceSha256": "8ba09c98de22ffc8b3659b8a672358059bed01fe6b16da9129031f83fbc00f19"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_002_00-00-01.633.webp": {
+   "key": "vision-lib/assets/fa/fa8c7f70d9bdbea0bb5b2662b65c07d6518c3ebc8365735afcd41ff19f4027b1/shot_002_00-00-01.633.webp",
+   "sha256": "fa8c7f70d9bdbea0bb5b2662b65c07d6518c3ebc8365735afcd41ff19f4027b1",
+   "bytes": 14808
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_002_00-00-01.633.jpg": {
+   "key": "vision-lib/assets/fa/fa8c7f70d9bdbea0bb5b2662b65c07d6518c3ebc8365735afcd41ff19f4027b1/shot_002_00-00-01.633.webp",
+   "sha256": "fa8c7f70d9bdbea0bb5b2662b65c07d6518c3ebc8365735afcd41ff19f4027b1",
+   "bytes": 14808,
+   "sourceSha256": "827bf254c1be2a1d3df89e8ffe448e666172adf3df03076cdb2070fd55c52f59"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_003_00-00-20.799.webp": {
+   "key": "vision-lib/assets/a4/a4ca31b17637f681bac5b6aa7b979de9e4c9157a6f5d18525078b9cc9ba75134/shot_003_00-00-20.799.webp",
+   "sha256": "a4ca31b17637f681bac5b6aa7b979de9e4c9157a6f5d18525078b9cc9ba75134",
+   "bytes": 343800
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_003_00-00-20.799.jpg": {
+   "key": "vision-lib/assets/a4/a4ca31b17637f681bac5b6aa7b979de9e4c9157a6f5d18525078b9cc9ba75134/shot_003_00-00-20.799.webp",
+   "sha256": "a4ca31b17637f681bac5b6aa7b979de9e4c9157a6f5d18525078b9cc9ba75134",
+   "bytes": 343800,
+   "sourceSha256": "b2c6124e6b3c1f42fe2c55f4692df2f3a86c5e1cb91cf64ace4edddc01265d19"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_004_00-00-23.008.webp": {
+   "key": "vision-lib/assets/03/033ed9c65c38e473f962994b194f160a467ae6795bdbc8f65b11c1366d271ba2/shot_004_00-00-23.008.webp",
+   "sha256": "033ed9c65c38e473f962994b194f160a467ae6795bdbc8f65b11c1366d271ba2",
+   "bytes": 325928
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_004_00-00-23.008.jpg": {
+   "key": "vision-lib/assets/03/033ed9c65c38e473f962994b194f160a467ae6795bdbc8f65b11c1366d271ba2/shot_004_00-00-23.008.webp",
+   "sha256": "033ed9c65c38e473f962994b194f160a467ae6795bdbc8f65b11c1366d271ba2",
+   "bytes": 325928,
+   "sourceSha256": "b4b04be41d806bbbf55d770a000c3baa2579909c7026adc7d3f39197f5cd33d8"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_005_00-00-24.799.webp": {
+   "key": "vision-lib/assets/ab/ab5205e767be8deca927bd722f53a3d0c5662a88a7d6bee231339c143ae85a38/shot_005_00-00-24.799.webp",
+   "sha256": "ab5205e767be8deca927bd722f53a3d0c5662a88a7d6bee231339c143ae85a38",
+   "bytes": 229684
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_005_00-00-24.799.jpg": {
+   "key": "vision-lib/assets/ab/ab5205e767be8deca927bd722f53a3d0c5662a88a7d6bee231339c143ae85a38/shot_005_00-00-24.799.webp",
+   "sha256": "ab5205e767be8deca927bd722f53a3d0c5662a88a7d6bee231339c143ae85a38",
+   "bytes": 229684,
+   "sourceSha256": "f569ddb0654dea4646f903c482eaf3196d13eb8d3a4e72f0495e43b18b4c6116"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_006_00-00-26.883.webp": {
+   "key": "vision-lib/assets/25/2564e0f8834b311f202b4458c9f17dfa8236f55cd7990bf63df2e8158e1648ad/shot_006_00-00-26.883.webp",
+   "sha256": "2564e0f8834b311f202b4458c9f17dfa8236f55cd7990bf63df2e8158e1648ad",
+   "bytes": 261766
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_006_00-00-26.883.jpg": {
+   "key": "vision-lib/assets/25/2564e0f8834b311f202b4458c9f17dfa8236f55cd7990bf63df2e8158e1648ad/shot_006_00-00-26.883.webp",
+   "sha256": "2564e0f8834b311f202b4458c9f17dfa8236f55cd7990bf63df2e8158e1648ad",
+   "bytes": 261766,
+   "sourceSha256": "c98fbc1275883045392fa873f49fa97d25b8f8c0427b2af8d061e374d51419be"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_007_00-00-28.292.webp": {
+   "key": "vision-lib/assets/3d/3d4582180a1cb1b4ae544f6ddb7eca7d62a68821f5870474e3b77c48bd8a73ba/shot_007_00-00-28.292.webp",
+   "sha256": "3d4582180a1cb1b4ae544f6ddb7eca7d62a68821f5870474e3b77c48bd8a73ba",
+   "bytes": 144532
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_007_00-00-28.292.jpg": {
+   "key": "vision-lib/assets/3d/3d4582180a1cb1b4ae544f6ddb7eca7d62a68821f5870474e3b77c48bd8a73ba/shot_007_00-00-28.292.webp",
+   "sha256": "3d4582180a1cb1b4ae544f6ddb7eca7d62a68821f5870474e3b77c48bd8a73ba",
+   "bytes": 144532,
+   "sourceSha256": "100146116d1385ac9b496dd21f358797a02507c2c861dce636737c1f50f68ef0"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_008_00-00-29.591.webp": {
+   "key": "vision-lib/assets/55/559a72d2a0b804d4c06a4816143eb8d55dc01acc8ae73dd18ea2df08a97ef4a4/shot_008_00-00-29.591.webp",
+   "sha256": "559a72d2a0b804d4c06a4816143eb8d55dc01acc8ae73dd18ea2df08a97ef4a4",
+   "bytes": 319172
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_008_00-00-29.591.jpg": {
+   "key": "vision-lib/assets/55/559a72d2a0b804d4c06a4816143eb8d55dc01acc8ae73dd18ea2df08a97ef4a4/shot_008_00-00-29.591.webp",
+   "sha256": "559a72d2a0b804d4c06a4816143eb8d55dc01acc8ae73dd18ea2df08a97ef4a4",
+   "bytes": 319172,
+   "sourceSha256": "32937e60360dcc13ae8566361409a344df9f4e12ea5c5fa9a59dc285787b9079"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_009_00-00-31.552.webp": {
+   "key": "vision-lib/assets/58/58af596a932041ec05bbd3baaaebb490f5594e4c5d285f8e73a2ff1395171f01/shot_009_00-00-31.552.webp",
+   "sha256": "58af596a932041ec05bbd3baaaebb490f5594e4c5d285f8e73a2ff1395171f01",
+   "bytes": 250444
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_009_00-00-31.552.jpg": {
+   "key": "vision-lib/assets/58/58af596a932041ec05bbd3baaaebb490f5594e4c5d285f8e73a2ff1395171f01/shot_009_00-00-31.552.webp",
+   "sha256": "58af596a932041ec05bbd3baaaebb490f5594e4c5d285f8e73a2ff1395171f01",
+   "bytes": 250444,
+   "sourceSha256": "b13f1b81d5283de9ed68333d31b40d73be96c0662e5ce500caae93131f251c29"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_010_00-00-32.582.webp": {
+   "key": "vision-lib/assets/00/00db4659b3e69c08c781bf34da07afacea1906c100cbda8ee8a59908b38aa007/shot_010_00-00-32.582.webp",
+   "sha256": "00db4659b3e69c08c781bf34da07afacea1906c100cbda8ee8a59908b38aa007",
+   "bytes": 254782
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_010_00-00-32.582.jpg": {
+   "key": "vision-lib/assets/00/00db4659b3e69c08c781bf34da07afacea1906c100cbda8ee8a59908b38aa007/shot_010_00-00-32.582.webp",
+   "sha256": "00db4659b3e69c08c781bf34da07afacea1906c100cbda8ee8a59908b38aa007",
+   "bytes": 254782,
+   "sourceSha256": "1609cde439be89c177cb0f339b61cf3ad06b7b413dc1e42bbcc5b20ff590c1d7"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_011_00-00-33.536.webp": {
+   "key": "vision-lib/assets/70/70088dd768c3e4234f4a33bf4f9b6e30149e92efa32c599749fb2fb77457922d/shot_011_00-00-33.536.webp",
+   "sha256": "70088dd768c3e4234f4a33bf4f9b6e30149e92efa32c599749fb2fb77457922d",
+   "bytes": 144322
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_011_00-00-33.536.jpg": {
+   "key": "vision-lib/assets/70/70088dd768c3e4234f4a33bf4f9b6e30149e92efa32c599749fb2fb77457922d/shot_011_00-00-33.536.webp",
+   "sha256": "70088dd768c3e4234f4a33bf4f9b6e30149e92efa32c599749fb2fb77457922d",
+   "bytes": 144322,
+   "sourceSha256": "f5fef67e14ea11528d2e089fd146fbcf9ba372bff287f696f1a57a24a4c70d8f"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_012_00-00-34.758.webp": {
+   "key": "vision-lib/assets/89/8966d94f5e92928229a2aed878c63247a60b5db54fce8875aed1d7ac9abf3ed3/shot_012_00-00-34.758.webp",
+   "sha256": "8966d94f5e92928229a2aed878c63247a60b5db54fce8875aed1d7ac9abf3ed3",
+   "bytes": 243108
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_012_00-00-34.758.jpg": {
+   "key": "vision-lib/assets/89/8966d94f5e92928229a2aed878c63247a60b5db54fce8875aed1d7ac9abf3ed3/shot_012_00-00-34.758.webp",
+   "sha256": "8966d94f5e92928229a2aed878c63247a60b5db54fce8875aed1d7ac9abf3ed3",
+   "bytes": 243108,
+   "sourceSha256": "cf79b5fdaa968b0d7ba6ac19a188a0d5f2cbca837f34f6bc97cc4e6c0c9498df"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_013_00-00-36.966.webp": {
+   "key": "vision-lib/assets/72/7231676ec2b12e74f7ba94643e1ab19558e365f8a3b0a4d5f2d3603f696d5fc4/shot_013_00-00-36.966.webp",
+   "sha256": "7231676ec2b12e74f7ba94643e1ab19558e365f8a3b0a4d5f2d3603f696d5fc4",
+   "bytes": 305706
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_013_00-00-36.966.jpg": {
+   "key": "vision-lib/assets/72/7231676ec2b12e74f7ba94643e1ab19558e365f8a3b0a4d5f2d3603f696d5fc4/shot_013_00-00-36.966.webp",
+   "sha256": "7231676ec2b12e74f7ba94643e1ab19558e365f8a3b0a4d5f2d3603f696d5fc4",
+   "bytes": 305706,
+   "sourceSha256": "60da9c646257ba65744962b138409c2e1938536315ee7d4414498dda05e0f28b"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_014_00-00-38.799.webp": {
+   "key": "vision-lib/assets/95/9598ecaea37c7eeb1a3cdd6721807af9fa50884c64e28803fdefe658a25e4e85/shot_014_00-00-38.799.webp",
+   "sha256": "9598ecaea37c7eeb1a3cdd6721807af9fa50884c64e28803fdefe658a25e4e85",
+   "bytes": 351428
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_014_00-00-38.799.jpg": {
+   "key": "vision-lib/assets/95/9598ecaea37c7eeb1a3cdd6721807af9fa50884c64e28803fdefe658a25e4e85/shot_014_00-00-38.799.webp",
+   "sha256": "9598ecaea37c7eeb1a3cdd6721807af9fa50884c64e28803fdefe658a25e4e85",
+   "bytes": 351428,
+   "sourceSha256": "0d926efeebbceabe4ec31dc6cb3925025ba360f5e1950eb1f07b7cb1cab43da7"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_015_00-00-40.591.webp": {
+   "key": "vision-lib/assets/a2/a295ae33b01cfe1088b8d082249caafe2338f1a5b725b09871c30c9adf28d002/shot_015_00-00-40.591.webp",
+   "sha256": "a295ae33b01cfe1088b8d082249caafe2338f1a5b725b09871c30c9adf28d002",
+   "bytes": 293914
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_015_00-00-40.591.jpg": {
+   "key": "vision-lib/assets/a2/a295ae33b01cfe1088b8d082249caafe2338f1a5b725b09871c30c9adf28d002/shot_015_00-00-40.591.webp",
+   "sha256": "a295ae33b01cfe1088b8d082249caafe2338f1a5b725b09871c30c9adf28d002",
+   "bytes": 293914,
+   "sourceSha256": "0c741629a78a0f6c49b0138a9f7517dd8abd248ef6ab2da67b9639b3ca709806"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_016_00-00-42.549.webp": {
+   "key": "vision-lib/assets/3a/3a5c7cc3bd0e5169792493657120125048efc8f51abe60e7cf7c532d8860d5cd/shot_016_00-00-42.549.webp",
+   "sha256": "3a5c7cc3bd0e5169792493657120125048efc8f51abe60e7cf7c532d8860d5cd",
+   "bytes": 286094
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_016_00-00-42.549.jpg": {
+   "key": "vision-lib/assets/3a/3a5c7cc3bd0e5169792493657120125048efc8f51abe60e7cf7c532d8860d5cd/shot_016_00-00-42.549.webp",
+   "sha256": "3a5c7cc3bd0e5169792493657120125048efc8f51abe60e7cf7c532d8860d5cd",
+   "bytes": 286094,
+   "sourceSha256": "30494d9c45e933dd87c68d2734c63eb6f03ac49ce70450277f3b459d971e8864"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_017_00-00-44.329.webp": {
+   "key": "vision-lib/assets/fe/fee1c3040ce8284af8dcbd81aa06932c6bc5a73a80ab4a447060dbccc26124be/shot_017_00-00-44.329.webp",
+   "sha256": "fee1c3040ce8284af8dcbd81aa06932c6bc5a73a80ab4a447060dbccc26124be",
+   "bytes": 245018
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_017_00-00-44.329.jpg": {
+   "key": "vision-lib/assets/fe/fee1c3040ce8284af8dcbd81aa06932c6bc5a73a80ab4a447060dbccc26124be/shot_017_00-00-44.329.webp",
+   "sha256": "fee1c3040ce8284af8dcbd81aa06932c6bc5a73a80ab4a447060dbccc26124be",
+   "bytes": 245018,
+   "sourceSha256": "865bbf4117e231d5abd8709df35debc3708f41a65699eb9e6d1c85d70c4644b0"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_018_00-00-45.572.webp": {
+   "key": "vision-lib/assets/16/1641d9f27435b043f5c0cf774cb2ba2ec294890b665c5b771bbf97fcac638800/shot_018_00-00-45.572.webp",
+   "sha256": "1641d9f27435b043f5c0cf774cb2ba2ec294890b665c5b771bbf97fcac638800",
+   "bytes": 225258
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_018_00-00-45.572.jpg": {
+   "key": "vision-lib/assets/16/1641d9f27435b043f5c0cf774cb2ba2ec294890b665c5b771bbf97fcac638800/shot_018_00-00-45.572.webp",
+   "sha256": "1641d9f27435b043f5c0cf774cb2ba2ec294890b665c5b771bbf97fcac638800",
+   "bytes": 225258,
+   "sourceSha256": "fde9321d4707f125fd145b1d577a332a2e61047f8035cda1117651d739c74bd2"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_019_00-00-46.404.webp": {
+   "key": "vision-lib/assets/33/3336603178997549a747fe4433d1ec6baa70f2ccdeedbe4a4ffccf8d0c8c7045/shot_019_00-00-46.404.webp",
+   "sha256": "3336603178997549a747fe4433d1ec6baa70f2ccdeedbe4a4ffccf8d0c8c7045",
+   "bytes": 159240
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_019_00-00-46.404.jpg": {
+   "key": "vision-lib/assets/33/3336603178997549a747fe4433d1ec6baa70f2ccdeedbe4a4ffccf8d0c8c7045/shot_019_00-00-46.404.webp",
+   "sha256": "3336603178997549a747fe4433d1ec6baa70f2ccdeedbe4a4ffccf8d0c8c7045",
+   "bytes": 159240,
+   "sourceSha256": "bcf3ed592714453589a841093d02d6ec474c487985dbbf70ff219febbbde000a"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_020_00-00-47.029.webp": {
+   "key": "vision-lib/assets/70/7010c78fff0932641e1b3f5df25d4e5914b09af880eeff3d28e97add93fd40ae/shot_020_00-00-47.029.webp",
+   "sha256": "7010c78fff0932641e1b3f5df25d4e5914b09af880eeff3d28e97add93fd40ae",
+   "bytes": 259550
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_020_00-00-47.029.jpg": {
+   "key": "vision-lib/assets/70/7010c78fff0932641e1b3f5df25d4e5914b09af880eeff3d28e97add93fd40ae/shot_020_00-00-47.029.webp",
+   "sha256": "7010c78fff0932641e1b3f5df25d4e5914b09af880eeff3d28e97add93fd40ae",
+   "bytes": 259550,
+   "sourceSha256": "3ace6b4e44feb79e48c9bd8ab32d0698a736697944e17554972ce07f15032f6e"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_021_00-00-47.844.webp": {
+   "key": "vision-lib/assets/03/03c84aaf7691e2edc7ed2337c83f1a4d04402b339eaeabccfc82a236ec96ba60/shot_021_00-00-47.844.webp",
+   "sha256": "03c84aaf7691e2edc7ed2337c83f1a4d04402b339eaeabccfc82a236ec96ba60",
+   "bytes": 243644
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_021_00-00-47.844.jpg": {
+   "key": "vision-lib/assets/03/03c84aaf7691e2edc7ed2337c83f1a4d04402b339eaeabccfc82a236ec96ba60/shot_021_00-00-47.844.webp",
+   "sha256": "03c84aaf7691e2edc7ed2337c83f1a4d04402b339eaeabccfc82a236ec96ba60",
+   "bytes": 243644,
+   "sourceSha256": "7e0aff2c5e8e39a613cbd1314731be507d3d7dc373ffb84bb4d968e44bd7ec5a"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_022_00-00-49.032.webp": {
+   "key": "vision-lib/assets/3b/3bc940ad7a78ec4ff9f56186441591fe3ebbfcb89a613aa7cb7d6d71cd4a914e/shot_022_00-00-49.032.webp",
+   "sha256": "3bc940ad7a78ec4ff9f56186441591fe3ebbfcb89a613aa7cb7d6d71cd4a914e",
+   "bytes": 360718
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_022_00-00-49.032.jpg": {
+   "key": "vision-lib/assets/3b/3bc940ad7a78ec4ff9f56186441591fe3ebbfcb89a613aa7cb7d6d71cd4a914e/shot_022_00-00-49.032.webp",
+   "sha256": "3bc940ad7a78ec4ff9f56186441591fe3ebbfcb89a613aa7cb7d6d71cd4a914e",
+   "bytes": 360718,
+   "sourceSha256": "5c192a14e1ec59a9e49ddb454a752f177f1d0c152387d9d1f63ad4b0e0768a7b"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_023_00-00-50.383.webp": {
+   "key": "vision-lib/assets/c7/c781435dd659f0eab37380482adb819691eea798d907c0dd5f4b7e34db23c2f4/shot_023_00-00-50.383.webp",
+   "sha256": "c781435dd659f0eab37380482adb819691eea798d907c0dd5f4b7e34db23c2f4",
+   "bytes": 367638
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_023_00-00-50.383.jpg": {
+   "key": "vision-lib/assets/c7/c781435dd659f0eab37380482adb819691eea798d907c0dd5f4b7e34db23c2f4/shot_023_00-00-50.383.webp",
+   "sha256": "c781435dd659f0eab37380482adb819691eea798d907c0dd5f4b7e34db23c2f4",
+   "bytes": 367638,
+   "sourceSha256": "9b816a497c921ef00a5ea136371fa42a1b6aac8ca879364c472f8a6434fe6b8e"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_024_00-00-51.639.webp": {
+   "key": "vision-lib/assets/b2/b20c1a813ae27a58dbd4793e5b8d0e6cfd94d2fba688f739bd5bbac933ff5bbc/shot_024_00-00-51.639.webp",
+   "sha256": "b20c1a813ae27a58dbd4793e5b8d0e6cfd94d2fba688f739bd5bbac933ff5bbc",
+   "bytes": 273636
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_024_00-00-51.639.jpg": {
+   "key": "vision-lib/assets/b2/b20c1a813ae27a58dbd4793e5b8d0e6cfd94d2fba688f739bd5bbac933ff5bbc/shot_024_00-00-51.639.webp",
+   "sha256": "b20c1a813ae27a58dbd4793e5b8d0e6cfd94d2fba688f739bd5bbac933ff5bbc",
+   "bytes": 273636,
+   "sourceSha256": "28ddb5038d70452e0c98a52cd5e312f577a67fe4ba43c0939cbea75ae55ab263"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_025_00-00-52.334.webp": {
+   "key": "vision-lib/assets/d9/d9a8d2a4092f6e419f0243262a85f347c3f343e7e3b17448492c441fe1c0af75/shot_025_00-00-52.334.webp",
+   "sha256": "d9a8d2a4092f6e419f0243262a85f347c3f343e7e3b17448492c441fe1c0af75",
+   "bytes": 176336
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_025_00-00-52.334.jpg": {
+   "key": "vision-lib/assets/d9/d9a8d2a4092f6e419f0243262a85f347c3f343e7e3b17448492c441fe1c0af75/shot_025_00-00-52.334.webp",
+   "sha256": "d9a8d2a4092f6e419f0243262a85f347c3f343e7e3b17448492c441fe1c0af75",
+   "bytes": 176336,
+   "sourceSha256": "84f8fbbb43b9740826ca17f644355895da365a79a3ddff2ff43b0f17fd8965fc"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_026_00-00-53.091.webp": {
+   "key": "vision-lib/assets/01/0158effd067fb0124e378f3e0b28e110642cbbddaade665ad4e89c96e738deda/shot_026_00-00-53.091.webp",
+   "sha256": "0158effd067fb0124e378f3e0b28e110642cbbddaade665ad4e89c96e738deda",
+   "bytes": 249676
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_026_00-00-53.091.jpg": {
+   "key": "vision-lib/assets/01/0158effd067fb0124e378f3e0b28e110642cbbddaade665ad4e89c96e738deda/shot_026_00-00-53.091.webp",
+   "sha256": "0158effd067fb0124e378f3e0b28e110642cbbddaade665ad4e89c96e738deda",
+   "bytes": 249676,
+   "sourceSha256": "b0fb54e1b46bb94dde1e5c6efbbbcc78f75e6172d04706c73c317eb28444d3c4"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_027_00-00-55.155.webp": {
+   "key": "vision-lib/assets/f9/f9d0e44ae1ddba2aac306b8dcde63c595823cf31b01419fcfbd3016f3f858c19/shot_027_00-00-55.155.webp",
+   "sha256": "f9d0e44ae1ddba2aac306b8dcde63c595823cf31b01419fcfbd3016f3f858c19",
+   "bytes": 165858
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_027_00-00-55.155.jpg": {
+   "key": "vision-lib/assets/f9/f9d0e44ae1ddba2aac306b8dcde63c595823cf31b01419fcfbd3016f3f858c19/shot_027_00-00-55.155.webp",
+   "sha256": "f9d0e44ae1ddba2aac306b8dcde63c595823cf31b01419fcfbd3016f3f858c19",
+   "bytes": 165858,
+   "sourceSha256": "4ccc46c42fe8b6cc2be9fdbafc50a85715e21f0ccbbcf64fbb3354ddf1a39b32"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_028_00-00-56.082.webp": {
+   "key": "vision-lib/assets/c0/c0e6aa1e106d68465b2de1b1c2c42a59b9c0d1c4f95d63e11004a264f6a04ddb/shot_028_00-00-56.082.webp",
+   "sha256": "c0e6aa1e106d68465b2de1b1c2c42a59b9c0d1c4f95d63e11004a264f6a04ddb",
+   "bytes": 363416
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_028_00-00-56.082.jpg": {
+   "key": "vision-lib/assets/c0/c0e6aa1e106d68465b2de1b1c2c42a59b9c0d1c4f95d63e11004a264f6a04ddb/shot_028_00-00-56.082.webp",
+   "sha256": "c0e6aa1e106d68465b2de1b1c2c42a59b9c0d1c4f95d63e11004a264f6a04ddb",
+   "bytes": 363416,
+   "sourceSha256": "80747fcca3d2e058dd2831ffc2374f826b5998a1fc8cde07e412f757c472e062"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_029_00-00-56.989.webp": {
+   "key": "vision-lib/assets/c4/c4c5ce21db9a5a151cce3533d367b567328aba3ac59ce0d594f3d7fe62e83373/shot_029_00-00-56.989.webp",
+   "sha256": "c4c5ce21db9a5a151cce3533d367b567328aba3ac59ce0d594f3d7fe62e83373",
+   "bytes": 248762
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_029_00-00-56.989.jpg": {
+   "key": "vision-lib/assets/c4/c4c5ce21db9a5a151cce3533d367b567328aba3ac59ce0d594f3d7fe62e83373/shot_029_00-00-56.989.webp",
+   "sha256": "c4c5ce21db9a5a151cce3533d367b567328aba3ac59ce0d594f3d7fe62e83373",
+   "bytes": 248762,
+   "sourceSha256": "87735412d94e994689acad3e2cb696a4a04d8c94f6d81ba69688fac3bd40515c"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_030_00-00-58.133.webp": {
+   "key": "vision-lib/assets/7a/7afd24bc131ad5cc6a39da044941f65f3fcead491d4e83ef491a6f4511eb625b/shot_030_00-00-58.133.webp",
+   "sha256": "7afd24bc131ad5cc6a39da044941f65f3fcead491d4e83ef491a6f4511eb625b",
+   "bytes": 283244
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_030_00-00-58.133.jpg": {
+   "key": "vision-lib/assets/7a/7afd24bc131ad5cc6a39da044941f65f3fcead491d4e83ef491a6f4511eb625b/shot_030_00-00-58.133.webp",
+   "sha256": "7afd24bc131ad5cc6a39da044941f65f3fcead491d4e83ef491a6f4511eb625b",
+   "bytes": 283244,
+   "sourceSha256": "35eb6a07a068c1102afb5b6f01fdf91d3387ef44272c9779529182ca13e3dce4"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_031_00-00-59.794.webp": {
+   "key": "vision-lib/assets/a2/a280fbe402c9b1912a1eef993aa8ca3f5d235607e7306ec5a0df3b85d9ad1f84/shot_031_00-00-59.794.webp",
+   "sha256": "a280fbe402c9b1912a1eef993aa8ca3f5d235607e7306ec5a0df3b85d9ad1f84",
+   "bytes": 265944
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_031_00-00-59.794.jpg": {
+   "key": "vision-lib/assets/a2/a280fbe402c9b1912a1eef993aa8ca3f5d235607e7306ec5a0df3b85d9ad1f84/shot_031_00-00-59.794.webp",
+   "sha256": "a280fbe402c9b1912a1eef993aa8ca3f5d235607e7306ec5a0df3b85d9ad1f84",
+   "bytes": 265944,
+   "sourceSha256": "00a2fe695c19afce1c3a234c947eb7c4d45c9b94f78c74b1f6f0ef794b3ef180"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_032_00-01-00.758.webp": {
+   "key": "vision-lib/assets/c4/c45cd280b79020f79360a060085fc84dbcd077ba122ff05c0830134d52996a36/shot_032_00-01-00.758.webp",
+   "sha256": "c45cd280b79020f79360a060085fc84dbcd077ba122ff05c0830134d52996a36",
+   "bytes": 402216
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_032_00-01-00.758.jpg": {
+   "key": "vision-lib/assets/c4/c45cd280b79020f79360a060085fc84dbcd077ba122ff05c0830134d52996a36/shot_032_00-01-00.758.webp",
+   "sha256": "c45cd280b79020f79360a060085fc84dbcd077ba122ff05c0830134d52996a36",
+   "bytes": 402216,
+   "sourceSha256": "a9d975089a88559542d6a850a0562aa8daf401e63532e789f0c77eb560453956"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_033_00-01-03.133.webp": {
+   "key": "vision-lib/assets/57/57b42e16ec23fab844a1fb2651200ce6e15b247271979478b3f142339e2a0bc4/shot_033_00-01-03.133.webp",
+   "sha256": "57b42e16ec23fab844a1fb2651200ce6e15b247271979478b3f142339e2a0bc4",
+   "bytes": 275570
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_033_00-01-03.133.jpg": {
+   "key": "vision-lib/assets/57/57b42e16ec23fab844a1fb2651200ce6e15b247271979478b3f142339e2a0bc4/shot_033_00-01-03.133.webp",
+   "sha256": "57b42e16ec23fab844a1fb2651200ce6e15b247271979478b3f142339e2a0bc4",
+   "bytes": 275570,
+   "sourceSha256": "26a5beba7e4ab3180dc403fef3c9b9131118d9a1bf7e1f476718deba70702382"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_034_00-01-04.901.webp": {
+   "key": "vision-lib/assets/c9/c9cccde2fd646a6242bb7da7a853d8f09bdeee6b89b1edfabfc0e57ca7250621/shot_034_00-01-04.901.webp",
+   "sha256": "c9cccde2fd646a6242bb7da7a853d8f09bdeee6b89b1edfabfc0e57ca7250621",
+   "bytes": 147726
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_034_00-01-04.901.jpg": {
+   "key": "vision-lib/assets/c9/c9cccde2fd646a6242bb7da7a853d8f09bdeee6b89b1edfabfc0e57ca7250621/shot_034_00-01-04.901.webp",
+   "sha256": "c9cccde2fd646a6242bb7da7a853d8f09bdeee6b89b1edfabfc0e57ca7250621",
+   "bytes": 147726,
+   "sourceSha256": "1e478360793a5f55de181584a48bd54e5b43f1ffc2499c6376777ce370fb5bc5"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_035_00-01-06.068.webp": {
+   "key": "vision-lib/assets/67/67600aa698ef291b555640536076132f10a6e408527aca3333c6f8d86b0f643e/shot_035_00-01-06.068.webp",
+   "sha256": "67600aa698ef291b555640536076132f10a6e408527aca3333c6f8d86b0f643e",
+   "bytes": 357712
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_035_00-01-06.068.jpg": {
+   "key": "vision-lib/assets/67/67600aa698ef291b555640536076132f10a6e408527aca3333c6f8d86b0f643e/shot_035_00-01-06.068.webp",
+   "sha256": "67600aa698ef291b555640536076132f10a6e408527aca3333c6f8d86b0f643e",
+   "bytes": 357712,
+   "sourceSha256": "018cfd968ee247a0631a919eae42323f547908207d7e1bed9162e8c066744b1c"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_036_00-01-07.329.webp": {
+   "key": "vision-lib/assets/bb/bbad37fbb9b8dd2d2252ca64f3965a6791764d39c19636b48120df5a6d76cc71/shot_036_00-01-07.329.webp",
+   "sha256": "bbad37fbb9b8dd2d2252ca64f3965a6791764d39c19636b48120df5a6d76cc71",
+   "bytes": 203194
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_036_00-01-07.329.jpg": {
+   "key": "vision-lib/assets/bb/bbad37fbb9b8dd2d2252ca64f3965a6791764d39c19636b48120df5a6d76cc71/shot_036_00-01-07.329.webp",
+   "sha256": "bbad37fbb9b8dd2d2252ca64f3965a6791764d39c19636b48120df5a6d76cc71",
+   "bytes": 203194,
+   "sourceSha256": "f48ecddee0a2b5a47703fb3a27568b58b71b0668d0addb4145478da65966fdf5"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_037_00-01-08.461.webp": {
+   "key": "vision-lib/assets/18/184e4e460387446d14e05d86c5a64defdb1d6c67e71233aba878cb039bb5330c/shot_037_00-01-08.461.webp",
+   "sha256": "184e4e460387446d14e05d86c5a64defdb1d6c67e71233aba878cb039bb5330c",
+   "bytes": 184986
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_037_00-01-08.461.jpg": {
+   "key": "vision-lib/assets/18/184e4e460387446d14e05d86c5a64defdb1d6c67e71233aba878cb039bb5330c/shot_037_00-01-08.461.webp",
+   "sha256": "184e4e460387446d14e05d86c5a64defdb1d6c67e71233aba878cb039bb5330c",
+   "bytes": 184986,
+   "sourceSha256": "daf22812aff790a84e840dda66220ae0c35b4de3f27bd43b9ad68e6b815abe5c"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_038_00-01-09.424.webp": {
+   "key": "vision-lib/assets/48/482249c7a95fe02453b082922bcaec33ab1a982072b0efa8f632245f2ae487ef/shot_038_00-01-09.424.webp",
+   "sha256": "482249c7a95fe02453b082922bcaec33ab1a982072b0efa8f632245f2ae487ef",
+   "bytes": 190328
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_038_00-01-09.424.jpg": {
+   "key": "vision-lib/assets/48/482249c7a95fe02453b082922bcaec33ab1a982072b0efa8f632245f2ae487ef/shot_038_00-01-09.424.webp",
+   "sha256": "482249c7a95fe02453b082922bcaec33ab1a982072b0efa8f632245f2ae487ef",
+   "bytes": 190328,
+   "sourceSha256": "0be267c7d0a2ad10b2c2afa6392d990f64a743ead0695ae8f253e53fbcf5f654"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_039_00-01-11.338.webp": {
+   "key": "vision-lib/assets/74/74ac77bcb631f62cc7a54c76ab7517624e7fcf11b483382e491ce73355c6b8a3/shot_039_00-01-11.338.webp",
+   "sha256": "74ac77bcb631f62cc7a54c76ab7517624e7fcf11b483382e491ce73355c6b8a3",
+   "bytes": 267792
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_039_00-01-11.338.jpg": {
+   "key": "vision-lib/assets/74/74ac77bcb631f62cc7a54c76ab7517624e7fcf11b483382e491ce73355c6b8a3/shot_039_00-01-11.338.webp",
+   "sha256": "74ac77bcb631f62cc7a54c76ab7517624e7fcf11b483382e491ce73355c6b8a3",
+   "bytes": 267792,
+   "sourceSha256": "da3106bc0b166b2e54578bf67d45a7700627e618f95fd58258dfcbed784655c7"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_040_00-01-12.322.webp": {
+   "key": "vision-lib/assets/9d/9d8d837d439c20a78da3ec6387c4e1d28fac84c18096a5c5656808331330532a/shot_040_00-01-12.322.webp",
+   "sha256": "9d8d837d439c20a78da3ec6387c4e1d28fac84c18096a5c5656808331330532a",
+   "bytes": 268916
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_040_00-01-12.322.jpg": {
+   "key": "vision-lib/assets/9d/9d8d837d439c20a78da3ec6387c4e1d28fac84c18096a5c5656808331330532a/shot_040_00-01-12.322.webp",
+   "sha256": "9d8d837d439c20a78da3ec6387c4e1d28fac84c18096a5c5656808331330532a",
+   "bytes": 268916,
+   "sourceSha256": "bb3fbee9b951b30b4c461be6238296bec10276c8c184c252771aeb1233c09b86"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_041_00-01-13.328.webp": {
+   "key": "vision-lib/assets/9a/9a1c54f926f7baaf1150ff7c940ecf60c415f85f04dbe8dcfa61f416cf873cda/shot_041_00-01-13.328.webp",
+   "sha256": "9a1c54f926f7baaf1150ff7c940ecf60c415f85f04dbe8dcfa61f416cf873cda",
+   "bytes": 216728
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_041_00-01-13.328.jpg": {
+   "key": "vision-lib/assets/9a/9a1c54f926f7baaf1150ff7c940ecf60c415f85f04dbe8dcfa61f416cf873cda/shot_041_00-01-13.328.webp",
+   "sha256": "9a1c54f926f7baaf1150ff7c940ecf60c415f85f04dbe8dcfa61f416cf873cda",
+   "bytes": 216728,
+   "sourceSha256": "658c52d5a43984775fc88d660401c6caa14456ae86498e9ce09d06c12062cfbf"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_042_00-01-14.379.webp": {
+   "key": "vision-lib/assets/b0/b00fbe19b8bcef77f6d384442dbe9d289dd3552906891501413fec512a5dcdb1/shot_042_00-01-14.379.webp",
+   "sha256": "b00fbe19b8bcef77f6d384442dbe9d289dd3552906891501413fec512a5dcdb1",
+   "bytes": 165330
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_042_00-01-14.379.jpg": {
+   "key": "vision-lib/assets/b0/b00fbe19b8bcef77f6d384442dbe9d289dd3552906891501413fec512a5dcdb1/shot_042_00-01-14.379.webp",
+   "sha256": "b00fbe19b8bcef77f6d384442dbe9d289dd3552906891501413fec512a5dcdb1",
+   "bytes": 165330,
+   "sourceSha256": "e103f642861ed6948d8ee65b42914865a60f939634b81ede8c0ea1ed4f270c40"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_043_00-01-15.506.webp": {
+   "key": "vision-lib/assets/63/63503c8d7931bc8e5cf2717f5f6c5c10c0fe9260f16b8f4b303ad47b1a70ddce/shot_043_00-01-15.506.webp",
+   "sha256": "63503c8d7931bc8e5cf2717f5f6c5c10c0fe9260f16b8f4b303ad47b1a70ddce",
+   "bytes": 244670
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_043_00-01-15.506.jpg": {
+   "key": "vision-lib/assets/63/63503c8d7931bc8e5cf2717f5f6c5c10c0fe9260f16b8f4b303ad47b1a70ddce/shot_043_00-01-15.506.webp",
+   "sha256": "63503c8d7931bc8e5cf2717f5f6c5c10c0fe9260f16b8f4b303ad47b1a70ddce",
+   "bytes": 244670,
+   "sourceSha256": "5c7e2a716125eff0839c43a90e9dc61fc0f6fd45d9d7b64c41c2efefd2d5d525"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_044_00-01-16.744.webp": {
+   "key": "vision-lib/assets/36/362b1e35a01c9074f3a2b9364731f1674ad8b205ae7016198850cef76d234425/shot_044_00-01-16.744.webp",
+   "sha256": "362b1e35a01c9074f3a2b9364731f1674ad8b205ae7016198850cef76d234425",
+   "bytes": 267142
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_044_00-01-16.744.jpg": {
+   "key": "vision-lib/assets/36/362b1e35a01c9074f3a2b9364731f1674ad8b205ae7016198850cef76d234425/shot_044_00-01-16.744.webp",
+   "sha256": "362b1e35a01c9074f3a2b9364731f1674ad8b205ae7016198850cef76d234425",
+   "bytes": 267142,
+   "sourceSha256": "cbf75275f5702ab2b642898f2533ec606ed5a08b1f49fe1cd0b3c782e4d400d6"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_045_00-01-17.966.webp": {
+   "key": "vision-lib/assets/ed/edd014782f70cbd1f0784e2158bdb88609be7c1b860ed6826b6ceb07b287b907/shot_045_00-01-17.966.webp",
+   "sha256": "edd014782f70cbd1f0784e2158bdb88609be7c1b860ed6826b6ceb07b287b907",
+   "bytes": 250764
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_045_00-01-17.966.jpg": {
+   "key": "vision-lib/assets/ed/edd014782f70cbd1f0784e2158bdb88609be7c1b860ed6826b6ceb07b287b907/shot_045_00-01-17.966.webp",
+   "sha256": "edd014782f70cbd1f0784e2158bdb88609be7c1b860ed6826b6ceb07b287b907",
+   "bytes": 250764,
+   "sourceSha256": "1c2ec5584cc0d287d6bf0f34672a15722dbd25289507cb9384cac5bed3ba54b7"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_046_00-01-20.542.webp": {
+   "key": "vision-lib/assets/5d/5dc6c4e61ea460c8f15e59597be8250c01d75232df879da6821faa4b3c3fc241/shot_046_00-01-20.542.webp",
+   "sha256": "5dc6c4e61ea460c8f15e59597be8250c01d75232df879da6821faa4b3c3fc241",
+   "bytes": 214058
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_046_00-01-20.542.jpg": {
+   "key": "vision-lib/assets/5d/5dc6c4e61ea460c8f15e59597be8250c01d75232df879da6821faa4b3c3fc241/shot_046_00-01-20.542.webp",
+   "sha256": "5dc6c4e61ea460c8f15e59597be8250c01d75232df879da6821faa4b3c3fc241",
+   "bytes": 214058,
+   "sourceSha256": "21d3eaf481a24f97459b2b51e2fbc23d49c1c5d64bb120b2ec08b3d543736663"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_047_00-01-21.734.webp": {
+   "key": "vision-lib/assets/f7/f7c5685ffe5fc8b25503e2498a9f4691da4b8bd323679b42b8458b5925749fce/shot_047_00-01-21.734.webp",
+   "sha256": "f7c5685ffe5fc8b25503e2498a9f4691da4b8bd323679b42b8458b5925749fce",
+   "bytes": 291938
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_047_00-01-21.734.jpg": {
+   "key": "vision-lib/assets/f7/f7c5685ffe5fc8b25503e2498a9f4691da4b8bd323679b42b8458b5925749fce/shot_047_00-01-21.734.webp",
+   "sha256": "f7c5685ffe5fc8b25503e2498a9f4691da4b8bd323679b42b8458b5925749fce",
+   "bytes": 291938,
+   "sourceSha256": "1529b7198f97ea34153098fc646340ad983aa84052881d47c2993f72ddb8427e"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_048_00-01-22.996.webp": {
+   "key": "vision-lib/assets/33/33fe6ffaf6f7d927f354ac4f960afca1d828df3f61a0f17f278d7bf20a537980/shot_048_00-01-22.996.webp",
+   "sha256": "33fe6ffaf6f7d927f354ac4f960afca1d828df3f61a0f17f278d7bf20a537980",
+   "bytes": 206640
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_048_00-01-22.996.jpg": {
+   "key": "vision-lib/assets/33/33fe6ffaf6f7d927f354ac4f960afca1d828df3f61a0f17f278d7bf20a537980/shot_048_00-01-22.996.webp",
+   "sha256": "33fe6ffaf6f7d927f354ac4f960afca1d828df3f61a0f17f278d7bf20a537980",
+   "bytes": 206640,
+   "sourceSha256": "01ef030a687da5c1e6a013c7dddb29b0c9869fb3a33be2b50acf81dc99e28a6c"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_049_00-01-24.302.webp": {
+   "key": "vision-lib/assets/57/57dd6ef7f9262d5612cfad9639516da108d5f31b45c02d391503f158639d691d/shot_049_00-01-24.302.webp",
+   "sha256": "57dd6ef7f9262d5612cfad9639516da108d5f31b45c02d391503f158639d691d",
+   "bytes": 304584
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_049_00-01-24.302.jpg": {
+   "key": "vision-lib/assets/57/57dd6ef7f9262d5612cfad9639516da108d5f31b45c02d391503f158639d691d/shot_049_00-01-24.302.webp",
+   "sha256": "57dd6ef7f9262d5612cfad9639516da108d5f31b45c02d391503f158639d691d",
+   "bytes": 304584,
+   "sourceSha256": "c5a98b5f88a08a7e7c39fdd7824d0cd1cfedaa555ee93d1d2c447ad9e1fe9356"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_050_00-01-25.549.webp": {
+   "key": "vision-lib/assets/c9/c9103aa2a6514d95446927d83734f33ec14b9fb1f341387f8ff1f6c32f6c998c/shot_050_00-01-25.549.webp",
+   "sha256": "c9103aa2a6514d95446927d83734f33ec14b9fb1f341387f8ff1f6c32f6c998c",
+   "bytes": 296140
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_050_00-01-25.549.jpg": {
+   "key": "vision-lib/assets/c9/c9103aa2a6514d95446927d83734f33ec14b9fb1f341387f8ff1f6c32f6c998c/shot_050_00-01-25.549.webp",
+   "sha256": "c9103aa2a6514d95446927d83734f33ec14b9fb1f341387f8ff1f6c32f6c998c",
+   "bytes": 296140,
+   "sourceSha256": "fbf2d92272e73309058bb6bc8120c902574bdd05f3ad97df69b151e95d8796e9"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_051_00-01-29.299.webp": {
+   "key": "vision-lib/assets/7e/7e9dbdca77c88b55e8575525703fffc8b2068f4e2af6ad92ff3a2e2c9fa1aac7/shot_051_00-01-29.299.webp",
+   "sha256": "7e9dbdca77c88b55e8575525703fffc8b2068f4e2af6ad92ff3a2e2c9fa1aac7",
+   "bytes": 183062
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_051_00-01-29.299.jpg": {
+   "key": "vision-lib/assets/7e/7e9dbdca77c88b55e8575525703fffc8b2068f4e2af6ad92ff3a2e2c9fa1aac7/shot_051_00-01-29.299.webp",
+   "sha256": "7e9dbdca77c88b55e8575525703fffc8b2068f4e2af6ad92ff3a2e2c9fa1aac7",
+   "bytes": 183062,
+   "sourceSha256": "6bab2cc4037bc71ca4aa9cd8cafd8dd3d0ad3f8214398e6de2bb8769e56419f3"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_052_00-01-31.341.webp": {
+   "key": "vision-lib/assets/39/397cb0ee2810ea83e46ece4938af435bd9045f429f54f495861da54b50ba7c40/shot_052_00-01-31.341.webp",
+   "sha256": "397cb0ee2810ea83e46ece4938af435bd9045f429f54f495861da54b50ba7c40",
+   "bytes": 145618
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_052_00-01-31.341.jpg": {
+   "key": "vision-lib/assets/39/397cb0ee2810ea83e46ece4938af435bd9045f429f54f495861da54b50ba7c40/shot_052_00-01-31.341.webp",
+   "sha256": "397cb0ee2810ea83e46ece4938af435bd9045f429f54f495861da54b50ba7c40",
+   "bytes": 145618,
+   "sourceSha256": "b53a59c9374d1e530738f76a1349d9f613c0d615b8f7da3ffef19a6fc7affb9a"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_053_00-01-32.974.webp": {
+   "key": "vision-lib/assets/9f/9f7c8b97eac6a038f35b5c356d95461f8fa0d9997c54f1e70ae12c8cc437597a/shot_053_00-01-32.974.webp",
+   "sha256": "9f7c8b97eac6a038f35b5c356d95461f8fa0d9997c54f1e70ae12c8cc437597a",
+   "bytes": 231688
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_053_00-01-32.974.jpg": {
+   "key": "vision-lib/assets/9f/9f7c8b97eac6a038f35b5c356d95461f8fa0d9997c54f1e70ae12c8cc437597a/shot_053_00-01-32.974.webp",
+   "sha256": "9f7c8b97eac6a038f35b5c356d95461f8fa0d9997c54f1e70ae12c8cc437597a",
+   "bytes": 231688,
+   "sourceSha256": "dc5d4065fa3b3d6b2f2f2fce77593967854a664242968469673ad7fa1cdfae2f"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_054_00-01-34.288.webp": {
+   "key": "vision-lib/assets/67/6759ba8403ef4094bffa82d7b7b029ae984060b19bd757d1edacc08f454207ee/shot_054_00-01-34.288.webp",
+   "sha256": "6759ba8403ef4094bffa82d7b7b029ae984060b19bd757d1edacc08f454207ee",
+   "bytes": 204362
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_054_00-01-34.288.jpg": {
+   "key": "vision-lib/assets/67/6759ba8403ef4094bffa82d7b7b029ae984060b19bd757d1edacc08f454207ee/shot_054_00-01-34.288.webp",
+   "sha256": "6759ba8403ef4094bffa82d7b7b029ae984060b19bd757d1edacc08f454207ee",
+   "bytes": 204362,
+   "sourceSha256": "235700857b480f4d75fede635adcf24e554204faf733911d3e65b0b29253aaba"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_055_00-01-35.435.webp": {
+   "key": "vision-lib/assets/4e/4e5c81a5fb237e3b1470c1564388679e9ca80ed908a8db34722fd12aba4f601b/shot_055_00-01-35.435.webp",
+   "sha256": "4e5c81a5fb237e3b1470c1564388679e9ca80ed908a8db34722fd12aba4f601b",
+   "bytes": 214996
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_055_00-01-35.435.jpg": {
+   "key": "vision-lib/assets/4e/4e5c81a5fb237e3b1470c1564388679e9ca80ed908a8db34722fd12aba4f601b/shot_055_00-01-35.435.webp",
+   "sha256": "4e5c81a5fb237e3b1470c1564388679e9ca80ed908a8db34722fd12aba4f601b",
+   "bytes": 214996,
+   "sourceSha256": "44bc62980f3a06946ada33e8caa387cd5fcf64aebf618dbcd8043af8d4c2abb9"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_056_00-01-36.049.webp": {
+   "key": "vision-lib/assets/f9/f9f9fd98c3d5188d673030676c49edd6275c20a958502731b07a11e25abec489/shot_056_00-01-36.049.webp",
+   "sha256": "f9f9fd98c3d5188d673030676c49edd6275c20a958502731b07a11e25abec489",
+   "bytes": 432068
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_056_00-01-36.049.jpg": {
+   "key": "vision-lib/assets/f9/f9f9fd98c3d5188d673030676c49edd6275c20a958502731b07a11e25abec489/shot_056_00-01-36.049.webp",
+   "sha256": "f9f9fd98c3d5188d673030676c49edd6275c20a958502731b07a11e25abec489",
+   "bytes": 432068,
+   "sourceSha256": "1192a6af26e094975ff402a8eaffb2014683c063160299ba5445db73ad3df9d4"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_057_00-01-36.665.webp": {
+   "key": "vision-lib/assets/ee/ee48bea6cf069d004a3c7eda0cf62ff55830d6f54cb97ae431e7ec8545a7b261/shot_057_00-01-36.665.webp",
+   "sha256": "ee48bea6cf069d004a3c7eda0cf62ff55830d6f54cb97ae431e7ec8545a7b261",
+   "bytes": 199428
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_057_00-01-36.665.jpg": {
+   "key": "vision-lib/assets/ee/ee48bea6cf069d004a3c7eda0cf62ff55830d6f54cb97ae431e7ec8545a7b261/shot_057_00-01-36.665.webp",
+   "sha256": "ee48bea6cf069d004a3c7eda0cf62ff55830d6f54cb97ae431e7ec8545a7b261",
+   "bytes": 199428,
+   "sourceSha256": "ca368b5e3bab258b788636e9b3473620c6d7e576f7dbd538986469d3905be455"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_058_00-01-37.540.webp": {
+   "key": "vision-lib/assets/1f/1f56297cafd099492e57e9082c77de5d126cae60145c60b25cc4c1f59679a645/shot_058_00-01-37.540.webp",
+   "sha256": "1f56297cafd099492e57e9082c77de5d126cae60145c60b25cc4c1f59679a645",
+   "bytes": 290014
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_058_00-01-37.540.jpg": {
+   "key": "vision-lib/assets/1f/1f56297cafd099492e57e9082c77de5d126cae60145c60b25cc4c1f59679a645/shot_058_00-01-37.540.webp",
+   "sha256": "1f56297cafd099492e57e9082c77de5d126cae60145c60b25cc4c1f59679a645",
+   "bytes": 290014,
+   "sourceSha256": "ad510fb8466a11e7af1e5dc0c1fb061cab7fd0556f41cf5963453c97e988b206"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_059_00-01-38.479.webp": {
+   "key": "vision-lib/assets/06/065fed535580620819a6c1fd5df52a08e547c9e4ff2fe6c004d070e1e3749c10/shot_059_00-01-38.479.webp",
+   "sha256": "065fed535580620819a6c1fd5df52a08e547c9e4ff2fe6c004d070e1e3749c10",
+   "bytes": 191618
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_059_00-01-38.479.jpg": {
+   "key": "vision-lib/assets/06/065fed535580620819a6c1fd5df52a08e547c9e4ff2fe6c004d070e1e3749c10/shot_059_00-01-38.479.webp",
+   "sha256": "065fed535580620819a6c1fd5df52a08e547c9e4ff2fe6c004d070e1e3749c10",
+   "bytes": 191618,
+   "sourceSha256": "933424ec707bce738f81a11c5ddfbda18716b5aaa29edd58456925b930b3f4f2"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_060_00-01-39.504.webp": {
+   "key": "vision-lib/assets/71/711df9630319670aa403962f70d1b4f80195790b77b521b8e37f44e3da82ef0e/shot_060_00-01-39.504.webp",
+   "sha256": "711df9630319670aa403962f70d1b4f80195790b77b521b8e37f44e3da82ef0e",
+   "bytes": 138268
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_060_00-01-39.504.jpg": {
+   "key": "vision-lib/assets/71/711df9630319670aa403962f70d1b4f80195790b77b521b8e37f44e3da82ef0e/shot_060_00-01-39.504.webp",
+   "sha256": "711df9630319670aa403962f70d1b4f80195790b77b521b8e37f44e3da82ef0e",
+   "bytes": 138268,
+   "sourceSha256": "c4c90e63675f82923804ba13b5d19baac8b148af5aa86eadc7ad620f165489b7"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_061_00-01-40.631.webp": {
+   "key": "vision-lib/assets/e6/e663b0a918b379b96f5ab61776377fb4d7f51fe40b9730ce48f5233b574eb516/shot_061_00-01-40.631.webp",
+   "sha256": "e663b0a918b379b96f5ab61776377fb4d7f51fe40b9730ce48f5233b574eb516",
+   "bytes": 249186
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_061_00-01-40.631.jpg": {
+   "key": "vision-lib/assets/e6/e663b0a918b379b96f5ab61776377fb4d7f51fe40b9730ce48f5233b574eb516/shot_061_00-01-40.631.webp",
+   "sha256": "e663b0a918b379b96f5ab61776377fb4d7f51fe40b9730ce48f5233b574eb516",
+   "bytes": 249186,
+   "sourceSha256": "d0f5937a24bf2b7d92ef5c0bf34316375726e8dd07066e4bf7d31ee01bf7f355"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_062_00-01-41.996.webp": {
+   "key": "vision-lib/assets/b2/b254dad475c3d425538dfc41c207371424c77855008409941500234d2ddcb8c1/shot_062_00-01-41.996.webp",
+   "sha256": "b254dad475c3d425538dfc41c207371424c77855008409941500234d2ddcb8c1",
+   "bytes": 225448
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_062_00-01-41.996.jpg": {
+   "key": "vision-lib/assets/b2/b254dad475c3d425538dfc41c207371424c77855008409941500234d2ddcb8c1/shot_062_00-01-41.996.webp",
+   "sha256": "b254dad475c3d425538dfc41c207371424c77855008409941500234d2ddcb8c1",
+   "bytes": 225448,
+   "sourceSha256": "fe3a2500f2c7c58daaf77ef3777277b0c3b67c9efd9d6da6c7169286feb655c6"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_063_00-01-43.349.webp": {
+   "key": "vision-lib/assets/77/77cf6c5103155752cc19e2c5030ffbe6662bff526e2cdf5b2e46e8a0f14c6066/shot_063_00-01-43.349.webp",
+   "sha256": "77cf6c5103155752cc19e2c5030ffbe6662bff526e2cdf5b2e46e8a0f14c6066",
+   "bytes": 224430
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_063_00-01-43.349.jpg": {
+   "key": "vision-lib/assets/77/77cf6c5103155752cc19e2c5030ffbe6662bff526e2cdf5b2e46e8a0f14c6066/shot_063_00-01-43.349.webp",
+   "sha256": "77cf6c5103155752cc19e2c5030ffbe6662bff526e2cdf5b2e46e8a0f14c6066",
+   "bytes": 224430,
+   "sourceSha256": "07fd2834fe607adf683430840048476975716fa2e884b1a41f0b5805fdb82078"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_064_00-01-44.362.webp": {
+   "key": "vision-lib/assets/40/40ca734b6af1fcf52ab9c7b608bdfb988d62577c98f28e1ed9e0066097f020f9/shot_064_00-01-44.362.webp",
+   "sha256": "40ca734b6af1fcf52ab9c7b608bdfb988d62577c98f28e1ed9e0066097f020f9",
+   "bytes": 238196
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_064_00-01-44.362.jpg": {
+   "key": "vision-lib/assets/40/40ca734b6af1fcf52ab9c7b608bdfb988d62577c98f28e1ed9e0066097f020f9/shot_064_00-01-44.362.webp",
+   "sha256": "40ca734b6af1fcf52ab9c7b608bdfb988d62577c98f28e1ed9e0066097f020f9",
+   "bytes": 238196,
+   "sourceSha256": "62816884bc67100f5358b897cc4a4dbb75341477f989632e69400064504be7b8"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_065_00-01-45.019.webp": {
+   "key": "vision-lib/assets/ba/bac50abea1aff6198d6c6e47897970c0df2f88df68c7045bc0ef176e64b5e3d4/shot_065_00-01-45.019.webp",
+   "sha256": "bac50abea1aff6198d6c6e47897970c0df2f88df68c7045bc0ef176e64b5e3d4",
+   "bytes": 241130
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_065_00-01-45.019.jpg": {
+   "key": "vision-lib/assets/ba/bac50abea1aff6198d6c6e47897970c0df2f88df68c7045bc0ef176e64b5e3d4/shot_065_00-01-45.019.webp",
+   "sha256": "bac50abea1aff6198d6c6e47897970c0df2f88df68c7045bc0ef176e64b5e3d4",
+   "bytes": 241130,
+   "sourceSha256": "be13d73e2f489062ece880fd75f079de8c1dd52c47058f9da78044e8c9430a9c"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_066_00-01-46.008.webp": {
+   "key": "vision-lib/assets/7c/7cd4cde92214748a2194c8e040b2da14cfefc4e4c0c92d3ea2f63128b865377e/shot_066_00-01-46.008.webp",
+   "sha256": "7cd4cde92214748a2194c8e040b2da14cfefc4e4c0c92d3ea2f63128b865377e",
+   "bytes": 169630
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_066_00-01-46.008.jpg": {
+   "key": "vision-lib/assets/7c/7cd4cde92214748a2194c8e040b2da14cfefc4e4c0c92d3ea2f63128b865377e/shot_066_00-01-46.008.webp",
+   "sha256": "7cd4cde92214748a2194c8e040b2da14cfefc4e4c0c92d3ea2f63128b865377e",
+   "bytes": 169630,
+   "sourceSha256": "e4a4b85d82554d314d95c18a64cab655dc7f6fa97dabb825630f4eee15419a06"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_067_00-01-47.947.webp": {
+   "key": "vision-lib/assets/6c/6c21ec91607947233c458dc2f8ceee65ab8681d3c32b2c33b590336f55fc132a/shot_067_00-01-47.947.webp",
+   "sha256": "6c21ec91607947233c458dc2f8ceee65ab8681d3c32b2c33b590336f55fc132a",
+   "bytes": 193924
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_067_00-01-47.947.jpg": {
+   "key": "vision-lib/assets/6c/6c21ec91607947233c458dc2f8ceee65ab8681d3c32b2c33b590336f55fc132a/shot_067_00-01-47.947.webp",
+   "sha256": "6c21ec91607947233c458dc2f8ceee65ab8681d3c32b2c33b590336f55fc132a",
+   "bytes": 193924,
+   "sourceSha256": "8e4e6ef642bfdc5c7ea8f5621b77bfd3c6b615fd55d76a09aa79c0c97c363a1e"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_068_00-01-48.921.webp": {
+   "key": "vision-lib/assets/d0/d0df39aa3a38c03884927070c817972aa82a5ee655f58b447cd9a15798b9602f/shot_068_00-01-48.921.webp",
+   "sha256": "d0df39aa3a38c03884927070c817972aa82a5ee655f58b447cd9a15798b9602f",
+   "bytes": 222616
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_068_00-01-48.921.jpg": {
+   "key": "vision-lib/assets/d0/d0df39aa3a38c03884927070c817972aa82a5ee655f58b447cd9a15798b9602f/shot_068_00-01-48.921.webp",
+   "sha256": "d0df39aa3a38c03884927070c817972aa82a5ee655f58b447cd9a15798b9602f",
+   "bytes": 222616,
+   "sourceSha256": "181037ddfda0a7855ed10146701d58c134bfb8f165f92c1802b7120749d61d04"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_069_00-01-49.794.webp": {
+   "key": "vision-lib/assets/89/89e8275ab578c0f8207adf059d7bf74fcf61b2f3a3e59a25a60fed7d65a9f281/shot_069_00-01-49.794.webp",
+   "sha256": "89e8275ab578c0f8207adf059d7bf74fcf61b2f3a3e59a25a60fed7d65a9f281",
+   "bytes": 341766
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_069_00-01-49.794.jpg": {
+   "key": "vision-lib/assets/89/89e8275ab578c0f8207adf059d7bf74fcf61b2f3a3e59a25a60fed7d65a9f281/shot_069_00-01-49.794.webp",
+   "sha256": "89e8275ab578c0f8207adf059d7bf74fcf61b2f3a3e59a25a60fed7d65a9f281",
+   "bytes": 341766,
+   "sourceSha256": "2b5bf46a735770d0487f92bd66a01a92658867fa8f6275ed98a3bb7e2e82c8af"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_070_00-01-50.730.webp": {
+   "key": "vision-lib/assets/da/da147f9eb6255c6f536f29e9601ff66d86ca8a92d56c89baddd3264388a46ecc/shot_070_00-01-50.730.webp",
+   "sha256": "da147f9eb6255c6f536f29e9601ff66d86ca8a92d56c89baddd3264388a46ecc",
+   "bytes": 162928
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_070_00-01-50.730.jpg": {
+   "key": "vision-lib/assets/da/da147f9eb6255c6f536f29e9601ff66d86ca8a92d56c89baddd3264388a46ecc/shot_070_00-01-50.730.webp",
+   "sha256": "da147f9eb6255c6f536f29e9601ff66d86ca8a92d56c89baddd3264388a46ecc",
+   "bytes": 162928,
+   "sourceSha256": "a35be0b049767d50de549cbfaf3c7a33e5ba5b05bb25f9815b3b9493e315550f"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_071_00-01-51.836.webp": {
+   "key": "vision-lib/assets/70/70089eebf8ac5cfe3bfd1349cf83ac6956da65b36bf1274dd81ba213e90603ea/shot_071_00-01-51.836.webp",
+   "sha256": "70089eebf8ac5cfe3bfd1349cf83ac6956da65b36bf1274dd81ba213e90603ea",
+   "bytes": 234806
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_071_00-01-51.836.jpg": {
+   "key": "vision-lib/assets/70/70089eebf8ac5cfe3bfd1349cf83ac6956da65b36bf1274dd81ba213e90603ea/shot_071_00-01-51.836.webp",
+   "sha256": "70089eebf8ac5cfe3bfd1349cf83ac6956da65b36bf1274dd81ba213e90603ea",
+   "bytes": 234806,
+   "sourceSha256": "5b910666533699475b8d46e3cbb48bafa185af01fafc89b60cfa42586590759b"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_072_00-01-52.471.webp": {
+   "key": "vision-lib/assets/55/55b61f464d32d3dd815d6f34f6b09be066efb3298c6dbeebb42f72784ccbfb93/shot_072_00-01-52.471.webp",
+   "sha256": "55b61f464d32d3dd815d6f34f6b09be066efb3298c6dbeebb42f72784ccbfb93",
+   "bytes": 188652
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_072_00-01-52.471.jpg": {
+   "key": "vision-lib/assets/55/55b61f464d32d3dd815d6f34f6b09be066efb3298c6dbeebb42f72784ccbfb93/shot_072_00-01-52.471.webp",
+   "sha256": "55b61f464d32d3dd815d6f34f6b09be066efb3298c6dbeebb42f72784ccbfb93",
+   "bytes": 188652,
+   "sourceSha256": "2e7095e0e2943c9a90bc0884ce963b297f44ed4ca1e28c360e2dde2b8c499ef8"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_073_00-01-53.054.webp": {
+   "key": "vision-lib/assets/fd/fda7ea806e687040976f38e2095c86524bc0478e1b709638213a9b317682c266/shot_073_00-01-53.054.webp",
+   "sha256": "fda7ea806e687040976f38e2095c86524bc0478e1b709638213a9b317682c266",
+   "bytes": 145440
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_073_00-01-53.054.jpg": {
+   "key": "vision-lib/assets/fd/fda7ea806e687040976f38e2095c86524bc0478e1b709638213a9b317682c266/shot_073_00-01-53.054.webp",
+   "sha256": "fda7ea806e687040976f38e2095c86524bc0478e1b709638213a9b317682c266",
+   "bytes": 145440,
+   "sourceSha256": "94812e9d8055481446298a3796fec28905a13111830c1e69677de4af913ec0ed"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_074_00-01-53.966.webp": {
+   "key": "vision-lib/assets/5c/5c656545a804e32fb5e5506a98f40b0e04183a2bf031f691a03c49ba5665bef7/shot_074_00-01-53.966.webp",
+   "sha256": "5c656545a804e32fb5e5506a98f40b0e04183a2bf031f691a03c49ba5665bef7",
+   "bytes": 184428
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_074_00-01-53.966.jpg": {
+   "key": "vision-lib/assets/5c/5c656545a804e32fb5e5506a98f40b0e04183a2bf031f691a03c49ba5665bef7/shot_074_00-01-53.966.webp",
+   "sha256": "5c656545a804e32fb5e5506a98f40b0e04183a2bf031f691a03c49ba5665bef7",
+   "bytes": 184428,
+   "sourceSha256": "2a7fcc2d5a1c8395fbe935b40ac461308e3734563fe23e1aa0163fc481ba5f05"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_075_00-01-55.284.webp": {
+   "key": "vision-lib/assets/28/28c730faa891fba0a764864025805b9b510221ea71a7b2560e3e2fcaf24451d7/shot_075_00-01-55.284.webp",
+   "sha256": "28c730faa891fba0a764864025805b9b510221ea71a7b2560e3e2fcaf24451d7",
+   "bytes": 191500
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_075_00-01-55.284.jpg": {
+   "key": "vision-lib/assets/28/28c730faa891fba0a764864025805b9b510221ea71a7b2560e3e2fcaf24451d7/shot_075_00-01-55.284.webp",
+   "sha256": "28c730faa891fba0a764864025805b9b510221ea71a7b2560e3e2fcaf24451d7",
+   "bytes": 191500,
+   "sourceSha256": "5d2a227cc48940ec031a8c8a8a7eb1b463cf8195f92bb4222a965ee6d86c2ab1"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_076_00-01-56.299.webp": {
+   "key": "vision-lib/assets/29/29383e2a3b20bef9453fb5a8f7486ead283f947d7c8c2584a88015b5a1c030fe/shot_076_00-01-56.299.webp",
+   "sha256": "29383e2a3b20bef9453fb5a8f7486ead283f947d7c8c2584a88015b5a1c030fe",
+   "bytes": 156482
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_076_00-01-56.299.jpg": {
+   "key": "vision-lib/assets/29/29383e2a3b20bef9453fb5a8f7486ead283f947d7c8c2584a88015b5a1c030fe/shot_076_00-01-56.299.webp",
+   "sha256": "29383e2a3b20bef9453fb5a8f7486ead283f947d7c8c2584a88015b5a1c030fe",
+   "bytes": 156482,
+   "sourceSha256": "c09c0425655d2f5a373b66aa5c4f03917b8b852ada24ae4210e23799eab4f26d"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_077_00-01-58.091.webp": {
+   "key": "vision-lib/assets/87/871edfde2e0efc8313418777077ee4afeea678662cb3dc4f16eb23510610407f/shot_077_00-01-58.091.webp",
+   "sha256": "871edfde2e0efc8313418777077ee4afeea678662cb3dc4f16eb23510610407f",
+   "bytes": 173020
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_077_00-01-58.091.jpg": {
+   "key": "vision-lib/assets/87/871edfde2e0efc8313418777077ee4afeea678662cb3dc4f16eb23510610407f/shot_077_00-01-58.091.webp",
+   "sha256": "871edfde2e0efc8313418777077ee4afeea678662cb3dc4f16eb23510610407f",
+   "bytes": 173020,
+   "sourceSha256": "ca39e9092972f21489e5eebdc0e2af3487d713c9e14affcf60336cd724e16a5f"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_078_00-02-01.091.webp": {
+   "key": "vision-lib/assets/d4/d4f94352125868e28d56dc66218ee1e76710df4d4245fd83ff4df58f0824b985/shot_078_00-02-01.091.webp",
+   "sha256": "d4f94352125868e28d56dc66218ee1e76710df4d4245fd83ff4df58f0824b985",
+   "bytes": 145618
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_078_00-02-01.091.jpg": {
+   "key": "vision-lib/assets/d4/d4f94352125868e28d56dc66218ee1e76710df4d4245fd83ff4df58f0824b985/shot_078_00-02-01.091.webp",
+   "sha256": "d4f94352125868e28d56dc66218ee1e76710df4d4245fd83ff4df58f0824b985",
+   "bytes": 145618,
+   "sourceSha256": "8f50ad4075f372856a58ef525a96b42fa2adc0b886cc41156b320d76272721da"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_079_00-02-06.633.webp": {
+   "key": "vision-lib/assets/b1/b1e533d6a5e9bb40b3ec96499ca233034ed6cddbb801945154b289c3af4057a5/shot_079_00-02-06.633.webp",
+   "sha256": "b1e533d6a5e9bb40b3ec96499ca233034ed6cddbb801945154b289c3af4057a5",
+   "bytes": 323548
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_079_00-02-06.633.jpg": {
+   "key": "vision-lib/assets/b1/b1e533d6a5e9bb40b3ec96499ca233034ed6cddbb801945154b289c3af4057a5/shot_079_00-02-06.633.webp",
+   "sha256": "b1e533d6a5e9bb40b3ec96499ca233034ed6cddbb801945154b289c3af4057a5",
+   "bytes": 323548,
+   "sourceSha256": "804c0ec24e290187f0525b96cd7d65c073ee3aa7aabb230c8e3a918f3b86956c"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_080_00-02-08.549.webp": {
+   "key": "vision-lib/assets/6d/6d85691029353212d87abacda67ecc481d321dbec0405fe41a2c3bf61eca267e/shot_080_00-02-08.549.webp",
+   "sha256": "6d85691029353212d87abacda67ecc481d321dbec0405fe41a2c3bf61eca267e",
+   "bytes": 205850
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_080_00-02-08.549.jpg": {
+   "key": "vision-lib/assets/6d/6d85691029353212d87abacda67ecc481d321dbec0405fe41a2c3bf61eca267e/shot_080_00-02-08.549.webp",
+   "sha256": "6d85691029353212d87abacda67ecc481d321dbec0405fe41a2c3bf61eca267e",
+   "bytes": 205850,
+   "sourceSha256": "e9fad7aaf38de49d303a77f450a4155981a6867de8f329f5b74f03de7246220f"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_081_00-02-11.917.webp": {
+   "key": "vision-lib/assets/48/4813daab371f4ccb642082a7c48027f0248708ff219824c5729daad8dcca5f52/shot_081_00-02-11.917.webp",
+   "sha256": "4813daab371f4ccb642082a7c48027f0248708ff219824c5729daad8dcca5f52",
+   "bytes": 212608
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_081_00-02-11.917.jpg": {
+   "key": "vision-lib/assets/48/4813daab371f4ccb642082a7c48027f0248708ff219824c5729daad8dcca5f52/shot_081_00-02-11.917.webp",
+   "sha256": "4813daab371f4ccb642082a7c48027f0248708ff219824c5729daad8dcca5f52",
+   "bytes": 212608,
+   "sourceSha256": "e6881b6041e6680509cfc871840ae67d523490be790dcb5c3b8942efa6876d6b"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_082_00-02-12.999.webp": {
+   "key": "vision-lib/assets/e0/e0383954a3686cd8e20de9fdae62557e3c376cebcefcee94c33732c87476a1c4/shot_082_00-02-12.999.webp",
+   "sha256": "e0383954a3686cd8e20de9fdae62557e3c376cebcefcee94c33732c87476a1c4",
+   "bytes": 248850
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_082_00-02-12.999.jpg": {
+   "key": "vision-lib/assets/e0/e0383954a3686cd8e20de9fdae62557e3c376cebcefcee94c33732c87476a1c4/shot_082_00-02-12.999.webp",
+   "sha256": "e0383954a3686cd8e20de9fdae62557e3c376cebcefcee94c33732c87476a1c4",
+   "bytes": 248850,
+   "sourceSha256": "aded3887c185bfe01f34101de93879df1de0f2090ee254831b1bd20fc1d01f3c"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_083_00-02-13.779.webp": {
+   "key": "vision-lib/assets/65/65e2ac1503ce0d567268f48d3937347525e1dfc3df5d687828883c36d4d0fd8d/shot_083_00-02-13.779.webp",
+   "sha256": "65e2ac1503ce0d567268f48d3937347525e1dfc3df5d687828883c36d4d0fd8d",
+   "bytes": 118244
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_083_00-02-13.779.jpg": {
+   "key": "vision-lib/assets/65/65e2ac1503ce0d567268f48d3937347525e1dfc3df5d687828883c36d4d0fd8d/shot_083_00-02-13.779.webp",
+   "sha256": "65e2ac1503ce0d567268f48d3937347525e1dfc3df5d687828883c36d4d0fd8d",
+   "bytes": 118244,
+   "sourceSha256": "0df9c8d37b32d5ed4e90ad3a7fecb5c1e18a452c1319d5de15aafef8f16fade9"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_084_00-02-14.499.webp": {
+   "key": "vision-lib/assets/a8/a8f8c2643b7935dd1a6bfe39b3abe7ece13bb08f0dbfc503095b9b926beaeb07/shot_084_00-02-14.499.webp",
+   "sha256": "a8f8c2643b7935dd1a6bfe39b3abe7ece13bb08f0dbfc503095b9b926beaeb07",
+   "bytes": 211766
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_084_00-02-14.499.jpg": {
+   "key": "vision-lib/assets/a8/a8f8c2643b7935dd1a6bfe39b3abe7ece13bb08f0dbfc503095b9b926beaeb07/shot_084_00-02-14.499.webp",
+   "sha256": "a8f8c2643b7935dd1a6bfe39b3abe7ece13bb08f0dbfc503095b9b926beaeb07",
+   "bytes": 211766,
+   "sourceSha256": "25675f9d43b1ce5626db4ef769416299121e1824e8d86371cfc47f27e7255c2a"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_085_00-02-15.263.webp": {
+   "key": "vision-lib/assets/33/33a62fe7e7962184017a05e6272a357d1fccd44cd019fe57678f2689a562f919/shot_085_00-02-15.263.webp",
+   "sha256": "33a62fe7e7962184017a05e6272a357d1fccd44cd019fe57678f2689a562f919",
+   "bytes": 197870
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_085_00-02-15.263.jpg": {
+   "key": "vision-lib/assets/33/33a62fe7e7962184017a05e6272a357d1fccd44cd019fe57678f2689a562f919/shot_085_00-02-15.263.webp",
+   "sha256": "33a62fe7e7962184017a05e6272a357d1fccd44cd019fe57678f2689a562f919",
+   "bytes": 197870,
+   "sourceSha256": "776aee4fbfea71f04ef813129b7d4759dcfe84d6e83d3553005b1938a694f979"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_086_00-02-15.751.webp": {
+   "key": "vision-lib/assets/7e/7e67a37b31d8a8d8c25e12707abf2b90567903d7538d8e8e9191ba8a422d9530/shot_086_00-02-15.751.webp",
+   "sha256": "7e67a37b31d8a8d8c25e12707abf2b90567903d7538d8e8e9191ba8a422d9530",
+   "bytes": 175860
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_086_00-02-15.751.jpg": {
+   "key": "vision-lib/assets/7e/7e67a37b31d8a8d8c25e12707abf2b90567903d7538d8e8e9191ba8a422d9530/shot_086_00-02-15.751.webp",
+   "sha256": "7e67a37b31d8a8d8c25e12707abf2b90567903d7538d8e8e9191ba8a422d9530",
+   "bytes": 175860,
+   "sourceSha256": "36b65cf27ed13d051043bd6e49a2ead3af6b20a01cbab4f311389b355be642ed"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_087_00-02-16.211.webp": {
+   "key": "vision-lib/assets/e4/e438f09248ee51993437398d3a6c1b1d53ff9ea23d468be4ab3652688bf3d3ea/shot_087_00-02-16.211.webp",
+   "sha256": "e438f09248ee51993437398d3a6c1b1d53ff9ea23d468be4ab3652688bf3d3ea",
+   "bytes": 153938
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_087_00-02-16.211.jpg": {
+   "key": "vision-lib/assets/e4/e438f09248ee51993437398d3a6c1b1d53ff9ea23d468be4ab3652688bf3d3ea/shot_087_00-02-16.211.webp",
+   "sha256": "e438f09248ee51993437398d3a6c1b1d53ff9ea23d468be4ab3652688bf3d3ea",
+   "bytes": 153938,
+   "sourceSha256": "f7af1c3b8fa60f85bbc3af1f2932f06923c4bee156dc400a704ffdae175be45b"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_088_00-02-16.989.webp": {
+   "key": "vision-lib/assets/56/56b01e59fb13e2e46bf6eac409f32340afa97d9bd7446595fefe2c5ce0b6e2f2/shot_088_00-02-16.989.webp",
+   "sha256": "56b01e59fb13e2e46bf6eac409f32340afa97d9bd7446595fefe2c5ce0b6e2f2",
+   "bytes": 324146
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_088_00-02-16.989.jpg": {
+   "key": "vision-lib/assets/56/56b01e59fb13e2e46bf6eac409f32340afa97d9bd7446595fefe2c5ce0b6e2f2/shot_088_00-02-16.989.webp",
+   "sha256": "56b01e59fb13e2e46bf6eac409f32340afa97d9bd7446595fefe2c5ce0b6e2f2",
+   "bytes": 324146,
+   "sourceSha256": "3c83876aeccc6eaf0aab89db14b9858f596ffc016eb79a3930ef826bd30fbe47"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_089_00-02-17.725.webp": {
+   "key": "vision-lib/assets/eb/ebe226ab9569faeb21ccb6f318f7c8ca4135c53d272f85f89e17348d57a9fbd6/shot_089_00-02-17.725.webp",
+   "sha256": "ebe226ab9569faeb21ccb6f318f7c8ca4135c53d272f85f89e17348d57a9fbd6",
+   "bytes": 1132026
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_089_00-02-17.725.jpg": {
+   "key": "vision-lib/assets/eb/ebe226ab9569faeb21ccb6f318f7c8ca4135c53d272f85f89e17348d57a9fbd6/shot_089_00-02-17.725.webp",
+   "sha256": "ebe226ab9569faeb21ccb6f318f7c8ca4135c53d272f85f89e17348d57a9fbd6",
+   "bytes": 1132026,
+   "sourceSha256": "994a2af9aad57c1f282e061602938a46a524652a7237179c8582545872cbf4d5"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_090_00-02-18.508.webp": {
+   "key": "vision-lib/assets/9f/9f46eb241b4aef3f9f9d31ebcbfde1c04af83e4ceaf85d99e9792b787b5b418b/shot_090_00-02-18.508.webp",
+   "sha256": "9f46eb241b4aef3f9f9d31ebcbfde1c04af83e4ceaf85d99e9792b787b5b418b",
+   "bytes": 126426
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_090_00-02-18.508.jpg": {
+   "key": "vision-lib/assets/9f/9f46eb241b4aef3f9f9d31ebcbfde1c04af83e4ceaf85d99e9792b787b5b418b/shot_090_00-02-18.508.webp",
+   "sha256": "9f46eb241b4aef3f9f9d31ebcbfde1c04af83e4ceaf85d99e9792b787b5b418b",
+   "bytes": 126426,
+   "sourceSha256": "fa98f61e33d6f25e5bab3b9316fb268ef14e00f0b28db28051a8518e143fee20"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_091_00-02-20.016.webp": {
+   "key": "vision-lib/assets/fb/fb47bd316dcb049eb59544d85c8fac0471f8aaa70884049c9c1d526037bdb0da/shot_091_00-02-20.016.webp",
+   "sha256": "fb47bd316dcb049eb59544d85c8fac0471f8aaa70884049c9c1d526037bdb0da",
+   "bytes": 218104
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_091_00-02-20.016.jpg": {
+   "key": "vision-lib/assets/fb/fb47bd316dcb049eb59544d85c8fac0471f8aaa70884049c9c1d526037bdb0da/shot_091_00-02-20.016.webp",
+   "sha256": "fb47bd316dcb049eb59544d85c8fac0471f8aaa70884049c9c1d526037bdb0da",
+   "bytes": 218104,
+   "sourceSha256": "01c1ad0b2934ba6756de236413adc4c420b9cfecde49c9224cfc52f4445fee38"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_092_00-02-21.329.webp": {
+   "key": "vision-lib/assets/11/11519d5b24a6d680da1071fbf5b70d2282c5225237defd00de3edc8ea64200b9/shot_092_00-02-21.329.webp",
+   "sha256": "11519d5b24a6d680da1071fbf5b70d2282c5225237defd00de3edc8ea64200b9",
+   "bytes": 164132
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_092_00-02-21.329.jpg": {
+   "key": "vision-lib/assets/11/11519d5b24a6d680da1071fbf5b70d2282c5225237defd00de3edc8ea64200b9/shot_092_00-02-21.329.webp",
+   "sha256": "11519d5b24a6d680da1071fbf5b70d2282c5225237defd00de3edc8ea64200b9",
+   "bytes": 164132,
+   "sourceSha256": "646aeca66413fb3a661bba45576d15908e56b32e718bd42794698fc0897ff9c3"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_093_00-02-22.699.webp": {
+   "key": "vision-lib/assets/a6/a69925cdc8b4c660aa828311c5fdc8e98437b39c3a2e681b5ce0a282b5da6ecd/shot_093_00-02-22.699.webp",
+   "sha256": "a69925cdc8b4c660aa828311c5fdc8e98437b39c3a2e681b5ce0a282b5da6ecd",
+   "bytes": 232226
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_093_00-02-22.699.jpg": {
+   "key": "vision-lib/assets/a6/a69925cdc8b4c660aa828311c5fdc8e98437b39c3a2e681b5ce0a282b5da6ecd/shot_093_00-02-22.699.webp",
+   "sha256": "a69925cdc8b4c660aa828311c5fdc8e98437b39c3a2e681b5ce0a282b5da6ecd",
+   "bytes": 232226,
+   "sourceSha256": "bf109064a954d97e72e4518bc350f28da19dc4650f03d9fdac69d9c89abc850b"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_094_00-02-24.006.webp": {
+   "key": "vision-lib/assets/51/51ca624d0155222303b5377e59b78ffda641d2443fb4e388aa7fc45df13348ed/shot_094_00-02-24.006.webp",
+   "sha256": "51ca624d0155222303b5377e59b78ffda641d2443fb4e388aa7fc45df13348ed",
+   "bytes": 136480
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_094_00-02-24.006.jpg": {
+   "key": "vision-lib/assets/51/51ca624d0155222303b5377e59b78ffda641d2443fb4e388aa7fc45df13348ed/shot_094_00-02-24.006.webp",
+   "sha256": "51ca624d0155222303b5377e59b78ffda641d2443fb4e388aa7fc45df13348ed",
+   "bytes": 136480,
+   "sourceSha256": "bddb977af206b70b040e2d33b71dce619ec232f644b1cbc7d99e6d8edcc624b4"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_095_00-02-25.383.webp": {
+   "key": "vision-lib/assets/29/29f9e7e5c4a5143871a362c9476936fc17e3da4d6e5cd074ac47cf80f03167a3/shot_095_00-02-25.383.webp",
+   "sha256": "29f9e7e5c4a5143871a362c9476936fc17e3da4d6e5cd074ac47cf80f03167a3",
+   "bytes": 267330
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_095_00-02-25.383.jpg": {
+   "key": "vision-lib/assets/29/29f9e7e5c4a5143871a362c9476936fc17e3da4d6e5cd074ac47cf80f03167a3/shot_095_00-02-25.383.webp",
+   "sha256": "29f9e7e5c4a5143871a362c9476936fc17e3da4d6e5cd074ac47cf80f03167a3",
+   "bytes": 267330,
+   "sourceSha256": "232ad5b07665e72ae52c5f645fe82494aaf3cfeeb88cc1861f4d623ec368563b"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_096_00-02-26.634.webp": {
+   "key": "vision-lib/assets/93/93877b5734e470b11aa80652fc5bd987b6d0013ef8c1d62c56adbe027e52d085/shot_096_00-02-26.634.webp",
+   "sha256": "93877b5734e470b11aa80652fc5bd987b6d0013ef8c1d62c56adbe027e52d085",
+   "bytes": 200226
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_096_00-02-26.634.jpg": {
+   "key": "vision-lib/assets/93/93877b5734e470b11aa80652fc5bd987b6d0013ef8c1d62c56adbe027e52d085/shot_096_00-02-26.634.webp",
+   "sha256": "93877b5734e470b11aa80652fc5bd987b6d0013ef8c1d62c56adbe027e52d085",
+   "bytes": 200226,
+   "sourceSha256": "50122037f9aa82d7fc800854dfadb0bd4f2c2a55e1006581616ac90869e0149a"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_097_00-02-27.235.webp": {
+   "key": "vision-lib/assets/f0/f026b4933f12035734e44e478ed572d38146d4ff86f392b98d9150d6a1cde770/shot_097_00-02-27.235.webp",
+   "sha256": "f026b4933f12035734e44e478ed572d38146d4ff86f392b98d9150d6a1cde770",
+   "bytes": 228708
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_097_00-02-27.235.jpg": {
+   "key": "vision-lib/assets/f0/f026b4933f12035734e44e478ed572d38146d4ff86f392b98d9150d6a1cde770/shot_097_00-02-27.235.webp",
+   "sha256": "f026b4933f12035734e44e478ed572d38146d4ff86f392b98d9150d6a1cde770",
+   "bytes": 228708,
+   "sourceSha256": "ee19b4d02e37cbbcee30428995d9051d9c664c064de6df06feaff0c0bbd3194b"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_098_00-02-27.907.webp": {
+   "key": "vision-lib/assets/d3/d32ab8fd75b165bda3192b547b15e88c0e13cce79067ec90e2531360bd636c94/shot_098_00-02-27.907.webp",
+   "sha256": "d32ab8fd75b165bda3192b547b15e88c0e13cce79067ec90e2531360bd636c94",
+   "bytes": 221644
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_098_00-02-27.907.jpg": {
+   "key": "vision-lib/assets/d3/d32ab8fd75b165bda3192b547b15e88c0e13cce79067ec90e2531360bd636c94/shot_098_00-02-27.907.webp",
+   "sha256": "d32ab8fd75b165bda3192b547b15e88c0e13cce79067ec90e2531360bd636c94",
+   "bytes": 221644,
+   "sourceSha256": "aab9ae28581b74ac3ed1bc016b6b9ce787ddfd36ee856fc2b107e422b5c02a71"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_099_00-02-29.056.webp": {
+   "key": "vision-lib/assets/a1/a1fc664a804bfc5967c378dcb3a794c5b4b229c21a0d54d74393715ea1e4ecc6/shot_099_00-02-29.056.webp",
+   "sha256": "a1fc664a804bfc5967c378dcb3a794c5b4b229c21a0d54d74393715ea1e4ecc6",
+   "bytes": 308208
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_099_00-02-29.056.jpg": {
+   "key": "vision-lib/assets/a1/a1fc664a804bfc5967c378dcb3a794c5b4b229c21a0d54d74393715ea1e4ecc6/shot_099_00-02-29.056.webp",
+   "sha256": "a1fc664a804bfc5967c378dcb3a794c5b4b229c21a0d54d74393715ea1e4ecc6",
+   "bytes": 308208,
+   "sourceSha256": "afd1ff1d627bdeca594951ad09f90e097d1b92de5d28acf1394c77bbc2a4fc89"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_100_00-02-29.830.webp": {
+   "key": "vision-lib/assets/94/94be31c882c0270e5e21316ac5733b3d13b307ac0ffd43444e352ccba96f9fd9/shot_100_00-02-29.830.webp",
+   "sha256": "94be31c882c0270e5e21316ac5733b3d13b307ac0ffd43444e352ccba96f9fd9",
+   "bytes": 360760
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_100_00-02-29.830.jpg": {
+   "key": "vision-lib/assets/94/94be31c882c0270e5e21316ac5733b3d13b307ac0ffd43444e352ccba96f9fd9/shot_100_00-02-29.830.webp",
+   "sha256": "94be31c882c0270e5e21316ac5733b3d13b307ac0ffd43444e352ccba96f9fd9",
+   "bytes": 360760,
+   "sourceSha256": "ed5353e5e8406f84199b8dc99ffbc778ed7e1fe9e03ee92f86a23c90876ad042"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_101_00-02-30.388.webp": {
+   "key": "vision-lib/assets/42/424878e9c7f06dc26f655c721b7119f97985cc3800aa5e91b61cdd99bd3beb0f/shot_101_00-02-30.388.webp",
+   "sha256": "424878e9c7f06dc26f655c721b7119f97985cc3800aa5e91b61cdd99bd3beb0f",
+   "bytes": 196920
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_101_00-02-30.388.jpg": {
+   "key": "vision-lib/assets/42/424878e9c7f06dc26f655c721b7119f97985cc3800aa5e91b61cdd99bd3beb0f/shot_101_00-02-30.388.webp",
+   "sha256": "424878e9c7f06dc26f655c721b7119f97985cc3800aa5e91b61cdd99bd3beb0f",
+   "bytes": 196920,
+   "sourceSha256": "df24d742d789549945254d3f969dac3b25bb2ca2d7c7654215f395f07b8d4467"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_102_00-02-31.299.webp": {
+   "key": "vision-lib/assets/2c/2c042e89a0a0d5608655f46c162fee164525549ef4ad0d5f2c865db461561191/shot_102_00-02-31.299.webp",
+   "sha256": "2c042e89a0a0d5608655f46c162fee164525549ef4ad0d5f2c865db461561191",
+   "bytes": 283062
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_102_00-02-31.299.jpg": {
+   "key": "vision-lib/assets/2c/2c042e89a0a0d5608655f46c162fee164525549ef4ad0d5f2c865db461561191/shot_102_00-02-31.299.webp",
+   "sha256": "2c042e89a0a0d5608655f46c162fee164525549ef4ad0d5f2c865db461561191",
+   "bytes": 283062,
+   "sourceSha256": "b79e9416b9e5a250a98f95de5c962e4ecedf19332b0776a6917fdb52b6f2bee5"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_103_00-02-34.049.webp": {
+   "key": "vision-lib/assets/fd/fd325657f2b51c60969684255bed3e6bf9efc3de3899916caced51a2b38da272/shot_103_00-02-34.049.webp",
+   "sha256": "fd325657f2b51c60969684255bed3e6bf9efc3de3899916caced51a2b38da272",
+   "bytes": 392082
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_103_00-02-34.049.jpg": {
+   "key": "vision-lib/assets/fd/fd325657f2b51c60969684255bed3e6bf9efc3de3899916caced51a2b38da272/shot_103_00-02-34.049.webp",
+   "sha256": "fd325657f2b51c60969684255bed3e6bf9efc3de3899916caced51a2b38da272",
+   "bytes": 392082,
+   "sourceSha256": "fad68d66bf51404fe1b796e5b11d6d576d9e4a1e899b580ae5e82394ede182fe"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_104_00-02-35.389.webp": {
+   "key": "vision-lib/assets/52/521e93572db19d1798aa0d2341a754477d1480cf88409ddd9bb2a9c117f86cec/shot_104_00-02-35.389.webp",
+   "sha256": "521e93572db19d1798aa0d2341a754477d1480cf88409ddd9bb2a9c117f86cec",
+   "bytes": 129562
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_104_00-02-35.389.jpg": {
+   "key": "vision-lib/assets/52/521e93572db19d1798aa0d2341a754477d1480cf88409ddd9bb2a9c117f86cec/shot_104_00-02-35.389.webp",
+   "sha256": "521e93572db19d1798aa0d2341a754477d1480cf88409ddd9bb2a9c117f86cec",
+   "bytes": 129562,
+   "sourceSha256": "d176007818c0cc1fec7523a0547425dbd6b71c0f24d0235067e460e9ad42a9ef"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_105_00-02-36.508.webp": {
+   "key": "vision-lib/assets/1b/1bd29fb7b4261e3c39c7d3a2941552acb488b2204f7f7377fb1447a768c62c12/shot_105_00-02-36.508.webp",
+   "sha256": "1bd29fb7b4261e3c39c7d3a2941552acb488b2204f7f7377fb1447a768c62c12",
+   "bytes": 313214
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_105_00-02-36.508.jpg": {
+   "key": "vision-lib/assets/1b/1bd29fb7b4261e3c39c7d3a2941552acb488b2204f7f7377fb1447a768c62c12/shot_105_00-02-36.508.webp",
+   "sha256": "1bd29fb7b4261e3c39c7d3a2941552acb488b2204f7f7377fb1447a768c62c12",
+   "bytes": 313214,
+   "sourceSha256": "ba386607b29c9c2d302c0b2f51da20f60c05b0bbc1975c19d577eb5d596efefb"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_106_00-02-38.341.webp": {
+   "key": "vision-lib/assets/59/590e03a8b1841353cfbb79a513da2154b9820f2235e5be9c1751a54fe568581e/shot_106_00-02-38.341.webp",
+   "sha256": "590e03a8b1841353cfbb79a513da2154b9820f2235e5be9c1751a54fe568581e",
+   "bytes": 233642
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_106_00-02-38.341.jpg": {
+   "key": "vision-lib/assets/59/590e03a8b1841353cfbb79a513da2154b9820f2235e5be9c1751a54fe568581e/shot_106_00-02-38.341.webp",
+   "sha256": "590e03a8b1841353cfbb79a513da2154b9820f2235e5be9c1751a54fe568581e",
+   "bytes": 233642,
+   "sourceSha256": "a7dd630144aa355cb6a7870a239a4cf5c1554f7c75039d0311ffd33a14b552d7"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_107_00-02-39.966.webp": {
+   "key": "vision-lib/assets/55/553afd8e10c02bf9451c8c1f3e2939d997c6a21b892dba686861a8abd9393353/shot_107_00-02-39.966.webp",
+   "sha256": "553afd8e10c02bf9451c8c1f3e2939d997c6a21b892dba686861a8abd9393353",
+   "bytes": 177188
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_107_00-02-39.966.jpg": {
+   "key": "vision-lib/assets/55/553afd8e10c02bf9451c8c1f3e2939d997c6a21b892dba686861a8abd9393353/shot_107_00-02-39.966.webp",
+   "sha256": "553afd8e10c02bf9451c8c1f3e2939d997c6a21b892dba686861a8abd9393353",
+   "bytes": 177188,
+   "sourceSha256": "dde8e0cf33d5c259ec708c125fbc580d4b33c5e43e92109a609ca8bc2be0002c"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_108_00-02-41.883.webp": {
+   "key": "vision-lib/assets/e6/e606b2926e095be2f7f74032c399d52bc498a9502f588ac5fea56f77ca340e3c/shot_108_00-02-41.883.webp",
+   "sha256": "e606b2926e095be2f7f74032c399d52bc498a9502f588ac5fea56f77ca340e3c",
+   "bytes": 272784
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_108_00-02-41.883.jpg": {
+   "key": "vision-lib/assets/e6/e606b2926e095be2f7f74032c399d52bc498a9502f588ac5fea56f77ca340e3c/shot_108_00-02-41.883.webp",
+   "sha256": "e606b2926e095be2f7f74032c399d52bc498a9502f588ac5fea56f77ca340e3c",
+   "bytes": 272784,
+   "sourceSha256": "70b014840371596c0cda9ea98d4ee3f4aff5aee626ada83e4f42b8910c41dca1"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_109_00-02-43.758.webp": {
+   "key": "vision-lib/assets/b7/b716749a32f11e2838f48315213f1671a3987a45c60ef6182fc3c4322af4ccfb/shot_109_00-02-43.758.webp",
+   "sha256": "b716749a32f11e2838f48315213f1671a3987a45c60ef6182fc3c4322af4ccfb",
+   "bytes": 330660
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_109_00-02-43.758.jpg": {
+   "key": "vision-lib/assets/b7/b716749a32f11e2838f48315213f1671a3987a45c60ef6182fc3c4322af4ccfb/shot_109_00-02-43.758.webp",
+   "sha256": "b716749a32f11e2838f48315213f1671a3987a45c60ef6182fc3c4322af4ccfb",
+   "bytes": 330660,
+   "sourceSha256": "cd3d63dbb8f30eb823db45114cc94d23682f6567c2caa357131cfac3043f802f"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_110_00-02-46.108.webp": {
+   "key": "vision-lib/assets/d8/d8cee2be66cc6fe38fd43d9d95d71e6fd85241dbd86f7fc3a1fecf454360d81f/shot_110_00-02-46.108.webp",
+   "sha256": "d8cee2be66cc6fe38fd43d9d95d71e6fd85241dbd86f7fc3a1fecf454360d81f",
+   "bytes": 1190170
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_110_00-02-46.108.jpg": {
+   "key": "vision-lib/assets/d8/d8cee2be66cc6fe38fd43d9d95d71e6fd85241dbd86f7fc3a1fecf454360d81f/shot_110_00-02-46.108.webp",
+   "sha256": "d8cee2be66cc6fe38fd43d9d95d71e6fd85241dbd86f7fc3a1fecf454360d81f",
+   "bytes": 1190170,
+   "sourceSha256": "146d71cb75ee94de4377cf592a52d2121eeb6c9e5cdae0631d5004c58e9141fb"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_111_00-02-47.174.webp": {
+   "key": "vision-lib/assets/d4/d49d21161add3613dc4787140fd199d42a32ee8f99b5f694d2d9b661a98c49ed/shot_111_00-02-47.174.webp",
+   "sha256": "d49d21161add3613dc4787140fd199d42a32ee8f99b5f694d2d9b661a98c49ed",
+   "bytes": 311074
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_111_00-02-47.174.jpg": {
+   "key": "vision-lib/assets/d4/d49d21161add3613dc4787140fd199d42a32ee8f99b5f694d2d9b661a98c49ed/shot_111_00-02-47.174.webp",
+   "sha256": "d49d21161add3613dc4787140fd199d42a32ee8f99b5f694d2d9b661a98c49ed",
+   "bytes": 311074,
+   "sourceSha256": "9bac0023d08b65f10d1c143d4a0eae50fde5d6ceccab1c625e3eb33d5c6066f9"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_112_00-02-48.727.webp": {
+   "key": "vision-lib/assets/47/47a004c398eb3de7b9dcd3bf43d0260513f529b3159e537bce45e01c6f139da9/shot_112_00-02-48.727.webp",
+   "sha256": "47a004c398eb3de7b9dcd3bf43d0260513f529b3159e537bce45e01c6f139da9",
+   "bytes": 262904
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_112_00-02-48.727.jpg": {
+   "key": "vision-lib/assets/47/47a004c398eb3de7b9dcd3bf43d0260513f529b3159e537bce45e01c6f139da9/shot_112_00-02-48.727.webp",
+   "sha256": "47a004c398eb3de7b9dcd3bf43d0260513f529b3159e537bce45e01c6f139da9",
+   "bytes": 262904,
+   "sourceSha256": "28b07b0a96f4094253b1d803c7fa388705e3149c8559c05aebd4b5d53b930682"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_113_00-02-49.657.webp": {
+   "key": "vision-lib/assets/65/65bd0c6e4df0248c5ff0ff8232f80b9e4bb4d1a788e011112cead3d08e095e08/shot_113_00-02-49.657.webp",
+   "sha256": "65bd0c6e4df0248c5ff0ff8232f80b9e4bb4d1a788e011112cead3d08e095e08",
+   "bytes": 197894
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_113_00-02-49.657.jpg": {
+   "key": "vision-lib/assets/65/65bd0c6e4df0248c5ff0ff8232f80b9e4bb4d1a788e011112cead3d08e095e08/shot_113_00-02-49.657.webp",
+   "sha256": "65bd0c6e4df0248c5ff0ff8232f80b9e4bb4d1a788e011112cead3d08e095e08",
+   "bytes": 197894,
+   "sourceSha256": "244042639bca84810024c4e9625178bbc08b0d17697a564992d7e845cb894cf9"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_114_00-02-51.008.webp": {
+   "key": "vision-lib/assets/68/68400ac169fa232b6689a3a7eae55424d14a4ff557775846bd68a16183772ea6/shot_114_00-02-51.008.webp",
+   "sha256": "68400ac169fa232b6689a3a7eae55424d14a4ff557775846bd68a16183772ea6",
+   "bytes": 327578
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_114_00-02-51.008.jpg": {
+   "key": "vision-lib/assets/68/68400ac169fa232b6689a3a7eae55424d14a4ff557775846bd68a16183772ea6/shot_114_00-02-51.008.webp",
+   "sha256": "68400ac169fa232b6689a3a7eae55424d14a4ff557775846bd68a16183772ea6",
+   "bytes": 327578,
+   "sourceSha256": "9e39a21643f595332685e33fb8d89a1ad4cf4f8778818f8bfbd98c3eba13ce34"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_115_00-02-52.591.webp": {
+   "key": "vision-lib/assets/aa/aad8fec68acdcbe2d9432bb5b97aca630af58a4a07f4767e48955d95dd390807/shot_115_00-02-52.591.webp",
+   "sha256": "aad8fec68acdcbe2d9432bb5b97aca630af58a4a07f4767e48955d95dd390807",
+   "bytes": 279862
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_115_00-02-52.591.jpg": {
+   "key": "vision-lib/assets/aa/aad8fec68acdcbe2d9432bb5b97aca630af58a4a07f4767e48955d95dd390807/shot_115_00-02-52.591.webp",
+   "sha256": "aad8fec68acdcbe2d9432bb5b97aca630af58a4a07f4767e48955d95dd390807",
+   "bytes": 279862,
+   "sourceSha256": "0c3394ac322d50b4763705cbc7ede01e79826e342515e207afa0d330707a52b9"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_116_00-02-54.758.webp": {
+   "key": "vision-lib/assets/44/4489872e293931a9366f773bbfa3ece0251cf1f738adab3d403c76b4b0413bcf/shot_116_00-02-54.758.webp",
+   "sha256": "4489872e293931a9366f773bbfa3ece0251cf1f738adab3d403c76b4b0413bcf",
+   "bytes": 412732
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_116_00-02-54.758.jpg": {
+   "key": "vision-lib/assets/44/4489872e293931a9366f773bbfa3ece0251cf1f738adab3d403c76b4b0413bcf/shot_116_00-02-54.758.webp",
+   "sha256": "4489872e293931a9366f773bbfa3ece0251cf1f738adab3d403c76b4b0413bcf",
+   "bytes": 412732,
+   "sourceSha256": "6849517f65262d26b175343b3e85946786a4268a62a3fd5e06deddb63ff110e0"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_117_00-02-56.312.webp": {
+   "key": "vision-lib/assets/b3/b3d2f03cfd434f8bcba7959ec441793e367e6b55e9404d89dda0295cefd1c31c/shot_117_00-02-56.312.webp",
+   "sha256": "b3d2f03cfd434f8bcba7959ec441793e367e6b55e9404d89dda0295cefd1c31c",
+   "bytes": 312206
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_117_00-02-56.312.jpg": {
+   "key": "vision-lib/assets/b3/b3d2f03cfd434f8bcba7959ec441793e367e6b55e9404d89dda0295cefd1c31c/shot_117_00-02-56.312.webp",
+   "sha256": "b3d2f03cfd434f8bcba7959ec441793e367e6b55e9404d89dda0295cefd1c31c",
+   "bytes": 312206,
+   "sourceSha256": "311bd16466fea435838219b84f2320522e76560965d4aea545eab53be4a175bb"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_118_00-02-57.290.webp": {
+   "key": "vision-lib/assets/d9/d9d835cc47f3db9ee34158aea10176c4588fd2ba1d7baf0e9e49d12437e16b15/shot_118_00-02-57.290.webp",
+   "sha256": "d9d835cc47f3db9ee34158aea10176c4588fd2ba1d7baf0e9e49d12437e16b15",
+   "bytes": 240272
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_118_00-02-57.290.jpg": {
+   "key": "vision-lib/assets/d9/d9d835cc47f3db9ee34158aea10176c4588fd2ba1d7baf0e9e49d12437e16b15/shot_118_00-02-57.290.webp",
+   "sha256": "d9d835cc47f3db9ee34158aea10176c4588fd2ba1d7baf0e9e49d12437e16b15",
+   "bytes": 240272,
+   "sourceSha256": "5f6ed196c45a3d619166187de496a6362ab6519fbb9c23e312d8ff350af01571"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_119_00-02-58.383.webp": {
+   "key": "vision-lib/assets/c8/c8d8b24e10038ba2f41dadaec50f7fefc3e3821f8495a423ff6d6d558b12d2bd/shot_119_00-02-58.383.webp",
+   "sha256": "c8d8b24e10038ba2f41dadaec50f7fefc3e3821f8495a423ff6d6d558b12d2bd",
+   "bytes": 188998
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_119_00-02-58.383.jpg": {
+   "key": "vision-lib/assets/c8/c8d8b24e10038ba2f41dadaec50f7fefc3e3821f8495a423ff6d6d558b12d2bd/shot_119_00-02-58.383.webp",
+   "sha256": "c8d8b24e10038ba2f41dadaec50f7fefc3e3821f8495a423ff6d6d558b12d2bd",
+   "bytes": 188998,
+   "sourceSha256": "a857012f09885e4dbec86bb3e6e3366ac58bcd835fea0a0ad024d5c1c06972a3"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_120_00-03-00.049.webp": {
+   "key": "vision-lib/assets/d7/d731c7b277e576a5d44b38d2ac7c1a81101034e14bc2ddec365a76150c80debd/shot_120_00-03-00.049.webp",
+   "sha256": "d731c7b277e576a5d44b38d2ac7c1a81101034e14bc2ddec365a76150c80debd",
+   "bytes": 174218
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_120_00-03-00.049.jpg": {
+   "key": "vision-lib/assets/d7/d731c7b277e576a5d44b38d2ac7c1a81101034e14bc2ddec365a76150c80debd/shot_120_00-03-00.049.webp",
+   "sha256": "d731c7b277e576a5d44b38d2ac7c1a81101034e14bc2ddec365a76150c80debd",
+   "bytes": 174218,
+   "sourceSha256": "02767b373b70dc8560695ab497a91d81d0fd64263bcc0267795691d2408f10fb"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_121_00-03-01.780.webp": {
+   "key": "vision-lib/assets/5c/5c2245a0065e1e6ecb51f30d3e9edf4ece7c7bd43a130bb0a4855ed1310f17e3/shot_121_00-03-01.780.webp",
+   "sha256": "5c2245a0065e1e6ecb51f30d3e9edf4ece7c7bd43a130bb0a4855ed1310f17e3",
+   "bytes": 299410
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_121_00-03-01.780.jpg": {
+   "key": "vision-lib/assets/5c/5c2245a0065e1e6ecb51f30d3e9edf4ece7c7bd43a130bb0a4855ed1310f17e3/shot_121_00-03-01.780.webp",
+   "sha256": "5c2245a0065e1e6ecb51f30d3e9edf4ece7c7bd43a130bb0a4855ed1310f17e3",
+   "bytes": 299410,
+   "sourceSha256": "80e8c61e022837da4dc62c5a884e8b4625ac8481438865bf5a3145b5bde5a312"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_122_00-03-02.739.webp": {
+   "key": "vision-lib/assets/9b/9bcb2759bc06a5f30243f5789834471f0048f7962a125c9a4115c6e4e243ac4d/shot_122_00-03-02.739.webp",
+   "sha256": "9bcb2759bc06a5f30243f5789834471f0048f7962a125c9a4115c6e4e243ac4d",
+   "bytes": 275920
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_122_00-03-02.739.jpg": {
+   "key": "vision-lib/assets/9b/9bcb2759bc06a5f30243f5789834471f0048f7962a125c9a4115c6e4e243ac4d/shot_122_00-03-02.739.webp",
+   "sha256": "9bcb2759bc06a5f30243f5789834471f0048f7962a125c9a4115c6e4e243ac4d",
+   "bytes": 275920,
+   "sourceSha256": "76925f75bf0490c3325862da9e7d0a24a624d8022670a6524ab61a75aa9413a1"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_123_00-03-03.883.webp": {
+   "key": "vision-lib/assets/79/79f9eed870546fee520709131590c5d3177d0af4a1f66b848b34d622e00eff28/shot_123_00-03-03.883.webp",
+   "sha256": "79f9eed870546fee520709131590c5d3177d0af4a1f66b848b34d622e00eff28",
+   "bytes": 344672
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_123_00-03-03.883.jpg": {
+   "key": "vision-lib/assets/79/79f9eed870546fee520709131590c5d3177d0af4a1f66b848b34d622e00eff28/shot_123_00-03-03.883.webp",
+   "sha256": "79f9eed870546fee520709131590c5d3177d0af4a1f66b848b34d622e00eff28",
+   "bytes": 344672,
+   "sourceSha256": "2a54a064c5bcd2af32df1eee734788db559a632707aea48beb5480f79871d0be"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_124_00-03-05.197.webp": {
+   "key": "vision-lib/assets/16/16dbbb73d0fe06e4822c19da4e9f1c2f554aab0e4f8dba2a31f6872a01821505/shot_124_00-03-05.197.webp",
+   "sha256": "16dbbb73d0fe06e4822c19da4e9f1c2f554aab0e4f8dba2a31f6872a01821505",
+   "bytes": 231606
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_124_00-03-05.197.jpg": {
+   "key": "vision-lib/assets/16/16dbbb73d0fe06e4822c19da4e9f1c2f554aab0e4f8dba2a31f6872a01821505/shot_124_00-03-05.197.webp",
+   "sha256": "16dbbb73d0fe06e4822c19da4e9f1c2f554aab0e4f8dba2a31f6872a01821505",
+   "bytes": 231606,
+   "sourceSha256": "d76a801567e96d1e726530a54d20fe10bab6ed8ccd06402b5fe371117c6e99f7"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_125_00-03-06.155.webp": {
+   "key": "vision-lib/assets/f2/f264a969cca694310ca72de36ed996afb2a51cff2ebf96dd2ecdbb366a4ff10c/shot_125_00-03-06.155.webp",
+   "sha256": "f264a969cca694310ca72de36ed996afb2a51cff2ebf96dd2ecdbb366a4ff10c",
+   "bytes": 190998
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_125_00-03-06.155.jpg": {
+   "key": "vision-lib/assets/f2/f264a969cca694310ca72de36ed996afb2a51cff2ebf96dd2ecdbb366a4ff10c/shot_125_00-03-06.155.webp",
+   "sha256": "f264a969cca694310ca72de36ed996afb2a51cff2ebf96dd2ecdbb366a4ff10c",
+   "bytes": 190998,
+   "sourceSha256": "e2e544b9e88fc150c3fe71f0380227fcf284e0c6063b508295c4c174b5d699aa"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_126_00-03-07.193.webp": {
+   "key": "vision-lib/assets/4d/4d96bcb51c7fc3e0670b2331c2887f432bd562c281c3a785db8caa6346222b4b/shot_126_00-03-07.193.webp",
+   "sha256": "4d96bcb51c7fc3e0670b2331c2887f432bd562c281c3a785db8caa6346222b4b",
+   "bytes": 255824
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_126_00-03-07.193.jpg": {
+   "key": "vision-lib/assets/4d/4d96bcb51c7fc3e0670b2331c2887f432bd562c281c3a785db8caa6346222b4b/shot_126_00-03-07.193.webp",
+   "sha256": "4d96bcb51c7fc3e0670b2331c2887f432bd562c281c3a785db8caa6346222b4b",
+   "bytes": 255824,
+   "sourceSha256": "18fac0358aa9d95114982e41995f143c6ec1922d6f4d97b388918590ed14e475"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_127_00-03-08.391.webp": {
+   "key": "vision-lib/assets/64/64372bc685038613099b8ae5525541ae5ca7f6a1fdd3de7f3bfe4b247b4b5329/shot_127_00-03-08.391.webp",
+   "sha256": "64372bc685038613099b8ae5525541ae5ca7f6a1fdd3de7f3bfe4b247b4b5329",
+   "bytes": 207752
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_127_00-03-08.391.jpg": {
+   "key": "vision-lib/assets/64/64372bc685038613099b8ae5525541ae5ca7f6a1fdd3de7f3bfe4b247b4b5329/shot_127_00-03-08.391.webp",
+   "sha256": "64372bc685038613099b8ae5525541ae5ca7f6a1fdd3de7f3bfe4b247b4b5329",
+   "bytes": 207752,
+   "sourceSha256": "35d55837738e70f62ff5abe7f300b21ef9646f3150f61276beb63437f21ffaa8"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_128_00-03-09.716.webp": {
+   "key": "vision-lib/assets/a1/a1249e70369d6ea8f0b4f72bd8dcf971ecec2ec79cdb195d656167ff7f4667a0/shot_128_00-03-09.716.webp",
+   "sha256": "a1249e70369d6ea8f0b4f72bd8dcf971ecec2ec79cdb195d656167ff7f4667a0",
+   "bytes": 188598
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_128_00-03-09.716.jpg": {
+   "key": "vision-lib/assets/a1/a1249e70369d6ea8f0b4f72bd8dcf971ecec2ec79cdb195d656167ff7f4667a0/shot_128_00-03-09.716.webp",
+   "sha256": "a1249e70369d6ea8f0b4f72bd8dcf971ecec2ec79cdb195d656167ff7f4667a0",
+   "bytes": 188598,
+   "sourceSha256": "63066a2f2354ede75bc5a0aa51bf56ed42865cc63ffb986dab2ab8465b5a80d2"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_129_00-03-11.508.webp": {
+   "key": "vision-lib/assets/35/3501192bbf4488528fc1745291a9de1a478fe5ff2469346047642cfbe3dab29d/shot_129_00-03-11.508.webp",
+   "sha256": "3501192bbf4488528fc1745291a9de1a478fe5ff2469346047642cfbe3dab29d",
+   "bytes": 303818
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_129_00-03-11.508.jpg": {
+   "key": "vision-lib/assets/35/3501192bbf4488528fc1745291a9de1a478fe5ff2469346047642cfbe3dab29d/shot_129_00-03-11.508.webp",
+   "sha256": "3501192bbf4488528fc1745291a9de1a478fe5ff2469346047642cfbe3dab29d",
+   "bytes": 303818,
+   "sourceSha256": "6865d17e02dad9002f61feab713f62d5f1a811a0120ef8918ef7c574949cadfa"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_130_00-03-14.187.webp": {
+   "key": "vision-lib/assets/d6/d66e5f41cab617de19313f2148f3e2729c64eebe1767c5d7f56d8e96f4f0ed0c/shot_130_00-03-14.187.webp",
+   "sha256": "d66e5f41cab617de19313f2148f3e2729c64eebe1767c5d7f56d8e96f4f0ed0c",
+   "bytes": 227698
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_130_00-03-14.187.jpg": {
+   "key": "vision-lib/assets/d6/d66e5f41cab617de19313f2148f3e2729c64eebe1767c5d7f56d8e96f4f0ed0c/shot_130_00-03-14.187.webp",
+   "sha256": "d66e5f41cab617de19313f2148f3e2729c64eebe1767c5d7f56d8e96f4f0ed0c",
+   "bytes": 227698,
+   "sourceSha256": "ec43393f8f2f068675891894f539205cee4db8946aa6cf2a6b0319ad45acac3f"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_131_00-03-15.383.webp": {
+   "key": "vision-lib/assets/7a/7afe3de5e34cb0fb262c9edb71ff03de4d915114b35bc6bda8395aea25676b36/shot_131_00-03-15.383.webp",
+   "sha256": "7afe3de5e34cb0fb262c9edb71ff03de4d915114b35bc6bda8395aea25676b36",
+   "bytes": 415302
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_131_00-03-15.383.jpg": {
+   "key": "vision-lib/assets/7a/7afe3de5e34cb0fb262c9edb71ff03de4d915114b35bc6bda8395aea25676b36/shot_131_00-03-15.383.webp",
+   "sha256": "7afe3de5e34cb0fb262c9edb71ff03de4d915114b35bc6bda8395aea25676b36",
+   "bytes": 415302,
+   "sourceSha256": "ecf58403d114ea6d02d6a3ca7a4c3cfdff4fc4bacb666b8f81859993a283165e"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_132_00-03-19.049.webp": {
+   "key": "vision-lib/assets/46/4662b23f53af3f373a59f0c349f6bb50f26397f66540a8d2d3c657fd3e4e5e59/shot_132_00-03-19.049.webp",
+   "sha256": "4662b23f53af3f373a59f0c349f6bb50f26397f66540a8d2d3c657fd3e4e5e59",
+   "bytes": 283872
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_132_00-03-19.049.jpg": {
+   "key": "vision-lib/assets/46/4662b23f53af3f373a59f0c349f6bb50f26397f66540a8d2d3c657fd3e4e5e59/shot_132_00-03-19.049.webp",
+   "sha256": "4662b23f53af3f373a59f0c349f6bb50f26397f66540a8d2d3c657fd3e4e5e59",
+   "bytes": 283872,
+   "sourceSha256": "cb9e8564ea752de7c7f6cebc9f54ed929b5417bd68a63e5949ba5c5a386fe397"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_133_00-03-24.341.webp": {
+   "key": "vision-lib/assets/fa/fa8c7f70d9bdbea0bb5b2662b65c07d6518c3ebc8365735afcd41ff19f4027b1/shot_133_00-03-24.341.webp",
+   "sha256": "fa8c7f70d9bdbea0bb5b2662b65c07d6518c3ebc8365735afcd41ff19f4027b1",
+   "bytes": 14808
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_133_00-03-24.341.jpg": {
+   "key": "vision-lib/assets/fa/fa8c7f70d9bdbea0bb5b2662b65c07d6518c3ebc8365735afcd41ff19f4027b1/shot_133_00-03-24.341.webp",
+   "sha256": "fa8c7f70d9bdbea0bb5b2662b65c07d6518c3ebc8365735afcd41ff19f4027b1",
+   "bytes": 14808,
+   "sourceSha256": "827bf254c1be2a1d3df89e8ffe448e666172adf3df03076cdb2070fd55c52f59"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_134_00-03-34.508.webp": {
+   "key": "vision-lib/assets/63/631a4e7e0e35763356c175a7152969bd58313fadd25834d01b672ad6b964f008/shot_134_00-03-34.508.webp",
+   "sha256": "631a4e7e0e35763356c175a7152969bd58313fadd25834d01b672ad6b964f008",
+   "bytes": 58762
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/frames/shot_134_00-03-34.508.jpg": {
+   "key": "vision-lib/assets/63/631a4e7e0e35763356c175a7152969bd58313fadd25834d01b672ad6b964f008/shot_134_00-03-34.508.webp",
+   "sha256": "631a4e7e0e35763356c175a7152969bd58313fadd25834d01b672ad6b964f008",
+   "bytes": 58762,
+   "sourceSha256": "d27b6a77bd074079795d6ac597804febabdc259bceb4a7e7b7a172d6f0862a1b"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K01_00-03-000.webp": {
+   "key": "vision-lib/assets/e8/e81515aa590e4c49cf3e94efa9a32656a8cb8f7f6855a47ea76fd35817d13060/K01_00-03-000.webp",
+   "sha256": "e81515aa590e4c49cf3e94efa9a32656a8cb8f7f6855a47ea76fd35817d13060",
+   "bytes": 14832
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K01_00-03-000.jpg": {
+   "key": "vision-lib/assets/e8/e81515aa590e4c49cf3e94efa9a32656a8cb8f7f6855a47ea76fd35817d13060/K01_00-03-000.webp",
+   "sha256": "e81515aa590e4c49cf3e94efa9a32656a8cb8f7f6855a47ea76fd35817d13060",
+   "bytes": 14832,
+   "sourceSha256": "ac104eaf0f0533e455576386f013d35be1751417cf4628192b49d138382b58e3"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K02_00-13-000.webp": {
+   "key": "vision-lib/assets/33/338bc3d28dd9fcac942fd64aab3e78621a326e57a52be22074494ba8e824de66/K02_00-13-000.webp",
+   "sha256": "338bc3d28dd9fcac942fd64aab3e78621a326e57a52be22074494ba8e824de66",
+   "bytes": 316986
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K02_00-13-000.jpg": {
+   "key": "vision-lib/assets/33/338bc3d28dd9fcac942fd64aab3e78621a326e57a52be22074494ba8e824de66/K02_00-13-000.webp",
+   "sha256": "338bc3d28dd9fcac942fd64aab3e78621a326e57a52be22074494ba8e824de66",
+   "bytes": 316986,
+   "sourceSha256": "57c50127c8b2751524b9d8217b28d52159f1cdf35d1b5597f2533b40b7fca6dc"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K03_00-22-000.webp": {
+   "key": "vision-lib/assets/9e/9e2bebb628b286c38ba30918e727a48e092029e3a719e676692d3bf6eca17803/K03_00-22-000.webp",
+   "sha256": "9e2bebb628b286c38ba30918e727a48e092029e3a719e676692d3bf6eca17803",
+   "bytes": 337684
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K03_00-22-000.jpg": {
+   "key": "vision-lib/assets/9e/9e2bebb628b286c38ba30918e727a48e092029e3a719e676692d3bf6eca17803/K03_00-22-000.webp",
+   "sha256": "9e2bebb628b286c38ba30918e727a48e092029e3a719e676692d3bf6eca17803",
+   "bytes": 337684,
+   "sourceSha256": "77daffbd1e63a9660799aa166c9dc44f0cb9f31860cf665502be439d72c6c723"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K04_00-35-000.webp": {
+   "key": "vision-lib/assets/75/75802646a7c4a8ab6cf3819d8f8895c49439d459c886b883ec725bb4a6bc0d63/K04_00-35-000.webp",
+   "sha256": "75802646a7c4a8ab6cf3819d8f8895c49439d459c886b883ec725bb4a6bc0d63",
+   "bytes": 275730
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K04_00-35-000.jpg": {
+   "key": "vision-lib/assets/75/75802646a7c4a8ab6cf3819d8f8895c49439d459c886b883ec725bb4a6bc0d63/K04_00-35-000.webp",
+   "sha256": "75802646a7c4a8ab6cf3819d8f8895c49439d459c886b883ec725bb4a6bc0d63",
+   "bytes": 275730,
+   "sourceSha256": "0fc61f2939780000daeb2e8bec9c6c2e2c2f1198c3caf74c4df471c23cb96e02"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K05_00-52-000.webp": {
+   "key": "vision-lib/assets/ee/eec9278b0a5dba9ace5fb612d4eca1247a4ac9e538b975a5c8b1a0b749d4dc89/K05_00-52-000.webp",
+   "sha256": "eec9278b0a5dba9ace5fb612d4eca1247a4ac9e538b975a5c8b1a0b749d4dc89",
+   "bytes": 282354
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K05_00-52-000.jpg": {
+   "key": "vision-lib/assets/ee/eec9278b0a5dba9ace5fb612d4eca1247a4ac9e538b975a5c8b1a0b749d4dc89/K05_00-52-000.webp",
+   "sha256": "eec9278b0a5dba9ace5fb612d4eca1247a4ac9e538b975a5c8b1a0b749d4dc89",
+   "bytes": 282354,
+   "sourceSha256": "76ffabdd44559ecd3645fe45e0abdd873bedd30a05049d66be00249026394c1e"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K06_01-10-000.webp": {
+   "key": "vision-lib/assets/d6/d621b4fa6abf46a10de2a4b50c1163cc732bd89e8c5ed2420a0d04d8a02cc73d/K06_01-10-000.webp",
+   "sha256": "d621b4fa6abf46a10de2a4b50c1163cc732bd89e8c5ed2420a0d04d8a02cc73d",
+   "bytes": 264012
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K06_01-10-000.jpg": {
+   "key": "vision-lib/assets/d6/d621b4fa6abf46a10de2a4b50c1163cc732bd89e8c5ed2420a0d04d8a02cc73d/K06_01-10-000.webp",
+   "sha256": "d621b4fa6abf46a10de2a4b50c1163cc732bd89e8c5ed2420a0d04d8a02cc73d",
+   "bytes": 264012,
+   "sourceSha256": "c01af7de8716e5a2495c42b10cd642c515449b7b0d01eb8122a9d2cbcb3bee7a"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K07_01-22-000.webp": {
+   "key": "vision-lib/assets/d7/d73992121a94f255bd3bef7cf78c101a4d25e1311bcc32a78f6e16c2e5512647/K07_01-22-000.webp",
+   "sha256": "d73992121a94f255bd3bef7cf78c101a4d25e1311bcc32a78f6e16c2e5512647",
+   "bytes": 349620
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K07_01-22-000.jpg": {
+   "key": "vision-lib/assets/d7/d73992121a94f255bd3bef7cf78c101a4d25e1311bcc32a78f6e16c2e5512647/K07_01-22-000.webp",
+   "sha256": "d73992121a94f255bd3bef7cf78c101a4d25e1311bcc32a78f6e16c2e5512647",
+   "bytes": 349620,
+   "sourceSha256": "8c1e28fb264539ce7779f417e3e37e3f8c60569a5994aff0aa3f0c6eaf4c89a4"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K08_01-36-000.webp": {
+   "key": "vision-lib/assets/16/16ae9e2f6a9bf121f34bfc5531e1d52106bbd1b05b2681c9c809793b64f02561/K08_01-36-000.webp",
+   "sha256": "16ae9e2f6a9bf121f34bfc5531e1d52106bbd1b05b2681c9c809793b64f02561",
+   "bytes": 643400
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K08_01-36-000.jpg": {
+   "key": "vision-lib/assets/16/16ae9e2f6a9bf121f34bfc5531e1d52106bbd1b05b2681c9c809793b64f02561/K08_01-36-000.webp",
+   "sha256": "16ae9e2f6a9bf121f34bfc5531e1d52106bbd1b05b2681c9c809793b64f02561",
+   "bytes": 643400,
+   "sourceSha256": "fc9d9ae6d8dfdf8863058886c3f5f3b12d75d38f482aaea0cebced5330bc784f"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K09_01-52-000.webp": {
+   "key": "vision-lib/assets/a0/a041247d15a3893414147e3a47fde5b3ec67bced6a3bcbe7a23d10514c3cdaa7/K09_01-52-000.webp",
+   "sha256": "a041247d15a3893414147e3a47fde5b3ec67bced6a3bcbe7a23d10514c3cdaa7",
+   "bytes": 240818
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K09_01-52-000.jpg": {
+   "key": "vision-lib/assets/a0/a041247d15a3893414147e3a47fde5b3ec67bced6a3bcbe7a23d10514c3cdaa7/K09_01-52-000.webp",
+   "sha256": "a041247d15a3893414147e3a47fde5b3ec67bced6a3bcbe7a23d10514c3cdaa7",
+   "bytes": 240818,
+   "sourceSha256": "c71d3df2efe9edb7107420b006b20bbcd79a15fef1119c61c2e0401f85e97451"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K10_02-10-000.webp": {
+   "key": "vision-lib/assets/89/8938b1c85dab63dc0c4273cc264fdee4dc0a6a8ba3c33a7762260fd3f5f4d33d/K10_02-10-000.webp",
+   "sha256": "8938b1c85dab63dc0c4273cc264fdee4dc0a6a8ba3c33a7762260fd3f5f4d33d",
+   "bytes": 213090
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K10_02-10-000.jpg": {
+   "key": "vision-lib/assets/89/8938b1c85dab63dc0c4273cc264fdee4dc0a6a8ba3c33a7762260fd3f5f4d33d/K10_02-10-000.webp",
+   "sha256": "8938b1c85dab63dc0c4273cc264fdee4dc0a6a8ba3c33a7762260fd3f5f4d33d",
+   "bytes": 213090,
+   "sourceSha256": "76a2572d33e150b661b6a4e89b16e3d5ec4fb57f26a02853bff041092002f7fe"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K11_02-26-000.webp": {
+   "key": "vision-lib/assets/9b/9b9dd88151db036e92d6aa56225bd799dad526f335650623020997efad2f169f/K11_02-26-000.webp",
+   "sha256": "9b9dd88151db036e92d6aa56225bd799dad526f335650623020997efad2f169f",
+   "bytes": 231746
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K11_02-26-000.jpg": {
+   "key": "vision-lib/assets/9b/9b9dd88151db036e92d6aa56225bd799dad526f335650623020997efad2f169f/K11_02-26-000.webp",
+   "sha256": "9b9dd88151db036e92d6aa56225bd799dad526f335650623020997efad2f169f",
+   "bytes": 231746,
+   "sourceSha256": "0e496ce033a2d374d2e57e227161f3d02e3f5da147857017284465e0e882de21"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K12_02-40-000.webp": {
+   "key": "vision-lib/assets/6b/6b642b9af6eed816101cc312c53defb154619e057ff7536ea470f4ce2b01f271/K12_02-40-000.webp",
+   "sha256": "6b642b9af6eed816101cc312c53defb154619e057ff7536ea470f4ce2b01f271",
+   "bytes": 183064
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K12_02-40-000.jpg": {
+   "key": "vision-lib/assets/6b/6b642b9af6eed816101cc312c53defb154619e057ff7536ea470f4ce2b01f271/K12_02-40-000.webp",
+   "sha256": "6b642b9af6eed816101cc312c53defb154619e057ff7536ea470f4ce2b01f271",
+   "bytes": 183064,
+   "sourceSha256": "f460f0c850b1b5a4d9152404181fc7650dd299a8aae1b7022fbdaa68d330d162"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K13_02-58-000.webp": {
+   "key": "vision-lib/assets/62/620fbeae5b628ea05c7e00844b0da120f7b1111094509441f5305795669e867f/K13_02-58-000.webp",
+   "sha256": "620fbeae5b628ea05c7e00844b0da120f7b1111094509441f5305795669e867f",
+   "bytes": 221578
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K13_02-58-000.jpg": {
+   "key": "vision-lib/assets/62/620fbeae5b628ea05c7e00844b0da120f7b1111094509441f5305795669e867f/K13_02-58-000.webp",
+   "sha256": "620fbeae5b628ea05c7e00844b0da120f7b1111094509441f5305795669e867f",
+   "bytes": 221578,
+   "sourceSha256": "8a374138e01ad8dca2a44321f5efa60ebca2b118c036fca302dee2bd4ef8df25"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K14_03-16-000.webp": {
+   "key": "vision-lib/assets/4b/4b4de7b8910c5956bc7943d4445a9f23d445ca3c3c28fc361056ebfe5e91fc97/K14_03-16-000.webp",
+   "sha256": "4b4de7b8910c5956bc7943d4445a9f23d445ca3c3c28fc361056ebfe5e91fc97",
+   "bytes": 521720
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K14_03-16-000.jpg": {
+   "key": "vision-lib/assets/4b/4b4de7b8910c5956bc7943d4445a9f23d445ca3c3c28fc361056ebfe5e91fc97/K14_03-16-000.webp",
+   "sha256": "4b4de7b8910c5956bc7943d4445a9f23d445ca3c3c28fc361056ebfe5e91fc97",
+   "bytes": 521720,
+   "sourceSha256": "46e96d669292a0319897efdbdac2c58314d9d3e213b1bf50c78988756293d271"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K15_03-34-000.webp": {
+   "key": "vision-lib/assets/38/38402718d897debd20eb45ed430a8d1b4a70d60f5fdd4fa24681b1ee93b383d7/K15_03-34-000.webp",
+   "sha256": "38402718d897debd20eb45ed430a8d1b4a70d60f5fdd4fa24681b1ee93b383d7",
+   "bytes": 15840
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K15_03-34-000.jpg": {
+   "key": "vision-lib/assets/38/38402718d897debd20eb45ed430a8d1b4a70d60f5fdd4fa24681b1ee93b383d7/K15_03-34-000.webp",
+   "sha256": "38402718d897debd20eb45ed430a8d1b4a70d60f5fdd4fa24681b1ee93b383d7",
+   "bytes": 15840,
+   "sourceSha256": "b12cfdc9d6aff0cfe1cc6dcb2efabdec5a255b11b2441faf19a049819a73b27d"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K16_03-46-000.webp": {
+   "key": "vision-lib/assets/99/99798237a893a9689ce12a1b1101dbcb4d4a7e5e914a371c7757bc1828981da3/K16_03-46-000.webp",
+   "sha256": "99798237a893a9689ce12a1b1101dbcb4d4a7e5e914a371c7757bc1828981da3",
+   "bytes": 144702
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K16_03-46-000.jpg": {
+   "key": "vision-lib/assets/99/99798237a893a9689ce12a1b1101dbcb4d4a7e5e914a371c7757bc1828981da3/K16_03-46-000.webp",
+   "sha256": "99798237a893a9689ce12a1b1101dbcb4d4a7e5e914a371c7757bc1828981da3",
+   "bytes": 144702,
+   "sourceSha256": "7d9a063b2ff64540c29b534137996c77c5a38c91507341e1fa2962e5c09643df"
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K17_03-54-000.webp": {
+   "key": "vision-lib/assets/40/40572facf2fe2989b88f879fd27e0b83babaad3ced1d1e3d1efbaf00eacea0b3/K17_03-54-000.webp",
+   "sha256": "40572facf2fe2989b88f879fd27e0b83babaad3ced1d1e3d1efbaf00eacea0b3",
+   "bytes": 140204
+  },
+  "/static/motion-log/2026-10-07-09_lol_worlds_heavy_crown/assets/keyframes/K17_03-54-000.jpg": {
+   "key": "vision-lib/assets/40/40572facf2fe2989b88f879fd27e0b83babaad3ced1d1e3d1efbaf00eacea0b3/K17_03-54-000.webp",
+   "sha256": "40572facf2fe2989b88f879fd27e0b83babaad3ced1d1e3d1efbaf00eacea0b3",
+   "bytes": 140204,
+   "sourceSha256": "a8d06b40cc049f4d0df3d171bc544817d30d9bbe32d063f3e1be1573d72034da"
   }
  }
 }
