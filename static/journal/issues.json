@@ -1,5 +1,11 @@
 [
   {
+    "volume": 55,
+    "date": "2026-12-19",
+    "headline": "Figma Specs updates",
+    "intro": "Figma Specs 这周能放视频和交互代码图层，也可以导出 PDF。Elyx 正式开放免费编辑器和 CLI，把可读的设计文件放进 Git，分享链接、评论和多 Agent 并行则进入每席每月 €20 的 Pro。Webflow 把 MCP 的备份、恢复和发布拆成不同工具。交付前先写清接手人从哪里复现交互，再定谁能把改动发出去。"
+  },
+  {
     "volume": 54,
     "date": "2026-12-18",
     "headline": "Figma Sites beta coming to a close",

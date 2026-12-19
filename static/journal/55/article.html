@@ -1,0 +1,63 @@
+
+<header>
+<h1>Vol.55 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-19 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Figma Specs 这周能放视频和交互代码图层，也可以导出 PDF。Elyx 正式开放免费编辑器和 CLI，把可读的设计文件放进 Git，分享链接、评论和多 Agent 并行则进入每席每月 €20 的 Pro。Webflow 把 MCP 的备份、恢复和发布拆成不同工具。交付前先写清接手人从哪里复现交互，再定谁能把改动发出去。</p>
+<h2>● Design Systems</h2>
+<h3>Figma Specs updates</h3>
+<figure><img alt="Figma Specs 与画布同屏的官方界面" decoding="async" height="1080" loading="lazy" src="01.png" width="1920"/><figcaption>Figma Specs 与画布同屏的官方界面</figcaption></figure>
+<p class="mixed-script">Figma Specs 12 月 17 日增加划线、高亮、@提及、视频、代码图层和 Figma 文件预览，还能搜正文、导出 PDF。把代码图层拖进 Spec 后，同事可以在里面看交互，再打开图层继续改。Specs 仍是开放测试，手动编辑需要文件编辑权限，不耗 AI credits。让 Agent 生成或改写时，费用随任务和上下文浮动。</p>
+<p class="mixed-script">同一段交付说明里，正文写清键盘焦点该落到哪里，交互图层负责演示实际顺序。PDF 适合留档，评审时把在线 Spec 也一起发。还没实测，先不下结论。</p>
+<p class="mixed-script">Figma Release Notes<a class="source-url" href="https://www.figma.com/release-notes/" rel="noopener noreferrer" target="_blank">https://www.figma.com/release-notes/</a> · Specs 帮助与权限<a class="source-url" href="https://help.figma.com/hc/en-us/articles/44049066011671-Guide-to-Specs-in-Figma" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/44049066011671-Guide-to-Specs-in-Figma</a></p>
+<h2>● Products</h2>
+<h3>Elyx</h3>
+<figure><img alt="Elyx 发版页里的手表画布与 Agent 操作示例" decoding="async" height="610" loading="lazy" src="02.png" width="900"/><figcaption>Elyx 发版页里的手表画布与 Agent 操作示例</figcaption></figure>
+<p class="mixed-script">Elyx 结束测试。本地编辑器、<code>.elyx</code> 格式和 CLI 免费，文件能与源码放在同一个仓库。Pro 每席每月 €20，税费可能另计，包含浏览器分享、评论、多 Agent 和 Git worktree 窗口。</p>
+<p class="mixed-script">同一套组件可以通过上下文读取主题或语言。先拿登录页做个小 PR，比较主题和文案改动产生的 diff，再渲染德语、深色组合查有没有写死的文本。Git 能指出谁改了哪一行，截屏能查出按钮被长文案挤到了哪里。正式版团队协作还没实测，先不下结论。</p>
+<p class="mixed-script">Elyx 发布说明<a class="source-url" href="https://elyx.design/updates/launch" rel="noopener noreferrer" target="_blank">https://elyx.design/updates/launch</a> · 文件格式<a class="source-url" href="https://elyx.design/docs/get-started/the-elyx-format" rel="noopener noreferrer" target="_blank">https://elyx.design/docs/get-started/the-elyx-format</a> · 定价<a class="source-url" href="https://elyx.design/#pricing" rel="noopener noreferrer" target="_blank">https://elyx.design/#pricing</a> · 免费与 Pro 权限<a class="source-url" href="https://elyx.design/docs/pro/accounts-and-pro" rel="noopener noreferrer" target="_blank">https://elyx.design/docs/pro/accounts-and-pro</a></p>
+<h3>Framer in ChatGPT and Codex</h3>
+<figure><img alt="Framer 官方演示，在对话附上风格资料并修改首页" decoding="async" height="900" loading="lazy" src="03.png" width="1600"/><figcaption>Framer 官方演示，在对话附上风格资料并修改首页</figcaption></figure>
+<p class="mixed-script">Framer 插件能在对话里预览、修改并发布站点。同一个项目在 Framer Canvas 里还能继续改，已有组件、CMS 和断点都在。插件支持 Free，免费工作区的 AI 额度为 500 credits，年付 Basic 和 Pro 的起价分别为每月 $10 和 $30。插件操作各自如何扣额度，还没实测，先不下结论。</p>
+<p class="mixed-script">真正省时间的是一句需求能改到已有组件，设计师打开同一个画布就能接手。给已有营销站换首屏时，先用预览走一遍手机断点和 CMS 内容，再决定是否发布。</p>
+<p class="mixed-script">Framer 插件说明<a class="source-url" href="https://www.framer.com/blog/framer-chatgpt-plugin/" rel="noopener noreferrer" target="_blank">https://www.framer.com/blog/framer-chatgpt-plugin/</a> · 价格<a class="source-url" href="https://www.framer.com/pricing/" rel="noopener noreferrer" target="_blank">https://www.framer.com/pricing/</a> · AI credits 规则<a class="source-url" href="https://www.framer.com/help/articles/how-ai-credits-and-agents-pricing-work/" rel="noopener noreferrer" target="_blank">https://www.framer.com/help/articles/how-ai-credits-and-agents-pricing-work/</a></p>
+<h2>● AI Coding</h2>
+<h3>MCP can now back up, restore, and audit your site</h3>
+<figure><img alt="Webflow 官方站点审计提示词示例" decoding="async" height="676" loading="lazy" src="04.png" width="1200"/><figcaption>Webflow 官方站点审计提示词示例</figcaption></figure>
+<p class="mixed-script">Webflow 的 MCP 能备份和恢复站点，也能检查 alt 文本、标题层级和 SEO 元数据。发布与读取、恢复与备份都可以分别控制，关掉发布工具，仍能让读取站点与 CMS 的任务继续跑。</p>
+<p>每次改版前先留备份，编辑工作区给审计和备份权限，发布仍走团队原有的审批。名单能从审计里自动捞出来，键盘焦点和弹层操作还得在实际页面走一遍。还没实测，先不下结论。</p>
+<p class="mixed-script">Webflow 更新说明<a class="source-url" href="https://webflow.com/updates/mcp-backup-restore-audits" rel="noopener noreferrer" target="_blank">https://webflow.com/updates/mcp-backup-restore-audits</a> · MCP 开发文档<a class="source-url" href="https://developers.webflow.com/mcp/reference/overview" rel="noopener noreferrer" target="_blank">https://developers.webflow.com/mcp/reference/overview</a></p>
+<h3>Cinetic v3</h3>
+<figure><img alt="Cinetic 发布片的 Jump 墨水镜头与 Cobalt 参数" decoding="async" height="900" loading="lazy" src="05.png" width="1600"/><figcaption>Cinetic 发布片的 Jump 墨水镜头与 Cobalt 参数</figcaption></figure>
+<p class="mixed-script">Cinetic v3 把分镜、合成、声音和导出检查放进一套可配合不同渲染器的 Studio，原来的 React / Remotion 项目还能沿用。官方 Jump 样例把墨水色当参数，三套颜色能输出同一关键帧。仓库用 MIT 许可，音乐和音效要分别核对来源条款。单帧图和完整视频走不同的导出步骤，后者还要 FFmpeg 与 libx264。发布日期的样例已回读，渲染耗时还没实测，先不下结论。</p>
+<p>动效提案如果下轮要换色或换文案，把可改单帧的工程留给接手人，比留三支预渲染片方便。</p>
+<p class="mixed-script">v3 发布记录<a class="source-url" href="https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0" rel="noopener noreferrer" target="_blank">https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0</a> · Jump 样例与依赖<a class="source-url" href="https://github.com/Leonxlnx/cinetic/blob/v3.0.0/examples/jump/README.md" rel="noopener noreferrer" target="_blank">https://github.com/Leonxlnx/cinetic/blob/v3.0.0/examples/jump/README.md</a> · MIT 许可<a class="source-url" href="https://github.com/Leonxlnx/cinetic/blob/v3.0.0/LICENSE" rel="noopener noreferrer" target="_blank">https://github.com/Leonxlnx/cinetic/blob/v3.0.0/LICENSE</a></p>
+<h2>● Case Study</h2>
+<h3>Slate</h3>
+<figure><img alt="Slate 的首页以竖版短视频卡展示创作内容" decoding="async" height="1200" loading="lazy" src="06.jpg" width="1600"/><figcaption>Slate 的首页以竖版短视频卡展示创作内容</figcaption></figure>
+<p class="mixed-script">Slate 面向社媒和营销团队，首页用色值、字体和竖版成片演示同一套品牌资产怎么进编辑流程。Awwwards 的案例页还拆出了加载动效、滚动触发、悬停和可互动的 Rive 片段。</p>
+<p>成片放在竖卡里，颜色和字体交给旁边的小控件解释，两种视线各有去处。做同类页面时，滚动动效可以留给从素材到成片的那一步，品牌规则本身用静态画面就能读清楚。</p>
+<p class="mixed-script">Slate 官网<a class="source-url" href="https://slateteams.com/" rel="noopener noreferrer" target="_blank">https://slateteams.com/</a> · Awwwards 交互拆解<a class="source-url" href="https://www.awwwards.com/sites/slate" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/slate</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Oakley Holiday Campaign</h3>
+<p class="mixed-script">Steelworks 和 Oakley 的团队把节日做成冰原和灼热沙地两套场景，分别对应南北半球。30 秒片里，最该停一停的是冻住的礼盒。盒身接近黑色，里面的光把轮廓撑出来，冰层仍留着霜纹和厚度。按制作方说法，开场解冻走模拟，同一镜里几块看起来相似的冰也会各用不同着色设置。</p>
+<p>同一套礼盒换了气候，轮廓和品牌标记照样得读得出来。拿一个关键镜头同时排 16:9 和 9:16，固定盒子的位置，只调主体光、背景亮度和冰层反差。先在手机上看标记能否认出，再决定移动端要保留多少粒子。</p>
+<p class="mixed-script">Stash 制作拆解<a class="source-url" href="https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/</a> · Vimeo 原片<a class="source-url" href="https://vimeo.com/1256505147" rel="noopener noreferrer" target="_blank">https://vimeo.com/1256505147</a> · Yeti Pictures 制作页<a class="source-url" href="https://yetimotion.com/project/oakley-holiday-campaign/" rel="noopener noreferrer" target="_blank">https://yetimotion.com/project/oakley-holiday-campaign/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li>Oakley Holiday Campaign<a class="source-url" href="https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/</a> · 品牌片 / CG · 已升级为今日主卡。冰纹、盒体和品牌标记在画面里各有自己的亮度范围。横竖裁切时，先核对主体还能不能一眼辨认。</li>
+<li>OFFF Barcelona 2026 Main Titles<a class="source-url" href="https://www.stashmedia.tv/scale-spectacle-offf-barcelona-2026-main-titles-celebrate-rebellious-dna/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/scale-spectacle-offf-barcelona-2026-main-titles-celebrate-rebellious-dna/</a> · 片头 / 年度回看。Laundry 把主标题投到 DHub 的 110 米外墙上，液体和颗粒是按建筑尺度研发的。做超宽屏时，把接缝、观看距离和字号一起带进第一版分镜。Houdini 制作拆解<a class="source-url" href="https://www.rmadesign.tv/offf2026" rel="noopener noreferrer" target="_blank">https://www.rmadesign.tv/offf2026</a></li>
+<li>HAY — 3daysofdesign<a class="source-url" href="https://www.stashmedia.tv/charm-of-chairs-frame-takes-a-seat-or-two-with-hay/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/charm-of-chairs-frame-takes-a-seat-or-two-with-hay/</a> · 家具品牌片 / 年度回看。FRAME 用停住的画面、硬切和椅子自身的声音给八把椅子分配重量。产品页若要做一组材质动效，先给每个对象留一帧静止，再决定该在哪个动作上切走。FRAME 原片<a class="source-url" href="https://vimeo.com/1201830407" rel="noopener noreferrer" target="_blank">https://vimeo.com/1201830407</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>Figma Specs 的 PDF 与在线版互相交接时，视频、交互和评论各能带走什么。</li>
+<li>Elyx 的跨语言渲染与团队工作区权限，以及 Framer 插件的积分明细。</li>
+<li>品牌动效的横竖裁切。优先找同一镜头有两个实际交付比例的制作案例。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期收录 Figma Specs、Elyx、Framer 对话内建站、Webflow MCP 备份与审计、Cinetic v3 和 Slate。</li>
+<li>动态主卡是《Oakley Holiday Campaign》。Stash 另记《OFFF Barcelona 2026 Main Titles》和《HAY — 3daysofdesign》两条年度回看。本期跳过此前覆盖的 Morrisons、Ferrari Hypersail、UNFOLD 和 Windborne。</li>
+</ul>

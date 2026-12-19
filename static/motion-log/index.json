@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-07-10_eso_gold_road",
+    "title": "The Mill —《上古卷轴 Online》Gold Road 章节预告片",
+    "date": "2026-10-07",
+    "intro": "让不同阵营围绕一枚发光记忆/神器不断交手，并以林海、古城与火焰异象逐步揭示新章节规模，同时保留剧情悬念。",
+    "collectedAt": "2026-12-19T02:19:52.895584+00:00",
+    "collectionOrder": 145,
+    "brand": "Bethesda / The Elder Scrolls Online",
+    "creator": "The Mill",
+    "duration": "03:12.085",
+    "spec": "1920×1080 / h264 / 24000/1001 fps",
+    "cover": "assets/keyframes/K04_00-31-000.jpg",
+    "embed": "https://player.vimeo.com/video/979960512?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-game-films/",
+    "reportSource": "https://docs.google.com/document/d/131B9oPA3t9DDIR09_LxT24mG7s9iNefN/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "131B9oPA3t9DDIR09_LxT24mG7s9iNefN",
+    "sha256": "93a7a8c3dae7bb949c0127dc8cd795ed13aac626d400e3b5fe66f6a136fd7717",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 16,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(16 张,按内容需要选取)"
+      },
+      {
+        "id": "section-23",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-24",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-30",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-31",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-32",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-33",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 61,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-07-09_lol_worlds_heavy_crown",
     "title": "Eddy — 英雄联盟 2024 全球总决赛主题曲《Heavy Is the Crown》",
     "date": "2026-10-07",
