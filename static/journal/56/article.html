@@ -1,0 +1,64 @@
+
+<header>
+<h1>Vol.56 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-20 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Webflow 现在能原位换掉富文本图片，保留链接、大小和替代文本。Vercel Sandbox 增加 Android 16，可以在浏览器里操作和截图，但镜像没有 Google Play 服务，沙箱资源也按用量计费。两个更新都缩短了修改到复核的距离。验收还是要点进实际页面，先读一遍图片描述，再确认目标设备能不能走完那条交互。</p>
+<h2>● Products</h2>
+<h3>Rich text image enhancements</h3>
+<figure><img alt="Webflow 官方富文本素材库和图片工具栏" decoding="async" height="1440" loading="lazy" src="01.png" width="2560"/><figcaption>Webflow 官方富文本素材库和图片工具栏</figcaption></figure>
+<p class="mixed-script">Webflow 12 月 17 日给静态富文本和 CMS 富文本加了素材库选图。替换原图时会沿用说明、链接、对齐、尺寸和 alt 文本，撤销能找回旧图。批量改商品页时，省下来的是重填字段的时间。</p>
+<p class="mixed-script">最容易漏的也是保留下来的字段。如果把一张侧面图换成细节图，alt 里的「侧面」得一起改，说明和图片链接也顺手看一眼。还没实测，先不下结论。</p>
+<p class="mixed-script">Webflow 更新说明<a class="source-url" href="https://webflow.com/updates/rich-text-image-enhancements" rel="noopener noreferrer" target="_blank">https://webflow.com/updates/rich-text-image-enhancements</a></p>
+<h2>● AI Coding</h2>
+<h3>Run Android in Vercel Sandbox</h3>
+<figure><img alt="Vercel 官方启动范例与查看链接说明" decoding="async" height="940" loading="lazy" src="02.png" width="1440"/><figcaption>Vercel 官方启动范例与查看链接说明</figcaption></figure>
+<p class="mixed-script">Vercel 公开了一套运行在 arm64 的 Android 16 镜像，支持从浏览器看屏、点按和滑动，也可从终端装包、截屏。查看链接带操控令牌，只在参与验收的人之间传。公开镜像使用 AOSP，依赖 Google Play 服务或 Play Integrity 的流程跑不通，浏览器串流没有音频和剪贴板同步。</p>
+<p class="mixed-script">沙箱的 CPU、内存等单独计费。以文档所列 Pro 的 iad1 费率为例，活跃 CPU 为每小时 $0.128，分配内存为每 GB 小时 $0.0212。它适合补一轮 Android 截图和布局回归，通知、音频和 Google 登录另排真机。还没实测，先不下结论。</p>
+<p class="mixed-script">Vercel 发布说明<a class="source-url" href="https://vercel.com/changelog/run-android-in-vercel-sandbox" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/run-android-in-vercel-sandbox</a> · Android 镜像限制<a class="source-url" href="https://vercel.com/docs/sandbox/examples/android" rel="noopener noreferrer" target="_blank">https://vercel.com/docs/sandbox/examples/android</a> · 沙箱计价<a class="source-url" href="https://vercel.com/docs/sandbox/pricing" rel="noopener noreferrer" target="_blank">https://vercel.com/docs/sandbox/pricing</a></p>
+<h3>Muse Glimmer 1.5</h3>
+<figure><img alt="AI Gateway 模型页的用量价格和接口面板" decoding="async" height="940" loading="lazy" src="03.png" width="1440"/><figcaption>AI Gateway 模型页的用量价格和接口面板</figcaption></figure>
+<p class="mixed-script">Vercel AI Gateway 已接上 Meta 的 Muse Glimmer 1.5，原生收视频、图片和文本。Gateway 标价按每百万 tokens 算，输入 $0.30，输出 $1.20。官网也列了 DeepInfra 作为服务提供方和 Meta 使用条款。</p>
+<p class="mixed-script">手上有一段交活动画时，它可以作为整理时间点和页面状态的候选。涉及 200 毫秒内的细小变化，就用录屏帧和 DOM 状态对照。视频采样密度、计费口径和漏判率还没实测，先不下结论。</p>
+<p class="mixed-script">Vercel 接入说明<a class="source-url" href="https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway</a> · 模型与用量价格<a class="source-url" href="https://vercel.com/ai-gateway/models/meta/muse-glimmer-1.5" rel="noopener noreferrer" target="_blank">https://vercel.com/ai-gateway/models/meta/muse-glimmer-1.5</a></p>
+<h2>● Case Study</h2>
+<h3>Koèsia</h3>
+<figure><img alt="WEGO 案例中突出座椅轮廓和材料的室内视图" decoding="async" height="1200" loading="lazy" src="04.jpg" width="1920"/><figcaption>WEGO 案例中突出座椅轮廓和材料的室内视图</figcaption></figure>
+<p class="mixed-script">WEGO 给意大利家具品牌 Koèsia 做的站点把目录和询价放在同一条浏览路径。Awwwards 的案例拆解能看见产品网格、材质近景和询价弹层。工作室说明里，目录和网站共用一套呈现材料质感的三维渲染。</p>
+<p>浏览到一半打开询价时，最怕两件事一起丢掉，刚才看的型号和原来的滚动位置。做类似目录，关弹层能不能回到同一张卡，比再做一个入场过渡更影响继续选品。</p>
+<p class="mixed-script">Koèsia 官网<a class="source-url" href="https://koesia.it/" rel="noopener noreferrer" target="_blank">https://koesia.it/</a> · WEGO 案例<a class="source-url" href="https://www.we-go.it/en/projects/koesia/" rel="noopener noreferrer" target="_blank">https://www.we-go.it/en/projects/koesia/</a> · Awwwards 交互拆解<a class="source-url" href="https://www.awwwards.com/sites/koesia" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/koesia</a></p>
+<h3>Dwell | A new way home</h3>
+<figure><img alt="Awwwards 收录的 Dwell 首页，实景和内嵌影像一起呈现" decoding="async" height="1200" loading="lazy" src="05.jpg" width="1600"/><figcaption>Awwwards 收录的 Dwell 首页，实景和内嵌影像一起呈现</figcaption></figure>
+<p class="mixed-script">Dwell 首页依次放想怎么住、服务怎么运作、与常见路径怎么比较。比较区的 5、7、10 年可以切换，示例数字的假设则收在同一区域的 Disclaimers 控件里。这里看的是网页如何呈现条件与数字。</p>
+<p>一旦对比数字能切换，读者会来回核对两个时期。把示例条件留在图旁边，手机端也能打开，才方便判断切换时到底改的是哪一项。场景假设值得用普通读者的措辞写一遍。</p>
+<p class="mixed-script">Dwell 官网页面<a class="source-url" href="https://dwell.au/" rel="noopener noreferrer" target="_blank">https://dwell.au/</a> · Awwwards 案例<a class="source-url" href="https://www.awwwards.com/sites/dwell-a-new-way-home" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/dwell-a-new-way-home</a></p>
+<h2>● Design Trends</h2>
+<h3>booleanSequence</h3>
+<figure><img alt="作品站的蓝白生成画布、大字标识与点击提示" decoding="async" height="940" loading="lazy" src="06.png" width="1440"/><figcaption>作品站的蓝白生成画布、大字标识与点击提示</figcaption></figure>
+<p class="mixed-script">niceunderground 把生成装置搬进浏览器。蓝白图场只有两个值，点按会送出波纹。作品页又把行为拆成进入、吸引、排斥、离开，三组不同符号共用相同规则。</p>
+<p>小形状可以不停变，真正撑住体验的是观众能意识到自己的点击造成了什么。网页给了明确的点按文案，在高密度背景上用固定的大字让人重新找到阅读位置。</p>
+<p class="mixed-script">booleanSequence 作品站<a class="source-url" href="https://booleansequence.niceunderground.xyz/" rel="noopener noreferrer" target="_blank">https://booleansequence.niceunderground.xyz/</a> · Awwwards 片段<a class="source-url" href="https://www.awwwards.com/sites/booleansequence" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/booleansequence</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>SAGA Manifesto</h3>
+<p class="mixed-script">SAGA 用一支 44 秒发布短片介绍自己的 CG 工作。官网把车尾、香水瓶和耳机拆成独立项目，Stash 的剧照能对照三种镜头语言。深色车漆靠一条窄红光交代曲面，玻璃瓶让金色液体和折射轮流吸引视线，透明耳机用连续彩线传达流动。对象换得快，画面每次都先给一个能认出的轮廓，再让材质接着说。</p>
+<p>做多品类品牌片时，可以先给三件东西做同一机位的灰模，再用不同光带穿过。把最短的两次切换静音连起来，核对物件能否在细节特写出现以前就被认出来。这个测试也能决定哪一帧适合网页静态封面。</p>
+<p class="mixed-script">Stash 制作拆解<a class="source-url" href="https://www.stashmedia.tv/monaghan-recoskie-launch-saga-with-manifesto-film/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/monaghan-recoskie-launch-saga-with-manifesto-film/</a> · Vimeo 原片<a class="source-url" href="https://vimeo.com/1191776966" rel="noopener noreferrer" target="_blank">https://vimeo.com/1191776966</a> · SAGA 香水篇<a class="source-url" href="https://www.sagacreative.ca/work/drop-perfume" rel="noopener noreferrer" target="_blank">https://www.sagacreative.ca/work/drop-perfume</a> · SAGA 耳机篇<a class="source-url" href="https://www.sagacreative.ca/work/chroma" rel="noopener noreferrer" target="_blank">https://www.sagacreative.ca/work/chroma</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">首页与最新接口都停在 12 月 18 日的 Oakley 条目，今天回看三支 Stash 年选作品。</p>
+<ul>
+<li>SAGA Manifesto<a class="source-url" href="https://www.stashmedia.tv/monaghan-recoskie-launch-saga-with-manifesto-film/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/monaghan-recoskie-launch-saga-with-manifesto-film/</a> · 品牌片 / 已升级为今日主卡。汽车、香水与耳机共享紧凑的轮廓揭示。短版网页动效可以用同一种露出节奏，给每件产品不同的材质光。</li>
+<li>Wishes<a class="source-url" href="https://www.stashmedia.tv/slimane-aniss-passion-paris-illuminate-lunar-new-year-for-panda-express/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/slimane-aniss-passion-paris-illuminate-lunar-new-year-for-panda-express/</a> · 2D 品牌片 / 年度回看。Passion Paris 从一个孩子想团聚的愿望讲春节，分镜把社区变成参与者。做品牌节日叙事时，可以用角色沿街经过的场景带出每个互动，而把主视觉露出留在故事转折。制作分镜页<a class="source-url" href="https://www.disnosc.fr/prestations/panda-express" rel="noopener noreferrer" target="_blank">https://www.disnosc.fr/prestations/panda-express</a></li>
+<li>Trails Will Blaze<a class="source-url" href="https://www.stashmedia.tv/pyro-mation-nomint-teases-the-milano-cortina-2026-winter-olympic-games-on-bbc/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/pyro-mation-nomint-teases-the-milano-cortina-2026-winter-olympic-games-on-bbc/</a> · 转播宣传 / 年度回看。NOMINT 以大量三维打印运动员模型构成定格，再用连续的光迹串起动作。做赛事数据动效时，可以先找同一根轨迹在快慢动作和小屏幕下是否都能认出。The One Club 作品档案<a class="source-url" href="https://www.oneclub.org/awards/theoneshow/-award/64584/trails-will-blaze/" rel="noopener noreferrer" target="_blank">https://www.oneclub.org/awards/theoneshow/-award/64584/trails-will-blaze/</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>富文本换图之后，alt、说明和链接在实际发布页上是否都能跟着检查。</li>
+<li>云端 Android 的输入延迟、低配真实设备截图和需要 Play 服务的验收边界。</li>
+<li>同一件产品的片头、落版和静帧怎样共用材质光，优先找有制作页的短片。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期已收录 Webflow 富文本换图、Vercel Android Sandbox、Muse Glimmer 1.5、Koèsia、Dwell 和 booleanSequence。</li>
+<li>今日主片是《SAGA Manifesto》，Stash 另记《Wishes》和《Trails Will Blaze》。本期略过已覆盖的 Oakley、OFFF、HAY 和 Morrisons。</li>
+</ul>

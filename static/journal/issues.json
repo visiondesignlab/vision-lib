@@ -1,5 +1,11 @@
 [
   {
+    "volume": 56,
+    "date": "2026-12-20",
+    "headline": "Rich text image enhancements",
+    "intro": "Webflow 现在能原位换掉富文本图片，保留链接、大小和替代文本。Vercel Sandbox 增加 Android 16，可以在浏览器里操作和截图，但镜像没有 Google Play 服务，沙箱资源也按用量计费。两个更新都缩短了修改到复核的距离。验收还是要点进实际页面，先读一遍图片描述，再确认目标设备能不能走完那条交互。"
+  },
+  {
     "volume": 55,
     "date": "2026-12-19",
     "headline": "Figma Specs updates",
