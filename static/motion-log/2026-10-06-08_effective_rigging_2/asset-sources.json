@@ -1,0 +1,457 @@
+[
+  {
+    "sourcePath": "../contact_sheets/08_effective_rigging_2_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/08_effective_rigging_2_selected_keyframes.jpg",
+    "driveFileId": "1FTspUwgDg2OGl5so5hXeAUMDnHQDPHn6",
+    "size": 1088964,
+    "sha256": "45284129e9db337ca36f095164b083450e98eacf118e7e98e4cfab1a75096f9a"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K01_00-01-000.jpg",
+    "localPath": "assets/keyframes/K01_00-01-000.jpg",
+    "driveFileId": "1E-nT4B8bIxybNW8znBQ3cFaRNZvzMlyX",
+    "size": 119145,
+    "sha256": "48e20236c1fd58a91a9ec4f0ce883076dca9d792d13f9ccfafcccea4ef5dbf74"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K02_00-10-000.jpg",
+    "localPath": "assets/keyframes/K02_00-10-000.jpg",
+    "driveFileId": "1PyfLgQ3izUW3SkQVOkU6Tyetm2U_oGuG",
+    "size": 124454,
+    "sha256": "21d4a3f3d85a4feede59f949c46c53880c34e4486b9fc83ebd453d42fc02448b"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K03_00-17-000.jpg",
+    "localPath": "assets/keyframes/K03_00-17-000.jpg",
+    "driveFileId": "1yqFUIRTPuuD843_HedCv-YokymRfJe3-",
+    "size": 139817,
+    "sha256": "55c8dd4fd10c67bee799644fd5ba44931bc82893e128550f2f2e5ba8143e5ecf"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K04_00-25-000.jpg",
+    "localPath": "assets/keyframes/K04_00-25-000.jpg",
+    "driveFileId": "1Tf059V76vdqpsKPeyFbtMhTuI090Z7kZ",
+    "size": 184538,
+    "sha256": "e33ea91fdd6aa501275ab78671ef6f5cfe3c9b3955385b6ea15f552be5685671"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K05_00-33-000.jpg",
+    "localPath": "assets/keyframes/K05_00-33-000.jpg",
+    "driveFileId": "1NQmuQ4lo4K0C2_ugUNuWr0r-WvQ0Lsn9",
+    "size": 163829,
+    "sha256": "c89b8737dfa827c0e6d97b32f56b841b23fd34a9be07548126175e0df558d5ac"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K06_00-42-000.jpg",
+    "localPath": "assets/keyframes/K06_00-42-000.jpg",
+    "driveFileId": "1sEweIn3tiQp_ljq3wK4i2Jf_ybHDj30e",
+    "size": 223513,
+    "sha256": "7fca12b82440eaf3121bc2d3c8552a7249411f981723d44687f66b71e4ccbd14"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K07_00-51-000.jpg",
+    "localPath": "assets/keyframes/K07_00-51-000.jpg",
+    "driveFileId": "13lb-J7MpQilG8yBy6DLbuOXknPn_WJqz",
+    "size": 193331,
+    "sha256": "3e98933751198604b005e507f8ab7e5f4da583cc7adb9fe228d39c65150c041a"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K08_00-59-000.jpg",
+    "localPath": "assets/keyframes/K08_00-59-000.jpg",
+    "driveFileId": "1cNxmGZ0gawAku8IKJHBxZzZW_WxgQkb_",
+    "size": 198602,
+    "sha256": "9bc47aa3e8759752a08e6aa1e8b1fb2437da57b3a81359d652d10b45e4ad7f19"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K09_01-07-000.jpg",
+    "localPath": "assets/keyframes/K09_01-07-000.jpg",
+    "driveFileId": "16S7Emd_flESi0uc6fyzVfTO7V6AB4K_N",
+    "size": 256892,
+    "sha256": "3325f806c074aec543aeb490ad5f8a05bc5515dfd291cf289f21eb5f8d5fcf60"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K10_01-16-000.jpg",
+    "localPath": "assets/keyframes/K10_01-16-000.jpg",
+    "driveFileId": "1QRn2treDgZFl3N--xKI0HRaUNbFlqhK2",
+    "size": 168022,
+    "sha256": "37c2571bd29cc3e35f13b770ab837d380a2a3719b62c9ab91dc94383403193a9"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K11_01-28-000.jpg",
+    "localPath": "assets/keyframes/K11_01-28-000.jpg",
+    "driveFileId": "1-NLI1YTNds1mBj8xTFLrfV28tUsyGSXq",
+    "size": 239900,
+    "sha256": "f298d89556e0e7d23d8df050d2300d0b659417805f680c9cda07c70929069f2c"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K12_01-40-000.jpg",
+    "localPath": "assets/keyframes/K12_01-40-000.jpg",
+    "driveFileId": "1jIE9ZV6CPOSkG1E4aQuPoK0u1Z15DBPc",
+    "size": 274799,
+    "sha256": "871106b78829aab70632b37e9d601bde636dc185c5bb0c24017c26b24a9ff454"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K13_01-50-000.jpg",
+    "localPath": "assets/keyframes/K13_01-50-000.jpg",
+    "driveFileId": "1yFTyBnqKiAGUc4DWNt-WV4lwAJKkqYKd",
+    "size": 237211,
+    "sha256": "f9913b49ddd1d698bb39bb5a9ea4014f5cb8c1070d05a680373d61a95a6e2812"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K14_01-59-000.jpg",
+    "localPath": "assets/keyframes/K14_01-59-000.jpg",
+    "driveFileId": "1MuVJa3Efv19kBQOrMyBFcXsIRQ54_q_I",
+    "size": 118359,
+    "sha256": "3d0443a10dbd10ff0105444818bf85e882261e71de55143523d83cbc73adffd3"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K15_02-06-000.jpg",
+    "localPath": "assets/keyframes/K15_02-06-000.jpg",
+    "driveFileId": "1_Gww3b8JzmdEGyfBtgcs_foGvlE5T2FD",
+    "size": 131607,
+    "sha256": "358b355811bb827edfa472b8e708e6115bd98b90308445ac4a544abf2ee26991"
+  },
+  {
+    "sourcePath": "../keyframes/08_effective_rigging_2/K16_02-11-000.jpg",
+    "localPath": "assets/keyframes/K16_02-11-000.jpg",
+    "driveFileId": "1BhirMUmU6S4l-503k1FN76IkBbU-WuDk",
+    "size": 251181,
+    "sha256": "7f822bd469ea26b0459e64e503cd35f80a150045012321bac3ff7969ead8ca49"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_001_00-00-00.190.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.190.jpg",
+    "driveFileId": "1GUiMq97QTd7T4QQlrofFM6goUpZeY0LU",
+    "size": 16536,
+    "sha256": "53ba2c3c69b2d29783aed10e5cb28ebadfb0e206c712d3483a1aaadbedd6d9e3"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_002_00-00-01.049.jpg",
+    "localPath": "assets/frames/shot_002_00-00-01.049.jpg",
+    "driveFileId": "1lcyIMm5VwsCGqHLjfgi3GlSQnTLNNNQO",
+    "size": 110300,
+    "sha256": "f60622d7d4efff98b5805d7f0d74986e87ccfeabefd0fe660bd1524c0c1e6701"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_003_00-00-09.799.jpg",
+    "localPath": "assets/frames/shot_003_00-00-09.799.jpg",
+    "driveFileId": "1ala0gZ-ibm8Ro8kg0HqBzalvGoDC-Ngf",
+    "size": 112066,
+    "sha256": "01917ffee6ee1b3ba9ad06358ece948a5764a9553c146fcb0227c73918fdbd06"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_004_00-00-12.341.jpg",
+    "localPath": "assets/frames/shot_004_00-00-12.341.jpg",
+    "driveFileId": "1uz-7NXLbb4JiS9kNfl8WE10Qohks3LoY",
+    "size": 187767,
+    "sha256": "1c2ff5f588f8907c21161f3d01e01c21d5f4523edb975cacabdcbba246541117"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_005_00-00-15.091.jpg",
+    "localPath": "assets/frames/shot_005_00-00-15.091.jpg",
+    "driveFileId": "16gEFke22zHfXRI9qG6d7XCcPXV7pPAMk",
+    "size": 130129,
+    "sha256": "3a8dc97e28425205c370dd414b04f7a81aa5a240b168811cca7bb27e17bca158"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_006_00-00-17.549.jpg",
+    "localPath": "assets/frames/shot_006_00-00-17.549.jpg",
+    "driveFileId": "1KkXOH2Kc0ehMst8a8hgWRJnqY6MiVdG_",
+    "size": 86818,
+    "sha256": "1a7c522107a45128c8dc3f58fdd88272878fa66490bacc4629f169f589de5c61"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_007_00-00-20.299.jpg",
+    "localPath": "assets/frames/shot_007_00-00-20.299.jpg",
+    "driveFileId": "10JV1b58E5lgQeXQD5qxzOehezZwB5hJP",
+    "size": 143391,
+    "sha256": "8aa06645b33c63cd345fe5348923d321119554e5827eede47864239c7f668426"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_008_00-00-21.850.jpg",
+    "localPath": "assets/frames/shot_008_00-00-21.850.jpg",
+    "driveFileId": "1Jto82gLfabSdF_wvy8BXLDdOwtWk2lBZ",
+    "size": 70472,
+    "sha256": "84619e538a0c9d43a8d18a804611d5a2659afb0507d023933ae367b83be9a14f"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_009_00-00-22.289.jpg",
+    "localPath": "assets/frames/shot_009_00-00-22.289.jpg",
+    "driveFileId": "1eVNxkimtrjMoAesPI48o6yw0oYOdYTea",
+    "size": 127443,
+    "sha256": "66c40e07a558608189771a753d792385b8512abddc0c0bf134774ec27d633c8f"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_010_00-00-22.878.jpg",
+    "localPath": "assets/frames/shot_010_00-00-22.878.jpg",
+    "driveFileId": "1OOuKaz8FgJJ0sL9TQSeVOIm5gjJxQqyR",
+    "size": 97774,
+    "sha256": "a3a2a34fba8e28c2b33426e7ce69727e3ec8e4f0a0aeb65446a0faec3aefd060"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_011_00-00-23.841.jpg",
+    "localPath": "assets/frames/shot_011_00-00-23.841.jpg",
+    "driveFileId": "1wvV4hZTbLeTcMtUUeCclTYrKmEK_ZxAZ",
+    "size": 103404,
+    "sha256": "05c761bba6e9decc409c322cded2cc5e809f456c6d2109beffb926cb72c79b68"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_012_00-00-25.383.jpg",
+    "localPath": "assets/frames/shot_012_00-00-25.383.jpg",
+    "driveFileId": "1qR0FqoXOWduVqUJSwqMqL67vRDdCF4Kp",
+    "size": 166626,
+    "sha256": "35af1d3bfc4dbe2b48fb8637af0c6b9a9aab67144bbe6685e6e1aad368470f8f"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_013_00-00-28.832.jpg",
+    "localPath": "assets/frames/shot_013_00-00-28.832.jpg",
+    "driveFileId": "1l9FOrp-ARZi-ptfAmqFwMFoQ5vZKPInL",
+    "size": 16536,
+    "sha256": "53ba2c3c69b2d29783aed10e5cb28ebadfb0e206c712d3483a1aaadbedd6d9e3"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_014_00-00-29.924.jpg",
+    "localPath": "assets/frames/shot_014_00-00-29.924.jpg",
+    "driveFileId": "1BJptyJLHcvZzLgbDF-ku-PpnUS0tLt7L",
+    "size": 185778,
+    "sha256": "333a5e7c9e686a9fd7b90e401c070c0fc585b7c9266dbd2ac41304bbe78369cc"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_015_00-00-35.506.jpg",
+    "localPath": "assets/frames/shot_015_00-00-35.506.jpg",
+    "driveFileId": "1JpAnofuiPNRWRrr4kZ5_7BCZ1uEMVUT8",
+    "size": 186888,
+    "sha256": "1aae841438353cf9221bd3585c43375767f0cc9e8929552df292c978104aac07"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_016_00-00-36.883.jpg",
+    "localPath": "assets/frames/shot_016_00-00-36.883.jpg",
+    "driveFileId": "1QpAh4czFSO50wL8UK0VIprhV5TgCOVRX",
+    "size": 117371,
+    "sha256": "9769ee79183f2ab0baf806599c3b5c9b1923fead792873bbdae6875ea1b8b21a"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_017_00-00-39.841.jpg",
+    "localPath": "assets/frames/shot_017_00-00-39.841.jpg",
+    "driveFileId": "1ZykdM5F1BDG-UBBWOdg7n3Oh_JZDA8-b",
+    "size": 196124,
+    "sha256": "de4dfe4126aa6ee41a5c052f3c990f6f8f4d993d774e466b96eedbfd17bdc8fe"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_018_00-00-41.383.jpg",
+    "localPath": "assets/frames/shot_018_00-00-41.383.jpg",
+    "driveFileId": "1m82kSf6O2PHvEYRiA6va2oJJHbEjsiE0",
+    "size": 218332,
+    "sha256": "d58dc2f897eb87cfaddd9c3f76fca442d68c80c9570581deffe8ef26c9878f51"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_019_00-00-48.883.jpg",
+    "localPath": "assets/frames/shot_019_00-00-48.883.jpg",
+    "driveFileId": "1pBZtfcbyIyrSeTDPzXm2Ya92iBnpkiK0",
+    "size": 172310,
+    "sha256": "fa44dac65bfea69bc0e3d682bdf6c7fb16b273b0582b2c62a29b6189e292c6d6"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_020_00-00-51.424.jpg",
+    "localPath": "assets/frames/shot_020_00-00-51.424.jpg",
+    "driveFileId": "1wD8ebgauJgU3IzerjqOI-6AMpedcC0Vg",
+    "size": 166551,
+    "sha256": "c9ebd51e8cfc29b51a50bb09331e5402f11404327f5f98dc9d0f7be36ccefcb6"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_021_00-00-54.508.jpg",
+    "localPath": "assets/frames/shot_021_00-00-54.508.jpg",
+    "driveFileId": "18TP_OUJ2-4hFm8Mwe657F-Rr2OOO2M7d",
+    "size": 237865,
+    "sha256": "0508a58cbbdef7ac7f538b09b05f9c631e5cb72616e48045d84d3514f27633b1"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_022_00-00-56.314.jpg",
+    "localPath": "assets/frames/shot_022_00-00-56.314.jpg",
+    "driveFileId": "1qR4g46lkgYJBjArsgnxIRjLOA0Pz3sPV",
+    "size": 150154,
+    "sha256": "f3364712d6e7a4296ade9cfe3a923caefba9cf046f86bcbc46f656412e0a955f"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_023_00-00-57.716.jpg",
+    "localPath": "assets/frames/shot_023_00-00-57.716.jpg",
+    "driveFileId": "1cuU3pzJuJI5EFTHUOSDfvgOauPqyxYBN",
+    "size": 181741,
+    "sha256": "e02f79fa20c61d2cfe7d6f4246be770198bc4f559479bc467e82444922346478"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_024_00-00-59.247.jpg",
+    "localPath": "assets/frames/shot_024_00-00-59.247.jpg",
+    "driveFileId": "1fFYdWvFnNG_6jKclcTst5jKQhF-yYyAF",
+    "size": 165651,
+    "sha256": "a490cb3eae6280a979c9fe87a13a8fdcbb8c2574feede0f4d7c61eea36782884"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_025_00-00-59.931.jpg",
+    "localPath": "assets/frames/shot_025_00-00-59.931.jpg",
+    "driveFileId": "1b595pIJwMEeYB_I5_478SwLY1U-yIbNu",
+    "size": 106652,
+    "sha256": "3f3cb9025d0e58da384c0c45852cab4fd4e9f84edd60b7a27138ac86deb6fcba"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_026_00-01-00.753.jpg",
+    "localPath": "assets/frames/shot_026_00-01-00.753.jpg",
+    "driveFileId": "1EorsAkDLGInDDxziXEi5S6mc8cNWGPKZ",
+    "size": 150925,
+    "sha256": "b78b2146c0fcdb2c5ee49b285489d457e543462a2f420a137e357f90fa245752"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_027_00-01-01.293.jpg",
+    "localPath": "assets/frames/shot_027_00-01-01.293.jpg",
+    "driveFileId": "1VlHeDY8TZNGSpss_uV_WSn43q864xgOr",
+    "size": 154360,
+    "sha256": "1e60927875077987d373299a3788caa8c467dc6a551496aa64f6d591be73f3ff"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_028_00-01-01.626.jpg",
+    "localPath": "assets/frames/shot_028_00-01-01.626.jpg",
+    "driveFileId": "17sY5m8pVYK35cMTGr41JAe3_Iloz_SIr",
+    "size": 156739,
+    "sha256": "718d8dca8e272e699ab5bc7ab74ea3767dd346004b862d58ff6b4a96e6b62c14"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_029_00-01-02.023.jpg",
+    "localPath": "assets/frames/shot_029_00-01-02.023.jpg",
+    "driveFileId": "18pFdOXDKYbkBh5ZyBwSCftLXcetPV14n",
+    "size": 159834,
+    "sha256": "109c5d2d577e2ac125ddad0161b8bc4fc9bb0f6d345989c8081b154a867fe721"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_030_00-01-02.883.jpg",
+    "localPath": "assets/frames/shot_030_00-01-02.883.jpg",
+    "driveFileId": "1yGTVS6v8yhE1Q0V2afxdVgdTIKYSvelE",
+    "size": 177665,
+    "sha256": "9557fbff1bab88532f2f8903029e9a81687f8f6e59ce024188f158b6fd070f56"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_031_00-01-05.687.jpg",
+    "localPath": "assets/frames/shot_031_00-01-05.687.jpg",
+    "driveFileId": "1MuNeQ21dNOZ4VmJh5xVb3_lp6KY1x_KR",
+    "size": 120652,
+    "sha256": "b060be3405200e6e34c67754259d2fa53d8262adc9239bca1ecdc77b0b827d8d"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_032_00-01-06.883.jpg",
+    "localPath": "assets/frames/shot_032_00-01-06.883.jpg",
+    "driveFileId": "1UHSUcOhiYPJrXDhz32QKz_zeIAgL0iHu",
+    "size": 244872,
+    "sha256": "b88f8fdcabf380a6b50af048abb2ac8399f05e832506e5f3e4082835a2ec1373"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_033_00-01-09.758.jpg",
+    "localPath": "assets/frames/shot_033_00-01-09.758.jpg",
+    "driveFileId": "1XfW_lQJ7He0yZHZlyJ_9hXdoaEoyQsz-",
+    "size": 196762,
+    "sha256": "3df6a2f1b54e51c8e9737a5316a44f2de84238a65a8dee9736bf4f42a08a5fbc"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_034_00-01-14.674.jpg",
+    "localPath": "assets/frames/shot_034_00-01-14.674.jpg",
+    "driveFileId": "1yAcE4kr5Gmz9gmaO1Bh732lUTmGnymJq",
+    "size": 159909,
+    "sha256": "fd350a3976adde55e2641deda055bb94d27178ae6dea0ca7f5353eaa31741147"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_035_00-01-21.008.jpg",
+    "localPath": "assets/frames/shot_035_00-01-21.008.jpg",
+    "driveFileId": "1jvYyvwhjyiV7ROhDbsHBLFmdAvGkDrDF",
+    "size": 170435,
+    "sha256": "e42655849e9347e434152e750135e2b297af9d4bacef297e29c8acdbb41a57a3"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_036_00-01-25.424.jpg",
+    "localPath": "assets/frames/shot_036_00-01-25.424.jpg",
+    "driveFileId": "1qENuu22p4QI83-L44mTbtCvHn4AA7ypP",
+    "size": 215392,
+    "sha256": "e90a517cdea4c4111ba3c7537a649943699c41ad13dc18bc912cbc007b4a550d"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_037_00-01-29.174.jpg",
+    "localPath": "assets/frames/shot_037_00-01-29.174.jpg",
+    "driveFileId": "1yj4oR7nxb_vyylQG0szc_pz8F31FjqPr",
+    "size": 108860,
+    "sha256": "61bc4d805eb0ae80157874a9e868aea5b5414d42a9b2643dd61802ae6894b322"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_038_00-01-32.009.jpg",
+    "localPath": "assets/frames/shot_038_00-01-32.009.jpg",
+    "driveFileId": "18P5J4dkm-jSuE4vhG9XKfxMw9KQVq-Ef",
+    "size": 104387,
+    "sha256": "23aa0a53c455941fa14cf8c27bed03ee0670596e76ee9a5d4ad1d0edcc1213c8"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_039_00-01-33.049.jpg",
+    "localPath": "assets/frames/shot_039_00-01-33.049.jpg",
+    "driveFileId": "1XgYtun5P5kI5meKDxgwLjzfD_zsIDRHb",
+    "size": 126701,
+    "sha256": "7fc4e0c84338eff185c11033457e6ccd8e8e1344417f037c0b1751e03db39bf5"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_040_00-01-35.638.jpg",
+    "localPath": "assets/frames/shot_040_00-01-35.638.jpg",
+    "driveFileId": "1idEgvaJ2g0o7vDOMTZ558RVQ9Q7oazSI",
+    "size": 102575,
+    "sha256": "494900ddb452aea95c68e2f63d67f78270a19fa9fc70da46bcf1a075a0547cbf"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_041_00-01-36.395.jpg",
+    "localPath": "assets/frames/shot_041_00-01-36.395.jpg",
+    "driveFileId": "1ZS7vz1ArWwubjOh6vJ89jCoN0Ou6VFej",
+    "size": 91623,
+    "sha256": "8e6a589ab829e214737d8b9f0d81205e0a03c55f1d0092b44c20b1f5b913d4e1"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_042_00-01-37.591.jpg",
+    "localPath": "assets/frames/shot_042_00-01-37.591.jpg",
+    "driveFileId": "1Q1zO4krfa7TOdYadXzSpbyruwX-RClSF",
+    "size": 128498,
+    "sha256": "a1c7dd5e07978a127ad27994edce175c619df3eec5475c21929150fd8c5299bd"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_043_00-01-39.484.jpg",
+    "localPath": "assets/frames/shot_043_00-01-39.484.jpg",
+    "driveFileId": "1vXXW85MtaTFhg6l_gVcJR1usL9FaHFyi",
+    "size": 252271,
+    "sha256": "cda3d069964e244cbc123fa6b36ba60b10bc2e86282debbfc5d07ed27786d510"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_044_00-01-40.758.jpg",
+    "localPath": "assets/frames/shot_044_00-01-40.758.jpg",
+    "driveFileId": "1WKgWtIcxg8VKt6a-MU_X71kHDpQTXsv3",
+    "size": 90375,
+    "sha256": "50e39ebb1a92d178a59968511ba5e17cf414007834153021d7c8a405e4105274"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_045_00-01-49.168.jpg",
+    "localPath": "assets/frames/shot_045_00-01-49.168.jpg",
+    "driveFileId": "1_Kdu0CuxpB8XIXCQZIQA2cgGzu53Uo06",
+    "size": 220859,
+    "sha256": "3222f71048c08dddb20796d21a885fbd3fc298c9650504e48b5ced309aca790e"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_046_00-01-49.924.jpg",
+    "localPath": "assets/frames/shot_046_00-01-49.924.jpg",
+    "driveFileId": "1Fii7uYQj17JLqWX4r3KerJUdxfZH7wuq",
+    "size": 210535,
+    "sha256": "79a14f299b91b7e6616832ddd1bfdc96da59e303fb7b9b4ec3062b5410778a06"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_047_00-01-51.467.jpg",
+    "localPath": "assets/frames/shot_047_00-01-51.467.jpg",
+    "driveFileId": "1kLXEniMSGT6yOyHL3-6Ss7tIVEoN_Cbu",
+    "size": 17614,
+    "sha256": "69021580f62f422171a1b82f3d5a4c90df7d4fe562ecb7803737a06aa709a4c8"
+  },
+  {
+    "sourcePath": "../frames/08_165_06PICAUT_RIGGING_COURSE_943019024/shot_048_00-01-52.508.jpg",
+    "localPath": "assets/frames/shot_048_00-01-52.508.jpg",
+    "driveFileId": "17nzC1_TloqZGC2TMgTSQbGL25k9GocS5",
+    "size": 148621,
+    "sha256": "a505445473680cec4e22617a7089f483b50aba946c79f13e808b63d9485b2b76"
+  }
+]

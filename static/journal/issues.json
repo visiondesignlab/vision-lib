@@ -1,5 +1,11 @@
 [
   {
+    "volume": 57,
+    "date": "2026-12-21",
+    "headline": "Kling 4.5 Preview",
+    "intro": "Kling 4.5 Preview 已能出带声音的短片，接口可指定 3 到 45 秒，最低档每秒 $0.07。Vallée Duhamel 做《THE STRAYS》先导片时，先确认动作和运镜，再逐帧处理颜色和笔触。两条消息放在一起看，延长时长会增加账单，重做动作也会牵动后面的画风处理。试片先用六秒定一个动作和一个切点，过了再加长。"
+  },
+  {
     "volume": 56,
     "date": "2026-12-20",
     "headline": "Rich text image enhancements",

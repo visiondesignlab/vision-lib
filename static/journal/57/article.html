@@ -1,0 +1,59 @@
+
+<header>
+<h1>Vol.57 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-21 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Kling 4.5 Preview 已能出带声音的短片，接口可指定 3 到 45 秒，最低档每秒 $0.07。Vallée Duhamel 做《THE STRAYS》先导片时，先确认动作和运镜，再逐帧处理颜色和笔触。两条消息放在一起看，延长时长会增加账单，重做动作也会牵动后面的画风处理。试片先用六秒定一个动作和一个切点，过了再加长。</p>
+<h2>● Products</h2>
+<h3>Kling 4.5 Preview</h3>
+<figure><img alt="Vercel 模型页的最低秒价与生成设置" decoding="async" height="940" loading="lazy" src="01.png" width="1440"/><figcaption>Vercel 模型页的最低秒价与生成设置</figcaption></figure>
+<p class="mixed-script">Vercel AI Gateway 接入了 Kling 的早期版本。它能吃文字、首帧或首尾两帧，输出 24 fps、480p 草稿或 1080p，支持原生音频。720p、4K、多图或视频参考、视频编辑仍要用 Kling 4.0。接口说明写得很明白，省略时长时会从提示词推断，推不出就生成 30 秒。</p>
+<p>按官网最低档估算，6 秒是 $0.42，30 秒是 $2.10，正式分辨率与选项要看实际费率。还没实测，先不下结论。团队给试片做默认值时，时长和草稿档位应当放在确认生成之前。</p>
+<p class="mixed-script">Vercel 接入说明<a class="source-url" href="https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway</a> · 模型能力与单价<a class="source-url" href="https://vercel.com/ai-gateway/models/klingai/kling-4.5-preview" rel="noopener noreferrer" target="_blank">https://vercel.com/ai-gateway/models/klingai/kling-4.5-preview</a></p>
+<h3>Managed authorization for Figma in ChatGPT</h3>
+<figure><img alt="Figma 官方帮助中的 ChatGPT 与 Okta 授权入口" decoding="async" height="940" loading="lazy" src="02.png" width="1440"/><figcaption>Figma 官方帮助中的 ChatGPT 与 Okta 授权入口</figcaption></figure>
+<p class="mixed-script">Figma 12 月 17 日开放了组织统一授权的测试版。适用范围是启用了 SAML SSO 的 Figma Organization 或 Enterprise，以及符合条件的 ChatGPT Business 或 Enterprise 工作区。组织管理员可选 ChatGPT 或 Okta 发出的身份，成员沿用自己的 Figma 文件权限，也不用逐个做连接设置。还没实测，先不下结论。</p>
+<p>最该抽查的是权限低的那一组。用一位只能看团队公开文件的成员验证连接范围，再看受限库是否仍按原权限显示。省掉登录步骤以后，设计系统的访问边界更需要看得见。</p>
+<p class="mixed-script">Figma 发版记录<a class="source-url" href="https://www.figma.com/release-notes/" rel="noopener noreferrer" target="_blank">https://www.figma.com/release-notes/</a> · Figma 管理员指南<a class="source-url" href="https://help.figma.com/hc/en-us/articles/41992841175959-Set-up-enterprise-managed-authorization-for-Figma-MCP" rel="noopener noreferrer" target="_blank">https://help.figma.com/hc/en-us/articles/41992841175959-Set-up-enterprise-managed-authorization-for-Figma-MCP</a></p>
+<h2>● Articles</h2>
+<h3>HTML I refuse to use</h3>
+<p class="mixed-script">Ida Franceen 从三个很熟的 HTML 习惯里挑问题，讨论禁用表单项、下拉选择和挡住页面的弹窗。她给的例子里，三项以内可以把选项平铺给人看，让需要补资料的按钮附近说清缺了什么。长列表确实需要折叠时，做键盘验收要走到展开态，分别看当前焦点和已选项，再试 Esc 关闭后焦点回到哪里。</p>
+<p class="mixed-script">HTMHell 原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/20/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/20/</a></p>
+<h3>Styling audio and video with CSS</h3>
+<figure><img alt="CSS-Tricks 的 Chromium DevTools 设置截图，标出了 User agent shadow DOM 选项" decoding="async" height="1244" loading="lazy" src="03.png" width="2256"/><figcaption>CSS-Tricks 的 Chromium DevTools 设置截图，标出了 User agent shadow DOM 选项</figcaption></figure>
+<p class="mixed-script">CSS-Tricks 这篇把播放器的三层讲清了。容器可以用宽高比和裁切控制画面，字幕有 <code>::cue</code>，播放和等待可以看 <code>:playing</code>、<code>:buffering</code> 等状态选择器。浏览器对新状态的支持还不齐，Chromium 的控件内部样式也难以跨浏览器维护。还没实测，先不下结论。</p>
+<p>要给加载中的播放器加反馈，先让文案和图标在任何状态都读得清，再让支持这些选择器的浏览器补上外层状态变化。保存一次断网时的录屏，比看正常播放时的配色更能判断反馈够不够。</p>
+<p class="mixed-script">CSS-Tricks 实现文章<a class="source-url" href="https://css-tricks.com/styling-audio-video-css/" rel="noopener noreferrer" target="_blank">https://css-tricks.com/styling-audio-video-css/</a></p>
+<h2>● Case Study</h2>
+<h3>Baseline Studio</h3>
+<figure><img alt="Baseline 主页的留白、主文案与案例画面" decoding="async" height="1200" loading="lazy" src="04.png" width="1600"/><figcaption>Baseline 主页的留白、主文案与案例画面</figcaption></figure>
+<p class="mixed-script">Baseline 的首屏做得很节制。左上角给工作室名，主要文案和画面集中在右侧，左下才给规模与交付周期。在下面的案例区，v21 Studio、Somnia 和 Takeover 先由品牌画面认出来，描述再交代实际做过的事。Awwwards 12 月 20 日将它选为 Site of the Day。</p>
+<p>动效可以留在案例画面里，首页定位和下一步链接应该首屏就看得到。图像加载慢时，这种布局仍留有阅读顺序。</p>
+<p class="mixed-script">Baseline 官网<a class="source-url" href="https://www.baseline.agency/" rel="noopener noreferrer" target="_blank">https://www.baseline.agency/</a> · Awwwards 作品页<a class="source-url" href="https://www.awwwards.com/sites/baseline-studio" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/baseline-studio</a></p>
+<h3>Film</h3>
+<figure><img alt="Film 摄影档案把作品、拍摄参数与底部选片放在同一浏览界面" decoding="async" height="1200" loading="lazy" src="05.jpg" width="1600"/><figcaption>Film 摄影档案把作品、拍摄参数与底部选片放在同一浏览界面</figcaption></figure>
+<p class="mixed-script">Tomoya Okada 的日常摄影档案把感光度、快门和焦距留在照片旁边，页面有 View Photo 和 All Photos 两个清楚的入口。浏览大图像在看底片，回到照片总表又能跳读拍摄记录。图集做得再沉浸，也要给想查某一张图的人留一条直接路径。</p>
+<p class="mixed-script">Film 作品站<a class="source-url" href="https://film.4wide.jp/" rel="noopener noreferrer" target="_blank">https://film.4wide.jp/</a> · Awwwards 相册拆解<a class="source-url" href="https://www.awwwards.com/sites/film" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/film</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>THE STRAYS</h3>
+<p class="mixed-script">Vallée Duhamel 发布了 35 秒先导片，正片仍在开发。导演在 Stash 说，先用写实版本锁定表演和镜头，再以 24 fps 拆帧处理颜色与笔触，有些段落隔一帧做一次处理。酒吧红光、亮绿色片名和粗笔触把记忆打成片段，推车、跳跃这些大动作仍能从轮廓认出来。</p>
+<p>团队要做混合风格的产品片，可以锁一段六秒运动，拿同一个动作各做逐帧和隔帧版。静音并排看，先记动作在哪帧被认出，再决定哪段保留清晰轮廓、哪段可以吃掉细节。</p>
+<p class="mixed-script">Stash 制作拆解<a class="source-url" href="https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/</a> · Vimeo 先导片<a class="source-url" href="https://vimeo.com/1256829201" rel="noopener noreferrer" target="_blank">https://vimeo.com/1256829201</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li>THE STRAYS<a class="source-url" href="https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/</a> · 系列先导 / 已升级为今日主卡。动作和风格分开制作，换笔触时有同一组镜头可比。对照逐帧和隔帧版本时，先标清动作何时能读懂。</li>
+<li>1.4 Awards 2027<a class="source-url" href="https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/the-annual-celebration-of-global-short-form-brilliance-is-receiving-submissions-for-2027/</a> · 短片征集。Animation/VFX 可投，标准报名到 1 月 8 日，最终截到 1 月 20 日，Stash 列出的标准价为资深与成长组 £180、学生与未签约新人组 £90，均另加 VAT。品牌短片团队可以先核验参赛资格和 1080p H.264 母版，再排导出与审片。官方参赛规则<a class="source-url" href="https://onepointfour.awardsengine.com/entry-info" rel="noopener noreferrer" target="_blank">https://onepointfour.awardsengine.com/entry-info</a></li>
+<li>In Pursuit of Magic<a class="source-url" href="https://www.stashmedia.tv/artgraft-set-off-in-the-pursuit-of-magic-in-new-short-film/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/artgraft-set-off-in-the-pursuit-of-magic-in-new-short-film/</a> · 2D/3D 短片 / 年度回看。Art&amp;Graft 用同一位探索者穿过几种材质、角色和动画风格。做多风格打样时，给镜头固定一个可以一路认出来的角色或物件，再放开场景和技法。Art&amp;Graft 项目页<a class="source-url" href="https://artandgraft.com/work/ipom-film" rel="noopener noreferrer" target="_blank">https://artandgraft.com/work/ipom-film</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>生成视频的短片时长默认值、草稿档位与失败计费说明。</li>
+<li>Figma 统一连接后，成员的文件和库权限在 ChatGPT 中如何呈现。</li>
+<li>混合动画的隔帧处理对动作读感的影响，以及商用海报里的静帧选择。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期已收录 Kling 4.5 Preview、Figma 组织授权、HTML 表单与焦点、媒体状态样式、Baseline Studio 和 Film。</li>
+<li>今日新片是《THE STRAYS》，Stash 另记 1.4 Awards 2027 和《In Pursuit of Magic》。本期跳过此前已覆盖的 SAGA、Oakley、Koèsia、Dwell 与 booleanSequence。</li>
+</ul>

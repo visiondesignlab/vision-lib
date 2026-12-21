@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-06-08_effective_rigging_2",
+    "title": "The Art of Effective Rigging 2 — 角色绑定课程宣传片",
+    "date": "2026-10-06",
+    "intro": "不用功能列表推销绑定课程，而用一场从雪原闯入实验基地的角色动作戏，直接证明骨骼、变形、表情与群体互动能做到什么。",
+    "collectedAt": "2026-12-21T02:23:49.488190+00:00",
+    "collectionOrder": 147,
+    "brand": "The Art of Effective Rigging 2",
+    "creator": "Pierrick Picaut / Atypique",
+    "duration": "02:12.587",
+    "spec": "2560×1080 / h264 / 24/1 fps",
+    "cover": "assets/keyframes/K04_00-25-000.jpg",
+    "embed": "https://player.vimeo.com/video/943019024?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-characters/",
+    "reportSource": "https://docs.google.com/document/d/1iLVyV2F2CwFpUrcTRKrGpozmJbwjOeSf/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1iLVyV2F2CwFpUrcTRKrGpozmJbwjOeSf",
+    "sha256": "a9e1b622bc511a950f6e342401fc561068e5cdd4d5760a359372be4dec114d7b",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 16,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(16 张,按内容需要选取)"
+      },
+      {
+        "id": "section-23",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-24",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-30",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-31",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-32",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-33",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 48,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-06-07_fruit_of_my_woman",
     "title": "Xinyue Gu —《我女人的果实》概念片头",
     "date": "2026-10-06",
