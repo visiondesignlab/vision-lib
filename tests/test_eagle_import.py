@@ -1,5 +1,6 @@
 """Source grouping and retry safety for local Eagle intake."""
 import json
+import plistlib
 from contextlib import ExitStack
 from pathlib import Path
 import tempfile
@@ -45,6 +46,102 @@ class EagleTests(unittest.TestCase):
                          source_key('https://www.instagram.com/p/AbC/'))
         self.assertNotEqual(source_key('https://instagram.com/p/AbC/'), source_key('https://instagram.com/p/abc/'))
         self.assertEqual(source_key('https://threads.net/@a/post/AbC?x=1'), source_key('https://threads.com/@a/post/AbC'))
+        self.assertEqual(source_key('https://www.youtube.com/watch?v=abcde123456&feature=share'),
+                         source_key('https://youtu.be/abcde123456'))
+        self.assertNotEqual(source_key('https://youtube.com/watch?v=abcde123456'),
+                            source_key('https://youtube.com/watch?v=abcde123457'))
+
+    def test_bookmarks_are_review_candidates_not_assets(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root/'metadata.json').write_text('{}')
+            def add(key, ext, raw=None, **extra):
+                d = root/'images'/(key+'.info')
+                d.mkdir(parents=True)
+                (d/'metadata.json').write_text(json.dumps(dict(id=key, ext=ext, name='work', **extra)))
+                if raw is not None:
+                    (d/('work.'+ext)).write_bytes(raw)
+            add('web', 'webloc', plistlib.dumps({'URL':'https://example.org/portfolio'}))
+            add('internet', 'url', '[InternetShortcut]\r\nURL=https://example.org/page\r\n'.encode('utf-16'))
+            add('meta', 'url', url='https://example.org/author')
+            add('memo', '', annotation='作品 https://example.org/design')
+            add('broken', 'webloc', b'<plist><dict>')
+            add('private', 'url', url='http://127.0.0.1:8787/review')
+            add('bad', 'url', url='javascript:alert(1)')
+            add('trash', 'url', url='https://example.org/deleted', isDeleted=True)
+            add('image', 'jpg', b'asset', url='https://example.org/post')
+            result = scan(root)
+            self.assertTrue(result['complete'])
+            self.assertEqual([x['id'] for x in result['items']], ['image'])
+            self.assertEqual({x['id'] for x in result['linkFailures']}, {'broken','private','bad'})
+            self.assertEqual({x['id']:x['url'] for x in result['links']}, {
+                'web':'https://example.org/portfolio', 'internet':'https://example.org/page',
+                'meta':'https://example.org/author', 'memo':'https://example.org/design'})
+
+    def test_reviewed_link_uses_original_media_and_keeps_one_card(self):
+        with tempfile.TemporaryDirectory() as temp, ExitStack() as patches:
+            root = Path(temp)
+            for name, value in {'DATA':root, 'CASES':root/'cases.json', 'REJECTED':root/'rejected.json',
+                                'LOCK':root/'.lock', 'MEDIA':root/'media'}.items():
+                patches.enter_context(patch.object(store, name, str(value)))
+            (root/'link-media').mkdir()
+            image = root/'link-media'/'work.png'
+            Image.new('RGB', (16, 10), 'blue').save(image)
+            original = 'https://x.com/artist/status/234'
+            short = 'https://example.org/short'
+            inventory = {'complete': True, 'items': [], 'links': [{'id':'mark','url':short}]}
+            group = {'sourceUrl':original,'links':{'mark':short},'classificationReason':'版式',
+                     'fields':{'type':'graphic','title':'Test','category':'海报','tags':['版式'],
+                               'description':'A poster','source':{'author':'@artist','url':original}}}
+            state = root/'state.json'
+            def apply():
+                return apply_manifest(inventory, {'groups':[group]}, state)[0]['status']
+            self.assertEqual(apply(), 'failed')
+            proof = root/'source.txt'
+            proof.write_text('Original author and work')
+            group['evidence'] = [str(proof)]
+            self.assertEqual(apply(), 'failed')
+            item = {'path':'work.png','sha256':import_eagle.digest(image)}
+            group['linkedMedia'] = [dict(item, path='../source.txt')]
+            self.assertEqual(apply(), 'failed')
+            group['linkedMedia'] = [dict(item, sha256='0'*64)]
+            self.assertEqual(apply(), 'failed')
+            group['linkedMedia'] = [item, item]
+            inventory['links'][0]['url'] = 'https://example.org/changed'
+            self.assertEqual(apply(), 'failed')
+            self.assertEqual(store.load_cases(), [])
+            inventory['links'][0]['url'] = short
+            self.assertEqual(apply(), 'published')
+            self.assertEqual(apply(), 'skipped_existing')
+            case, = store.load_cases()
+            self.assertEqual(case['source']['url'], original)
+            self.assertEqual(len(case['media']['images']), 1)
+            self.assertNotIn(short, json.dumps(cms_content.public_view(case)))
+            group.pop('linkedMedia')
+            self.assertEqual(apply(), 'skipped_existing')
+            mapping = json.loads(state.read_text())['groups'][source_key(original)]
+            self.assertEqual(mapping['cmsId'], case['id'])
+            self.assertEqual(mapping['links'], {'mark':short})
+            self.assertEqual(list(mapping['hashes'].values()), [item['sha256']])
+            store.save_rejected([store.norm_url(original)])
+            self.assertEqual(apply(), 'skipped_rejected')
+            self.assertEqual(store.load_cases(), [case])
+
+            # The cover is not the video. The public case mounts the original player.
+            watch = 'https://www.youtube.com/watch?v=abcde123456'
+            inventory['links'] = [{'id':'movie','url':watch}]
+            Image.new('RGB', (16, 10), 'green').save(image)
+            group.update(links={'movie':watch}, sourceUrl=watch, onlineVideo=True,
+                         linkedMedia=[{'path':'work.png','sha256':import_eagle.digest(image)}],
+                         classificationReason='节奏与转场')
+            group['fields'].update(type='showcase', category='动效设计', source={'author':'@artist','url':watch})
+            self.assertEqual(apply(), 'published')
+            self.assertEqual(apply(), 'skipped_existing')
+            video = cms_content.public_view(next(c for c in store.load_cases() if c['source']['url'] == watch))
+            self.assertEqual(video['type'], 'showcase')
+            self.assertEqual(video['media']['embed'], 'remote')
+            self.assertNotIn('images', video['media'])
+            self.assertTrue(video['media']['thumbnail'].startswith('/media/eagle-'))
 
     def test_grouped_images_are_published_once_and_increments_preserve_manual_edits(self):
         with tempfile.TemporaryDirectory() as temp, ExitStack() as patches:

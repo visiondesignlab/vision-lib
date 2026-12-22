@@ -124,6 +124,14 @@ API：`POST /api/auth/login`、`GET /api/auth/session`、`POST /api/auth/logout|
 
 先运行 `python3 scripts/import_eagle.py "<library 路径>" --output output/eagle-intake/<日期>` 保存扫描清单，再抓取原帖准备编辑清单。清单包含 `groups`，每组填写 `sourceUrl`、有序 `eagleIds`、保存的来源 `evidence` 文件路径，以及 `fields`（填写 `type` 为 `showcase` 或 `graphic`，以及标题、介绍、分类、标签、作者与来源信息）。将判断理由记在组内的 `classificationReason`，仅供本地复核。已验证的 X 原站单视频可填 `remoteVideo`。原帖不可读时保留待补全状态，不用文件名猜作者。
 
+每次扫描都要单独查看 `inventory.json` 的 `links` 和 `linkFailures`，即使图片和视频没有变化。扫描器只提取网址，不启动快捷方式。每日同步任务用浏览器跟随公开短链、转载页或作品介绍直达原作，核对原作者、正文、日期、实际图片和视频片段。只追与该作品相关的出处，避开内网、登录操作和下载指令。根据设计参考价值判断是否收录。把链接、最终原帖、证据、判断理由、跳过或重试原因及 CMS ID 写入当天私有记录，来源不清或媒体不全的下次再查。书签缩略图不能代替原作。
+
+适合收录的链接与同源素材共用一个 manifest 分组，按最终原帖去重。
+
+- `sourceUrl` 填去掉跟踪参数的原帖网址。`links` 是从 Eagle ID 到清单内原始网址的对象，示例为 `{"BOOKMARK_ID":"https://example.org/share/work"}`。用 `evidence`、`classificationReason` 和 `fields` 记录依据与栏目。已收录且内容未变的作品只关联原卡片。
+- `eagleIds` 只放已有实体素材的 ID。链接指向的原作媒体经核实适合展示后放在 manifest 旁的 `link-media/` 下，按原帖顺序列入 `linkedMedia`。每项包含该目录内的相对路径 `path` 和文件的 `sha256`。与 Eagle 素材交错时按升序指定从 0 开始的 `position`，否则依次追加。更新时保留同源已有素材。
+- 对可嵌入的 X、YouTube 或 Vimeo 单片，可填 `onlineVideo: true`，只提供一张核实过的作品封面，详情用原站播放器。复核播放和来源入口后再上线。证据、采集路径和短链映射仅在本地保留。
+
 扫描会先检查 macOS 的 iCloud 占位标记，尚未下载的元数据或素材记录为失败，不触发阻塞下载。不完整扫描保存到 `inventory.partial.json` 并返回退出码 2，保留最近的 `inventory.json`；`--apply` 拒绝不完整扫描，避免同源卡片丢失素材。仍保留外层 120 秒进程超时，防止检查后文件状态改变。需要长期稳定读取时，可在 Finder 为此 Library 设置「保留下载」；脚本不会修改 iCloud 策略或源库。
 
 运行同一命令并加 `--apply <编辑清单.json>`，通过 CMS 草稿、提交、发布流程入库。`output/eagle-intake/state.json` 保存来源、Eagle ID、文件哈希、自动分类基线与 CMS ID 的私有映射；同源重复跳过，已导入来源新增素材时更新原卡片并保留人工文案、栏目迁移和分类调整。删除或拒绝过的来源不恢复，源库删除不传播到 CMS。公开快照不包含源库路径、映射或抓取证据。发布仍遵循下述项目协作与 Pages 验证流程。
