@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-06-10_destiny2_traveler_vision",
+    "title": "Destiny 2 — The Final Shape: Traveler Vision",
+    "date": "2026-10-06",
+    "intro": "把角色记忆、宇宙天体与自然生长压缩成一场不断变形的视觉冥想，让 The Final Shape 的主题不是被解释，而是被感受到。",
+    "collectedAt": "2026-12-23T02:24:34.996432+00:00",
+    "collectionOrder": 149,
+    "brand": "Bungie / Destiny 2",
+    "creator": "Axis Studios",
+    "duration": "02:18.283",
+    "spec": "1920×1080 / h264 / 30/1 fps",
+    "cover": "assets/keyframes/K04_00-24-000.jpg",
+    "embed": "https://player.vimeo.com/video/1007243011?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-game-films/",
+    "reportSource": "https://docs.google.com/document/d/1VKez3IXb_1tNwG_YKgAqDABfetyOYNmW/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1VKez3IXb_1tNwG_YKgAqDABfetyOYNmW",
+    "sha256": "525cea21d41ea7923f5ae387056b93d17c32f8d6dd2d18141a3583939f38614d",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 16,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(16 张,按内容需要选取)"
+      },
+      {
+        "id": "section-23",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-24",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-30",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-31",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-32",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-33",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 46,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-06-09_battle_aces_reveal",
     "title": "Battle Aces — 游戏全球揭晓预告片",
     "date": "2026-10-06",

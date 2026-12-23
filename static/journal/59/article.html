@@ -1,0 +1,61 @@
+
+<header>
+<h1>Vol.59 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-23 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Victor Yocco 拿同一条 AI 建议画了两版，一版只给置信度和确认键，另一版能改假设、预览影响。Loopsii 把会议、任务、工时和账单串到同个客户下面，但录音、视频的默认上传行为要进设置才能改。BUSHKOPPIES 则用直播和赛事赛程的语言摆放案例。读得出下一步只是第一关，能看清自己点下去会发生什么，才值得把操作交给这张界面。</p>
+<h2>● Articles</h2>
+<h3>Designing AI Recommendations Users Can Own</h3>
+<figure><img alt="同一项 AI 建议的两种界面，右侧展示证据、可编辑假设与影响预览" decoding="async" height="1024" loading="lazy" src="01.jpg" width="1536"/><figcaption>同一项 AI 建议的两种界面，右侧展示证据、可编辑假设与影响预览</figcaption></figure>
+<p class="mixed-script">Victor Yocco 在 12 月 22 日的文章里把 AI 建议拆成几件能验收的事。用户能回看证据、改掉系统推断的前提、查看将受影响的记录、控制执行范围，并把接受或改动的理由留在记录里。数据过期时，先露出更新时间和刷新动作。</p>
+<p>最有用的是那格可编辑的假设。把「预计影响 120 人」改成 20 人，影响预览和最终记录就该跟着变。这比在卡片上加一个 87% 的徽章更容易测，也能直接写进批量操作的交互稿。</p>
+<p class="mixed-script">Smashing Magazine 原文<a class="source-url" href="https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/" rel="noopener noreferrer" target="_blank">https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</a></p>
+<h3>Nesting in HTML and its impact on accessibility</h3>
+<p class="mixed-script">Cristian Díaz 拆了个常见商品卡片的坑。卡片标题链接和收藏按钮都要能用键盘单独到达，HTML 禁止把交互元素塞进链接。折叠标题也是类似问题，标题放在按钮外层，标题层级才能按预期供读屏导航。</p>
+<p class="mixed-script">视觉上仍然可以让按钮浮在图面上，DOM 中保留两个同级控件。验收可以从 Tab 到收藏开始，按空格后焦点应留在收藏上，再单独走到详情链接。</p>
+<p class="mixed-script">HTMHell 原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/22/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/22/</a> · HTML 关于链接内容模型的规范<a class="source-url" href="https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-a-element" rel="noopener noreferrer" target="_blank">https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-a-element</a></p>
+<h2>● Products</h2>
+<h3>Loopsii</h3>
+<figure><img alt="Loopsii 官网功能区展示已付、已开票和未计费收入" decoding="async" height="1200" loading="lazy" src="02.jpg" width="1600"/><figcaption>Loopsii 官网功能区展示已付、已开票和未计费收入</figcaption></figure>
+<p class="mixed-script">Loopsii 给自由职业者把客户、会议、任务、工时、提案和账单接到了一起，12 月 22 日拿到 Awwwards Site of the Day。官网是单人方案，月付 $12，年付 $120，试用 14 天无需绑卡。转录在本机跑，转录文本同步到账户用于生成纪要。音频和会议视频默认上传，可到桌面设置关掉相应选项，Meet 和 Zoom 的会中聊天也有单独开关。</p>
+<p>最该试的是客户突然加需求那一段，能不能从原始反馈走到一笔可核对的追加费用。还没实测，先不下结论。做面向外部客户的工具，录了什么、同步了什么，也该在会议界面直接看得到。</p>
+<p class="mixed-script">Loopsii 官网与定价<a class="source-url" href="https://loopsii.com/" rel="noopener noreferrer" target="_blank">https://loopsii.com/</a> · Awwwards 作品页<a class="source-url" href="https://www.awwwards.com/sites/loopsii" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/loopsii</a></p>
+<h2>● Design Systems</h2>
+<h3>How We Built a Data Ecosystem for AI Agents</h3>
+<figure><img alt="Figma Data OS 示意图，技能与上下文连接模型和可信来源" decoding="async" height="1280" loading="lazy" src="03.jpg" width="1280"/><figcaption>Figma Data OS 示意图，技能与上下文连接模型和可信来源</figcaption></figure>
+<p class="mixed-script">Figma 数据团队把个人、团队和组织级的上下文放进同一个 Git 仓库，让代理按顺序查找。个人的一条经验想升级成共享规则，得过重复、敏感信息和维护归属的检查。可视化技能会先产出图表，再走视觉检查，人可以继续在 Figma 里修改。</p>
+<p>设计系统也有这种层级。把某个项目例外使用的色值记在项目里。库级规则得有负责人、来源和失效条件。否则代理越擅长复用，例外传得就越快。</p>
+<p class="mixed-script">Figma 工程团队原文<a class="source-url" href="https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/" rel="noopener noreferrer" target="_blank">https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/</a></p>
+<h2>● Case Study</h2>
+<h3>BUSHKOPPIES</h3>
+<figure><img alt="BUSHKOPPIES 首屏以直播标题和在播信息介绍 NBA Africa 案例" decoding="async" height="1200" loading="lazy" src="04.jpg" width="1600"/><figcaption>BUSHKOPPIES 首屏以直播标题和在播信息介绍 NBA Africa 案例</figcaption></figure>
+<p class="mixed-script">南非创意团队 BEYOND AGENCY 的作品站用了比赛直播的框架。首屏预告在播案例，下面的赛程表把客户、项目、工种排成几列，桌面悬停预览，点按进入条目。NBA Africa 的画面占大块，跳去档案的路径仍像读一张表。</p>
+<p>如果作品数量一多，赛程表这种固定列比每个项目都单独做大图有用。大图负责留印象，表负责把过去做过什么查出来。</p>
+<p class="mixed-script">作品站<a class="source-url" href="https://bushkoppies.com/" rel="noopener noreferrer" target="_blank">https://bushkoppies.com/</a> · Awwwards 案例<a class="source-url" href="https://www.awwwards.com/sites/bushkoppies" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/bushkoppies</a></p>
+<h3>SILENCIO SUPERMARKET</h3>
+<figure><img alt="SILENCIO 的灰白色超市、分类吊牌与红色推车把手" decoding="async" height="1200" loading="lazy" src="05.jpg" width="1600"/><figcaption>SILENCIO 的灰白色超市、分类吊牌与红色推车把手</figcaption></figure>
+<p class="mixed-script">SILENCIO 把数字服务做成可逛的 3D 超市。灰白货架和红色购物车先把场景立住，吊牌和货架承担分类，页面也有单独的数字产品入口。演出可以很沉浸，分类名得像店里的指示牌，一眼能查，点进去能回到列表。</p>
+<p class="mixed-script">互动作品<a class="source-url" href="https://silencio.es/supermarket" rel="noopener noreferrer" target="_blank">https://silencio.es/supermarket</a> · Awwwards 作品页<a class="source-url" href="https://www.awwwards.com/sites/silencio-supermarket" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/silencio-supermarket</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Journey from the Forest of Eels</h3>
+<p class="mixed-script">Stash 在 12 月 22 日的角色动画年选里收了 Flow 的工作室短片。片头的橙字留在黑底上，镜头随后从近处的深色树干穿进橙天和青绿地面，角色的小动作再接过视线。Flow 先在 After Effects 里做分层风景，森林和河床的穿行镜头用 Cinema 4D 制造纵深，再按平涂渲染，叠回颗粒和活动的纹理。不同角色沿途各带一件东西，最后在同一口锅前交会，剪辑也跟着从分散变集中。</p>
+<p class="mixed-script">落到网页动效，先做一张三层的二维场景，再只替换背景那一段为 3D 穿行。并排回看两版，检查角色入场的位置、镜头速度和阴影颜色合不合得上，确认过渡后再做材质细节。</p>
+<p class="mixed-script">Stash 制作报道<a class="source-url" href="https://www.stashmedia.tv/the-flow-team-channel-their-spirit-animals-and-venture-into-the-forest-of-eels/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/the-flow-team-channel-their-spirit-animals-and-venture-into-the-forest-of-eels/</a> · Flow 项目与幕后<a class="source-url" href="https://weareflow.uk/project/forest-of-eels" rel="noopener noreferrer" target="_blank">https://weareflow.uk/project/forest-of-eels</a> · Flow 官方原片<a class="source-url" href="https://vimeo.com/1181213695" rel="noopener noreferrer" target="_blank">https://vimeo.com/1181213695</a></p>
+<h2>● Stash 最新内容观察</h2>
+<ul>
+<li>Journey from the Forest of Eels<a class="source-url" href="https://www.stashmedia.tv/best-of-stash-2026-characters/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/best-of-stash-2026-characters/</a> · 2D/3D 角色短片 / 已升级为今日主卡。平画和空间镜头有相同的阴影质感。混用技术时，先对裁切、颜色和镜头速度。</li>
+<li>DUCKS<a class="source-url" href="https://www.stashmedia.tv/quacky-comedy-aj-jefferies-drops-ducks-short-film/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/quacky-comedy-aj-jefferies-drops-ducks-short-film/</a> · CG 喜剧 / 年度回看。AJ Jefferies 用几何轮廓和略带画感的材质让鸭子融进公园，再靠动作打破预期。做引导动效时，可以先让角色保持一个熟悉轮廓，再在反馈出现时改变动作。作者原片<a class="source-url" href="https://www.youtube.com/watch?v=L8vZbIeAdAw" rel="noopener noreferrer" target="_blank">https://www.youtube.com/watch?v=L8vZbIeAdAw</a></li>
+<li>Duet<a class="source-url" href="https://www.stashmedia.tv/leo-brunel-strikes-a-comic-chord-in-duet-short-film/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/leo-brunel-strikes-a-comic-chord-in-duet-short-film/</a> · 角色喜剧 / 年度回看。Antoine Pagès 沿着 Léo Brunel 已剪好的动作写钢琴配乐。给轻量动效配声时，可以标出停顿和落点再写声效，保留动作的节奏。影片与演职员<a class="source-url" href="https://festivalcinema.ca/film/duet/" rel="noopener noreferrer" target="_blank">https://festivalcinema.ca/film/duet/</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>修改 AI 建议的假设后，影响范围与最终记录能否同步重算。</li>
+<li>链接、收藏、折叠标题三个焦点能否在键盘和读屏中按顺序到达。</li>
+<li>2D 和 3D 镜头交接时，主体剪影、颜色和速度能否连上。</li>
+</ul>
+<h2>● 已覆盖/避免重复</h2>
+<ul>
+<li>本期收录 AI 建议的可改假设、HTML 交互嵌套、Loopsii、Figma Data OS、BUSHKOPPIES 与 SILENCIO SUPERMARKET。</li>
+<li>主片《Journey from the Forest of Eels》，Stash 另记《DUCKS》和《Duet》。年选里的《Happy Internetting》《Muscle Queen》《The Art of Losing It》已见此前日报，本期略过。</li>
+</ul>

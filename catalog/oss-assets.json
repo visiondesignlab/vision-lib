@@ -90616,6 +90616,735 @@
    "sha256": "d9131af6e0732a6001cb2ecf36d1dca4ec059463c259a143e26f9be88bf1b541",
    "bytes": 86368,
    "sourceSha256": "264ae6eb78a688e5b175d7eec4cd123d2a8886bd14bbf95d80aa44e020c8fe84"
+  },
+  "/static/journal/59/01.jpg": {
+   "key": "vision-lib/assets/8f/8ff229ddc2a7ca3d73587a755b19da3b582eff6dd3af8b00f8ec5d751d387da5/01.jpg",
+   "sha256": "8ff229ddc2a7ca3d73587a755b19da3b582eff6dd3af8b00f8ec5d751d387da5",
+   "bytes": 143567,
+   "sourceSha256": "8ff229ddc2a7ca3d73587a755b19da3b582eff6dd3af8b00f8ec5d751d387da5"
+  },
+  "/static/journal/59/02.jpg": {
+   "key": "vision-lib/assets/b3/b33f63bb5a83f631cf472d2e2c2f592722204b5d78ceb29fc6994e97a43bd517/02.jpg",
+   "sha256": "b33f63bb5a83f631cf472d2e2c2f592722204b5d78ceb29fc6994e97a43bd517",
+   "bytes": 56802,
+   "sourceSha256": "b33f63bb5a83f631cf472d2e2c2f592722204b5d78ceb29fc6994e97a43bd517"
+  },
+  "/static/journal/59/03.jpg": {
+   "key": "vision-lib/assets/e6/e63ab8994316c0e6933a5397e44ccd4e1fe702d8b7c1dc8343e7b686b1610901/03.jpg",
+   "sha256": "e63ab8994316c0e6933a5397e44ccd4e1fe702d8b7c1dc8343e7b686b1610901",
+   "bytes": 129097,
+   "sourceSha256": "e63ab8994316c0e6933a5397e44ccd4e1fe702d8b7c1dc8343e7b686b1610901"
+  },
+  "/static/journal/59/04.jpg": {
+   "key": "vision-lib/assets/c6/c61c2c18dbc85cbe73d78d4ee399ad7f07e9845ab48d30159a5e3bb2ff163d70/04.jpg",
+   "sha256": "c61c2c18dbc85cbe73d78d4ee399ad7f07e9845ab48d30159a5e3bb2ff163d70",
+   "bytes": 224881,
+   "sourceSha256": "c61c2c18dbc85cbe73d78d4ee399ad7f07e9845ab48d30159a5e3bb2ff163d70"
+  },
+  "/static/journal/59/05.jpg": {
+   "key": "vision-lib/assets/e2/e290f4ff6535bfb1e3c10ce8741fbc79089c67b028af3e5fe19109d6eb64086a/05.jpg",
+   "sha256": "e290f4ff6535bfb1e3c10ce8741fbc79089c67b028af3e5fe19109d6eb64086a",
+   "bytes": 1140459,
+   "sourceSha256": "e290f4ff6535bfb1e3c10ce8741fbc79089c67b028af3e5fe19109d6eb64086a"
+  },
+  "/static/journal/59/cover.webp": {
+   "key": "vision-lib/assets/02/02216c418a0a815c2e9192188b249c5528d11c0ef7e9ba28c5b622daf076be42/cover.webp",
+   "sha256": "02216c418a0a815c2e9192188b249c5528d11c0ef7e9ba28c5b622daf076be42",
+   "bytes": 44008,
+   "sourceSha256": "02216c418a0a815c2e9192188b249c5528d11c0ef7e9ba28c5b622daf076be42"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/contact_sheets/10_destiny2_traveler_vision_selected_keyframes.webp": {
+   "key": "vision-lib/assets/35/35eb6df1fe9ed816b836804dea389e403e6b87d4999c5c40dfbc6a7ebcf7cd4b/10_destiny2_traveler_vision_selected_keyframes.webp",
+   "sha256": "35eb6df1fe9ed816b836804dea389e403e6b87d4999c5c40dfbc6a7ebcf7cd4b",
+   "bytes": 266760
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/contact_sheets/10_destiny2_traveler_vision_selected_keyframes.jpg": {
+   "key": "vision-lib/assets/35/35eb6df1fe9ed816b836804dea389e403e6b87d4999c5c40dfbc6a7ebcf7cd4b/10_destiny2_traveler_vision_selected_keyframes.webp",
+   "sha256": "35eb6df1fe9ed816b836804dea389e403e6b87d4999c5c40dfbc6a7ebcf7cd4b",
+   "bytes": 266760,
+   "sourceSha256": "b5a5705efd1c674a2a625746a6d94ef5e4bff51799dafc674eb71b0e27beb8cc"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_001_00-00-00.139.webp": {
+   "key": "vision-lib/assets/f2/f20c3a15f21be569a0ae9aee48c9aaba125db2a33bc7ae901d0e8fcea588f75e/shot_001_00-00-00.139.webp",
+   "sha256": "f20c3a15f21be569a0ae9aee48c9aaba125db2a33bc7ae901d0e8fcea588f75e",
+   "bytes": 3774
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_001_00-00-00.139.jpg": {
+   "key": "vision-lib/assets/f2/f20c3a15f21be569a0ae9aee48c9aaba125db2a33bc7ae901d0e8fcea588f75e/shot_001_00-00-00.139.webp",
+   "sha256": "f20c3a15f21be569a0ae9aee48c9aaba125db2a33bc7ae901d0e8fcea588f75e",
+   "bytes": 3774,
+   "sourceSha256": "112b836ffda1b5d83aba3601f40ed15cd5be219c4e6e62f58e2cf9dd1e809c34"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_002_00-00-00.916.webp": {
+   "key": "vision-lib/assets/0a/0adfb242cd5c05f6d712ad25a4be79e962607a07ba1fa268f34d69d1ea749ad3/shot_002_00-00-00.916.webp",
+   "sha256": "0adfb242cd5c05f6d712ad25a4be79e962607a07ba1fa268f34d69d1ea749ad3",
+   "bytes": 23386
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_002_00-00-00.916.jpg": {
+   "key": "vision-lib/assets/0a/0adfb242cd5c05f6d712ad25a4be79e962607a07ba1fa268f34d69d1ea749ad3/shot_002_00-00-00.916.webp",
+   "sha256": "0adfb242cd5c05f6d712ad25a4be79e962607a07ba1fa268f34d69d1ea749ad3",
+   "bytes": 23386,
+   "sourceSha256": "520ebfcef5b89ce3603e471c344471f41a180163188f4afb464e7366bf27db47"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_003_00-00-07.283.webp": {
+   "key": "vision-lib/assets/10/100082f0c8c28e54246aaa3a246b35d27dfbd45d41ff4756ceddd1e63e9b617a/shot_003_00-00-07.283.webp",
+   "sha256": "100082f0c8c28e54246aaa3a246b35d27dfbd45d41ff4756ceddd1e63e9b617a",
+   "bytes": 27318
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_003_00-00-07.283.jpg": {
+   "key": "vision-lib/assets/10/100082f0c8c28e54246aaa3a246b35d27dfbd45d41ff4756ceddd1e63e9b617a/shot_003_00-00-07.283.webp",
+   "sha256": "100082f0c8c28e54246aaa3a246b35d27dfbd45d41ff4756ceddd1e63e9b617a",
+   "bytes": 27318,
+   "sourceSha256": "af6947852281f5421fdfd4c2f1106953296766e006c2aad072fa1a608b468a24"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_004_00-00-29.450.webp": {
+   "key": "vision-lib/assets/ea/ea453b1a43a1060db8df85383c86a8d955c4cc7d343ec190e7940ae2b0a6bca8/shot_004_00-00-29.450.webp",
+   "sha256": "ea453b1a43a1060db8df85383c86a8d955c4cc7d343ec190e7940ae2b0a6bca8",
+   "bytes": 35952
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_004_00-00-29.450.jpg": {
+   "key": "vision-lib/assets/ea/ea453b1a43a1060db8df85383c86a8d955c4cc7d343ec190e7940ae2b0a6bca8/shot_004_00-00-29.450.webp",
+   "sha256": "ea453b1a43a1060db8df85383c86a8d955c4cc7d343ec190e7940ae2b0a6bca8",
+   "bytes": 35952,
+   "sourceSha256": "8268d5307b244d8f06ce7a4100c3c13fbbbb2975cd9ead1f62c244975bec37af"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_005_00-00-37.716.webp": {
+   "key": "vision-lib/assets/39/393a6993e6f3165f94b96da8a9e10aa04b258452d2c0e68433a310c5dec2d69f/shot_005_00-00-37.716.webp",
+   "sha256": "393a6993e6f3165f94b96da8a9e10aa04b258452d2c0e68433a310c5dec2d69f",
+   "bytes": 29576
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_005_00-00-37.716.jpg": {
+   "key": "vision-lib/assets/39/393a6993e6f3165f94b96da8a9e10aa04b258452d2c0e68433a310c5dec2d69f/shot_005_00-00-37.716.webp",
+   "sha256": "393a6993e6f3165f94b96da8a9e10aa04b258452d2c0e68433a310c5dec2d69f",
+   "bytes": 29576,
+   "sourceSha256": "cef8a1f542e7600ed035011b574c600de7e6124e513e0261fc59374a25e517f4"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_006_00-00-39.883.webp": {
+   "key": "vision-lib/assets/fc/fcab290c1427898ffb4eaf5c6c2cd0372a1ac742fe079949de33961cbd533aff/shot_006_00-00-39.883.webp",
+   "sha256": "fcab290c1427898ffb4eaf5c6c2cd0372a1ac742fe079949de33961cbd533aff",
+   "bytes": 63360
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_006_00-00-39.883.jpg": {
+   "key": "vision-lib/assets/fc/fcab290c1427898ffb4eaf5c6c2cd0372a1ac742fe079949de33961cbd533aff/shot_006_00-00-39.883.webp",
+   "sha256": "fcab290c1427898ffb4eaf5c6c2cd0372a1ac742fe079949de33961cbd533aff",
+   "bytes": 63360,
+   "sourceSha256": "520295935624ccd4638ea71aad3496602189bb17a970e79778601bba003f6ff7"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_007_00-00-43.116.webp": {
+   "key": "vision-lib/assets/71/71402b28c8e72f331db23dfd41c1788504ed50adab15e75ba672494c3baff1c4/shot_007_00-00-43.116.webp",
+   "sha256": "71402b28c8e72f331db23dfd41c1788504ed50adab15e75ba672494c3baff1c4",
+   "bytes": 56784
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_007_00-00-43.116.jpg": {
+   "key": "vision-lib/assets/71/71402b28c8e72f331db23dfd41c1788504ed50adab15e75ba672494c3baff1c4/shot_007_00-00-43.116.webp",
+   "sha256": "71402b28c8e72f331db23dfd41c1788504ed50adab15e75ba672494c3baff1c4",
+   "bytes": 56784,
+   "sourceSha256": "a2016d230d594b7073d22b045ade37e15b27ffc19bd64c7bccdb11fba6a87487"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_008_00-00-46.016.webp": {
+   "key": "vision-lib/assets/90/908bfcadc828488e87707014893c8c34029c73a1f24384525d9b8740639fa4fa/shot_008_00-00-46.016.webp",
+   "sha256": "908bfcadc828488e87707014893c8c34029c73a1f24384525d9b8740639fa4fa",
+   "bytes": 81648
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_008_00-00-46.016.jpg": {
+   "key": "vision-lib/assets/90/908bfcadc828488e87707014893c8c34029c73a1f24384525d9b8740639fa4fa/shot_008_00-00-46.016.webp",
+   "sha256": "908bfcadc828488e87707014893c8c34029c73a1f24384525d9b8740639fa4fa",
+   "bytes": 81648,
+   "sourceSha256": "8cf0e7b82100d8310ce209e26f315789322c4f6471eeabaf1ddd988c770e5365"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_009_00-00-47.405.webp": {
+   "key": "vision-lib/assets/f2/f2de876116499f27fe0859149594cbac2d3dc76626cd7062bfb19737cef346d4/shot_009_00-00-47.405.webp",
+   "sha256": "f2de876116499f27fe0859149594cbac2d3dc76626cd7062bfb19737cef346d4",
+   "bytes": 40518
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_009_00-00-47.405.jpg": {
+   "key": "vision-lib/assets/f2/f2de876116499f27fe0859149594cbac2d3dc76626cd7062bfb19737cef346d4/shot_009_00-00-47.405.webp",
+   "sha256": "f2de876116499f27fe0859149594cbac2d3dc76626cd7062bfb19737cef346d4",
+   "bytes": 40518,
+   "sourceSha256": "29b0d9e0075eb9cec3d173a4d6fd5486a6d79c1c63761eceae065e8434eb0e20"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_010_00-00-48.616.webp": {
+   "key": "vision-lib/assets/5d/5d8796fa699502b4d0a674ee35e5a4d2907b2ca7b7de2dcaf1796d34780612b8/shot_010_00-00-48.616.webp",
+   "sha256": "5d8796fa699502b4d0a674ee35e5a4d2907b2ca7b7de2dcaf1796d34780612b8",
+   "bytes": 35392
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_010_00-00-48.616.jpg": {
+   "key": "vision-lib/assets/5d/5d8796fa699502b4d0a674ee35e5a4d2907b2ca7b7de2dcaf1796d34780612b8/shot_010_00-00-48.616.webp",
+   "sha256": "5d8796fa699502b4d0a674ee35e5a4d2907b2ca7b7de2dcaf1796d34780612b8",
+   "bytes": 35392,
+   "sourceSha256": "4bf9b88d4be38a4c00aca67e14b0337ca52e53bff657534f3ca29f1d3dab51ab"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_011_00-00-50.159.webp": {
+   "key": "vision-lib/assets/d5/d50f8cd6f0981ddede1043d68521d975a9874e9d96b1b5050909f89f9e2859a5/shot_011_00-00-50.159.webp",
+   "sha256": "d50f8cd6f0981ddede1043d68521d975a9874e9d96b1b5050909f89f9e2859a5",
+   "bytes": 117860
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_011_00-00-50.159.jpg": {
+   "key": "vision-lib/assets/d5/d50f8cd6f0981ddede1043d68521d975a9874e9d96b1b5050909f89f9e2859a5/shot_011_00-00-50.159.webp",
+   "sha256": "d50f8cd6f0981ddede1043d68521d975a9874e9d96b1b5050909f89f9e2859a5",
+   "bytes": 117860,
+   "sourceSha256": "8a363a4df650c66a454eca4cbf7e4d9d49d788f250b5f4e126e7101d79f3938e"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_012_00-00-51.205.webp": {
+   "key": "vision-lib/assets/59/596351d783c39a76dfee456f25bec00dc97202dbc0896349be45479d54c103d6/shot_012_00-00-51.205.webp",
+   "sha256": "596351d783c39a76dfee456f25bec00dc97202dbc0896349be45479d54c103d6",
+   "bytes": 104340
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_012_00-00-51.205.jpg": {
+   "key": "vision-lib/assets/59/596351d783c39a76dfee456f25bec00dc97202dbc0896349be45479d54c103d6/shot_012_00-00-51.205.webp",
+   "sha256": "596351d783c39a76dfee456f25bec00dc97202dbc0896349be45479d54c103d6",
+   "bytes": 104340,
+   "sourceSha256": "5cf26882b219f25c7e08fbac2dc938ad940fcf24e3306cdd891091ca6188a021"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_013_00-00-52.259.webp": {
+   "key": "vision-lib/assets/8a/8a7d8343aebd9b2da44077c01d83716a70074fd38fea24ee4fba75fd1afd7f9e/shot_013_00-00-52.259.webp",
+   "sha256": "8a7d8343aebd9b2da44077c01d83716a70074fd38fea24ee4fba75fd1afd7f9e",
+   "bytes": 30950
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_013_00-00-52.259.jpg": {
+   "key": "vision-lib/assets/8a/8a7d8343aebd9b2da44077c01d83716a70074fd38fea24ee4fba75fd1afd7f9e/shot_013_00-00-52.259.webp",
+   "sha256": "8a7d8343aebd9b2da44077c01d83716a70074fd38fea24ee4fba75fd1afd7f9e",
+   "bytes": 30950,
+   "sourceSha256": "f2042adff8f0a2af9f5d85db43cacbd1eb28a0999e7758154cccfb646b12df81"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_014_00-00-53.450.webp": {
+   "key": "vision-lib/assets/ee/ee23a75cfecd609e2779193d0a265ac9b7fb313dd206d71652232f60d5e29bab/shot_014_00-00-53.450.webp",
+   "sha256": "ee23a75cfecd609e2779193d0a265ac9b7fb313dd206d71652232f60d5e29bab",
+   "bytes": 88090
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_014_00-00-53.450.jpg": {
+   "key": "vision-lib/assets/ee/ee23a75cfecd609e2779193d0a265ac9b7fb313dd206d71652232f60d5e29bab/shot_014_00-00-53.450.webp",
+   "sha256": "ee23a75cfecd609e2779193d0a265ac9b7fb313dd206d71652232f60d5e29bab",
+   "bytes": 88090,
+   "sourceSha256": "0d5b248e93a60b1966348c1839cebbbd48fb2f6801cdc7587b26f8e6966627bb"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_015_00-00-54.916.webp": {
+   "key": "vision-lib/assets/97/97e304064601643166b728f709fd67ff44ed93350cd24f0d82bb2543faa6f0a0/shot_015_00-00-54.916.webp",
+   "sha256": "97e304064601643166b728f709fd67ff44ed93350cd24f0d82bb2543faa6f0a0",
+   "bytes": 59028
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_015_00-00-54.916.jpg": {
+   "key": "vision-lib/assets/97/97e304064601643166b728f709fd67ff44ed93350cd24f0d82bb2543faa6f0a0/shot_015_00-00-54.916.webp",
+   "sha256": "97e304064601643166b728f709fd67ff44ed93350cd24f0d82bb2543faa6f0a0",
+   "bytes": 59028,
+   "sourceSha256": "981ef8dc3d65d2ebbf13bb0c832c71f885b7866854d5ee6aaca1627a9910a47b"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_016_00-00-56.516.webp": {
+   "key": "vision-lib/assets/6b/6b82f44edde2fcf19034e5df3d3898319181170168d377f50fc9759cc4837dc8/shot_016_00-00-56.516.webp",
+   "sha256": "6b82f44edde2fcf19034e5df3d3898319181170168d377f50fc9759cc4837dc8",
+   "bytes": 140754
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_016_00-00-56.516.jpg": {
+   "key": "vision-lib/assets/6b/6b82f44edde2fcf19034e5df3d3898319181170168d377f50fc9759cc4837dc8/shot_016_00-00-56.516.webp",
+   "sha256": "6b82f44edde2fcf19034e5df3d3898319181170168d377f50fc9759cc4837dc8",
+   "bytes": 140754,
+   "sourceSha256": "1acfec4ddc980cb905a07c43a8e0e6616d4e250bb7def52ee0f9df1b6caf69ea"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_017_00-01-00.450.webp": {
+   "key": "vision-lib/assets/f7/f767d0b08f375507c814b00729d4dbfa931852938837e76707cd41b1c942951d/shot_017_00-01-00.450.webp",
+   "sha256": "f767d0b08f375507c814b00729d4dbfa931852938837e76707cd41b1c942951d",
+   "bytes": 109922
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_017_00-01-00.450.jpg": {
+   "key": "vision-lib/assets/f7/f767d0b08f375507c814b00729d4dbfa931852938837e76707cd41b1c942951d/shot_017_00-01-00.450.webp",
+   "sha256": "f767d0b08f375507c814b00729d4dbfa931852938837e76707cd41b1c942951d",
+   "bytes": 109922,
+   "sourceSha256": "97e806ded03dbefc67aa38ba72c135da54290a5508b2ed9e793e4336afc6a407"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_018_00-01-03.016.webp": {
+   "key": "vision-lib/assets/43/43e44cf40c1da0a54f9fc29e4248c24e32a007f3b06bcd10a957a11ee8ff9cf6/shot_018_00-01-03.016.webp",
+   "sha256": "43e44cf40c1da0a54f9fc29e4248c24e32a007f3b06bcd10a957a11ee8ff9cf6",
+   "bytes": 58736
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_018_00-01-03.016.jpg": {
+   "key": "vision-lib/assets/43/43e44cf40c1da0a54f9fc29e4248c24e32a007f3b06bcd10a957a11ee8ff9cf6/shot_018_00-01-03.016.webp",
+   "sha256": "43e44cf40c1da0a54f9fc29e4248c24e32a007f3b06bcd10a957a11ee8ff9cf6",
+   "bytes": 58736,
+   "sourceSha256": "a162e4584d249d7e7aea5f27dba8ec9598db8ffa2869920620342da24c81f5f6"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_019_00-01-04.351.webp": {
+   "key": "vision-lib/assets/e6/e67e425a3d25c0d16cbae66969459af23a1c6a768883338424538296b090c178/shot_019_00-01-04.351.webp",
+   "sha256": "e67e425a3d25c0d16cbae66969459af23a1c6a768883338424538296b090c178",
+   "bytes": 57424
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_019_00-01-04.351.jpg": {
+   "key": "vision-lib/assets/e6/e67e425a3d25c0d16cbae66969459af23a1c6a768883338424538296b090c178/shot_019_00-01-04.351.webp",
+   "sha256": "e67e425a3d25c0d16cbae66969459af23a1c6a768883338424538296b090c178",
+   "bytes": 57424,
+   "sourceSha256": "8bea498b2593e601665b7ca8fd63982ee54cca87ad908c205f17f9355986466b"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_020_00-01-05.583.webp": {
+   "key": "vision-lib/assets/e0/e0e278183988879e88fa35febb8d0ecade4add06485a3b44455058dd9da02404/shot_020_00-01-05.583.webp",
+   "sha256": "e0e278183988879e88fa35febb8d0ecade4add06485a3b44455058dd9da02404",
+   "bytes": 27592
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_020_00-01-05.583.jpg": {
+   "key": "vision-lib/assets/e0/e0e278183988879e88fa35febb8d0ecade4add06485a3b44455058dd9da02404/shot_020_00-01-05.583.webp",
+   "sha256": "e0e278183988879e88fa35febb8d0ecade4add06485a3b44455058dd9da02404",
+   "bytes": 27592,
+   "sourceSha256": "bba69d588e21d31c3e5a37edee45f96fc69c8228efa28b4ba6b5d353dd465c45"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_021_00-01-08.697.webp": {
+   "key": "vision-lib/assets/55/55b51e1699a9edc5e5ddc8dcc225487f05219ac2410841947d16cb25ffbdbd3e/shot_021_00-01-08.697.webp",
+   "sha256": "55b51e1699a9edc5e5ddc8dcc225487f05219ac2410841947d16cb25ffbdbd3e",
+   "bytes": 30022
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_021_00-01-08.697.jpg": {
+   "key": "vision-lib/assets/55/55b51e1699a9edc5e5ddc8dcc225487f05219ac2410841947d16cb25ffbdbd3e/shot_021_00-01-08.697.webp",
+   "sha256": "55b51e1699a9edc5e5ddc8dcc225487f05219ac2410841947d16cb25ffbdbd3e",
+   "bytes": 30022,
+   "sourceSha256": "0253fde387fd62c5bcda682bbf54230ac4b464f120afcc5b7474fc3c17c745cd"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_022_00-01-09.640.webp": {
+   "key": "vision-lib/assets/da/dab65a1e6ed462feacbabe46ce39f086f653ecdc316e5c6346752a580d04573c/shot_022_00-01-09.640.webp",
+   "sha256": "dab65a1e6ed462feacbabe46ce39f086f653ecdc316e5c6346752a580d04573c",
+   "bytes": 41036
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_022_00-01-09.640.jpg": {
+   "key": "vision-lib/assets/da/dab65a1e6ed462feacbabe46ce39f086f653ecdc316e5c6346752a580d04573c/shot_022_00-01-09.640.webp",
+   "sha256": "dab65a1e6ed462feacbabe46ce39f086f653ecdc316e5c6346752a580d04573c",
+   "bytes": 41036,
+   "sourceSha256": "de19bf309971b4d467bd7a3011818b977884e666dec1302cc283a6629a0ba475"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_023_00-01-10.565.webp": {
+   "key": "vision-lib/assets/3d/3dd5d39390c3cb5a72a5b6b1811aa63cc375db41397f6b927e5141e2491289ab/shot_023_00-01-10.565.webp",
+   "sha256": "3dd5d39390c3cb5a72a5b6b1811aa63cc375db41397f6b927e5141e2491289ab",
+   "bytes": 48240
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_023_00-01-10.565.jpg": {
+   "key": "vision-lib/assets/3d/3dd5d39390c3cb5a72a5b6b1811aa63cc375db41397f6b927e5141e2491289ab/shot_023_00-01-10.565.webp",
+   "sha256": "3dd5d39390c3cb5a72a5b6b1811aa63cc375db41397f6b927e5141e2491289ab",
+   "bytes": 48240,
+   "sourceSha256": "5f67b0c2827b6c5be07875026edf65d8e6c9d4d37afc63540756a5ea97b657cd"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_024_00-01-11.983.webp": {
+   "key": "vision-lib/assets/c1/c195c9974c9a29eaefe7fa444ff27fd5453fed424d7a313129682462e9bd5839/shot_024_00-01-11.983.webp",
+   "sha256": "c195c9974c9a29eaefe7fa444ff27fd5453fed424d7a313129682462e9bd5839",
+   "bytes": 91554
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_024_00-01-11.983.jpg": {
+   "key": "vision-lib/assets/c1/c195c9974c9a29eaefe7fa444ff27fd5453fed424d7a313129682462e9bd5839/shot_024_00-01-11.983.webp",
+   "sha256": "c195c9974c9a29eaefe7fa444ff27fd5453fed424d7a313129682462e9bd5839",
+   "bytes": 91554,
+   "sourceSha256": "e4cc13fe153e3fd4c5e3b3f68277a053d4e3c0c7b205f5a99a001e6068daaac2"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_025_00-01-17.250.webp": {
+   "key": "vision-lib/assets/d6/d60671761f49c6828861d819fae039433359084ffd767b5d68a285d99577d4a7/shot_025_00-01-17.250.webp",
+   "sha256": "d60671761f49c6828861d819fae039433359084ffd767b5d68a285d99577d4a7",
+   "bytes": 84244
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_025_00-01-17.250.jpg": {
+   "key": "vision-lib/assets/d6/d60671761f49c6828861d819fae039433359084ffd767b5d68a285d99577d4a7/shot_025_00-01-17.250.webp",
+   "sha256": "d60671761f49c6828861d819fae039433359084ffd767b5d68a285d99577d4a7",
+   "bytes": 84244,
+   "sourceSha256": "751dd585ab46e0c6e3d5ad94da88d46ebb3dc6e83b7d210f3a024f841460ff53"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_026_00-01-20.916.webp": {
+   "key": "vision-lib/assets/ed/ed48e11bd9842fe1f9c6bf5681fcaf584030f9393daa56deeb9b0b37cc72e5db/shot_026_00-01-20.916.webp",
+   "sha256": "ed48e11bd9842fe1f9c6bf5681fcaf584030f9393daa56deeb9b0b37cc72e5db",
+   "bytes": 96482
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_026_00-01-20.916.jpg": {
+   "key": "vision-lib/assets/ed/ed48e11bd9842fe1f9c6bf5681fcaf584030f9393daa56deeb9b0b37cc72e5db/shot_026_00-01-20.916.webp",
+   "sha256": "ed48e11bd9842fe1f9c6bf5681fcaf584030f9393daa56deeb9b0b37cc72e5db",
+   "bytes": 96482,
+   "sourceSha256": "4aa88d63af19391d732b8e5cbb8aa366ef0cfc96e49750ee268613e5ce9e57f4"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_027_00-01-22.428.webp": {
+   "key": "vision-lib/assets/94/9410bff92d5b83790179f3c98c0d4c2fd515ae3cda38a5b503dfbe020e01d240/shot_027_00-01-22.428.webp",
+   "sha256": "9410bff92d5b83790179f3c98c0d4c2fd515ae3cda38a5b503dfbe020e01d240",
+   "bytes": 135080
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_027_00-01-22.428.jpg": {
+   "key": "vision-lib/assets/94/9410bff92d5b83790179f3c98c0d4c2fd515ae3cda38a5b503dfbe020e01d240/shot_027_00-01-22.428.webp",
+   "sha256": "9410bff92d5b83790179f3c98c0d4c2fd515ae3cda38a5b503dfbe020e01d240",
+   "bytes": 135080,
+   "sourceSha256": "10622af30e05372ca6ec8729a5a5dc89cfc57207d9376186dee4002238d8feb5"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_028_00-01-22.926.webp": {
+   "key": "vision-lib/assets/d9/d99e36fa96accdf676998e43731e43eae43b444e200088e589c7ef48983b5f8e/shot_028_00-01-22.926.webp",
+   "sha256": "d99e36fa96accdf676998e43731e43eae43b444e200088e589c7ef48983b5f8e",
+   "bytes": 137514
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_028_00-01-22.926.jpg": {
+   "key": "vision-lib/assets/d9/d99e36fa96accdf676998e43731e43eae43b444e200088e589c7ef48983b5f8e/shot_028_00-01-22.926.webp",
+   "sha256": "d99e36fa96accdf676998e43731e43eae43b444e200088e589c7ef48983b5f8e",
+   "bytes": 137514,
+   "sourceSha256": "57312cc38241c7e457be0af5edbb5f979a0125b6a1604e373e70b92690cb81d9"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_029_00-01-23.336.webp": {
+   "key": "vision-lib/assets/c0/c076e8f0d176191b41501c0cbd316de10811e720c7717e1b42a80a07a1f08531/shot_029_00-01-23.336.webp",
+   "sha256": "c076e8f0d176191b41501c0cbd316de10811e720c7717e1b42a80a07a1f08531",
+   "bytes": 122384
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_029_00-01-23.336.jpg": {
+   "key": "vision-lib/assets/c0/c076e8f0d176191b41501c0cbd316de10811e720c7717e1b42a80a07a1f08531/shot_029_00-01-23.336.webp",
+   "sha256": "c076e8f0d176191b41501c0cbd316de10811e720c7717e1b42a80a07a1f08531",
+   "bytes": 122384,
+   "sourceSha256": "92386ba1f5d565d699a9bc2e1c5597feee93bf1e42de981bca6eaf1e9745cd31"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_030_00-01-24.122.webp": {
+   "key": "vision-lib/assets/42/423362430d1890ba85e84e84176512d7038f9b2011914e99d38d65c48b70b6e1/shot_030_00-01-24.122.webp",
+   "sha256": "423362430d1890ba85e84e84176512d7038f9b2011914e99d38d65c48b70b6e1",
+   "bytes": 101134
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_030_00-01-24.122.jpg": {
+   "key": "vision-lib/assets/42/423362430d1890ba85e84e84176512d7038f9b2011914e99d38d65c48b70b6e1/shot_030_00-01-24.122.webp",
+   "sha256": "423362430d1890ba85e84e84176512d7038f9b2011914e99d38d65c48b70b6e1",
+   "bytes": 101134,
+   "sourceSha256": "ed488b9f5f4f485751721e614b231cf8104534719f8dff08e8524a61f720a5d0"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_031_00-01-25.416.webp": {
+   "key": "vision-lib/assets/0b/0b846ec457dfcd8263f4eb4531034aff100eb424a8a06a3ac61e0c5115dac1fa/shot_031_00-01-25.416.webp",
+   "sha256": "0b846ec457dfcd8263f4eb4531034aff100eb424a8a06a3ac61e0c5115dac1fa",
+   "bytes": 25830
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_031_00-01-25.416.jpg": {
+   "key": "vision-lib/assets/0b/0b846ec457dfcd8263f4eb4531034aff100eb424a8a06a3ac61e0c5115dac1fa/shot_031_00-01-25.416.webp",
+   "sha256": "0b846ec457dfcd8263f4eb4531034aff100eb424a8a06a3ac61e0c5115dac1fa",
+   "bytes": 25830,
+   "sourceSha256": "c507f5ac4558f6bab9866277bc0daeef59c3721ead677dbc57e86fa1d285de26"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_032_00-01-28.216.webp": {
+   "key": "vision-lib/assets/72/7201912bd51ade88c76c3cbaf31b0c5b5e24d8bfe706c1e172a338d7fd30ae3b/shot_032_00-01-28.216.webp",
+   "sha256": "7201912bd51ade88c76c3cbaf31b0c5b5e24d8bfe706c1e172a338d7fd30ae3b",
+   "bytes": 54140
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_032_00-01-28.216.jpg": {
+   "key": "vision-lib/assets/72/7201912bd51ade88c76c3cbaf31b0c5b5e24d8bfe706c1e172a338d7fd30ae3b/shot_032_00-01-28.216.webp",
+   "sha256": "7201912bd51ade88c76c3cbaf31b0c5b5e24d8bfe706c1e172a338d7fd30ae3b",
+   "bytes": 54140,
+   "sourceSha256": "52382829c6f9e17b97503a174fa964efbb39392d56bb72aa37e34f0cd419814b"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_033_00-01-29.983.webp": {
+   "key": "vision-lib/assets/2d/2d6510b9744ab9563baa25ffb737cf1c1613caef4d1b11f1d555a15e4cf18da2/shot_033_00-01-29.983.webp",
+   "sha256": "2d6510b9744ab9563baa25ffb737cf1c1613caef4d1b11f1d555a15e4cf18da2",
+   "bytes": 59624
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_033_00-01-29.983.jpg": {
+   "key": "vision-lib/assets/2d/2d6510b9744ab9563baa25ffb737cf1c1613caef4d1b11f1d555a15e4cf18da2/shot_033_00-01-29.983.webp",
+   "sha256": "2d6510b9744ab9563baa25ffb737cf1c1613caef4d1b11f1d555a15e4cf18da2",
+   "bytes": 59624,
+   "sourceSha256": "2bf575fdeed59ea76504debc2a63e1c455006ef182d04b924abb3414fb8752ec"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_034_00-01-31.550.webp": {
+   "key": "vision-lib/assets/f8/f802550eae309d38a83ebd6ebd225e8b27cf1a07ffb8a35aab3ba0d161392613/shot_034_00-01-31.550.webp",
+   "sha256": "f802550eae309d38a83ebd6ebd225e8b27cf1a07ffb8a35aab3ba0d161392613",
+   "bytes": 80896
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_034_00-01-31.550.jpg": {
+   "key": "vision-lib/assets/f8/f802550eae309d38a83ebd6ebd225e8b27cf1a07ffb8a35aab3ba0d161392613/shot_034_00-01-31.550.webp",
+   "sha256": "f802550eae309d38a83ebd6ebd225e8b27cf1a07ffb8a35aab3ba0d161392613",
+   "bytes": 80896,
+   "sourceSha256": "136b1228d07b2782fca1df20bd79596114d7c42321787983eece82c4583f8f9c"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_035_00-01-33.916.webp": {
+   "key": "vision-lib/assets/af/af6fc6c5c9184200823248d0ad3521dce37bdbcbe16a1f11ebacf9e0c5c72609/shot_035_00-01-33.916.webp",
+   "sha256": "af6fc6c5c9184200823248d0ad3521dce37bdbcbe16a1f11ebacf9e0c5c72609",
+   "bytes": 91332
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_035_00-01-33.916.jpg": {
+   "key": "vision-lib/assets/af/af6fc6c5c9184200823248d0ad3521dce37bdbcbe16a1f11ebacf9e0c5c72609/shot_035_00-01-33.916.webp",
+   "sha256": "af6fc6c5c9184200823248d0ad3521dce37bdbcbe16a1f11ebacf9e0c5c72609",
+   "bytes": 91332,
+   "sourceSha256": "1bcfff345f6511a75b50b0a9ff15d8bff7e7e528f7a88b5ba883b3f39c1e646e"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_036_00-01-34.813.webp": {
+   "key": "vision-lib/assets/16/16fac6ad6591e1ce9d48e96b31d091f4e1f6d22144886d44331ed16a6ce41166/shot_036_00-01-34.813.webp",
+   "sha256": "16fac6ad6591e1ce9d48e96b31d091f4e1f6d22144886d44331ed16a6ce41166",
+   "bytes": 38140
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_036_00-01-34.813.jpg": {
+   "key": "vision-lib/assets/16/16fac6ad6591e1ce9d48e96b31d091f4e1f6d22144886d44331ed16a6ce41166/shot_036_00-01-34.813.webp",
+   "sha256": "16fac6ad6591e1ce9d48e96b31d091f4e1f6d22144886d44331ed16a6ce41166",
+   "bytes": 38140,
+   "sourceSha256": "2c413b007f8dc1a828e41f1f64892964a4889b586fd39d9798fa60a87750f2ae"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_037_00-01-35.737.webp": {
+   "key": "vision-lib/assets/47/476dfc04619f3c6c16f84c4ed4dd2febf0ed836f6f67326fca4584173b39bb98/shot_037_00-01-35.737.webp",
+   "sha256": "476dfc04619f3c6c16f84c4ed4dd2febf0ed836f6f67326fca4584173b39bb98",
+   "bytes": 58896
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_037_00-01-35.737.jpg": {
+   "key": "vision-lib/assets/47/476dfc04619f3c6c16f84c4ed4dd2febf0ed836f6f67326fca4584173b39bb98/shot_037_00-01-35.737.webp",
+   "sha256": "476dfc04619f3c6c16f84c4ed4dd2febf0ed836f6f67326fca4584173b39bb98",
+   "bytes": 58896,
+   "sourceSha256": "c1a9ced40dd1e07e10195147c9af4b615bf581560934cb6538824c5e8ff73175"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_038_00-01-36.783.webp": {
+   "key": "vision-lib/assets/46/46acddcbb3a08ec99596707aa392008ade83b39a120307e8dc9c8906e00a4f5b/shot_038_00-01-36.783.webp",
+   "sha256": "46acddcbb3a08ec99596707aa392008ade83b39a120307e8dc9c8906e00a4f5b",
+   "bytes": 141004
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_038_00-01-36.783.jpg": {
+   "key": "vision-lib/assets/46/46acddcbb3a08ec99596707aa392008ade83b39a120307e8dc9c8906e00a4f5b/shot_038_00-01-36.783.webp",
+   "sha256": "46acddcbb3a08ec99596707aa392008ade83b39a120307e8dc9c8906e00a4f5b",
+   "bytes": 141004,
+   "sourceSha256": "533eb84fc9a6b8a375d02e5b186396a8ce4f809215d7801a2351f66bd0c44aed"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_039_00-01-39.816.webp": {
+   "key": "vision-lib/assets/c6/c61679181c38a7b91e88c060132f93337e1cb808317b23b421a709164e77d8f9/shot_039_00-01-39.816.webp",
+   "sha256": "c61679181c38a7b91e88c060132f93337e1cb808317b23b421a709164e77d8f9",
+   "bytes": 61094
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_039_00-01-39.816.jpg": {
+   "key": "vision-lib/assets/c6/c61679181c38a7b91e88c060132f93337e1cb808317b23b421a709164e77d8f9/shot_039_00-01-39.816.webp",
+   "sha256": "c61679181c38a7b91e88c060132f93337e1cb808317b23b421a709164e77d8f9",
+   "bytes": 61094,
+   "sourceSha256": "3fa0eb25244a37d4edc424736ae6fb876374f7826af30b271ee62bbfd6827f28"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_040_00-01-41.716.webp": {
+   "key": "vision-lib/assets/6e/6eaaa0c82970da510283c2a99a7f32804f16216acdc680f86a9cf6b2c2cf5e8d/shot_040_00-01-41.716.webp",
+   "sha256": "6eaaa0c82970da510283c2a99a7f32804f16216acdc680f86a9cf6b2c2cf5e8d",
+   "bytes": 22250
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_040_00-01-41.716.jpg": {
+   "key": "vision-lib/assets/6e/6eaaa0c82970da510283c2a99a7f32804f16216acdc680f86a9cf6b2c2cf5e8d/shot_040_00-01-41.716.webp",
+   "sha256": "6eaaa0c82970da510283c2a99a7f32804f16216acdc680f86a9cf6b2c2cf5e8d",
+   "bytes": 22250,
+   "sourceSha256": "23fb55357cc38972e23f4a599a258beb77977219caba3e15dc3ff6a0fe97e394"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_041_00-01-43.950.webp": {
+   "key": "vision-lib/assets/e7/e71fa924aa4b70a7f4160bfd7ddc49344b27a14455132fc865e0b560aebb8c7d/shot_041_00-01-43.950.webp",
+   "sha256": "e71fa924aa4b70a7f4160bfd7ddc49344b27a14455132fc865e0b560aebb8c7d",
+   "bytes": 47656
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_041_00-01-43.950.jpg": {
+   "key": "vision-lib/assets/e7/e71fa924aa4b70a7f4160bfd7ddc49344b27a14455132fc865e0b560aebb8c7d/shot_041_00-01-43.950.webp",
+   "sha256": "e71fa924aa4b70a7f4160bfd7ddc49344b27a14455132fc865e0b560aebb8c7d",
+   "bytes": 47656,
+   "sourceSha256": "6e95ea3b28d376addb4db2b918e1ef25a4ca6c9dd2717853b58476a059e4de8a"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_042_00-01-46.450.webp": {
+   "key": "vision-lib/assets/99/997164901052addb447a87751cb1d0a1f99417f45d893a85adfe30e9974f0e08/shot_042_00-01-46.450.webp",
+   "sha256": "997164901052addb447a87751cb1d0a1f99417f45d893a85adfe30e9974f0e08",
+   "bytes": 58114
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_042_00-01-46.450.jpg": {
+   "key": "vision-lib/assets/99/997164901052addb447a87751cb1d0a1f99417f45d893a85adfe30e9974f0e08/shot_042_00-01-46.450.webp",
+   "sha256": "997164901052addb447a87751cb1d0a1f99417f45d893a85adfe30e9974f0e08",
+   "bytes": 58114,
+   "sourceSha256": "51dde2134c361e0102d8a745949ac9647c26c656585323346eb19d51cb4eecb7"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_043_00-01-54.250.webp": {
+   "key": "vision-lib/assets/e3/e344e9c20862cd146e2b0cdde57a11bd285c1cbc4e5ed88c0741e48a9f39a826/shot_043_00-01-54.250.webp",
+   "sha256": "e344e9c20862cd146e2b0cdde57a11bd285c1cbc4e5ed88c0741e48a9f39a826",
+   "bytes": 124226
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_043_00-01-54.250.jpg": {
+   "key": "vision-lib/assets/e3/e344e9c20862cd146e2b0cdde57a11bd285c1cbc4e5ed88c0741e48a9f39a826/shot_043_00-01-54.250.webp",
+   "sha256": "e344e9c20862cd146e2b0cdde57a11bd285c1cbc4e5ed88c0741e48a9f39a826",
+   "bytes": 124226,
+   "sourceSha256": "16b4d921a4194201edf78d363e23de3131aad2eba0f945abc6ffb01e8988a0d6"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_044_00-01-57.583.webp": {
+   "key": "vision-lib/assets/a5/a5b15a49a669f27c83715456505b2f2ebfa918b53e8050075d6ec51788fde0ed/shot_044_00-01-57.583.webp",
+   "sha256": "a5b15a49a669f27c83715456505b2f2ebfa918b53e8050075d6ec51788fde0ed",
+   "bytes": 33002
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_044_00-01-57.583.jpg": {
+   "key": "vision-lib/assets/a5/a5b15a49a669f27c83715456505b2f2ebfa918b53e8050075d6ec51788fde0ed/shot_044_00-01-57.583.webp",
+   "sha256": "a5b15a49a669f27c83715456505b2f2ebfa918b53e8050075d6ec51788fde0ed",
+   "bytes": 33002,
+   "sourceSha256": "007d7d104ad667d90177b1fa785b36a93f38f621a3abd11dcafe8b11e41d52e1"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_045_00-01-59.416.webp": {
+   "key": "vision-lib/assets/bc/bc72ed1f837548d8cec53ae9647f782f66a4648951305bd5466b3b35faa7a93f/shot_045_00-01-59.416.webp",
+   "sha256": "bc72ed1f837548d8cec53ae9647f782f66a4648951305bd5466b3b35faa7a93f",
+   "bytes": 67110
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_045_00-01-59.416.jpg": {
+   "key": "vision-lib/assets/bc/bc72ed1f837548d8cec53ae9647f782f66a4648951305bd5466b3b35faa7a93f/shot_045_00-01-59.416.webp",
+   "sha256": "bc72ed1f837548d8cec53ae9647f782f66a4648951305bd5466b3b35faa7a93f",
+   "bytes": 67110,
+   "sourceSha256": "7f6beb198992fc42a48d8721e6f178885166c0f3a99dc1b3af448a1bc00fb412"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_046_00-02-08.183.webp": {
+   "key": "vision-lib/assets/f2/f20c3a15f21be569a0ae9aee48c9aaba125db2a33bc7ae901d0e8fcea588f75e/shot_046_00-02-08.183.webp",
+   "sha256": "f20c3a15f21be569a0ae9aee48c9aaba125db2a33bc7ae901d0e8fcea588f75e",
+   "bytes": 3774
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/frames/shot_046_00-02-08.183.jpg": {
+   "key": "vision-lib/assets/f2/f20c3a15f21be569a0ae9aee48c9aaba125db2a33bc7ae901d0e8fcea588f75e/shot_046_00-02-08.183.webp",
+   "sha256": "f20c3a15f21be569a0ae9aee48c9aaba125db2a33bc7ae901d0e8fcea588f75e",
+   "bytes": 3774,
+   "sourceSha256": "112b836ffda1b5d83aba3601f40ed15cd5be219c4e6e62f58e2cf9dd1e809c34"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K01_00-01-000.webp": {
+   "key": "vision-lib/assets/15/15bb205a0ea4934d1e6dde3c407d9bb20810e0056231ffd1eda195875a9ac27c/K01_00-01-000.webp",
+   "sha256": "15bb205a0ea4934d1e6dde3c407d9bb20810e0056231ffd1eda195875a9ac27c",
+   "bytes": 26792
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K01_00-01-000.jpg": {
+   "key": "vision-lib/assets/15/15bb205a0ea4934d1e6dde3c407d9bb20810e0056231ffd1eda195875a9ac27c/K01_00-01-000.webp",
+   "sha256": "15bb205a0ea4934d1e6dde3c407d9bb20810e0056231ffd1eda195875a9ac27c",
+   "bytes": 26792,
+   "sourceSha256": "bf22e242976d193335d9642aca32f82c7119dba408875db1ae71889ba3167e66"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K02_00-08-000.webp": {
+   "key": "vision-lib/assets/e9/e94882056feba0517a030f47ef393889821e6395879dc6081812501e1e7b7ad8/K02_00-08-000.webp",
+   "sha256": "e94882056feba0517a030f47ef393889821e6395879dc6081812501e1e7b7ad8",
+   "bytes": 41468
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K02_00-08-000.jpg": {
+   "key": "vision-lib/assets/e9/e94882056feba0517a030f47ef393889821e6395879dc6081812501e1e7b7ad8/K02_00-08-000.webp",
+   "sha256": "e94882056feba0517a030f47ef393889821e6395879dc6081812501e1e7b7ad8",
+   "bytes": 41468,
+   "sourceSha256": "c89da9aca799061e67615625d8bed6cbba6b3e86c4114e1aec545805773e6569"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K03_00-17-000.webp": {
+   "key": "vision-lib/assets/38/38a9eeb33851e348b59dfacdfca93ee01e4779c68307fbd0fe80ecbd727e4398/K03_00-17-000.webp",
+   "sha256": "38a9eeb33851e348b59dfacdfca93ee01e4779c68307fbd0fe80ecbd727e4398",
+   "bytes": 38498
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K03_00-17-000.jpg": {
+   "key": "vision-lib/assets/38/38a9eeb33851e348b59dfacdfca93ee01e4779c68307fbd0fe80ecbd727e4398/K03_00-17-000.webp",
+   "sha256": "38a9eeb33851e348b59dfacdfca93ee01e4779c68307fbd0fe80ecbd727e4398",
+   "bytes": 38498,
+   "sourceSha256": "94e8d8f380077401e9a1c7a160b43093b5a640a716ca71fe6656abf27d07d7a4"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K04_00-24-000.webp": {
+   "key": "vision-lib/assets/0b/0b05dc141cd321e25c84019f577f8a5ae5c7f498b65f708765f7bf7fe21b53ee/K04_00-24-000.webp",
+   "sha256": "0b05dc141cd321e25c84019f577f8a5ae5c7f498b65f708765f7bf7fe21b53ee",
+   "bytes": 41118
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K04_00-24-000.jpg": {
+   "key": "vision-lib/assets/0b/0b05dc141cd321e25c84019f577f8a5ae5c7f498b65f708765f7bf7fe21b53ee/K04_00-24-000.webp",
+   "sha256": "0b05dc141cd321e25c84019f577f8a5ae5c7f498b65f708765f7bf7fe21b53ee",
+   "bytes": 41118,
+   "sourceSha256": "3a34b7d8be3879026b982949266e51b0a812d299e7f5e40eb3f96c1f8053b3ad"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K05_00-32-000.webp": {
+   "key": "vision-lib/assets/7d/7db62b5641e4c7bbf091de7c31d169a3fc39130b35462f30f7c2f022cc3823b2/K05_00-32-000.webp",
+   "sha256": "7db62b5641e4c7bbf091de7c31d169a3fc39130b35462f30f7c2f022cc3823b2",
+   "bytes": 39690
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K05_00-32-000.jpg": {
+   "key": "vision-lib/assets/7d/7db62b5641e4c7bbf091de7c31d169a3fc39130b35462f30f7c2f022cc3823b2/K05_00-32-000.webp",
+   "sha256": "7db62b5641e4c7bbf091de7c31d169a3fc39130b35462f30f7c2f022cc3823b2",
+   "bytes": 39690,
+   "sourceSha256": "998e7be62db3325e23e26f37ba91f21e156578001c91daa92df6bc77341ae98c"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K06_00-43-000.webp": {
+   "key": "vision-lib/assets/88/88b6aac578fca3baee492c619b83ca4369750d7fda073b06a14dc67bacc5b489/K06_00-43-000.webp",
+   "sha256": "88b6aac578fca3baee492c619b83ca4369750d7fda073b06a14dc67bacc5b489",
+   "bytes": 64082
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K06_00-43-000.jpg": {
+   "key": "vision-lib/assets/88/88b6aac578fca3baee492c619b83ca4369750d7fda073b06a14dc67bacc5b489/K06_00-43-000.webp",
+   "sha256": "88b6aac578fca3baee492c619b83ca4369750d7fda073b06a14dc67bacc5b489",
+   "bytes": 64082,
+   "sourceSha256": "3140e28e2cfd78c81fa8326db3cdca2544d74ee8bfb4506c49ab2f16118b5b93"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K07_00-52-000.webp": {
+   "key": "vision-lib/assets/9d/9d7f6d10cf4eeec6937454f6e84f1d2e50fc3543ec9949c430437a36855ac46c/K07_00-52-000.webp",
+   "sha256": "9d7f6d10cf4eeec6937454f6e84f1d2e50fc3543ec9949c430437a36855ac46c",
+   "bytes": 28008
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K07_00-52-000.jpg": {
+   "key": "vision-lib/assets/9d/9d7f6d10cf4eeec6937454f6e84f1d2e50fc3543ec9949c430437a36855ac46c/K07_00-52-000.webp",
+   "sha256": "9d7f6d10cf4eeec6937454f6e84f1d2e50fc3543ec9949c430437a36855ac46c",
+   "bytes": 28008,
+   "sourceSha256": "7e9f7496f097f0d7a5e329f1f45919133c3baa121ec6a7fdc4795809089c1cfb"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K08_00-55-000.webp": {
+   "key": "vision-lib/assets/9a/9ae17189f53994e61f2abdd77aaa9e8331deefb601f5ea354c3a5a3f2a4e9a10/K08_00-55-000.webp",
+   "sha256": "9ae17189f53994e61f2abdd77aaa9e8331deefb601f5ea354c3a5a3f2a4e9a10",
+   "bytes": 67236
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K08_00-55-000.jpg": {
+   "key": "vision-lib/assets/9a/9ae17189f53994e61f2abdd77aaa9e8331deefb601f5ea354c3a5a3f2a4e9a10/K08_00-55-000.webp",
+   "sha256": "9ae17189f53994e61f2abdd77aaa9e8331deefb601f5ea354c3a5a3f2a4e9a10",
+   "bytes": 67236,
+   "sourceSha256": "1efb341bb78ab00bf064a22d45359876043fa23832c95b5fe45a032d1f195bef"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K09_01-00-000.webp": {
+   "key": "vision-lib/assets/98/980356f0e0ca3e57f4476ea2d99c66db83945e2ba581067d40e6fa6115ec2135/K09_01-00-000.webp",
+   "sha256": "980356f0e0ca3e57f4476ea2d99c66db83945e2ba581067d40e6fa6115ec2135",
+   "bytes": 128772
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K09_01-00-000.jpg": {
+   "key": "vision-lib/assets/98/980356f0e0ca3e57f4476ea2d99c66db83945e2ba581067d40e6fa6115ec2135/K09_01-00-000.webp",
+   "sha256": "980356f0e0ca3e57f4476ea2d99c66db83945e2ba581067d40e6fa6115ec2135",
+   "bytes": 128772,
+   "sourceSha256": "6795362f3b3d7e096b5a75d2b062e527803a39a2f93051a18794e01efe966649"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K10_01-09-000.webp": {
+   "key": "vision-lib/assets/10/10b7f04e9477f062060ea7ea1a18e325965ee15e4205c1d0efb8eea031a2c443/K10_01-09-000.webp",
+   "sha256": "10b7f04e9477f062060ea7ea1a18e325965ee15e4205c1d0efb8eea031a2c443",
+   "bytes": 35060
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K10_01-09-000.jpg": {
+   "key": "vision-lib/assets/10/10b7f04e9477f062060ea7ea1a18e325965ee15e4205c1d0efb8eea031a2c443/K10_01-09-000.webp",
+   "sha256": "10b7f04e9477f062060ea7ea1a18e325965ee15e4205c1d0efb8eea031a2c443",
+   "bytes": 35060,
+   "sourceSha256": "040a64bb7b1be03b99edd94a13e7cf25971c3f61e23ffc20efb7559354dd4dac"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K11_01-22-000.webp": {
+   "key": "vision-lib/assets/c2/c2042f01e23f9df2dff09da1bc126fe278ae38f67be0327646e4a496a47adfae/K11_01-22-000.webp",
+   "sha256": "c2042f01e23f9df2dff09da1bc126fe278ae38f67be0327646e4a496a47adfae",
+   "bytes": 102058
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K11_01-22-000.jpg": {
+   "key": "vision-lib/assets/c2/c2042f01e23f9df2dff09da1bc126fe278ae38f67be0327646e4a496a47adfae/K11_01-22-000.webp",
+   "sha256": "c2042f01e23f9df2dff09da1bc126fe278ae38f67be0327646e4a496a47adfae",
+   "bytes": 102058,
+   "sourceSha256": "0f98649092200251d5de2708ca19f90956b249a629e6d02ace0d3dbfa7b44609"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K12_01-34-000.webp": {
+   "key": "vision-lib/assets/63/63c9394a85ea6efc66ab0d80283fa8e7954ff2f9101e9c6c0897b7803f66bf61/K12_01-34-000.webp",
+   "sha256": "63c9394a85ea6efc66ab0d80283fa8e7954ff2f9101e9c6c0897b7803f66bf61",
+   "bytes": 97686
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K12_01-34-000.jpg": {
+   "key": "vision-lib/assets/63/63c9394a85ea6efc66ab0d80283fa8e7954ff2f9101e9c6c0897b7803f66bf61/K12_01-34-000.webp",
+   "sha256": "63c9394a85ea6efc66ab0d80283fa8e7954ff2f9101e9c6c0897b7803f66bf61",
+   "bytes": 97686,
+   "sourceSha256": "61a4eee943bdd09bf5ff8bbd707c514954eda0d95bb8bac1339caab44d7748f9"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K13_01-50-000.webp": {
+   "key": "vision-lib/assets/75/759d2d76107ebb7b2f4ceaefd0573e22f5affb42440d77d257b8f9a1264312e2/K13_01-50-000.webp",
+   "sha256": "759d2d76107ebb7b2f4ceaefd0573e22f5affb42440d77d257b8f9a1264312e2",
+   "bytes": 47354
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K13_01-50-000.jpg": {
+   "key": "vision-lib/assets/75/759d2d76107ebb7b2f4ceaefd0573e22f5affb42440d77d257b8f9a1264312e2/K13_01-50-000.webp",
+   "sha256": "759d2d76107ebb7b2f4ceaefd0573e22f5affb42440d77d257b8f9a1264312e2",
+   "bytes": 47354,
+   "sourceSha256": "40b5a967bb251489fa30a647e758313b5b332f76141c2691b06a18e764a00420"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K14_02-00-000.webp": {
+   "key": "vision-lib/assets/cd/cd6968af16ea2831746527805342cad385144cf322602894c667523562215f34/K14_02-00-000.webp",
+   "sha256": "cd6968af16ea2831746527805342cad385144cf322602894c667523562215f34",
+   "bytes": 55878
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K14_02-00-000.jpg": {
+   "key": "vision-lib/assets/cd/cd6968af16ea2831746527805342cad385144cf322602894c667523562215f34/K14_02-00-000.webp",
+   "sha256": "cd6968af16ea2831746527805342cad385144cf322602894c667523562215f34",
+   "bytes": 55878,
+   "sourceSha256": "ffe1de04cc32687fa2ed06044a8789f4401402cf5598f378ed577a873587b682"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K15_02-09-000.webp": {
+   "key": "vision-lib/assets/66/66f6bb46343405a01e8d8552eb3fc5cde5485982c40025bdc36ac488ece368b9/K15_02-09-000.webp",
+   "sha256": "66f6bb46343405a01e8d8552eb3fc5cde5485982c40025bdc36ac488ece368b9",
+   "bytes": 3774
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K15_02-09-000.jpg": {
+   "key": "vision-lib/assets/66/66f6bb46343405a01e8d8552eb3fc5cde5485982c40025bdc36ac488ece368b9/K15_02-09-000.webp",
+   "sha256": "66f6bb46343405a01e8d8552eb3fc5cde5485982c40025bdc36ac488ece368b9",
+   "bytes": 3774,
+   "sourceSha256": "cba7a49129eaed71523cd396f29c9452863dc512116669c2fa68f96854af0f18"
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K16_02-16-000.webp": {
+   "key": "vision-lib/assets/66/66f6bb46343405a01e8d8552eb3fc5cde5485982c40025bdc36ac488ece368b9/K16_02-16-000.webp",
+   "sha256": "66f6bb46343405a01e8d8552eb3fc5cde5485982c40025bdc36ac488ece368b9",
+   "bytes": 3774
+  },
+  "/static/motion-log/2026-10-06-10_destiny2_traveler_vision/assets/keyframes/K16_02-16-000.jpg": {
+   "key": "vision-lib/assets/66/66f6bb46343405a01e8d8552eb3fc5cde5485982c40025bdc36ac488ece368b9/K16_02-16-000.webp",
+   "sha256": "66f6bb46343405a01e8d8552eb3fc5cde5485982c40025bdc36ac488ece368b9",
+   "bytes": 3774,
+   "sourceSha256": "cba7a49129eaed71523cd396f29c9452863dc512116669c2fa68f96854af0f18"
   }
  }
 }

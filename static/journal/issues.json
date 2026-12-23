@@ -1,5 +1,11 @@
 [
   {
+    "volume": 59,
+    "date": "2026-12-23",
+    "headline": "Designing AI Recommendations Users Can Own",
+    "intro": "Victor Yocco 拿同一条 AI 建议画了两版，一版只给置信度和确认键，另一版能改假设、预览影响。Loopsii 把会议、任务、工时和账单串到同个客户下面，但录音、视频的默认上传行为要进设置才能改。BUSHKOPPIES 则用直播和赛事赛程的语言摆放案例。读得出下一步只是第一关，能看清自己点下去会发生什么，才值得把操作交给这张界面。"
+  },
+  {
     "volume": 58,
     "date": "2026-12-22",
     "headline": "Autopilot",
