@@ -1,0 +1,59 @@
+
+<header>
+<h1>Vol.60 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-24 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Tonen 把网页评审意见钉在页面元素上，附上截图和 HTML 上下文，目前 beta 免费。Ilse 把常用层叠顺序放进属性面板，Anime.js Editor 把 3D 动画的缓动曲线摆在实时画面旁边。三个工具都在缩短看见问题到动手修改的距离。原型评审时先看同事能不能指准对象，改完能不能回到同一处核对，这比少点几次鼠标更实在。</p>
+<h2>● Products</h2>
+<h3>Tonen</h3>
+<p class="mixed-script">Tonen 用浏览器扩展在网页上打点，反馈会带上截图和 HTML 上下文。评审者在页面上留意见，开发可以让代码代理经由 MCP 读取上下文、回复问题，再把解决情况交回评审者。Beta 阶段免费、项目不限量。定价页预告正式版免费档 1 个项目，Pro 每月 €12、最多 20 个项目，Teams 每月 €30 含 3 个席位，增席每月 €10，适用时另计 VAT。</p>
+<p>一条贴在组件上的反馈能省掉来回截图，但改版和断点变化都可能让旧反馈失去参照。要试就拿同一处手机端和桌面端各打一次点，再部署一个版本看能否定位回去。还没实测，先不下结论。</p>
+<p class="mixed-script">使用流程<a class="source-url" href="https://tonen.app/how-it-works" rel="noopener noreferrer" target="_blank">https://tonen.app/how-it-works</a> · 定价页<a class="source-url" href="https://tonen.app/pricing?billing=monthly" rel="noopener noreferrer" target="_blank">https://tonen.app/pricing?billing=monthly</a></p>
+<h3>Ilse 0.14.2</h3>
+<figure><img alt="Ilse 官网 Point &amp; Say 演示中的页面元素标记与编辑面板" decoding="async" height="900" loading="lazy" src="01.jpg" width="1600"/><figcaption>Ilse 官网 Point &amp; Say 演示中的页面元素标记与编辑面板</figcaption></figure>
+<p class="mixed-script">Ilse 的 Position 面板新增 Z-index。常见的 Tailwind 层级值可以直接写回代码，其他数字交给代理处理。工具可以免费本地用，无需 Ilse 账号或 API key，调用已连接的代理则按代理自身的规则计费。</p>
+<p>面板里拉高数字很容易，但在不同的层叠上下文里，数字再大也抢不到上层。高频用它调菜单、抽屉和提示条时，最好先把各层归属写进设计系统。代理改写的路径还没实测，先不下结论。</p>
+<p class="mixed-script">Ilse 更新日志<a class="source-url" href="https://ilse.design/en/changelog" rel="noopener noreferrer" target="_blank">https://ilse.design/en/changelog</a> · Ilse 官网<a class="source-url" href="https://ilse.design/en" rel="noopener noreferrer" target="_blank">https://ilse.design/en</a></p>
+<h2>● Resources</h2>
+<h3>Geist Mono Highlight</h3>
+<figure><img alt="Geist Mono Highlight 演示页中的可输入代码、字形着色和主题切换" decoding="async" height="1000" loading="lazy" src="02.png" width="1440"/><figcaption>Geist Mono Highlight 演示页中的可输入代码、字形着色和主题切换</figcaption></figure>
+<p class="mixed-script">在普通的 <code>textarea</code> 里打代码，字还可以照常选中和改写，颜色由 Shu Ding 的 OpenType 字体规则给出。项目演示了主题切换，轻量配置输入框或文档里的可编辑示例可以借这一招。混合语言和拼写错误也可能被着色。真正影响保存和运行的语法错误，仍应由解析器指出。</p>
+<p class="mixed-script">在线示例与字体下载<a class="source-url" href="https://geist-mono-highlight.vercel.app/" rel="noopener noreferrer" target="_blank">https://geist-mono-highlight.vercel.app/</a> · Codrops 项目介绍<a class="source-url" href="https://tympanus.net/codrops/discover/geist-mono-highlight/" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/discover/geist-mono-highlight/</a></p>
+<h2>● Articles</h2>
+<h3>Use CSS to enforce the use of the lang attribute</h3>
+<p class="mixed-script">Eric Bailey 在 HTMHell 的 12 月 23 日文章里用 CSS 给缺少根节点语言声明的页面盖上一层提示。小问题挺适合在开发环境里拦住。屏幕阅读器需要据此切换发音，中日共用的汉字也可能随语言选用不同的字形。把 <code>&lt;html lang&gt;</code> 纳入页面验收，提示遮罩留在开发和预览环境。</p>
+<p class="mixed-script">HTMHell Advent Calendar 原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/23/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/23/</a></p>
+<h2>● Case Study</h2>
+<h3>The Aviator</h3>
+<figure><img alt="The Aviator 的橙色飞机、海面障碍与关卡画面" decoding="async" height="1200" loading="lazy" src="03.jpg" width="1600"/><figcaption>The Aviator 的橙色飞机、海面障碍与关卡画面</figcaption></figure>
+<p class="mixed-script">EPIC 的浏览器游戏在 12 月 23 日拿到 Awwwards Site of the Day。Chill 把任务留给躲避，Shoot’em Up 再加射击。把这两个入口并排放，玩家开局前就清楚自己要操作多少东西。做交互演示也可以照这个顺序交付，先用一个动作让人摸清镜头和反馈，再决定要不要加第二个动作。</p>
+<p class="mixed-script">Awwwards 案例<a class="source-url" href="https://www.awwwards.com/sites/the-aviator" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/the-aviator</a> · 项目页<a class="source-url" href="https://aviator.yakudoo.games/" rel="noopener noreferrer" target="_blank">https://aviator.yakudoo.games/</a></p>
+<h3>Crusoe – AI Tokenomics Decoded</h3>
+<figure><img alt="Crusoe 专题用冰山和水面建立上下层的空间关系" decoding="async" height="1200" loading="lazy" src="04.png" width="1600"/><figcaption>Crusoe 专题用冰山和水面建立上下层的空间关系</figcaption></figure>
+<p class="mixed-script">Monks 为 Crusoe 做的专题用冰山、水面和热点串起 WebGL 叙事。向下滚动就像往水下看，让用户从可见的产品表面移到资源和成本。这个比喻可以交给镜头，指标的计量单位和计算口径要留在正常文字里，让关掉动效的人也能读懂同一组数字。</p>
+<p class="mixed-script">Awwwards 案例与项目画面<a class="source-url" href="https://www.awwwards.com/sites/crusoe-ai-tokenomics-decoded" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/crusoe-ai-tokenomics-decoded</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Anime.js Editor — Three.js</h3>
+<p class="mixed-script">视频：播放 Anime.js Editor 的 Three.js 演示<a class="source-url" href="https://animejs.com/assets/videos/features/feature-threejs.mp4?v=1796143670" rel="noopener noreferrer" target="_blank">https://animejs.com/assets/videos/features/feature-threejs.mp4?v=1796143670</a></p>
+<p>十五秒的录屏里，灰色立方体从空中散落到地面，前方一块红色方块在灰色视口里给眼睛一个参照。到第六秒左右，界面从时间线切到缓动曲线，拖控制点时，同一批方块的聚散节奏跟着变。画面够素，看得清停顿和速度变化，底下的时间线也交代了改动发生在哪段。</p>
+<p class="mixed-script">试做时可以锁定镜头与关键帧，只交两版缓动曲线。在同一个播放点截两帧，再一起看一遍。这样能判断差别来自物体落下的节奏，还是单帧构图。若继续跟进新版，官方 1.2.0 更新说明要求 Anime.js <code>^5.1.0</code> 搭配 Editor Kit 1.2。</p>
+<p class="mixed-script">Anime.js Editor 功能演示<a class="source-url" href="https://animejs.com/editor/" rel="noopener noreferrer" target="_blank">https://animejs.com/editor/</a> · 更新日志<a class="source-url" href="https://animejs.com/changelog" rel="noopener noreferrer" target="_blank">https://animejs.com/changelog</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">从 12 月 23 日的品牌片年选挑三组。下文日期指 Stash 年选时间，作品各有原刊和制作记录。Best of Stash 2026 — Brand Films<a class="source-url" href="https://www.stashmedia.tv/best-of-stash-2026-brand-films/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/best-of-stash-2026-brand-films/</a></p>
+<ul>
+<li><strong>UBC Push Forward — Wildfire &amp; AI in Healthcare</strong>〔动画公益传播〕。Global Mechanic 与 AIM Creative 用同一组手绘笔触连接野火和医疗两种议题。做系列片可以共享笔触、色调和字幕节奏，把角色动作留给各自的场景。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/global-mechanic-aim-creative-push-forward-in-animated-campaign-for-ubc/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/global-mechanic-aim-creative-push-forward-in-animated-campaign-for-ubc/</a></li>
+<li><strong>Davines — For a Good Life</strong>〔品牌片／CG〕。Taxfreefilm 把品牌故事放进有模型质感的布景，让反复出现的精灵串场。把主片拆给网页和社交媒体时，可以先保住这组材质和角色，短镜头自然能认出是一家。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/taxfreefilm-captures-the-spirit-of-a-good-life-for-davines/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/taxfreefilm-captures-the-spirit-of-a-good-life-for-davines/</a> · Davines 活动页<a class="source-url" href="https://us.davines.com/pages/for-a-good-life" rel="noopener noreferrer" target="_blank">https://us.davines.com/pages/for-a-good-life</a></li>
+<li><strong>Project Dandelion — Ethiopia &amp; India</strong>〔混合媒介／公益〕。Ariel Costa 和 NOMINT 用田野照片、手绘纹理与 3D 映射做出景深。动照片之前先把人物和背景分层，脸和手的形状经得起近景，再往背景加视差。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/ariel-costa-champions-women-farmers-for-project-dandelion/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/ariel-costa-champions-women-farmers-for-project-dandelion/</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>页面批注跨断点、跨版本能否找回原元素，反馈者能否看见处理结果。</li>
+<li>视觉面板写入本地样式时，有多少改动能从小块差异说清，哪些会交给代理。</li>
+<li>3D 预览和缓动曲线同屏后，导出的时间与缓动参数能否在网页运行时直接复用。</li>
+</ul>
+<h2>● 已覆盖／避免重复</h2>
+<ul>
+<li>本期覆盖网页批注、层叠顺序、字体着色、文档语言声明和两个 WebGL 案例。主片为 Anime.js Editor 的 Three.js 官方演示。</li>
+<li>Stash 已记 UBC、Davines 和 Project Dandelion，跳过已收录的 Salomon 与 Festein。下一期等新作品或制作拆解再回看。</li>
+</ul>

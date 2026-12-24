@@ -91345,6 +91345,1091 @@
    "sha256": "66f6bb46343405a01e8d8552eb3fc5cde5485982c40025bdc36ac488ece368b9",
    "bytes": 3774,
    "sourceSha256": "cba7a49129eaed71523cd396f29c9452863dc512116669c2fa68f96854af0f18"
+  },
+  "/static/journal/60/01.jpg": {
+   "key": "vision-lib/assets/81/81d8812c5ca88bcfcac8efa6e9ff274fb1634141e20e6d71099fd0df86f3aa45/01.jpg",
+   "sha256": "81d8812c5ca88bcfcac8efa6e9ff274fb1634141e20e6d71099fd0df86f3aa45",
+   "bytes": 50720,
+   "sourceSha256": "81d8812c5ca88bcfcac8efa6e9ff274fb1634141e20e6d71099fd0df86f3aa45"
+  },
+  "/static/journal/60/02.lossless.webp": {
+   "key": "vision-lib/assets/37/370e126d6c1486b86993e43c5c449d79bd7ee91550af4e69410343b1317048cc/02.lossless.webp",
+   "sha256": "370e126d6c1486b86993e43c5c449d79bd7ee91550af4e69410343b1317048cc",
+   "bytes": 48604
+  },
+  "/static/journal/60/02.png": {
+   "key": "vision-lib/assets/37/370e126d6c1486b86993e43c5c449d79bd7ee91550af4e69410343b1317048cc/02.lossless.webp",
+   "sha256": "370e126d6c1486b86993e43c5c449d79bd7ee91550af4e69410343b1317048cc",
+   "bytes": 48604,
+   "sourceSha256": "b67cd07924540d613a3fcdf3c38c3aeddd01125d15917f4b7436e67e10b9cd2b"
+  },
+  "/static/journal/60/03.jpg": {
+   "key": "vision-lib/assets/ff/ff4081741c85a35d657ef8e14c9cc351010b2fcd74d7f8d5766305a41f65fc25/03.jpg",
+   "sha256": "ff4081741c85a35d657ef8e14c9cc351010b2fcd74d7f8d5766305a41f65fc25",
+   "bytes": 623875,
+   "sourceSha256": "ff4081741c85a35d657ef8e14c9cc351010b2fcd74d7f8d5766305a41f65fc25"
+  },
+  "/static/journal/60/04.lossless.webp": {
+   "key": "vision-lib/assets/2a/2aedd9db879f2775d35cd77a9db2cf3186669910ddc63649ccaac8bbeb3e7580/04.lossless.webp",
+   "sha256": "2aedd9db879f2775d35cd77a9db2cf3186669910ddc63649ccaac8bbeb3e7580",
+   "bytes": 1974136
+  },
+  "/static/journal/60/04.png": {
+   "key": "vision-lib/assets/2a/2aedd9db879f2775d35cd77a9db2cf3186669910ddc63649ccaac8bbeb3e7580/04.lossless.webp",
+   "sha256": "2aedd9db879f2775d35cd77a9db2cf3186669910ddc63649ccaac8bbeb3e7580",
+   "bytes": 1974136,
+   "sourceSha256": "1cfa800643f53cc4362a9dc4fb394d47b82030e00b6abcb89825b015a4963248"
+  },
+  "/static/journal/60/cover.webp": {
+   "key": "vision-lib/assets/b0/b0b1b8ee4f3d9b314a4239895623492ae695b64824432787dda466dd0cff3cb4/cover.webp",
+   "sha256": "b0b1b8ee4f3d9b314a4239895623492ae695b64824432787dda466dd0cff3cb4",
+   "bytes": 16274,
+   "sourceSha256": "b0b1b8ee4f3d9b314a4239895623492ae695b64824432787dda466dd0cff3cb4"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/contact_sheets/01_riyadh_knockout_chaos_selected_keyframes.webp": {
+   "key": "vision-lib/assets/8a/8aa969efd5cc66225ba3f54c767c7960836e0e784e5325458cd0953f11c1fb5b/01_riyadh_knockout_chaos_selected_keyframes.webp",
+   "sha256": "8aa969efd5cc66225ba3f54c767c7960836e0e784e5325458cd0953f11c1fb5b",
+   "bytes": 535828
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/contact_sheets/01_riyadh_knockout_chaos_selected_keyframes.jpg": {
+   "key": "vision-lib/assets/8a/8aa969efd5cc66225ba3f54c767c7960836e0e784e5325458cd0953f11c1fb5b/01_riyadh_knockout_chaos_selected_keyframes.webp",
+   "sha256": "8aa969efd5cc66225ba3f54c767c7960836e0e784e5325458cd0953f11c1fb5b",
+   "bytes": 535828,
+   "sourceSha256": "104718ea0c6bdf1869275a810e5bb8233e69c8ddc5f12222a9494618a3d54071"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_001_00-00-00.550.webp": {
+   "key": "vision-lib/assets/9a/9a0a4f8fa1ae409ca07534ea69b70ffcef5aa16d342874ff824f574b9a65fcea/shot_001_00-00-00.550.webp",
+   "sha256": "9a0a4f8fa1ae409ca07534ea69b70ffcef5aa16d342874ff824f574b9a65fcea",
+   "bytes": 318332
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_001_00-00-00.550.jpg": {
+   "key": "vision-lib/assets/9a/9a0a4f8fa1ae409ca07534ea69b70ffcef5aa16d342874ff824f574b9a65fcea/shot_001_00-00-00.550.webp",
+   "sha256": "9a0a4f8fa1ae409ca07534ea69b70ffcef5aa16d342874ff824f574b9a65fcea",
+   "bytes": 318332,
+   "sourceSha256": "1c4675ef287f85ab0136da65ff3dfc09a28c3b0cc7b6a30892523276b6eed5e5"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_002_00-00-16.382.webp": {
+   "key": "vision-lib/assets/57/57a6d8827d8cc0c158afc941b971d9b13bde175352194bd2b24fcd2224e7d01f/shot_002_00-00-16.382.webp",
+   "sha256": "57a6d8827d8cc0c158afc941b971d9b13bde175352194bd2b24fcd2224e7d01f",
+   "bytes": 221324
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_002_00-00-16.382.jpg": {
+   "key": "vision-lib/assets/57/57a6d8827d8cc0c158afc941b971d9b13bde175352194bd2b24fcd2224e7d01f/shot_002_00-00-16.382.webp",
+   "sha256": "57a6d8827d8cc0c158afc941b971d9b13bde175352194bd2b24fcd2224e7d01f",
+   "bytes": 221324,
+   "sourceSha256": "8a1a2f3716c046eaad718e282a642c79570d5df63b9fd33f2675f20c613cc305"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_003_00-00-17.671.webp": {
+   "key": "vision-lib/assets/bd/bd5c4c3e95acf3204d32d0c998f3b67ab9189030791b6af5fbc25298e29108c7/shot_003_00-00-17.671.webp",
+   "sha256": "bd5c4c3e95acf3204d32d0c998f3b67ab9189030791b6af5fbc25298e29108c7",
+   "bytes": 135528
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_003_00-00-17.671.jpg": {
+   "key": "vision-lib/assets/bd/bd5c4c3e95acf3204d32d0c998f3b67ab9189030791b6af5fbc25298e29108c7/shot_003_00-00-17.671.webp",
+   "sha256": "bd5c4c3e95acf3204d32d0c998f3b67ab9189030791b6af5fbc25298e29108c7",
+   "bytes": 135528,
+   "sourceSha256": "7ea73b6117b6f47b22ffbfb1aad7061ce1caec249c7b24ab7bbe64294f35f49a"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_004_00-00-18.990.webp": {
+   "key": "vision-lib/assets/43/43ef6760df8374de6e436bdd06a44555f1dd66043e1bd4c8523a713189093f27/shot_004_00-00-18.990.webp",
+   "sha256": "43ef6760df8374de6e436bdd06a44555f1dd66043e1bd4c8523a713189093f27",
+   "bytes": 143824
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_004_00-00-18.990.jpg": {
+   "key": "vision-lib/assets/43/43ef6760df8374de6e436bdd06a44555f1dd66043e1bd4c8523a713189093f27/shot_004_00-00-18.990.webp",
+   "sha256": "43ef6760df8374de6e436bdd06a44555f1dd66043e1bd4c8523a713189093f27",
+   "bytes": 143824,
+   "sourceSha256": "01907797bf3e1f0b1a0fc3cf4710470da22edc66d117eff5db291aba47190197"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_005_00-00-22.470.webp": {
+   "key": "vision-lib/assets/f1/f18357b19c893062b51b96b4c5780a6c4bbf08325945feca506cbf6cdec5e3a6/shot_005_00-00-22.470.webp",
+   "sha256": "f18357b19c893062b51b96b4c5780a6c4bbf08325945feca506cbf6cdec5e3a6",
+   "bytes": 157934
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_005_00-00-22.470.jpg": {
+   "key": "vision-lib/assets/f1/f18357b19c893062b51b96b4c5780a6c4bbf08325945feca506cbf6cdec5e3a6/shot_005_00-00-22.470.webp",
+   "sha256": "f18357b19c893062b51b96b4c5780a6c4bbf08325945feca506cbf6cdec5e3a6",
+   "bytes": 157934,
+   "sourceSha256": "b416c7b7c3d8d155fe20dbf5d729732a78fd48029b5ac4cab42e725702396633"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_006_00-00-24.464.webp": {
+   "key": "vision-lib/assets/6d/6d700072120a1517530c3c810022673ac075dc2a731c8495578c0c34e39c7b1b/shot_006_00-00-24.464.webp",
+   "sha256": "6d700072120a1517530c3c810022673ac075dc2a731c8495578c0c34e39c7b1b",
+   "bytes": 146056
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_006_00-00-24.464.jpg": {
+   "key": "vision-lib/assets/6d/6d700072120a1517530c3c810022673ac075dc2a731c8495578c0c34e39c7b1b/shot_006_00-00-24.464.webp",
+   "sha256": "6d700072120a1517530c3c810022673ac075dc2a731c8495578c0c34e39c7b1b",
+   "bytes": 146056,
+   "sourceSha256": "13387012440ec94b90e78fb975f1e4df240295726a5ea742180cb203410e6780"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_007_00-00-25.310.webp": {
+   "key": "vision-lib/assets/fb/fb0ee3367a3f30eddfcc4e270c1243c380ae80fd5848965a85ff8bdb262120b0/shot_007_00-00-25.310.webp",
+   "sha256": "fb0ee3367a3f30eddfcc4e270c1243c380ae80fd5848965a85ff8bdb262120b0",
+   "bytes": 317736
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_007_00-00-25.310.jpg": {
+   "key": "vision-lib/assets/fb/fb0ee3367a3f30eddfcc4e270c1243c380ae80fd5848965a85ff8bdb262120b0/shot_007_00-00-25.310.webp",
+   "sha256": "fb0ee3367a3f30eddfcc4e270c1243c380ae80fd5848965a85ff8bdb262120b0",
+   "bytes": 317736,
+   "sourceSha256": "67ad48750c515bcd2fe5de01e9c1520f3afabea903f231a8602b9b06dbec7c1a"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_008_00-00-26.290.webp": {
+   "key": "vision-lib/assets/0b/0bd29ffec43bdd76f58f909472b8ca7a320ff254054b3ff52610d870ee930b54/shot_008_00-00-26.290.webp",
+   "sha256": "0bd29ffec43bdd76f58f909472b8ca7a320ff254054b3ff52610d870ee930b54",
+   "bytes": 165520
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_008_00-00-26.290.jpg": {
+   "key": "vision-lib/assets/0b/0bd29ffec43bdd76f58f909472b8ca7a320ff254054b3ff52610d870ee930b54/shot_008_00-00-26.290.webp",
+   "sha256": "0bd29ffec43bdd76f58f909472b8ca7a320ff254054b3ff52610d870ee930b54",
+   "bytes": 165520,
+   "sourceSha256": "fe660fe87488aacb76aa903a02f0b13b4c21f6ff67bd5abc423bb0b59ea2e616"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_009_00-00-27.370.webp": {
+   "key": "vision-lib/assets/2c/2cf72a49bc1f53aed2790a495a591e85c7e888d93e46491b66127f3744263912/shot_009_00-00-27.370.webp",
+   "sha256": "2cf72a49bc1f53aed2790a495a591e85c7e888d93e46491b66127f3744263912",
+   "bytes": 145830
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_009_00-00-27.370.jpg": {
+   "key": "vision-lib/assets/2c/2cf72a49bc1f53aed2790a495a591e85c7e888d93e46491b66127f3744263912/shot_009_00-00-27.370.webp",
+   "sha256": "2cf72a49bc1f53aed2790a495a591e85c7e888d93e46491b66127f3744263912",
+   "bytes": 145830,
+   "sourceSha256": "f0e64829c9252bf3af18c598d760d44c942e9f82775aeb02b117afab25b1247f"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_010_00-00-28.481.webp": {
+   "key": "vision-lib/assets/f1/f1e69958bc6cd7702e2676d5bd9792bdb603952e266fc58fdbc4548e0980a8d6/shot_010_00-00-28.481.webp",
+   "sha256": "f1e69958bc6cd7702e2676d5bd9792bdb603952e266fc58fdbc4548e0980a8d6",
+   "bytes": 161770
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_010_00-00-28.481.jpg": {
+   "key": "vision-lib/assets/f1/f1e69958bc6cd7702e2676d5bd9792bdb603952e266fc58fdbc4548e0980a8d6/shot_010_00-00-28.481.webp",
+   "sha256": "f1e69958bc6cd7702e2676d5bd9792bdb603952e266fc58fdbc4548e0980a8d6",
+   "bytes": 161770,
+   "sourceSha256": "3d48846adfa57f53f57c964765aacda88fecd4a87a93fb7d6487250542e1ab37"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_011_00-00-29.750.webp": {
+   "key": "vision-lib/assets/72/728c7ce85e8b67ea27bcb5493538a57526203212fb795ac53ab66af214abd0e0/shot_011_00-00-29.750.webp",
+   "sha256": "728c7ce85e8b67ea27bcb5493538a57526203212fb795ac53ab66af214abd0e0",
+   "bytes": 121912
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_011_00-00-29.750.jpg": {
+   "key": "vision-lib/assets/72/728c7ce85e8b67ea27bcb5493538a57526203212fb795ac53ab66af214abd0e0/shot_011_00-00-29.750.webp",
+   "sha256": "728c7ce85e8b67ea27bcb5493538a57526203212fb795ac53ab66af214abd0e0",
+   "bytes": 121912,
+   "sourceSha256": "079e24ae19f65761cd32e0472bc8ebbc1540e4a00b689439f5ac5798c236109f"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_012_00-00-35.150.webp": {
+   "key": "vision-lib/assets/7c/7c2f210bd9b14631cb004e0fc9b3a36d4888389cc4e1aba5049cb7e3b7e60b96/shot_012_00-00-35.150.webp",
+   "sha256": "7c2f210bd9b14631cb004e0fc9b3a36d4888389cc4e1aba5049cb7e3b7e60b96",
+   "bytes": 356312
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_012_00-00-35.150.jpg": {
+   "key": "vision-lib/assets/7c/7c2f210bd9b14631cb004e0fc9b3a36d4888389cc4e1aba5049cb7e3b7e60b96/shot_012_00-00-35.150.webp",
+   "sha256": "7c2f210bd9b14631cb004e0fc9b3a36d4888389cc4e1aba5049cb7e3b7e60b96",
+   "bytes": 356312,
+   "sourceSha256": "474da891ae6bcae51769de79c9248a3ff5d197acfee99101177424acad8f8fa0"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_013_00-00-37.382.webp": {
+   "key": "vision-lib/assets/03/0359d47f0530d28f1b54c48e58a16840b433ad04e9ef77c98c9950fd9592f93c/shot_013_00-00-37.382.webp",
+   "sha256": "0359d47f0530d28f1b54c48e58a16840b433ad04e9ef77c98c9950fd9592f93c",
+   "bytes": 483288
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_013_00-00-37.382.jpg": {
+   "key": "vision-lib/assets/03/0359d47f0530d28f1b54c48e58a16840b433ad04e9ef77c98c9950fd9592f93c/shot_013_00-00-37.382.webp",
+   "sha256": "0359d47f0530d28f1b54c48e58a16840b433ad04e9ef77c98c9950fd9592f93c",
+   "bytes": 483288,
+   "sourceSha256": "a6852c19433de6274daf10ec54dd8e8415e152a952a7cfa1112bf2ce65494f2d"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_014_00-00-38.750.webp": {
+   "key": "vision-lib/assets/1a/1a5e0ea2fcd6c7bc3169bf7e9e91f9400e3f20cf62c17fe3df7ac507fb1eddc3/shot_014_00-00-38.750.webp",
+   "sha256": "1a5e0ea2fcd6c7bc3169bf7e9e91f9400e3f20cf62c17fe3df7ac507fb1eddc3",
+   "bytes": 360180
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_014_00-00-38.750.jpg": {
+   "key": "vision-lib/assets/1a/1a5e0ea2fcd6c7bc3169bf7e9e91f9400e3f20cf62c17fe3df7ac507fb1eddc3/shot_014_00-00-38.750.webp",
+   "sha256": "1a5e0ea2fcd6c7bc3169bf7e9e91f9400e3f20cf62c17fe3df7ac507fb1eddc3",
+   "bytes": 360180,
+   "sourceSha256": "b2555f02294b4148b756d80d91094a34e60f152921e01640abf6d3de080a65f8"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_015_00-00-40.390.webp": {
+   "key": "vision-lib/assets/43/4300e9796a2cc9f26f09c299c8d9db04db8224371c30a95baf1d44f8d8f795f7/shot_015_00-00-40.390.webp",
+   "sha256": "4300e9796a2cc9f26f09c299c8d9db04db8224371c30a95baf1d44f8d8f795f7",
+   "bytes": 240478
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_015_00-00-40.390.jpg": {
+   "key": "vision-lib/assets/43/4300e9796a2cc9f26f09c299c8d9db04db8224371c30a95baf1d44f8d8f795f7/shot_015_00-00-40.390.webp",
+   "sha256": "4300e9796a2cc9f26f09c299c8d9db04db8224371c30a95baf1d44f8d8f795f7",
+   "bytes": 240478,
+   "sourceSha256": "19b96f9010a2bb2f27c604decd13af5dc1fa3816114bb5fd9485ff6b79c2924b"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_016_00-00-41.685.webp": {
+   "key": "vision-lib/assets/6c/6c829008aa387a9b59679a0c5683d2e6365dccdb89322994f862ef9290f7b54f/shot_016_00-00-41.685.webp",
+   "sha256": "6c829008aa387a9b59679a0c5683d2e6365dccdb89322994f862ef9290f7b54f",
+   "bytes": 539140
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_016_00-00-41.685.jpg": {
+   "key": "vision-lib/assets/6c/6c829008aa387a9b59679a0c5683d2e6365dccdb89322994f862ef9290f7b54f/shot_016_00-00-41.685.webp",
+   "sha256": "6c829008aa387a9b59679a0c5683d2e6365dccdb89322994f862ef9290f7b54f",
+   "bytes": 539140,
+   "sourceSha256": "dff213c6b9b48a4b143fbc567708200624a5722ce5bc73882d9ec00530011788"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_017_00-00-42.830.webp": {
+   "key": "vision-lib/assets/e8/e8e260695bda785773c0ddb3d7a5c976da613a4a889bc7f76982b5f4cc039878/shot_017_00-00-42.830.webp",
+   "sha256": "e8e260695bda785773c0ddb3d7a5c976da613a4a889bc7f76982b5f4cc039878",
+   "bytes": 113418
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_017_00-00-42.830.jpg": {
+   "key": "vision-lib/assets/e8/e8e260695bda785773c0ddb3d7a5c976da613a4a889bc7f76982b5f4cc039878/shot_017_00-00-42.830.webp",
+   "sha256": "e8e260695bda785773c0ddb3d7a5c976da613a4a889bc7f76982b5f4cc039878",
+   "bytes": 113418,
+   "sourceSha256": "a7beec4007c619f418279d691065d9719b3be54f368114aeb712ecbd5602c3f8"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_018_00-00-45.230.webp": {
+   "key": "vision-lib/assets/be/bebab0aeedd568c448001bf8ab17e802d90c118342d1bbcd8f4fff65bcfd969f/shot_018_00-00-45.230.webp",
+   "sha256": "bebab0aeedd568c448001bf8ab17e802d90c118342d1bbcd8f4fff65bcfd969f",
+   "bytes": 227690
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_018_00-00-45.230.jpg": {
+   "key": "vision-lib/assets/be/bebab0aeedd568c448001bf8ab17e802d90c118342d1bbcd8f4fff65bcfd969f/shot_018_00-00-45.230.webp",
+   "sha256": "bebab0aeedd568c448001bf8ab17e802d90c118342d1bbcd8f4fff65bcfd969f",
+   "bytes": 227690,
+   "sourceSha256": "d75808b636baa14f8c17d32f22d46e8cc9f98f9ed9f7b7f13dca5873d9c9eb24"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_019_00-00-48.094.webp": {
+   "key": "vision-lib/assets/43/431ac5d18ae8646acd1d6bf5dbc75d8894b0e2d65f4ee8697e5980c06a85ce0f/shot_019_00-00-48.094.webp",
+   "sha256": "431ac5d18ae8646acd1d6bf5dbc75d8894b0e2d65f4ee8697e5980c06a85ce0f",
+   "bytes": 178988
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_019_00-00-48.094.jpg": {
+   "key": "vision-lib/assets/43/431ac5d18ae8646acd1d6bf5dbc75d8894b0e2d65f4ee8697e5980c06a85ce0f/shot_019_00-00-48.094.webp",
+   "sha256": "431ac5d18ae8646acd1d6bf5dbc75d8894b0e2d65f4ee8697e5980c06a85ce0f",
+   "bytes": 178988,
+   "sourceSha256": "8844bb32317d06254a6939118d024170c69f02b95fbc6927c935fe2d99fbabb1"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_020_00-00-49.126.webp": {
+   "key": "vision-lib/assets/c4/c47f805f56d6537b3bf78e98c9cb141b84502e0a1b9f9e34a560c01d050dc471/shot_020_00-00-49.126.webp",
+   "sha256": "c47f805f56d6537b3bf78e98c9cb141b84502e0a1b9f9e34a560c01d050dc471",
+   "bytes": 96436
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_020_00-00-49.126.jpg": {
+   "key": "vision-lib/assets/c4/c47f805f56d6537b3bf78e98c9cb141b84502e0a1b9f9e34a560c01d050dc471/shot_020_00-00-49.126.webp",
+   "sha256": "c47f805f56d6537b3bf78e98c9cb141b84502e0a1b9f9e34a560c01d050dc471",
+   "bytes": 96436,
+   "sourceSha256": "92665bbae5ef13c55f52da3a402d65da2f2e4fdae4dc103f1852873bca1910f2"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_021_00-00-50.026.webp": {
+   "key": "vision-lib/assets/2d/2d7abf2218b64494a5498e644547f879ab3dbf4c04e8b6851f6787f0b1a602cf/shot_021_00-00-50.026.webp",
+   "sha256": "2d7abf2218b64494a5498e644547f879ab3dbf4c04e8b6851f6787f0b1a602cf",
+   "bytes": 140502
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_021_00-00-50.026.jpg": {
+   "key": "vision-lib/assets/2d/2d7abf2218b64494a5498e644547f879ab3dbf4c04e8b6851f6787f0b1a602cf/shot_021_00-00-50.026.webp",
+   "sha256": "2d7abf2218b64494a5498e644547f879ab3dbf4c04e8b6851f6787f0b1a602cf",
+   "bytes": 140502,
+   "sourceSha256": "54d464a0a7f6407bb44e419adeabe522feba6e0f664f92695eaf560845aade9a"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_022_00-00-50.428.webp": {
+   "key": "vision-lib/assets/9b/9b467a0496cd8121494ca84d40153c6f322f5309dcaad6f9a0cf47d127bedf83/shot_022_00-00-50.428.webp",
+   "sha256": "9b467a0496cd8121494ca84d40153c6f322f5309dcaad6f9a0cf47d127bedf83",
+   "bytes": 119358
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_022_00-00-50.428.jpg": {
+   "key": "vision-lib/assets/9b/9b467a0496cd8121494ca84d40153c6f322f5309dcaad6f9a0cf47d127bedf83/shot_022_00-00-50.428.webp",
+   "sha256": "9b467a0496cd8121494ca84d40153c6f322f5309dcaad6f9a0cf47d127bedf83",
+   "bytes": 119358,
+   "sourceSha256": "fa5f83587ea13a991c1441c750f908fb70383738ce34c7e36b905fb58ab8b1f4"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_023_00-00-51.350.webp": {
+   "key": "vision-lib/assets/71/7123c263aa1d890e571cda60b381d52e47d5f3d4bd518969782c45d4e5af9066/shot_023_00-00-51.350.webp",
+   "sha256": "7123c263aa1d890e571cda60b381d52e47d5f3d4bd518969782c45d4e5af9066",
+   "bytes": 988240
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_023_00-00-51.350.jpg": {
+   "key": "vision-lib/assets/71/7123c263aa1d890e571cda60b381d52e47d5f3d4bd518969782c45d4e5af9066/shot_023_00-00-51.350.webp",
+   "sha256": "7123c263aa1d890e571cda60b381d52e47d5f3d4bd518969782c45d4e5af9066",
+   "bytes": 988240,
+   "sourceSha256": "761dddc83c267b8623876c3cd4f90a64bb9cc0f21c3549b805a04e8593c9f200"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_024_00-00-53.173.webp": {
+   "key": "vision-lib/assets/6d/6d41f0749f89bbb3770f64c7e713dd42a6e48c18f470e308267634dea9472e7e/shot_024_00-00-53.173.webp",
+   "sha256": "6d41f0749f89bbb3770f64c7e713dd42a6e48c18f470e308267634dea9472e7e",
+   "bytes": 421660
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_024_00-00-53.173.jpg": {
+   "key": "vision-lib/assets/6d/6d41f0749f89bbb3770f64c7e713dd42a6e48c18f470e308267634dea9472e7e/shot_024_00-00-53.173.webp",
+   "sha256": "6d41f0749f89bbb3770f64c7e713dd42a6e48c18f470e308267634dea9472e7e",
+   "bytes": 421660,
+   "sourceSha256": "9bffded39c456c65c4148a278a95a6dbfda187a9050883214818080888e6be35"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_025_00-00-53.702.webp": {
+   "key": "vision-lib/assets/cf/cf63076fa4e400f748bd03a938fe34a8edd629d36cb2c62abc625850c22292c3/shot_025_00-00-53.702.webp",
+   "sha256": "cf63076fa4e400f748bd03a938fe34a8edd629d36cb2c62abc625850c22292c3",
+   "bytes": 1098780
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_025_00-00-53.702.jpg": {
+   "key": "vision-lib/assets/cf/cf63076fa4e400f748bd03a938fe34a8edd629d36cb2c62abc625850c22292c3/shot_025_00-00-53.702.webp",
+   "sha256": "cf63076fa4e400f748bd03a938fe34a8edd629d36cb2c62abc625850c22292c3",
+   "bytes": 1098780,
+   "sourceSha256": "924f69ac1edc33e5e9be542a157fa1972ad5c1f388725136efe1dbe3c349aa50"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_026_00-00-54.228.webp": {
+   "key": "vision-lib/assets/a2/a27a9dec8dfe4ff37a76e887ecb868695713116ffa29766ebc6929738d59ea91/shot_026_00-00-54.228.webp",
+   "sha256": "a27a9dec8dfe4ff37a76e887ecb868695713116ffa29766ebc6929738d59ea91",
+   "bytes": 712212
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_026_00-00-54.228.jpg": {
+   "key": "vision-lib/assets/a2/a27a9dec8dfe4ff37a76e887ecb868695713116ffa29766ebc6929738d59ea91/shot_026_00-00-54.228.webp",
+   "sha256": "a27a9dec8dfe4ff37a76e887ecb868695713116ffa29766ebc6929738d59ea91",
+   "bytes": 712212,
+   "sourceSha256": "4eca3307289df3ac5997290504021ed615e9a0ad16390ab42e229ad1796e86c2"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_027_00-00-54.752.webp": {
+   "key": "vision-lib/assets/14/14a54fe693a2c67df9232e65c7aea7ebe2f9a9ced0a569460ad832ef3421660b/shot_027_00-00-54.752.webp",
+   "sha256": "14a54fe693a2c67df9232e65c7aea7ebe2f9a9ced0a569460ad832ef3421660b",
+   "bytes": 1199436
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_027_00-00-54.752.jpg": {
+   "key": "vision-lib/assets/14/14a54fe693a2c67df9232e65c7aea7ebe2f9a9ced0a569460ad832ef3421660b/shot_027_00-00-54.752.webp",
+   "sha256": "14a54fe693a2c67df9232e65c7aea7ebe2f9a9ced0a569460ad832ef3421660b",
+   "bytes": 1199436,
+   "sourceSha256": "220d52c6d2450a031491e1ea3fae7a157580c7efac7e6f4400d19788ce35d5a5"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_028_00-00-55.550.webp": {
+   "key": "vision-lib/assets/66/66ab9c48fd5287b4c3f24dec81f6f1442a3878c5b1ce24588c2d6a65ea08c385/shot_028_00-00-55.550.webp",
+   "sha256": "66ab9c48fd5287b4c3f24dec81f6f1442a3878c5b1ce24588c2d6a65ea08c385",
+   "bytes": 42684
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_028_00-00-55.550.jpg": {
+   "key": "vision-lib/assets/66/66ab9c48fd5287b4c3f24dec81f6f1442a3878c5b1ce24588c2d6a65ea08c385/shot_028_00-00-55.550.webp",
+   "sha256": "66ab9c48fd5287b4c3f24dec81f6f1442a3878c5b1ce24588c2d6a65ea08c385",
+   "bytes": 42684,
+   "sourceSha256": "7b8ddc1ae114890255673091026383e50853c6f675c79e062cc9e4171a61bb04"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_029_00-00-57.190.webp": {
+   "key": "vision-lib/assets/ea/ea86a0012e23c837a9aa4272355e8582c1d3e3dffce8f9c2325721a733c32f2a/shot_029_00-00-57.190.webp",
+   "sha256": "ea86a0012e23c837a9aa4272355e8582c1d3e3dffce8f9c2325721a733c32f2a",
+   "bytes": 138192
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_029_00-00-57.190.jpg": {
+   "key": "vision-lib/assets/ea/ea86a0012e23c837a9aa4272355e8582c1d3e3dffce8f9c2325721a733c32f2a/shot_029_00-00-57.190.webp",
+   "sha256": "ea86a0012e23c837a9aa4272355e8582c1d3e3dffce8f9c2325721a733c32f2a",
+   "bytes": 138192,
+   "sourceSha256": "8d611cf69f40fd6f9ff3a7073446b9c79fab50751b82b5a182b055f733a63165"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_030_00-00-59.547.webp": {
+   "key": "vision-lib/assets/29/29581510f22a3914e52f15ebaa701c312557f86d7f48a698a807f9f6e5be0933/shot_030_00-00-59.547.webp",
+   "sha256": "29581510f22a3914e52f15ebaa701c312557f86d7f48a698a807f9f6e5be0933",
+   "bytes": 184700
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_030_00-00-59.547.jpg": {
+   "key": "vision-lib/assets/29/29581510f22a3914e52f15ebaa701c312557f86d7f48a698a807f9f6e5be0933/shot_030_00-00-59.547.webp",
+   "sha256": "29581510f22a3914e52f15ebaa701c312557f86d7f48a698a807f9f6e5be0933",
+   "bytes": 184700,
+   "sourceSha256": "3343bdc31b80e47c08f87fd9dd11925f985f82bec12d8da64090eb724b9f901a"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_031_00-01-00.990.webp": {
+   "key": "vision-lib/assets/b6/b6e5a567b8ca4de3fe6d79a28f6d7795cb78c19325a7cebdaa4e67f2e459a9d3/shot_031_00-01-00.990.webp",
+   "sha256": "b6e5a567b8ca4de3fe6d79a28f6d7795cb78c19325a7cebdaa4e67f2e459a9d3",
+   "bytes": 344330
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_031_00-01-00.990.jpg": {
+   "key": "vision-lib/assets/b6/b6e5a567b8ca4de3fe6d79a28f6d7795cb78c19325a7cebdaa4e67f2e459a9d3/shot_031_00-01-00.990.webp",
+   "sha256": "b6e5a567b8ca4de3fe6d79a28f6d7795cb78c19325a7cebdaa4e67f2e459a9d3",
+   "bytes": 344330,
+   "sourceSha256": "167ca34b1ae5672fe1e9f9877eecbf00565bfc3b2200f119a418277837794159"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_032_00-01-02.348.webp": {
+   "key": "vision-lib/assets/ef/ef11213080b4379e5e2607ee09123b38cf443cbb8913f04751ab03d537664cd4/shot_032_00-01-02.348.webp",
+   "sha256": "ef11213080b4379e5e2607ee09123b38cf443cbb8913f04751ab03d537664cd4",
+   "bytes": 204038
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_032_00-01-02.348.jpg": {
+   "key": "vision-lib/assets/ef/ef11213080b4379e5e2607ee09123b38cf443cbb8913f04751ab03d537664cd4/shot_032_00-01-02.348.webp",
+   "sha256": "ef11213080b4379e5e2607ee09123b38cf443cbb8913f04751ab03d537664cd4",
+   "bytes": 204038,
+   "sourceSha256": "c12b1c10089849bcfe902ca6875af2836ffd4384833084c762136a15bf01959c"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_033_00-01-03.270.webp": {
+   "key": "vision-lib/assets/6a/6ace19b5b1fa46e914a06e636d6956f645049c1875fac3e9d20f3291a541a711/shot_033_00-01-03.270.webp",
+   "sha256": "6ace19b5b1fa46e914a06e636d6956f645049c1875fac3e9d20f3291a541a711",
+   "bytes": 224462
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_033_00-01-03.270.jpg": {
+   "key": "vision-lib/assets/6a/6ace19b5b1fa46e914a06e636d6956f645049c1875fac3e9d20f3291a541a711/shot_033_00-01-03.270.webp",
+   "sha256": "6ace19b5b1fa46e914a06e636d6956f645049c1875fac3e9d20f3291a541a711",
+   "bytes": 224462,
+   "sourceSha256": "f670cb786c937e79258b2e914e22de4c64b795051b0b0578d08e2ac451aee7cc"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_034_00-01-05.354.webp": {
+   "key": "vision-lib/assets/15/151f0df54d423f9c4c0b257a645ab552fd16f2904bb2a3743cb9574785f78754/shot_034_00-01-05.354.webp",
+   "sha256": "151f0df54d423f9c4c0b257a645ab552fd16f2904bb2a3743cb9574785f78754",
+   "bytes": 135552
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_034_00-01-05.354.jpg": {
+   "key": "vision-lib/assets/15/151f0df54d423f9c4c0b257a645ab552fd16f2904bb2a3743cb9574785f78754/shot_034_00-01-05.354.webp",
+   "sha256": "151f0df54d423f9c4c0b257a645ab552fd16f2904bb2a3743cb9574785f78754",
+   "bytes": 135552,
+   "sourceSha256": "590184cd4918cc17e820f65e5a42bb5077faec7e3fe799626cafc63c2f0f7ae5"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_035_00-01-06.350.webp": {
+   "key": "vision-lib/assets/64/640ae27ec204f4068b3bc62cbd909722d3d13dde424514c25ab7653de46a24a4/shot_035_00-01-06.350.webp",
+   "sha256": "640ae27ec204f4068b3bc62cbd909722d3d13dde424514c25ab7653de46a24a4",
+   "bytes": 177132
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_035_00-01-06.350.jpg": {
+   "key": "vision-lib/assets/64/640ae27ec204f4068b3bc62cbd909722d3d13dde424514c25ab7653de46a24a4/shot_035_00-01-06.350.webp",
+   "sha256": "640ae27ec204f4068b3bc62cbd909722d3d13dde424514c25ab7653de46a24a4",
+   "bytes": 177132,
+   "sourceSha256": "b346563a44b8d7bea70571ff982828cbe740e5e147a6e97100ce096d6b12b149"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_036_00-01-08.070.webp": {
+   "key": "vision-lib/assets/5f/5f00d6e20787e7c262932f80ace0ebcdf2c92bf76cf185a2853e1be334ff4093/shot_036_00-01-08.070.webp",
+   "sha256": "5f00d6e20787e7c262932f80ace0ebcdf2c92bf76cf185a2853e1be334ff4093",
+   "bytes": 156516
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_036_00-01-08.070.jpg": {
+   "key": "vision-lib/assets/5f/5f00d6e20787e7c262932f80ace0ebcdf2c92bf76cf185a2853e1be334ff4093/shot_036_00-01-08.070.webp",
+   "sha256": "5f00d6e20787e7c262932f80ace0ebcdf2c92bf76cf185a2853e1be334ff4093",
+   "bytes": 156516,
+   "sourceSha256": "e0c600ccf307cabfcc7f0cb3218d7678fa0c8c7f184791db8496bd558509a531"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_037_00-01-11.790.webp": {
+   "key": "vision-lib/assets/5f/5fd9252638f2cbd4f9c50532dd5c9ef04e08f29ad1f939b409f7064bee0e4fea/shot_037_00-01-11.790.webp",
+   "sha256": "5fd9252638f2cbd4f9c50532dd5c9ef04e08f29ad1f939b409f7064bee0e4fea",
+   "bytes": 497632
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_037_00-01-11.790.jpg": {
+   "key": "vision-lib/assets/5f/5fd9252638f2cbd4f9c50532dd5c9ef04e08f29ad1f939b409f7064bee0e4fea/shot_037_00-01-11.790.webp",
+   "sha256": "5fd9252638f2cbd4f9c50532dd5c9ef04e08f29ad1f939b409f7064bee0e4fea",
+   "bytes": 497632,
+   "sourceSha256": "65d4d3173ca1c362fd1ebc5732edd0f101d16adbf48ba51d6f1be8b0125aa3c4"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_038_00-01-12.994.webp": {
+   "key": "vision-lib/assets/b7/b7032807888a5dc7cd6a2de6c2cb0d3a6ebb5871c0ba5d61fe6183e0c9a7298f/shot_038_00-01-12.994.webp",
+   "sha256": "b7032807888a5dc7cd6a2de6c2cb0d3a6ebb5871c0ba5d61fe6183e0c9a7298f",
+   "bytes": 511842
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_038_00-01-12.994.jpg": {
+   "key": "vision-lib/assets/b7/b7032807888a5dc7cd6a2de6c2cb0d3a6ebb5871c0ba5d61fe6183e0c9a7298f/shot_038_00-01-12.994.webp",
+   "sha256": "b7032807888a5dc7cd6a2de6c2cb0d3a6ebb5871c0ba5d61fe6183e0c9a7298f",
+   "bytes": 511842,
+   "sourceSha256": "0dd7d0f1d5435f1590698582817c0360157ceaf893e674c4464010ea117f41e7"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_039_00-01-13.744.webp": {
+   "key": "vision-lib/assets/f9/f99a95c940f409de605a3142aefe723b8a424dcab15baad4c74d6cd228116c0c/shot_039_00-01-13.744.webp",
+   "sha256": "f99a95c940f409de605a3142aefe723b8a424dcab15baad4c74d6cd228116c0c",
+   "bytes": 657388
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_039_00-01-13.744.jpg": {
+   "key": "vision-lib/assets/f9/f99a95c940f409de605a3142aefe723b8a424dcab15baad4c74d6cd228116c0c/shot_039_00-01-13.744.webp",
+   "sha256": "f99a95c940f409de605a3142aefe723b8a424dcab15baad4c74d6cd228116c0c",
+   "bytes": 657388,
+   "sourceSha256": "78a42263f876e652e446fb7d05933fd1a7751857209f561f9f6e24488b88476d"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_040_00-01-14.407.webp": {
+   "key": "vision-lib/assets/dd/dd9778acf85ea002c1600533f3109b8b946b113c9592c0fa2561aa5c74c0825e/shot_040_00-01-14.407.webp",
+   "sha256": "dd9778acf85ea002c1600533f3109b8b946b113c9592c0fa2561aa5c74c0825e",
+   "bytes": 423552
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_040_00-01-14.407.jpg": {
+   "key": "vision-lib/assets/dd/dd9778acf85ea002c1600533f3109b8b946b113c9592c0fa2561aa5c74c0825e/shot_040_00-01-14.407.webp",
+   "sha256": "dd9778acf85ea002c1600533f3109b8b946b113c9592c0fa2561aa5c74c0825e",
+   "bytes": 423552,
+   "sourceSha256": "ad635709b67cad41d071c0e8d7987f5396e1eefce0f9d4123beafe46370baf4b"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_041_00-01-14.969.webp": {
+   "key": "vision-lib/assets/34/34a50510480062c9e5123e0a361a3c62ff3a9bd12f9874fe0aa7838a74e1e329/shot_041_00-01-14.969.webp",
+   "sha256": "34a50510480062c9e5123e0a361a3c62ff3a9bd12f9874fe0aa7838a74e1e329",
+   "bytes": 436562
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_041_00-01-14.969.jpg": {
+   "key": "vision-lib/assets/34/34a50510480062c9e5123e0a361a3c62ff3a9bd12f9874fe0aa7838a74e1e329/shot_041_00-01-14.969.webp",
+   "sha256": "34a50510480062c9e5123e0a361a3c62ff3a9bd12f9874fe0aa7838a74e1e329",
+   "bytes": 436562,
+   "sourceSha256": "41d4a642039e04c26d23b9dbe84852e3a68a7087a2bf0fdfb1f05977ad3229ea"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_042_00-01-15.622.webp": {
+   "key": "vision-lib/assets/d1/d16c87f5cda95a0b3b18c8aa4ecaea5c1d7adff8802db6e58285b4939583f947/shot_042_00-01-15.622.webp",
+   "sha256": "d16c87f5cda95a0b3b18c8aa4ecaea5c1d7adff8802db6e58285b4939583f947",
+   "bytes": 465666
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_042_00-01-15.622.jpg": {
+   "key": "vision-lib/assets/d1/d16c87f5cda95a0b3b18c8aa4ecaea5c1d7adff8802db6e58285b4939583f947/shot_042_00-01-15.622.webp",
+   "sha256": "d16c87f5cda95a0b3b18c8aa4ecaea5c1d7adff8802db6e58285b4939583f947",
+   "bytes": 465666,
+   "sourceSha256": "79e388a735a49f9fe9c55a095f0ffaebb8bf178634bfb4bab70ffe200c9be253"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_043_00-01-16.422.webp": {
+   "key": "vision-lib/assets/3d/3de8684149fac9cb135d00260246cf3f7feac9aee5aec01eb7868bde77f1cad9/shot_043_00-01-16.422.webp",
+   "sha256": "3de8684149fac9cb135d00260246cf3f7feac9aee5aec01eb7868bde77f1cad9",
+   "bytes": 198512
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_043_00-01-16.422.jpg": {
+   "key": "vision-lib/assets/3d/3de8684149fac9cb135d00260246cf3f7feac9aee5aec01eb7868bde77f1cad9/shot_043_00-01-16.422.webp",
+   "sha256": "3de8684149fac9cb135d00260246cf3f7feac9aee5aec01eb7868bde77f1cad9",
+   "bytes": 198512,
+   "sourceSha256": "4d970d8ef222ed199188d94b828012584d4df9338c6d217f533ee11ba2703399"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_044_00-01-17.790.webp": {
+   "key": "vision-lib/assets/af/af60ccbdf30639a60651886f21d65b6ee8996f9b36c4b7dfa9fbecbe414b5098/shot_044_00-01-17.790.webp",
+   "sha256": "af60ccbdf30639a60651886f21d65b6ee8996f9b36c4b7dfa9fbecbe414b5098",
+   "bytes": 82446
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_044_00-01-17.790.jpg": {
+   "key": "vision-lib/assets/af/af60ccbdf30639a60651886f21d65b6ee8996f9b36c4b7dfa9fbecbe414b5098/shot_044_00-01-17.790.webp",
+   "sha256": "af60ccbdf30639a60651886f21d65b6ee8996f9b36c4b7dfa9fbecbe414b5098",
+   "bytes": 82446,
+   "sourceSha256": "9b562f5f040dbd900dd9d7ca442ce08a89aa7fad1004fed56beb7dee1b877f32"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_045_00-01-26.666.webp": {
+   "key": "vision-lib/assets/3a/3a4946a113625227aef3dd339d7b86929e0ff81927c07dcaa8312c64755df78e/shot_045_00-01-26.666.webp",
+   "sha256": "3a4946a113625227aef3dd339d7b86929e0ff81927c07dcaa8312c64755df78e",
+   "bytes": 132598
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_045_00-01-26.666.jpg": {
+   "key": "vision-lib/assets/3a/3a4946a113625227aef3dd339d7b86929e0ff81927c07dcaa8312c64755df78e/shot_045_00-01-26.666.webp",
+   "sha256": "3a4946a113625227aef3dd339d7b86929e0ff81927c07dcaa8312c64755df78e",
+   "bytes": 132598,
+   "sourceSha256": "4f64b9f888523be2ef0511397f3065d30ad9f57b2b508bf92051946d9d39a991"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_046_00-01-27.907.webp": {
+   "key": "vision-lib/assets/67/67876ec2931e35f94594e17f93bea831d610a7c2f4ce048524c9b54db0a5182a/shot_046_00-01-27.907.webp",
+   "sha256": "67876ec2931e35f94594e17f93bea831d610a7c2f4ce048524c9b54db0a5182a",
+   "bytes": 176958
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_046_00-01-27.907.jpg": {
+   "key": "vision-lib/assets/67/67876ec2931e35f94594e17f93bea831d610a7c2f4ce048524c9b54db0a5182a/shot_046_00-01-27.907.webp",
+   "sha256": "67876ec2931e35f94594e17f93bea831d610a7c2f4ce048524c9b54db0a5182a",
+   "bytes": 176958,
+   "sourceSha256": "a96258835d910d34e6d057ea27be1e44fae53ab794561302e24405d669581222"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_047_00-01-29.226.webp": {
+   "key": "vision-lib/assets/34/34849b8daa6274f342e5cb2294cbaa7366684d8697f7310998bf04878c24b1f2/shot_047_00-01-29.226.webp",
+   "sha256": "34849b8daa6274f342e5cb2294cbaa7366684d8697f7310998bf04878c24b1f2",
+   "bytes": 247274
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_047_00-01-29.226.jpg": {
+   "key": "vision-lib/assets/34/34849b8daa6274f342e5cb2294cbaa7366684d8697f7310998bf04878c24b1f2/shot_047_00-01-29.226.webp",
+   "sha256": "34849b8daa6274f342e5cb2294cbaa7366684d8697f7310998bf04878c24b1f2",
+   "bytes": 247274,
+   "sourceSha256": "d7cbec75882eb22ce3a2b1b693f2d03c0d63f003c805cf6096f4f632144c7808"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_048_00-01-30.194.webp": {
+   "key": "vision-lib/assets/4b/4b1bce2d82b3207384518308cc968e34b9152a483f82f4b3be0a5ad2ab2c7682/shot_048_00-01-30.194.webp",
+   "sha256": "4b1bce2d82b3207384518308cc968e34b9152a483f82f4b3be0a5ad2ab2c7682",
+   "bytes": 195770
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_048_00-01-30.194.jpg": {
+   "key": "vision-lib/assets/4b/4b1bce2d82b3207384518308cc968e34b9152a483f82f4b3be0a5ad2ab2c7682/shot_048_00-01-30.194.webp",
+   "sha256": "4b1bce2d82b3207384518308cc968e34b9152a483f82f4b3be0a5ad2ab2c7682",
+   "bytes": 195770,
+   "sourceSha256": "466e02d27b6a3e08619a9d69baed6810b7b0a144f1fa43fc6cf786b518e4a4c1"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_049_00-01-31.190.webp": {
+   "key": "vision-lib/assets/4b/4bba7b822600a7933cbb6e17564622b790eca0f3605751f763df155d1a9f4e65/shot_049_00-01-31.190.webp",
+   "sha256": "4bba7b822600a7933cbb6e17564622b790eca0f3605751f763df155d1a9f4e65",
+   "bytes": 297790
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_049_00-01-31.190.jpg": {
+   "key": "vision-lib/assets/4b/4bba7b822600a7933cbb6e17564622b790eca0f3605751f763df155d1a9f4e65/shot_049_00-01-31.190.webp",
+   "sha256": "4bba7b822600a7933cbb6e17564622b790eca0f3605751f763df155d1a9f4e65",
+   "bytes": 297790,
+   "sourceSha256": "847c7852d73cade436d8eeafa9581722f2f08af45b384dd64a509a297a9bcede"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_050_00-01-33.237.webp": {
+   "key": "vision-lib/assets/3a/3a669a2bc209671d3908ed387680d0aea1d1165d0210e528b9546b75379f21a5/shot_050_00-01-33.237.webp",
+   "sha256": "3a669a2bc209671d3908ed387680d0aea1d1165d0210e528b9546b75379f21a5",
+   "bytes": 648708
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_050_00-01-33.237.jpg": {
+   "key": "vision-lib/assets/3a/3a669a2bc209671d3908ed387680d0aea1d1165d0210e528b9546b75379f21a5/shot_050_00-01-33.237.webp",
+   "sha256": "3a669a2bc209671d3908ed387680d0aea1d1165d0210e528b9546b75379f21a5",
+   "bytes": 648708,
+   "sourceSha256": "c22f3cd11ebb81737f2729b7d594473ec0bc68e259f5793a195341512f8e1412"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_051_00-01-34.414.webp": {
+   "key": "vision-lib/assets/f5/f52323a7cc8c85b273ddafb92b4c51aa2673994ca7c5022938de252c1d402343/shot_051_00-01-34.414.webp",
+   "sha256": "f52323a7cc8c85b273ddafb92b4c51aa2673994ca7c5022938de252c1d402343",
+   "bytes": 451644
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_051_00-01-34.414.jpg": {
+   "key": "vision-lib/assets/f5/f52323a7cc8c85b273ddafb92b4c51aa2673994ca7c5022938de252c1d402343/shot_051_00-01-34.414.webp",
+   "sha256": "f52323a7cc8c85b273ddafb92b4c51aa2673994ca7c5022938de252c1d402343",
+   "bytes": 451644,
+   "sourceSha256": "620a6468c286b4151dab175aef676c823c836da8e89cac55e640ec48c20cd86b"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_052_00-01-35.097.webp": {
+   "key": "vision-lib/assets/ae/aeaeba4086ee4c7a551d1b367ede8990e4221003ebd1c22920a71b010e9a417e/shot_052_00-01-35.097.webp",
+   "sha256": "aeaeba4086ee4c7a551d1b367ede8990e4221003ebd1c22920a71b010e9a417e",
+   "bytes": 241096
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_052_00-01-35.097.jpg": {
+   "key": "vision-lib/assets/ae/aeaeba4086ee4c7a551d1b367ede8990e4221003ebd1c22920a71b010e9a417e/shot_052_00-01-35.097.webp",
+   "sha256": "aeaeba4086ee4c7a551d1b367ede8990e4221003ebd1c22920a71b010e9a417e",
+   "bytes": 241096,
+   "sourceSha256": "a3a6aafb6a4b773e8fe8a0470803b4fc8282f83d904b0b1518f2d78ba07c0441"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_053_00-01-35.518.webp": {
+   "key": "vision-lib/assets/e3/e32729b79bf427cc716412f0ddf2ab3ef7a3c4609a444bcc2b848fdfc7a352b9/shot_053_00-01-35.518.webp",
+   "sha256": "e32729b79bf427cc716412f0ddf2ab3ef7a3c4609a444bcc2b848fdfc7a352b9",
+   "bytes": 268152
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_053_00-01-35.518.jpg": {
+   "key": "vision-lib/assets/e3/e32729b79bf427cc716412f0ddf2ab3ef7a3c4609a444bcc2b848fdfc7a352b9/shot_053_00-01-35.518.webp",
+   "sha256": "e32729b79bf427cc716412f0ddf2ab3ef7a3c4609a444bcc2b848fdfc7a352b9",
+   "bytes": 268152,
+   "sourceSha256": "fa822bec7860bf58313c70fbeb94111c3b2a93155d89090a26438d731a03267f"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_054_00-01-36.022.webp": {
+   "key": "vision-lib/assets/6d/6d4bc54d809b3ead04801afda451f43e920c097cabe30ece081e3f49646601e3/shot_054_00-01-36.022.webp",
+   "sha256": "6d4bc54d809b3ead04801afda451f43e920c097cabe30ece081e3f49646601e3",
+   "bytes": 458066
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_054_00-01-36.022.jpg": {
+   "key": "vision-lib/assets/6d/6d4bc54d809b3ead04801afda451f43e920c097cabe30ece081e3f49646601e3/shot_054_00-01-36.022.webp",
+   "sha256": "6d4bc54d809b3ead04801afda451f43e920c097cabe30ece081e3f49646601e3",
+   "bytes": 458066,
+   "sourceSha256": "9f14d6e8d6cb95ad87042540660790bd400735d8965292f4a5f7e813b7d601d9"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_055_00-01-36.487.webp": {
+   "key": "vision-lib/assets/ef/ef44820a5a2443ef19c963ee7d3cbcf1a59ae1dc0236391bf8481c256dc420a2/shot_055_00-01-36.487.webp",
+   "sha256": "ef44820a5a2443ef19c963ee7d3cbcf1a59ae1dc0236391bf8481c256dc420a2",
+   "bytes": 361260
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_055_00-01-36.487.jpg": {
+   "key": "vision-lib/assets/ef/ef44820a5a2443ef19c963ee7d3cbcf1a59ae1dc0236391bf8481c256dc420a2/shot_055_00-01-36.487.webp",
+   "sha256": "ef44820a5a2443ef19c963ee7d3cbcf1a59ae1dc0236391bf8481c256dc420a2",
+   "bytes": 361260,
+   "sourceSha256": "294bab73de69d46a5afc09ee31fd4e923769aa86d5a2be9630b89f7fa81b9b52"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_056_00-01-36.958.webp": {
+   "key": "vision-lib/assets/32/32bf213d94a46810069924fb8afdf912261c246aa4fbc41942324f57c729742c/shot_056_00-01-36.958.webp",
+   "sha256": "32bf213d94a46810069924fb8afdf912261c246aa4fbc41942324f57c729742c",
+   "bytes": 431880
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_056_00-01-36.958.jpg": {
+   "key": "vision-lib/assets/32/32bf213d94a46810069924fb8afdf912261c246aa4fbc41942324f57c729742c/shot_056_00-01-36.958.webp",
+   "sha256": "32bf213d94a46810069924fb8afdf912261c246aa4fbc41942324f57c729742c",
+   "bytes": 431880,
+   "sourceSha256": "89876d05feb2774114d38bef03f0da73a2a6129fc267634fd90f5a9eabf53d0c"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_057_00-01-37.386.webp": {
+   "key": "vision-lib/assets/76/76055786d018ccef21f08ed4c8bace8acac585c9120b3f0e2313c82f0d1e8e7e/shot_057_00-01-37.386.webp",
+   "sha256": "76055786d018ccef21f08ed4c8bace8acac585c9120b3f0e2313c82f0d1e8e7e",
+   "bytes": 419442
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_057_00-01-37.386.jpg": {
+   "key": "vision-lib/assets/76/76055786d018ccef21f08ed4c8bace8acac585c9120b3f0e2313c82f0d1e8e7e/shot_057_00-01-37.386.webp",
+   "sha256": "76055786d018ccef21f08ed4c8bace8acac585c9120b3f0e2313c82f0d1e8e7e",
+   "bytes": 419442,
+   "sourceSha256": "a37799c37fbde89d48ba7528959b820c018eff923a9eb992e85d4b29e83876c6"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_058_00-01-37.803.webp": {
+   "key": "vision-lib/assets/5f/5f61b720954bff7e5ed65652f2434675afc69fc409fad14d0d786da74daa34b1/shot_058_00-01-37.803.webp",
+   "sha256": "5f61b720954bff7e5ed65652f2434675afc69fc409fad14d0d786da74daa34b1",
+   "bytes": 287552
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_058_00-01-37.803.jpg": {
+   "key": "vision-lib/assets/5f/5f61b720954bff7e5ed65652f2434675afc69fc409fad14d0d786da74daa34b1/shot_058_00-01-37.803.webp",
+   "sha256": "5f61b720954bff7e5ed65652f2434675afc69fc409fad14d0d786da74daa34b1",
+   "bytes": 287552,
+   "sourceSha256": "284947b5e25f03bed7829b0b994318d24a2a87e9917eddb37a49b4640e73b892"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_059_00-01-38.750.webp": {
+   "key": "vision-lib/assets/64/644d18123ae63c05b18c2c980cd9c8cf406ca4c99580b2f6d88162e0159f493a/shot_059_00-01-38.750.webp",
+   "sha256": "644d18123ae63c05b18c2c980cd9c8cf406ca4c99580b2f6d88162e0159f493a",
+   "bytes": 93266
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_059_00-01-38.750.jpg": {
+   "key": "vision-lib/assets/64/644d18123ae63c05b18c2c980cd9c8cf406ca4c99580b2f6d88162e0159f493a/shot_059_00-01-38.750.webp",
+   "sha256": "644d18123ae63c05b18c2c980cd9c8cf406ca4c99580b2f6d88162e0159f493a",
+   "bytes": 93266,
+   "sourceSha256": "86f8e26930f9667ad67b583cd0cc43263d6dadc15ed83b0ec500c8d6a30d7fc5"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_060_00-01-40.601.webp": {
+   "key": "vision-lib/assets/21/218dde52a05e9c32fd9837615ec4d595c7d7ff96fe65047b0778f2bf7d92873e/shot_060_00-01-40.601.webp",
+   "sha256": "218dde52a05e9c32fd9837615ec4d595c7d7ff96fe65047b0778f2bf7d92873e",
+   "bytes": 136268
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_060_00-01-40.601.jpg": {
+   "key": "vision-lib/assets/21/218dde52a05e9c32fd9837615ec4d595c7d7ff96fe65047b0778f2bf7d92873e/shot_060_00-01-40.601.webp",
+   "sha256": "218dde52a05e9c32fd9837615ec4d595c7d7ff96fe65047b0778f2bf7d92873e",
+   "bytes": 136268,
+   "sourceSha256": "c3204816a7970e4b3dedfd4fd04fb945e1d671d39dfa16930b5fe15b0a2789d9"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_061_00-01-41.654.webp": {
+   "key": "vision-lib/assets/3c/3ce2cd90144f1badea46ff40be77cd8d5e0a33456f2b0081e24101f32e54a5a8/shot_061_00-01-41.654.webp",
+   "sha256": "3ce2cd90144f1badea46ff40be77cd8d5e0a33456f2b0081e24101f32e54a5a8",
+   "bytes": 153256
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_061_00-01-41.654.jpg": {
+   "key": "vision-lib/assets/3c/3ce2cd90144f1badea46ff40be77cd8d5e0a33456f2b0081e24101f32e54a5a8/shot_061_00-01-41.654.webp",
+   "sha256": "3ce2cd90144f1badea46ff40be77cd8d5e0a33456f2b0081e24101f32e54a5a8",
+   "bytes": 153256,
+   "sourceSha256": "27587839ccdc92a6b15e109571b8ca1f06caf7fb11d65f2de5b348fdd5a90e07"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_062_00-01-42.686.webp": {
+   "key": "vision-lib/assets/fe/feccfa9c72b555b0fcf857bb4eb4272b32ae88cf1450e5db14e88dedd03eb937/shot_062_00-01-42.686.webp",
+   "sha256": "feccfa9c72b555b0fcf857bb4eb4272b32ae88cf1450e5db14e88dedd03eb937",
+   "bytes": 120112
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_062_00-01-42.686.jpg": {
+   "key": "vision-lib/assets/fe/feccfa9c72b555b0fcf857bb4eb4272b32ae88cf1450e5db14e88dedd03eb937/shot_062_00-01-42.686.webp",
+   "sha256": "feccfa9c72b555b0fcf857bb4eb4272b32ae88cf1450e5db14e88dedd03eb937",
+   "bytes": 120112,
+   "sourceSha256": "3717e3cb25990b778d57d81b38fd8c3d7e19fd965ff7be24bb2a95647b9ba37e"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_063_00-01-44.030.webp": {
+   "key": "vision-lib/assets/4e/4e9b7ff514e305012a23c1e4258ead1831e687db907bded1c5da803e423fa3b9/shot_063_00-01-44.030.webp",
+   "sha256": "4e9b7ff514e305012a23c1e4258ead1831e687db907bded1c5da803e423fa3b9",
+   "bytes": 156118
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_063_00-01-44.030.jpg": {
+   "key": "vision-lib/assets/4e/4e9b7ff514e305012a23c1e4258ead1831e687db907bded1c5da803e423fa3b9/shot_063_00-01-44.030.webp",
+   "sha256": "4e9b7ff514e305012a23c1e4258ead1831e687db907bded1c5da803e423fa3b9",
+   "bytes": 156118,
+   "sourceSha256": "deac24e56654d6f4a9eaf7dc211e681ba7066f6e011d0d3e697615b683b286ab"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_064_00-01-46.390.webp": {
+   "key": "vision-lib/assets/32/32c52538d7db4a85bd8ab296fca69c9ed4e44b23517178d7417e41dd1dd29ae1/shot_064_00-01-46.390.webp",
+   "sha256": "32c52538d7db4a85bd8ab296fca69c9ed4e44b23517178d7417e41dd1dd29ae1",
+   "bytes": 331842
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_064_00-01-46.390.jpg": {
+   "key": "vision-lib/assets/32/32c52538d7db4a85bd8ab296fca69c9ed4e44b23517178d7417e41dd1dd29ae1/shot_064_00-01-46.390.webp",
+   "sha256": "32c52538d7db4a85bd8ab296fca69c9ed4e44b23517178d7417e41dd1dd29ae1",
+   "bytes": 331842,
+   "sourceSha256": "3315451df942321099a0a8c0bcea4067723bb34583d1a5251fe890ed67ed51dd"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_065_00-01-49.030.webp": {
+   "key": "vision-lib/assets/03/03e97392a31feb8b927b2a6b424c915a84b803cca5a81495ccd4f898ec70df4c/shot_065_00-01-49.030.webp",
+   "sha256": "03e97392a31feb8b927b2a6b424c915a84b803cca5a81495ccd4f898ec70df4c",
+   "bytes": 332880
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_065_00-01-49.030.jpg": {
+   "key": "vision-lib/assets/03/03e97392a31feb8b927b2a6b424c915a84b803cca5a81495ccd4f898ec70df4c/shot_065_00-01-49.030.webp",
+   "sha256": "03e97392a31feb8b927b2a6b424c915a84b803cca5a81495ccd4f898ec70df4c",
+   "bytes": 332880,
+   "sourceSha256": "a16ece3a0d0a6b705e989157630efaf37af99f257e1662e32deb85b15e4bd487"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_066_00-01-50.790.webp": {
+   "key": "vision-lib/assets/ea/eac8bb66dfaee613cd53e56dc0fdf5e53b64e505993fbcfde0686fa3cee5f4a5/shot_066_00-01-50.790.webp",
+   "sha256": "eac8bb66dfaee613cd53e56dc0fdf5e53b64e505993fbcfde0686fa3cee5f4a5",
+   "bytes": 119728
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_066_00-01-50.790.jpg": {
+   "key": "vision-lib/assets/ea/eac8bb66dfaee613cd53e56dc0fdf5e53b64e505993fbcfde0686fa3cee5f4a5/shot_066_00-01-50.790.webp",
+   "sha256": "eac8bb66dfaee613cd53e56dc0fdf5e53b64e505993fbcfde0686fa3cee5f4a5",
+   "bytes": 119728,
+   "sourceSha256": "36a09e8817e8d954f8d65a81cba0bf8509c4e03a2b19a15fb6e06927ee24b91c"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_067_00-01-53.988.webp": {
+   "key": "vision-lib/assets/bb/bbeb3e9951f40976375f514acaa539411ea7d3a848d65f84ef0dacf00f5bf527/shot_067_00-01-53.988.webp",
+   "sha256": "bbeb3e9951f40976375f514acaa539411ea7d3a848d65f84ef0dacf00f5bf527",
+   "bytes": 202122
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_067_00-01-53.988.jpg": {
+   "key": "vision-lib/assets/bb/bbeb3e9951f40976375f514acaa539411ea7d3a848d65f84ef0dacf00f5bf527/shot_067_00-01-53.988.webp",
+   "sha256": "bbeb3e9951f40976375f514acaa539411ea7d3a848d65f84ef0dacf00f5bf527",
+   "bytes": 202122,
+   "sourceSha256": "4c99dffcda585362285351f2ee3d083984566d916e252bd0f125018ffdf50ce1"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_068_00-01-54.679.webp": {
+   "key": "vision-lib/assets/d5/d598d614a2c96750d16484bf37e77be87a4f0f1bc1eceb4fb9ecbf371e22c54b/shot_068_00-01-54.679.webp",
+   "sha256": "d598d614a2c96750d16484bf37e77be87a4f0f1bc1eceb4fb9ecbf371e22c54b",
+   "bytes": 465286
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_068_00-01-54.679.jpg": {
+   "key": "vision-lib/assets/d5/d598d614a2c96750d16484bf37e77be87a4f0f1bc1eceb4fb9ecbf371e22c54b/shot_068_00-01-54.679.webp",
+   "sha256": "d598d614a2c96750d16484bf37e77be87a4f0f1bc1eceb4fb9ecbf371e22c54b",
+   "bytes": 465286,
+   "sourceSha256": "58ca1225dc53e3a2432c33a6822b13572adaa3b3410fa31cb5bf10e6eb023046"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_069_00-01-55.443.webp": {
+   "key": "vision-lib/assets/61/61f3b1746d6eb7559d6998e355884f1383e6e9a6410fb196178501cc6f419744/shot_069_00-01-55.443.webp",
+   "sha256": "61f3b1746d6eb7559d6998e355884f1383e6e9a6410fb196178501cc6f419744",
+   "bytes": 394086
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_069_00-01-55.443.jpg": {
+   "key": "vision-lib/assets/61/61f3b1746d6eb7559d6998e355884f1383e6e9a6410fb196178501cc6f419744/shot_069_00-01-55.443.webp",
+   "sha256": "61f3b1746d6eb7559d6998e355884f1383e6e9a6410fb196178501cc6f419744",
+   "bytes": 394086,
+   "sourceSha256": "a0b6204833baa4a5335b9685f64f2d28a7c26beb65ed961a66a7d2181d1e354e"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_070_00-01-56.068.webp": {
+   "key": "vision-lib/assets/47/478a7558ad2356b0acd1aca80c353cc60ff1b78aaa8e281c29cca75c53133338/shot_070_00-01-56.068.webp",
+   "sha256": "478a7558ad2356b0acd1aca80c353cc60ff1b78aaa8e281c29cca75c53133338",
+   "bytes": 352876
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_070_00-01-56.068.jpg": {
+   "key": "vision-lib/assets/47/478a7558ad2356b0acd1aca80c353cc60ff1b78aaa8e281c29cca75c53133338/shot_070_00-01-56.068.webp",
+   "sha256": "478a7558ad2356b0acd1aca80c353cc60ff1b78aaa8e281c29cca75c53133338",
+   "bytes": 352876,
+   "sourceSha256": "648cae9c6cf3ad255c3cce970d47bf248041fc13714969a73bf3ef9a9054d6cc"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_071_00-01-56.683.webp": {
+   "key": "vision-lib/assets/28/28afeba2e1bc2983f22e26f53a0f95fb4a7d0d3648c087d7ef1691d578e33bb5/shot_071_00-01-56.683.webp",
+   "sha256": "28afeba2e1bc2983f22e26f53a0f95fb4a7d0d3648c087d7ef1691d578e33bb5",
+   "bytes": 345714
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_071_00-01-56.683.jpg": {
+   "key": "vision-lib/assets/28/28afeba2e1bc2983f22e26f53a0f95fb4a7d0d3648c087d7ef1691d578e33bb5/shot_071_00-01-56.683.webp",
+   "sha256": "28afeba2e1bc2983f22e26f53a0f95fb4a7d0d3648c087d7ef1691d578e33bb5",
+   "bytes": 345714,
+   "sourceSha256": "7c0040975bc1521fcbb07d873f78720116c63116e303094c75eb7f45d9c4c871"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_072_00-01-57.202.webp": {
+   "key": "vision-lib/assets/1c/1c7ab21378a2d30b24300f7904c8082453b7dd2e4e885223295a54ddf750ec43/shot_072_00-01-57.202.webp",
+   "sha256": "1c7ab21378a2d30b24300f7904c8082453b7dd2e4e885223295a54ddf750ec43",
+   "bytes": 297514
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_072_00-01-57.202.jpg": {
+   "key": "vision-lib/assets/1c/1c7ab21378a2d30b24300f7904c8082453b7dd2e4e885223295a54ddf750ec43/shot_072_00-01-57.202.webp",
+   "sha256": "1c7ab21378a2d30b24300f7904c8082453b7dd2e4e885223295a54ddf750ec43",
+   "bytes": 297514,
+   "sourceSha256": "3835cf5cad3e73d44784519908b9ed808c6e9dbb16b3548268b7011bf12bccbd"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_073_00-01-57.932.webp": {
+   "key": "vision-lib/assets/18/18fa83320146a8b931f6d0c5844073948def1233b599e3d9677d8c41cf4d2236/shot_073_00-01-57.932.webp",
+   "sha256": "18fa83320146a8b931f6d0c5844073948def1233b599e3d9677d8c41cf4d2236",
+   "bytes": 498200
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_073_00-01-57.932.jpg": {
+   "key": "vision-lib/assets/18/18fa83320146a8b931f6d0c5844073948def1233b599e3d9677d8c41cf4d2236/shot_073_00-01-57.932.webp",
+   "sha256": "18fa83320146a8b931f6d0c5844073948def1233b599e3d9677d8c41cf4d2236",
+   "bytes": 498200,
+   "sourceSha256": "9da61107b80ad5d178623b36715dcc668e0d4a82da170d50f2e6482e2126493c"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_074_00-01-58.937.webp": {
+   "key": "vision-lib/assets/39/39f49dd36795e7817475acf94542d3e400becb453ac30a25010325c3de985015/shot_074_00-01-58.937.webp",
+   "sha256": "39f49dd36795e7817475acf94542d3e400becb453ac30a25010325c3de985015",
+   "bytes": 388200
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_074_00-01-58.937.jpg": {
+   "key": "vision-lib/assets/39/39f49dd36795e7817475acf94542d3e400becb453ac30a25010325c3de985015/shot_074_00-01-58.937.webp",
+   "sha256": "39f49dd36795e7817475acf94542d3e400becb453ac30a25010325c3de985015",
+   "bytes": 388200,
+   "sourceSha256": "b4a4431038ba0375bf36b3462c6e7762aa5066295f065f34b22db3a1e39136a4"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_075_00-01-59.710.webp": {
+   "key": "vision-lib/assets/69/699447f914ba616a3b949d5ac7f57a3c30219df793c187f6035b4acfb65e2bb1/shot_075_00-01-59.710.webp",
+   "sha256": "699447f914ba616a3b949d5ac7f57a3c30219df793c187f6035b4acfb65e2bb1",
+   "bytes": 175864
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_075_00-01-59.710.jpg": {
+   "key": "vision-lib/assets/69/699447f914ba616a3b949d5ac7f57a3c30219df793c187f6035b4acfb65e2bb1/shot_075_00-01-59.710.webp",
+   "sha256": "699447f914ba616a3b949d5ac7f57a3c30219df793c187f6035b4acfb65e2bb1",
+   "bytes": 175864,
+   "sourceSha256": "c85a308361ec7fedbd6e6310206ed547f73809eb6bb96223aa16c96910d2d932"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_076_00-02-05.150.webp": {
+   "key": "vision-lib/assets/e8/e8cf6af94219ccab45ec557f0d696aa7201e5b1fd3e6c933f2e4a4073b2305d6/shot_076_00-02-05.150.webp",
+   "sha256": "e8cf6af94219ccab45ec557f0d696aa7201e5b1fd3e6c933f2e4a4073b2305d6",
+   "bytes": 243878
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/frames/shot_076_00-02-05.150.jpg": {
+   "key": "vision-lib/assets/e8/e8cf6af94219ccab45ec557f0d696aa7201e5b1fd3e6c933f2e4a4073b2305d6/shot_076_00-02-05.150.webp",
+   "sha256": "e8cf6af94219ccab45ec557f0d696aa7201e5b1fd3e6c933f2e4a4073b2305d6",
+   "bytes": 243878,
+   "sourceSha256": "9b00d19a7425f3524b89ad352d47f4d9d47c7f7b28c0762ce5fc336f02fa2042"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K01_00-01-000.webp": {
+   "key": "vision-lib/assets/63/633ac7321ae09080e7f21e5f8e9d8d4afe058f5ad25602c410efb5b15fe628e1/K01_00-01-000.webp",
+   "sha256": "633ac7321ae09080e7f21e5f8e9d8d4afe058f5ad25602c410efb5b15fe628e1",
+   "bytes": 327886
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K01_00-01-000.jpg": {
+   "key": "vision-lib/assets/63/633ac7321ae09080e7f21e5f8e9d8d4afe058f5ad25602c410efb5b15fe628e1/K01_00-01-000.webp",
+   "sha256": "633ac7321ae09080e7f21e5f8e9d8d4afe058f5ad25602c410efb5b15fe628e1",
+   "bytes": 327886,
+   "sourceSha256": "3c05cffaf275f05174a2a68bdc1845613deb5e63f89787fe6d5b6149e9bd5965"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K02_00-19-000.webp": {
+   "key": "vision-lib/assets/8e/8e2ab5002a438ad82bb8f01e2bb1dc046e42616f5933afbdc49ceb30df468d1f/K02_00-19-000.webp",
+   "sha256": "8e2ab5002a438ad82bb8f01e2bb1dc046e42616f5933afbdc49ceb30df468d1f",
+   "bytes": 162126
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K02_00-19-000.jpg": {
+   "key": "vision-lib/assets/8e/8e2ab5002a438ad82bb8f01e2bb1dc046e42616f5933afbdc49ceb30df468d1f/K02_00-19-000.webp",
+   "sha256": "8e2ab5002a438ad82bb8f01e2bb1dc046e42616f5933afbdc49ceb30df468d1f",
+   "bytes": 162126,
+   "sourceSha256": "d03a9f363c0a049297ee2a1572f04144ecadf01739f26f902ae45bf147469ebb"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K03_00-26-000.webp": {
+   "key": "vision-lib/assets/da/da77d4476d150a5cbd2cf7d67bd2ac840b6d8f1b7c40b4d2f5c1da701ca23de9/K03_00-26-000.webp",
+   "sha256": "da77d4476d150a5cbd2cf7d67bd2ac840b6d8f1b7c40b4d2f5c1da701ca23de9",
+   "bytes": 183870
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K03_00-26-000.jpg": {
+   "key": "vision-lib/assets/da/da77d4476d150a5cbd2cf7d67bd2ac840b6d8f1b7c40b4d2f5c1da701ca23de9/K03_00-26-000.webp",
+   "sha256": "da77d4476d150a5cbd2cf7d67bd2ac840b6d8f1b7c40b4d2f5c1da701ca23de9",
+   "bytes": 183870,
+   "sourceSha256": "6c200ce03dd82e55387962e8e0bdc90132cf997093c720a42243ffa66a21313b"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K04_00-30-000.webp": {
+   "key": "vision-lib/assets/75/75aaedd8ff44c308a4de1c273cfb2185dff577e0f4446945c8cf90af49ebf612/K04_00-30-000.webp",
+   "sha256": "75aaedd8ff44c308a4de1c273cfb2185dff577e0f4446945c8cf90af49ebf612",
+   "bytes": 179360
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K04_00-30-000.jpg": {
+   "key": "vision-lib/assets/75/75aaedd8ff44c308a4de1c273cfb2185dff577e0f4446945c8cf90af49ebf612/K04_00-30-000.webp",
+   "sha256": "75aaedd8ff44c308a4de1c273cfb2185dff577e0f4446945c8cf90af49ebf612",
+   "bytes": 179360,
+   "sourceSha256": "94dd02c2e3e7270a9d6b45fb6674163f3f5195fdbe66a82779a3c8071ee4cf27"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K05_00-39-000.webp": {
+   "key": "vision-lib/assets/fe/fe5509ef662fab89ffe587a892f89fa4c3425c46325ee8f4d17d55d4519e34c6/K05_00-39-000.webp",
+   "sha256": "fe5509ef662fab89ffe587a892f89fa4c3425c46325ee8f4d17d55d4519e34c6",
+   "bytes": 390584
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K05_00-39-000.jpg": {
+   "key": "vision-lib/assets/fe/fe5509ef662fab89ffe587a892f89fa4c3425c46325ee8f4d17d55d4519e34c6/K05_00-39-000.webp",
+   "sha256": "fe5509ef662fab89ffe587a892f89fa4c3425c46325ee8f4d17d55d4519e34c6",
+   "bytes": 390584,
+   "sourceSha256": "931937e90894ab8872a5a5ebfd24aee414dbf10340caf1e7d330c5751181519c"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K06_00-43-000.webp": {
+   "key": "vision-lib/assets/2f/2f17911562412f47d06f694833bbdde8cd5a1f69b11ad6d480cbd67d12eb420c/K06_00-43-000.webp",
+   "sha256": "2f17911562412f47d06f694833bbdde8cd5a1f69b11ad6d480cbd67d12eb420c",
+   "bytes": 337490
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K06_00-43-000.jpg": {
+   "key": "vision-lib/assets/2f/2f17911562412f47d06f694833bbdde8cd5a1f69b11ad6d480cbd67d12eb420c/K06_00-43-000.webp",
+   "sha256": "2f17911562412f47d06f694833bbdde8cd5a1f69b11ad6d480cbd67d12eb420c",
+   "bytes": 337490,
+   "sourceSha256": "99b3e578a270a240adc294a35e03f170d2d02417830a23306aeb2f45a9692d32"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K07_00-50-000.webp": {
+   "key": "vision-lib/assets/5e/5e13293e2a85abe7dd8f8ea4856e3c3a053bedb72d79865971f09b7dff208cf0/K07_00-50-000.webp",
+   "sha256": "5e13293e2a85abe7dd8f8ea4856e3c3a053bedb72d79865971f09b7dff208cf0",
+   "bytes": 150102
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K07_00-50-000.jpg": {
+   "key": "vision-lib/assets/5e/5e13293e2a85abe7dd8f8ea4856e3c3a053bedb72d79865971f09b7dff208cf0/K07_00-50-000.webp",
+   "sha256": "5e13293e2a85abe7dd8f8ea4856e3c3a053bedb72d79865971f09b7dff208cf0",
+   "bytes": 150102,
+   "sourceSha256": "5490e67018b87c21a57b65c31e9bf74e4ce7af4b4cf184ef88f446ce85daf023"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K08_00-53-000.webp": {
+   "key": "vision-lib/assets/48/48319b8249b3fb778a2f7ae752552cc02b4e0f689bc3c1188c593920729503e5/K08_00-53-000.webp",
+   "sha256": "48319b8249b3fb778a2f7ae752552cc02b4e0f689bc3c1188c593920729503e5",
+   "bytes": 367312
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K08_00-53-000.jpg": {
+   "key": "vision-lib/assets/48/48319b8249b3fb778a2f7ae752552cc02b4e0f689bc3c1188c593920729503e5/K08_00-53-000.webp",
+   "sha256": "48319b8249b3fb778a2f7ae752552cc02b4e0f689bc3c1188c593920729503e5",
+   "bytes": 367312,
+   "sourceSha256": "63bf94b1b04de01141effece093c218a6d76d77517e7a6f241153d527d93a132"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K09_00-55-000.webp": {
+   "key": "vision-lib/assets/64/6475b68cc65b173953256eb698426f5ac5b83abc23a446bd592fd59c455919c8/K09_00-55-000.webp",
+   "sha256": "6475b68cc65b173953256eb698426f5ac5b83abc23a446bd592fd59c455919c8",
+   "bytes": 73280
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K09_00-55-000.jpg": {
+   "key": "vision-lib/assets/64/6475b68cc65b173953256eb698426f5ac5b83abc23a446bd592fd59c455919c8/K09_00-55-000.webp",
+   "sha256": "6475b68cc65b173953256eb698426f5ac5b83abc23a446bd592fd59c455919c8",
+   "bytes": 73280,
+   "sourceSha256": "aa3eac47305bb7dade72a4385d585b6f12888b54e7be392bd18270c713e7c96f"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K10_01-00-000.webp": {
+   "key": "vision-lib/assets/be/bef0679a5da14b9cd329985a0831916b8a35bdd10b8f887dacadaceef94cb907/K10_01-00-000.webp",
+   "sha256": "bef0679a5da14b9cd329985a0831916b8a35bdd10b8f887dacadaceef94cb907",
+   "bytes": 200540
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K10_01-00-000.jpg": {
+   "key": "vision-lib/assets/be/bef0679a5da14b9cd329985a0831916b8a35bdd10b8f887dacadaceef94cb907/K10_01-00-000.webp",
+   "sha256": "bef0679a5da14b9cd329985a0831916b8a35bdd10b8f887dacadaceef94cb907",
+   "bytes": 200540,
+   "sourceSha256": "e1d88e4d614adf97c184cba80eb4b5959c9bd86a3b2c64e63fb6307d3f56b2b6"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K11_01-05-000.webp": {
+   "key": "vision-lib/assets/1f/1f7ec954e3a97dcddf7c4edfde1eb7880b75e629d12f2fcce16d9e77dc25848d/K11_01-05-000.webp",
+   "sha256": "1f7ec954e3a97dcddf7c4edfde1eb7880b75e629d12f2fcce16d9e77dc25848d",
+   "bytes": 207144
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K11_01-05-000.jpg": {
+   "key": "vision-lib/assets/1f/1f7ec954e3a97dcddf7c4edfde1eb7880b75e629d12f2fcce16d9e77dc25848d/K11_01-05-000.webp",
+   "sha256": "1f7ec954e3a97dcddf7c4edfde1eb7880b75e629d12f2fcce16d9e77dc25848d",
+   "bytes": 207144,
+   "sourceSha256": "0d839a9aad3af035b922a18d00907c6b7eb13209156d477bfc90e2120a4614ec"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K12_01-12-000.webp": {
+   "key": "vision-lib/assets/83/83c938c07f9b0644519222471075b95a760a5f0eed816a77c0710b6ada1c10c0/K12_01-12-000.webp",
+   "sha256": "83c938c07f9b0644519222471075b95a760a5f0eed816a77c0710b6ada1c10c0",
+   "bytes": 569700
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K12_01-12-000.jpg": {
+   "key": "vision-lib/assets/83/83c938c07f9b0644519222471075b95a760a5f0eed816a77c0710b6ada1c10c0/K12_01-12-000.webp",
+   "sha256": "83c938c07f9b0644519222471075b95a760a5f0eed816a77c0710b6ada1c10c0",
+   "bytes": 569700,
+   "sourceSha256": "43ab1a43632e41feb6b4e9a9ec01a5d73270f0302752cf6af8674b7c168d5103"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K13_01-16-000.webp": {
+   "key": "vision-lib/assets/19/199bddbc11c162f859c0980e29019b86aef9396c6b769daf2f104f97f87335a4/K13_01-16-000.webp",
+   "sha256": "199bddbc11c162f859c0980e29019b86aef9396c6b769daf2f104f97f87335a4",
+   "bytes": 251380
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K13_01-16-000.jpg": {
+   "key": "vision-lib/assets/19/199bddbc11c162f859c0980e29019b86aef9396c6b769daf2f104f97f87335a4/K13_01-16-000.webp",
+   "sha256": "199bddbc11c162f859c0980e29019b86aef9396c6b769daf2f104f97f87335a4",
+   "bytes": 251380,
+   "sourceSha256": "4b2f973c62e078b20147be715fd41e562396a6e9988afd7e2fdefa5a09209659"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K14_01-29-000.webp": {
+   "key": "vision-lib/assets/cc/cc7e66fe9da96adefa5fe4459ac22e47699946e61b70175331eed8fed4c51085/K14_01-29-000.webp",
+   "sha256": "cc7e66fe9da96adefa5fe4459ac22e47699946e61b70175331eed8fed4c51085",
+   "bytes": 279234
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K14_01-29-000.jpg": {
+   "key": "vision-lib/assets/cc/cc7e66fe9da96adefa5fe4459ac22e47699946e61b70175331eed8fed4c51085/K14_01-29-000.webp",
+   "sha256": "cc7e66fe9da96adefa5fe4459ac22e47699946e61b70175331eed8fed4c51085",
+   "bytes": 279234,
+   "sourceSha256": "43624babfaf4bb8e77b8c1fb872429c8c222bf1c1b87129d494f8abf7ccd37b2"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K15_01-34-000.webp": {
+   "key": "vision-lib/assets/95/95c7d61497bf6f66c1e02eff650cb8ca0c845de4ac10101adb3c0f40f52fb350/K15_01-34-000.webp",
+   "sha256": "95c7d61497bf6f66c1e02eff650cb8ca0c845de4ac10101adb3c0f40f52fb350",
+   "bytes": 709726
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K15_01-34-000.jpg": {
+   "key": "vision-lib/assets/95/95c7d61497bf6f66c1e02eff650cb8ca0c845de4ac10101adb3c0f40f52fb350/K15_01-34-000.webp",
+   "sha256": "95c7d61497bf6f66c1e02eff650cb8ca0c845de4ac10101adb3c0f40f52fb350",
+   "bytes": 709726,
+   "sourceSha256": "ee072f97bf03dd826f1238155754aefb259a4ac7fcb8e5e3e1134aa449d8648a"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K16_01-41-000.webp": {
+   "key": "vision-lib/assets/a8/a876848bffcc4e3a0ed9f1389d77d692bb44ccdc761870f410e44ed523c50b7c/K16_01-41-000.webp",
+   "sha256": "a876848bffcc4e3a0ed9f1389d77d692bb44ccdc761870f410e44ed523c50b7c",
+   "bytes": 147264
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K16_01-41-000.jpg": {
+   "key": "vision-lib/assets/a8/a876848bffcc4e3a0ed9f1389d77d692bb44ccdc761870f410e44ed523c50b7c/K16_01-41-000.webp",
+   "sha256": "a876848bffcc4e3a0ed9f1389d77d692bb44ccdc761870f410e44ed523c50b7c",
+   "bytes": 147264,
+   "sourceSha256": "e85237214c755305ff91e811858a088b855e09a1367cf12039bd78f9d82061f4"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K17_01-55-000.webp": {
+   "key": "vision-lib/assets/8a/8a4fb90340516d07ed389f223c4554b95f7962fd3e1781d0cef44f3594c7df78/K17_01-55-000.webp",
+   "sha256": "8a4fb90340516d07ed389f223c4554b95f7962fd3e1781d0cef44f3594c7df78",
+   "bytes": 520850
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K17_01-55-000.jpg": {
+   "key": "vision-lib/assets/8a/8a4fb90340516d07ed389f223c4554b95f7962fd3e1781d0cef44f3594c7df78/K17_01-55-000.webp",
+   "sha256": "8a4fb90340516d07ed389f223c4554b95f7962fd3e1781d0cef44f3594c7df78",
+   "bytes": 520850,
+   "sourceSha256": "2e6d11e303f6b40db1021da15801744e758bb7409669faa0dcffebabde42f5a6"
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K18_02-05-000.webp": {
+   "key": "vision-lib/assets/e0/e002091bc5c2b24fd115d9725407f8c25ccd46460f9f2e32204ebbccdb4d90ad/K18_02-05-000.webp",
+   "sha256": "e002091bc5c2b24fd115d9725407f8c25ccd46460f9f2e32204ebbccdb4d90ad",
+   "bytes": 273368
+  },
+  "/static/motion-log/2026-10-05-01_riyadh_knockout_chaos/assets/keyframes/K18_02-05-000.jpg": {
+   "key": "vision-lib/assets/e0/e002091bc5c2b24fd115d9725407f8c25ccd46460f9f2e32204ebbccdb4d90ad/K18_02-05-000.webp",
+   "sha256": "e002091bc5c2b24fd115d9725407f8c25ccd46460f9f2e32204ebbccdb4d90ad",
+   "bytes": 273368,
+   "sourceSha256": "cc3f574a8b13227a94b1b7f5cc7cf9e35da18fdac93402a9390e8b1d6141f4df"
   }
  }
 }

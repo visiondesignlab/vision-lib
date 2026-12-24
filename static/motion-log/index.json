@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-05-01_riyadh_knockout_chaos",
+    "title": "Riyadh Season — Knockout Chaos",
+    "date": "2026-10-05",
+    "intro": "把拳击赛预热拍成一场从街区现实不断坠入动漫、街机与巨物灾难的跨媒介对决，让两位拳手的力量成为整个城市的想象引擎。",
+    "collectedAt": "2026-12-24T02:20:01.866769+00:00",
+    "collectionOrder": 150,
+    "brand": "Riyadh Season — Knockout Chaos",
+    "creator": "The Mill Paris / Solab",
+    "duration": "02:07.083",
+    "spec": "3840×2160 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K04_00-30-000.jpg",
+    "embed": "https://player.vimeo.com/video/979957418?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-vfx/",
+    "reportSource": "https://docs.google.com/document/d/1AK64LQdXOhyAobKkFnk_qZ72iR8xU7eW/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1AK64LQdXOhyAobKkFnk_qZ72iR8xU7eW",
+    "sha256": "5fd5abd05bce9d2c3c8c4a2cb26043f6f5e3ae842f6fa6ddbd8b2b2b7d2118db",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 18,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(18 张,按内容需要选取)"
+      },
+      {
+        "id": "section-25",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-26",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-32",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-33",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-34",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-35",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 76,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-06-10_destiny2_traveler_vision",
     "title": "Destiny 2 — The Final Shape: Traveler Vision",
     "date": "2026-10-06",

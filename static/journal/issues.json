@@ -1,5 +1,11 @@
 [
   {
+    "volume": 60,
+    "date": "2026-12-24",
+    "headline": "Tonen",
+    "intro": "Tonen 把网页评审意见钉在页面元素上，附上截图和 HTML 上下文，目前 beta 免费。Ilse 把常用层叠顺序放进属性面板，Anime.js Editor 把 3D 动画的缓动曲线摆在实时画面旁边。三个工具都在缩短看见问题到动手修改的距离。原型评审时先看同事能不能指准对象，改完能不能回到同一处核对，这比少点几次鼠标更实在。"
+  },
+  {
     "volume": 59,
     "date": "2026-12-23",
     "headline": "Designing AI Recommendations Users Can Own",
