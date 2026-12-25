@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-05-02_nike_winter_solutions",
+    "title": "Nike — Winter Solutions",
+    "date": "2026-10-05",
+    "intro": "把保暖、透气、防水和轻量四项夹克性能变成一座极地实验中心里的荒诞测试，让功能参数以可见事件而非口号成立。",
+    "collectedAt": "2026-12-25T02:17:38.828628+00:00",
+    "collectionOrder": 151,
+    "brand": "Nike",
+    "creator": "Wicked Pixels",
+    "duration": "01:00.096",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K04_00-13-200.jpg",
+    "embed": "https://player.vimeo.com/video/901692191?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-vfx/",
+    "reportSource": "https://docs.google.com/document/d/1aWoOimL94XC-Trdu6bL5kNOmz5CmzEeD/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1aWoOimL94XC-Trdu6bL5kNOmz5CmzEeD",
+    "sha256": "f7c61400c93e752495ae27e560fc3b1521650f37e9e9e375a80efc5a64520a22",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 16,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(16 张,按内容需要选取)"
+      },
+      {
+        "id": "section-23",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-24",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-30",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-31",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-32",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-33",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 44,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-05-01_riyadh_knockout_chaos",
     "title": "Riyadh Season — Knockout Chaos",
     "date": "2026-10-05",

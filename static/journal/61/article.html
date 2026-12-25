@@ -1,0 +1,61 @@
+
+<header>
+<h1>Vol.61 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-25 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Launch Shots 把一组真实 App 截图排成三套商店图，免费账户能先生成三次。tastelab 让团队先在浏览器选草图，再把选择交给代码代理。做 Mittel Grotesk 的团队也先定了四个手绘字母和一套度量规则，才让 Claude 补字。三件事都说明，批量生产越快，第一版越该花时间定准，尤其是标题、密度和字形这类一改就牵动整组的东西。</p>
+<h2>● Products</h2>
+<h3>Launch Shots 2.0</h3>
+<figure><img alt="Launch Shots 官方示例中的同一车费记录应用的横竖商店图" decoding="async" height="720" loading="lazy" src="01.jpg" width="1280"/><figcaption>Launch Shots 官方示例中的同一车费记录应用的横竖商店图</figcaption></figure>
+<p class="mixed-script">把真实截图和应用说明交给 Launch Shots，它会给三套可编辑的标题、布局和设备框。免费账户每月领 1 个 credit，有一次性的前三次免费生成额度。此后每次生成扣 1 个 credit，一种设备的一整套截图下载或直发也各扣 1 个，商店文案按发布语言另扣。按量包从每 credit US$1.93 起，US$39 的单次 Launch Kit 给 14 天窗口、一次处理 15 种语言。订阅是 US$19/月或 US$149/年，可用全部 84 种商店语言。</p>
+<p>同一张画面里的应用截图仍来自你上传的文件，这比让生成模型重画界面更适合过事实审核。多语套图先拿最长的标题试排，过了再决定是按量导出，还是买一轮发布窗口。失败生成是否扣额，公开价目没说明。还没实测，先不下结论。</p>
+<p class="mixed-script">Launch Shots 官网<a class="source-url" href="https://www.launchshots.com/" rel="noopener noreferrer" target="_blank">https://www.launchshots.com/</a> · 定价与额度<a class="source-url" href="https://www.launchshots.com/pricing" rel="noopener noreferrer" target="_blank">https://www.launchshots.com/pricing</a></p>
+<h3>tastelab</h3>
+<figure><img alt="tastelab 在同一画布中并排显示两版价格页草图及其选择入口" decoding="async" height="1346" loading="lazy" src="02.png" width="2540"/><figcaption>tastelab 在同一画布中并排显示两版价格页草图及其选择入口</figcaption></figure>
+<p class="mixed-script">PostHog 的免费本地 MCP 把选择题摆上浏览器，能并排看布局、就地改文案、给草图留批注。点 Build this 以后，接入的代码代理才按选中的方向进仓库实现。工具本体免费，模型继续用已连接的客户端。拿它评审时，给两版真的不同的首页结构会比比较三种圆角有效。还没实测，先不下结论。</p>
+<p class="mixed-script">GitHub 项目与使用流程<a class="source-url" href="https://github.com/PostHog/tastelab" rel="noopener noreferrer" target="_blank">https://github.com/PostHog/tastelab</a> · Product Hunt 发布页<a class="source-url" href="https://www.producthunt.com/products/tastelab-2" rel="noopener noreferrer" target="_blank">https://www.producthunt.com/products/tastelab-2</a></p>
+<h2>● Design Trends</h2>
+<h3>Mittel Grotesk</h3>
+<figure><img alt="Mittel Grotesk 同一个小写 g 的十二种宽度、字重和圆角母版" decoding="async" height="1650" loading="lazy" src="03.png" width="1460"/><figcaption>Mittel Grotesk 同一个小写 g 的十二种宽度、字重和圆角母版</figcaption></figure>
+<p class="mixed-script">这套字从珐琅站牌取形。团队在 Paper 里手画 H、O、n、o，先用命名 token 锁住基线、字高等度量，再让 Claude 补齐基础拉丁字符，经 Glyphs 输出静态和可变字体。粗体圆角连接处出现过缺口，斜体里的部分重音符号也曾忘记倾斜。</p>
+<p>拿这次案例做字标或主题字体参考时，最有用的是那四个能约束后续字形的样字。识别度、间距与重音要放在连排词里看，单字居中漂亮很容易漏掉问题。</p>
+<p class="mixed-script">Codrops 制作记录<a class="source-url" href="https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</a></p>
+<h2>● Articles</h2>
+<h3>Aria-label all the things?!</h3>
+<figure><img alt="DevTools Accessibility 面板显示商品卡链接的可访问名称" decoding="async" height="1360" loading="lazy" src="04.png" width="2240"/><figcaption>DevTools Accessibility 面板显示商品卡链接的可访问名称</figcaption></figure>
+<p class="mixed-script">Heather Migliorisi 用商品卡演示了 <code>aria-label</code> 如何盖住可见文案，也解释了为什么给普通 <code>div</code> 加同一属性并不等于屏幕阅读器会读它。整卡里有商品名、原价和折扣时，把可见标题作为链接的名称，价格等信息继续留在正文。验收时用键盘走到这个链接，在 Accessibility 面板看实际计算出来的 Name，别只查 DOM 里有没有属性。</p>
+<p class="mixed-script">HTMHell 12 月 24 日原文<a class="source-url" href="https://www.htmhell.dev/adventcalendar/2026/24/" rel="noopener noreferrer" target="_blank">https://www.htmhell.dev/adventcalendar/2026/24/</a></p>
+<h2>● Case Study</h2>
+<h3>Surya Aditya</h3>
+<figure><img alt="Surya Aditya 作品集的黑白首屏、大字标题与底部标识" decoding="async" height="1200" loading="lazy" src="05.jpg" width="1600"/><figcaption>Surya Aditya 作品集的黑白首屏、大字标题与底部标识</figcaption></figure>
+<p class="mixed-script">Surya Aditya 与 Obys 团队的作品集拿到 12 月 24 日 Awwwards Site of the Day。首屏只用黑白和一行几乎撑满画面的名字。到项目区，页面用编号、合作方与年份给每张作品固定读法。对作品集来说，这种节制很实际，首页先说清是谁，进列表后就能扫出做了什么、和谁做。</p>
+<p class="mixed-script">Awwwards 案例<a class="source-url" href="https://www.awwwards.com/sites/surya-aditya-2" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/surya-aditya-2</a> · 作品集<a class="source-url" href="https://surya-aditya.com/" rel="noopener noreferrer" target="_blank">https://surya-aditya.com/</a></p>
+<h3>The Spark</h3>
+<figure><img alt="The Spark 互动短片的街道场景，多个粒子层围绕飞行器叠加" decoding="async" height="900" loading="lazy" src="06.jpg" width="1200"/><figcaption>The Spark 互动短片的街道场景，多个粒子层围绕飞行器叠加</figcaption></figure>
+<p class="mixed-script">Ethan Chiu 在 WebGPU 版里把同类型粒子放进共享池，多个喷口可以写进同一批缓冲区。例如引擎的不同烟气各有一池，多个引擎复用，池满时烟变稀。长页面要边播当前段边预热下一段，用这套思路可以少一批着色器编译。做产品页特效时，先定窄屏上最多同时点亮多少个发射点，超额就降低密度，交互反馈仍照常发生。</p>
+<p class="mixed-script">Codrops 工程拆解<a class="source-url" href="https://tympanus.net/codrops/2026/12/22/the-spark/" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/2026/12/22/the-spark/</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Clipo 2.0 Homepage Overview</h3>
+<p class="mixed-script">视频：播放 Clipo 2.0 官网演示<a class="source-url" href="https://tympanus.net/codrops/wp-content/uploads/2026/12/01-homepage-overview.mp4" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/wp-content/uploads/2026/12/01-homepage-overview.mp4</a></p>
+<p class="mixed-script">65 秒的录屏先让几条亮色带从视野上沿扫过，再沿白底上的长纸带一路滚到笔记本模型。纸带上排着不同平台的界面和图像，进到产品展示时换成真实的看板。约 32 秒已经能读到看板里的分栏，后段才把黄、洋红和蓝放进大面积的 FAQ。这条剪法先交代参考从哪来，再解释归到哪里，用的是同一条视觉线索。</p>
+<p class="mixed-script">团队用 Blender 定纸带、滚轴和镜头节奏，浏览器根据导出的 JSON 用 Three.js 重建，六个场景共用一个 Canvas。作者给出的 63 KB 是首屏场景数据的 gzip 体积。下一次做同类首屏，先拿实图填一条纸带，用三个滚动停点测试用户能不能说出「收集、汇入、归档」的顺序，再决定做多少 3D。Clipo 是 Mac 应用，官网标注 30 天免绑卡试用，US$54 一次性买断。</p>
+<p class="mixed-script">Clipo 团队的制作拆解<a class="source-url" href="https://tympanus.net/codrops/2026/12/23/clipo/" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/2026/12/23/clipo/</a> · Clipo 官网与价格<a class="source-url" href="https://hello.clipo.one/" rel="noopener noreferrer" target="_blank">https://hello.clipo.one/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">12 月 24 日的最新一期是短片年选，从里头挑三部此前未收录的作品。Best of Stash 2026 — Short Films<a class="source-url" href="https://www.stashmedia.tv/best-of-stash-2026-short-films/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/best-of-stash-2026-short-films/</a></p>
+<ul>
+<li><strong>Leave The Island</strong>〔绘本感动画／2D × 3D〕。Chen Wu 把漂在空中的岛和男孩的家都放进同一头飞鲸，离开的主题由几个反复出现的形状串起来。做跨语言的引导片，先试试让一个主体同时承担场景和叙事线索。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/watch-chen-wus-beautiful-short-film-leave-the-island/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/watch-chen-wus-beautiful-short-film-leave-the-island/</a> · 制作资料<a class="source-url" href="https://www.commarts.com/project/38856/leave-the-island-animation-short" rel="noopener noreferrer" target="_blank">https://www.commarts.com/project/38856/leave-the-island-animation-short</a></li>
+<li><strong>Every Light in Between</strong>〔混合动画／短片〕。Device 和 BOL 从传统 2D 动画出发，在更像梦境的段落加入 3D 镜头与环境。需要实感和回忆两种空间时，可以用镜头移动的自由度提示观众正在跨场景。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/memory-connection-bol-device-explore-solitude-in-every-light-in-between-short-film/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/memory-connection-bol-device-explore-solitude-in-every-light-in-between-short-film/</a> · Device 项目页<a class="source-url" href="https://www.devicers.com/project/every-light-in-between/" rel="noopener noreferrer" target="_blank">https://www.devicers.com/project/every-light-in-between/</a></li>
+<li><strong>UNFOLD — A Choreography of Becoming</strong>〔抽象 CG／动效实验〕。Fabian Aerts 跟着形体出现、失稳和重组的过程做视觉测试。做生成式品牌动效，可以先规定每次变形后要认得出的轮廓，给中段留出变化空间。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/choreography-of-becoming-fabian-aerts-releases-unfold/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/choreography-of-becoming-fabian-aerts-releases-unfold/</a> · 作者作品页<a class="source-url" href="https://fabianaerts.com/project/unfold" rel="noopener noreferrer" target="_blank">https://fabianaerts.com/project/unfold</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>商店图生成、按设备导出与按语言发布，哪个环节最先花完试用额度。</li>
+<li>草图评审时一眼能辨的结构差异，进仓库后还能否对应到组件和交互状态。</li>
+<li>多段 WebGL 共用 Canvas 时的首屏耗时、窄屏裁切以及静态读法。</li>
+</ul>
+<h2>● 已覆盖 / 避免重复</h2>
+<ul>
+<li>本期记录 Launch Shots、tastelab、Mittel Grotesk、可访问名称、Surya Aditya、The Spark。主片为 Clipo 2.0 官网演示。</li>
+<li>Stash 已记 Leave The Island、Every Light in Between 和 UNFOLD。年选里的 In Pursuit of Magic 已在 12 月 21 日收录，这次略过。</li>
+</ul>

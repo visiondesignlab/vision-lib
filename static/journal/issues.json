@@ -1,5 +1,11 @@
 [
   {
+    "volume": 61,
+    "date": "2026-12-25",
+    "headline": "Launch Shots 2.0",
+    "intro": "Launch Shots 把一组真实 App 截图排成三套商店图，免费账户能先生成三次。tastelab 让团队先在浏览器选草图，再把选择交给代码代理。做 Mittel Grotesk 的团队也先定了四个手绘字母和一套度量规则，才让 Claude 补字。三件事都说明，批量生产越快，第一版越该花时间定准，尤其是标题、密度和字形这类一改就牵动整组的东西。"
+  },
+  {
     "volume": 60,
     "date": "2026-12-24",
     "headline": "Tonen",

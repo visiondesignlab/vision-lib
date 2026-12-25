@@ -92430,6 +92430,734 @@
    "sha256": "e002091bc5c2b24fd115d9725407f8c25ccd46460f9f2e32204ebbccdb4d90ad",
    "bytes": 273368,
    "sourceSha256": "cc3f574a8b13227a94b1b7f5cc7cf9e35da18fdac93402a9390e8b1d6141f4df"
+  },
+  "/static/journal/61/01.jpg": {
+   "key": "vision-lib/assets/9c/9c2acf4e52ee3eea569bfd8793b12efd6f733421c4c0e6af6995381dffa9598e/01.jpg",
+   "sha256": "9c2acf4e52ee3eea569bfd8793b12efd6f733421c4c0e6af6995381dffa9598e",
+   "bytes": 157331,
+   "sourceSha256": "9c2acf4e52ee3eea569bfd8793b12efd6f733421c4c0e6af6995381dffa9598e"
+  },
+  "/static/journal/61/02.lossless.webp": {
+   "key": "vision-lib/assets/6a/6a6d53658df0f791396592234e163ba258a901b9423300cbb8b3bc2484030e8d/02.lossless.webp",
+   "sha256": "6a6d53658df0f791396592234e163ba258a901b9423300cbb8b3bc2484030e8d",
+   "bytes": 52140
+  },
+  "/static/journal/61/02.png": {
+   "key": "vision-lib/assets/6a/6a6d53658df0f791396592234e163ba258a901b9423300cbb8b3bc2484030e8d/02.lossless.webp",
+   "sha256": "6a6d53658df0f791396592234e163ba258a901b9423300cbb8b3bc2484030e8d",
+   "bytes": 52140,
+   "sourceSha256": "363de6589b46de204be43309eed900e0ec92097daf40a542a4d4aa02c25767a9"
+  },
+  "/static/journal/61/03.lossless.webp": {
+   "key": "vision-lib/assets/bf/bf6d4df6a98359c0852ef23a2301c152221b678ae6ab6f4df9a8ccd52ddd7adc/03.lossless.webp",
+   "sha256": "bf6d4df6a98359c0852ef23a2301c152221b678ae6ab6f4df9a8ccd52ddd7adc",
+   "bytes": 27582
+  },
+  "/static/journal/61/03.png": {
+   "key": "vision-lib/assets/bf/bf6d4df6a98359c0852ef23a2301c152221b678ae6ab6f4df9a8ccd52ddd7adc/03.lossless.webp",
+   "sha256": "bf6d4df6a98359c0852ef23a2301c152221b678ae6ab6f4df9a8ccd52ddd7adc",
+   "bytes": 27582,
+   "sourceSha256": "a9df0d92c4461b5f055d78e8e10db6358a2eaed1a4cf48e2bf0d7a1f075319a8"
+  },
+  "/static/journal/61/04.lossless.webp": {
+   "key": "vision-lib/assets/91/91b6325aae5926236184373a2abd5cbc05de28bd541945cc4b0302fcf0f97d8b/04.lossless.webp",
+   "sha256": "91b6325aae5926236184373a2abd5cbc05de28bd541945cc4b0302fcf0f97d8b",
+   "bytes": 178326
+  },
+  "/static/journal/61/04.png": {
+   "key": "vision-lib/assets/91/91b6325aae5926236184373a2abd5cbc05de28bd541945cc4b0302fcf0f97d8b/04.lossless.webp",
+   "sha256": "91b6325aae5926236184373a2abd5cbc05de28bd541945cc4b0302fcf0f97d8b",
+   "bytes": 178326,
+   "sourceSha256": "e6ab85067fd93cf17a6c952b2ff271631ee4228c0593f503c708f630ffa197ce"
+  },
+  "/static/journal/61/05.jpg": {
+   "key": "vision-lib/assets/a8/a8ea084418d174bf5905c919e7a794da0bba8af4276ba4be24283fcb390b61d7/05.jpg",
+   "sha256": "a8ea084418d174bf5905c919e7a794da0bba8af4276ba4be24283fcb390b61d7",
+   "bytes": 1469380,
+   "sourceSha256": "a8ea084418d174bf5905c919e7a794da0bba8af4276ba4be24283fcb390b61d7"
+  },
+  "/static/journal/61/06.jpg": {
+   "key": "vision-lib/assets/94/94f4dc99fd7b2448c4307e467784b14991176bcf4fee1d372e4f256ed730fe02/06.jpg",
+   "sha256": "94f4dc99fd7b2448c4307e467784b14991176bcf4fee1d372e4f256ed730fe02",
+   "bytes": 155181,
+   "sourceSha256": "94f4dc99fd7b2448c4307e467784b14991176bcf4fee1d372e4f256ed730fe02"
+  },
+  "/static/journal/61/cover.webp": {
+   "key": "vision-lib/assets/41/41819ae83c14bc38a60c6a2c829e9998534e1d2ee24d4cf0241efed7b9fe902a/cover.webp",
+   "sha256": "41819ae83c14bc38a60c6a2c829e9998534e1d2ee24d4cf0241efed7b9fe902a",
+   "bytes": 46530,
+   "sourceSha256": "41819ae83c14bc38a60c6a2c829e9998534e1d2ee24d4cf0241efed7b9fe902a"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/contact_sheets/02_nike_winter_solutions_selected_keyframes.webp": {
+   "key": "vision-lib/assets/c2/c200f036caccc7e76c2035d0295c67a3200526f0d139f31050a0455790960632/02_nike_winter_solutions_selected_keyframes.webp",
+   "sha256": "c200f036caccc7e76c2035d0295c67a3200526f0d139f31050a0455790960632",
+   "bytes": 646576
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/contact_sheets/02_nike_winter_solutions_selected_keyframes.jpg": {
+   "key": "vision-lib/assets/c2/c200f036caccc7e76c2035d0295c67a3200526f0d139f31050a0455790960632/02_nike_winter_solutions_selected_keyframes.webp",
+   "sha256": "c200f036caccc7e76c2035d0295c67a3200526f0d139f31050a0455790960632",
+   "bytes": 646576,
+   "sourceSha256": "e62bde39dd6cd1b857dd4da279106b11ad033966404d8237382aeb898065c876"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_001_00-00-00.550.webp": {
+   "key": "vision-lib/assets/17/17805b214aefbf1e8c129b1f69fbed02d1a8042e3a998fb548a7460e22bb46b5/shot_001_00-00-00.550.webp",
+   "sha256": "17805b214aefbf1e8c129b1f69fbed02d1a8042e3a998fb548a7460e22bb46b5",
+   "bytes": 205102
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_001_00-00-00.550.jpg": {
+   "key": "vision-lib/assets/17/17805b214aefbf1e8c129b1f69fbed02d1a8042e3a998fb548a7460e22bb46b5/shot_001_00-00-00.550.webp",
+   "sha256": "17805b214aefbf1e8c129b1f69fbed02d1a8042e3a998fb548a7460e22bb46b5",
+   "bytes": 205102,
+   "sourceSha256": "3822d9fdfeea17dbe465b820c11a1f0045a0b028984b265b1e93c1d8bf11cf12"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_002_00-00-02.430.webp": {
+   "key": "vision-lib/assets/39/39a1dff21c80c8756041e5fc1534c09434d7b2197486ae299905864997c4ecf3/shot_002_00-00-02.430.webp",
+   "sha256": "39a1dff21c80c8756041e5fc1534c09434d7b2197486ae299905864997c4ecf3",
+   "bytes": 164802
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_002_00-00-02.430.jpg": {
+   "key": "vision-lib/assets/39/39a1dff21c80c8756041e5fc1534c09434d7b2197486ae299905864997c4ecf3/shot_002_00-00-02.430.webp",
+   "sha256": "39a1dff21c80c8756041e5fc1534c09434d7b2197486ae299905864997c4ecf3",
+   "bytes": 164802,
+   "sourceSha256": "f69e708295cb4061fd4aac0c2ce5586fc45ac7b9c8c3245e908f25af309f07a1"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_003_00-00-04.390.webp": {
+   "key": "vision-lib/assets/2e/2ee86e96ef7defdabd8b725bd128e8a341b1260a348bff8d9f07dd674ff20003/shot_003_00-00-04.390.webp",
+   "sha256": "2ee86e96ef7defdabd8b725bd128e8a341b1260a348bff8d9f07dd674ff20003",
+   "bytes": 169362
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_003_00-00-04.390.jpg": {
+   "key": "vision-lib/assets/2e/2ee86e96ef7defdabd8b725bd128e8a341b1260a348bff8d9f07dd674ff20003/shot_003_00-00-04.390.webp",
+   "sha256": "2ee86e96ef7defdabd8b725bd128e8a341b1260a348bff8d9f07dd674ff20003",
+   "bytes": 169362,
+   "sourceSha256": "36e9bc1516c9fe5a3de6420fff930e486f7353ec0f2aedc02398117d9163bce2"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_004_00-00-05.744.webp": {
+   "key": "vision-lib/assets/31/3181568756a8c47fba75e716339cd0f943578fd8a4bcab4bad653195ba263a08/shot_004_00-00-05.744.webp",
+   "sha256": "3181568756a8c47fba75e716339cd0f943578fd8a4bcab4bad653195ba263a08",
+   "bytes": 142058
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_004_00-00-05.744.jpg": {
+   "key": "vision-lib/assets/31/3181568756a8c47fba75e716339cd0f943578fd8a4bcab4bad653195ba263a08/shot_004_00-00-05.744.webp",
+   "sha256": "3181568756a8c47fba75e716339cd0f943578fd8a4bcab4bad653195ba263a08",
+   "bytes": 142058,
+   "sourceSha256": "97241fa609859c98e144e52ddb81d9c578c696380a09f70e71e23a835c0436b9"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_005_00-00-06.514.webp": {
+   "key": "vision-lib/assets/29/297167aa3456e7b38acbd441fe020cc1fb901bb2c5a7f092dd173698b50b83c3/shot_005_00-00-06.514.webp",
+   "sha256": "297167aa3456e7b38acbd441fe020cc1fb901bb2c5a7f092dd173698b50b83c3",
+   "bytes": 90990
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_005_00-00-06.514.jpg": {
+   "key": "vision-lib/assets/29/297167aa3456e7b38acbd441fe020cc1fb901bb2c5a7f092dd173698b50b83c3/shot_005_00-00-06.514.webp",
+   "sha256": "297167aa3456e7b38acbd441fe020cc1fb901bb2c5a7f092dd173698b50b83c3",
+   "bytes": 90990,
+   "sourceSha256": "4b4e4fce32e9e7ad05a39e53ef126f1b292222f2288a3b5fdda551ee51cd586f"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_006_00-00-07.510.webp": {
+   "key": "vision-lib/assets/42/4244da92209a7419972b5d1bc4e1827a09bc34b5d5ec9495bd77253d81cec5bf/shot_006_00-00-07.510.webp",
+   "sha256": "4244da92209a7419972b5d1bc4e1827a09bc34b5d5ec9495bd77253d81cec5bf",
+   "bytes": 89580
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_006_00-00-07.510.jpg": {
+   "key": "vision-lib/assets/42/4244da92209a7419972b5d1bc4e1827a09bc34b5d5ec9495bd77253d81cec5bf/shot_006_00-00-07.510.webp",
+   "sha256": "4244da92209a7419972b5d1bc4e1827a09bc34b5d5ec9495bd77253d81cec5bf",
+   "bytes": 89580,
+   "sourceSha256": "4abe63a365adb12220a3f058e08c0aa32d0c45f229e938fc89fe8297a410a968"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_007_00-00-13.110.webp": {
+   "key": "vision-lib/assets/7b/7bae19d86d014c93b27af3ce6dafab8a0e96d148e1460ac2c6f3df276bf4ff49/shot_007_00-00-13.110.webp",
+   "sha256": "7bae19d86d014c93b27af3ce6dafab8a0e96d148e1460ac2c6f3df276bf4ff49",
+   "bytes": 88920
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_007_00-00-13.110.jpg": {
+   "key": "vision-lib/assets/7b/7bae19d86d014c93b27af3ce6dafab8a0e96d148e1460ac2c6f3df276bf4ff49/shot_007_00-00-13.110.webp",
+   "sha256": "7bae19d86d014c93b27af3ce6dafab8a0e96d148e1460ac2c6f3df276bf4ff49",
+   "bytes": 88920,
+   "sourceSha256": "52afe9aa036f6b00617b94fb8cdb15c26c8675394cabbae9cb613749a124ed8b"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_008_00-00-15.910.webp": {
+   "key": "vision-lib/assets/84/8491dcb088b9b880a45b3a8767754e61ba3b5c93a088a21429f266862218642e/shot_008_00-00-15.910.webp",
+   "sha256": "8491dcb088b9b880a45b3a8767754e61ba3b5c93a088a21429f266862218642e",
+   "bytes": 122568
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_008_00-00-15.910.jpg": {
+   "key": "vision-lib/assets/84/8491dcb088b9b880a45b3a8767754e61ba3b5c93a088a21429f266862218642e/shot_008_00-00-15.910.webp",
+   "sha256": "8491dcb088b9b880a45b3a8767754e61ba3b5c93a088a21429f266862218642e",
+   "bytes": 122568,
+   "sourceSha256": "edc3afac890b4545f35a26aa2c9abd90807702ce72539e98fd89c15e13dd5061"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_009_00-00-17.399.webp": {
+   "key": "vision-lib/assets/77/7738ada269241be14d19eaf49fa2cfce902dd7a9eb2644b754ebab973887b091/shot_009_00-00-17.399.webp",
+   "sha256": "7738ada269241be14d19eaf49fa2cfce902dd7a9eb2644b754ebab973887b091",
+   "bytes": 263722
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_009_00-00-17.399.jpg": {
+   "key": "vision-lib/assets/77/7738ada269241be14d19eaf49fa2cfce902dd7a9eb2644b754ebab973887b091/shot_009_00-00-17.399.webp",
+   "sha256": "7738ada269241be14d19eaf49fa2cfce902dd7a9eb2644b754ebab973887b091",
+   "bytes": 263722,
+   "sourceSha256": "9b8584684d024b1521ca6b7a2d476729c5285200b8aac2bd41b2dda2217859e7"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_010_00-00-18.239.webp": {
+   "key": "vision-lib/assets/bc/bc0c874c4b9957cc2cf8c32fca7c80c19c96e18689d1557a1ba3279805757687/shot_010_00-00-18.239.webp",
+   "sha256": "bc0c874c4b9957cc2cf8c32fca7c80c19c96e18689d1557a1ba3279805757687",
+   "bytes": 180534
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_010_00-00-18.239.jpg": {
+   "key": "vision-lib/assets/bc/bc0c874c4b9957cc2cf8c32fca7c80c19c96e18689d1557a1ba3279805757687/shot_010_00-00-18.239.webp",
+   "sha256": "bc0c874c4b9957cc2cf8c32fca7c80c19c96e18689d1557a1ba3279805757687",
+   "bytes": 180534,
+   "sourceSha256": "36c57777a0351edb6b2092c4fbf47061df42d59c9a7f5a1603f9634061dc9d40"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_011_00-00-19.310.webp": {
+   "key": "vision-lib/assets/97/97beaff79da07eb8e033dfddcc2089a64cdd3ec0cb88b3bfa5b6616bf44b4cac/shot_011_00-00-19.310.webp",
+   "sha256": "97beaff79da07eb8e033dfddcc2089a64cdd3ec0cb88b3bfa5b6616bf44b4cac",
+   "bytes": 58986
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_011_00-00-19.310.jpg": {
+   "key": "vision-lib/assets/97/97beaff79da07eb8e033dfddcc2089a64cdd3ec0cb88b3bfa5b6616bf44b4cac/shot_011_00-00-19.310.webp",
+   "sha256": "97beaff79da07eb8e033dfddcc2089a64cdd3ec0cb88b3bfa5b6616bf44b4cac",
+   "bytes": 58986,
+   "sourceSha256": "86d9697df3d2a2fbd6a257526b9ba856b872afabc66c53be03d6c4cf999e5f13"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_012_00-00-20.910.webp": {
+   "key": "vision-lib/assets/c2/c2811148d1f1ab1d4e0c81cc5d11097d350d7259dcbe4ff4f5f3798e942acbd8/shot_012_00-00-20.910.webp",
+   "sha256": "c2811148d1f1ab1d4e0c81cc5d11097d350d7259dcbe4ff4f5f3798e942acbd8",
+   "bytes": 205808
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_012_00-00-20.910.jpg": {
+   "key": "vision-lib/assets/c2/c2811148d1f1ab1d4e0c81cc5d11097d350d7259dcbe4ff4f5f3798e942acbd8/shot_012_00-00-20.910.webp",
+   "sha256": "c2811148d1f1ab1d4e0c81cc5d11097d350d7259dcbe4ff4f5f3798e942acbd8",
+   "bytes": 205808,
+   "sourceSha256": "f4beb3492c1f1847b21001de66ee305d78589e6a68b5e5658db35fda5965a83e"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_013_00-00-22.950.webp": {
+   "key": "vision-lib/assets/a6/a6cfc13f5170765c9ed0af875c04b9ebb9c1ab962aa7714bcf1d9edc61f28858/shot_013_00-00-22.950.webp",
+   "sha256": "a6cfc13f5170765c9ed0af875c04b9ebb9c1ab962aa7714bcf1d9edc61f28858",
+   "bytes": 230886
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_013_00-00-22.950.jpg": {
+   "key": "vision-lib/assets/a6/a6cfc13f5170765c9ed0af875c04b9ebb9c1ab962aa7714bcf1d9edc61f28858/shot_013_00-00-22.950.webp",
+   "sha256": "a6cfc13f5170765c9ed0af875c04b9ebb9c1ab962aa7714bcf1d9edc61f28858",
+   "bytes": 230886,
+   "sourceSha256": "77374ace09fccfbc5f78a4af2646a4dfb87c98492c8adf7ef73352c5ab462ccd"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_014_00-00-24.603.webp": {
+   "key": "vision-lib/assets/34/3470bc8931dfe15627580eb82b10df88fd6ae1b4a45657e21688b5f2bfe7f52a/shot_014_00-00-24.603.webp",
+   "sha256": "3470bc8931dfe15627580eb82b10df88fd6ae1b4a45657e21688b5f2bfe7f52a",
+   "bytes": 73596
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_014_00-00-24.603.jpg": {
+   "key": "vision-lib/assets/34/3470bc8931dfe15627580eb82b10df88fd6ae1b4a45657e21688b5f2bfe7f52a/shot_014_00-00-24.603.webp",
+   "sha256": "3470bc8931dfe15627580eb82b10df88fd6ae1b4a45657e21688b5f2bfe7f52a",
+   "bytes": 73596,
+   "sourceSha256": "a089cd47142fc5d36a2878bdacd268ae543126ac6dcaf6d57feb96d1009ea4b2"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_015_00-00-25.334.webp": {
+   "key": "vision-lib/assets/f5/f50ad7216c03b13315d4e1bf16499419536e7d7850a55e0e825d2d6df0a7fc63/shot_015_00-00-25.334.webp",
+   "sha256": "f50ad7216c03b13315d4e1bf16499419536e7d7850a55e0e825d2d6df0a7fc63",
+   "bytes": 94212
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_015_00-00-25.334.jpg": {
+   "key": "vision-lib/assets/f5/f50ad7216c03b13315d4e1bf16499419536e7d7850a55e0e825d2d6df0a7fc63/shot_015_00-00-25.334.webp",
+   "sha256": "f50ad7216c03b13315d4e1bf16499419536e7d7850a55e0e825d2d6df0a7fc63",
+   "bytes": 94212,
+   "sourceSha256": "7006d1578245b25faf8bc0f426e69ca7fcdf085bd6d2f3ca50b602e69b402e8c"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_016_00-00-26.093.webp": {
+   "key": "vision-lib/assets/fc/fcd2aba8b1e25aa77a0dd74a51f9b706cc7e1f1f42e59205b259c809267a01b7/shot_016_00-00-26.093.webp",
+   "sha256": "fcd2aba8b1e25aa77a0dd74a51f9b706cc7e1f1f42e59205b259c809267a01b7",
+   "bytes": 100778
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_016_00-00-26.093.jpg": {
+   "key": "vision-lib/assets/fc/fcd2aba8b1e25aa77a0dd74a51f9b706cc7e1f1f42e59205b259c809267a01b7/shot_016_00-00-26.093.webp",
+   "sha256": "fcd2aba8b1e25aa77a0dd74a51f9b706cc7e1f1f42e59205b259c809267a01b7",
+   "bytes": 100778,
+   "sourceSha256": "d1b40f0829db5b0ec9d82a3747185288b7ec2b198d1682dbe057a9809c3c7759"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_017_00-00-26.592.webp": {
+   "key": "vision-lib/assets/ac/ac41e070ab951681da0662583bbdf6b3e35ce9644335f42bb2d609e54b5c5a3a/shot_017_00-00-26.592.webp",
+   "sha256": "ac41e070ab951681da0662583bbdf6b3e35ce9644335f42bb2d609e54b5c5a3a",
+   "bytes": 69224
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_017_00-00-26.592.jpg": {
+   "key": "vision-lib/assets/ac/ac41e070ab951681da0662583bbdf6b3e35ce9644335f42bb2d609e54b5c5a3a/shot_017_00-00-26.592.webp",
+   "sha256": "ac41e070ab951681da0662583bbdf6b3e35ce9644335f42bb2d609e54b5c5a3a",
+   "bytes": 69224,
+   "sourceSha256": "731d0f65c395d01453cae7888b23220c54dbf20ea2c8d48516de4d3414d93538"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_018_00-00-27.007.webp": {
+   "key": "vision-lib/assets/fd/fd7224eb62168a8d845fe54bb3850af77703c1333140395753c050667942b498/shot_018_00-00-27.007.webp",
+   "sha256": "fd7224eb62168a8d845fe54bb3850af77703c1333140395753c050667942b498",
+   "bytes": 53952
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_018_00-00-27.007.jpg": {
+   "key": "vision-lib/assets/fd/fd7224eb62168a8d845fe54bb3850af77703c1333140395753c050667942b498/shot_018_00-00-27.007.webp",
+   "sha256": "fd7224eb62168a8d845fe54bb3850af77703c1333140395753c050667942b498",
+   "bytes": 53952,
+   "sourceSha256": "6d92340f5493d6df30d7cc8124dd2b4a2f6cf11bf6d5e635b60edac52d46f6c7"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_019_00-00-27.569.webp": {
+   "key": "vision-lib/assets/6a/6a6adea7214e70b497403f58dff8f96b48c12d2c9dab2891f2b65781752b8a6c/shot_019_00-00-27.569.webp",
+   "sha256": "6a6adea7214e70b497403f58dff8f96b48c12d2c9dab2891f2b65781752b8a6c",
+   "bytes": 161654
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_019_00-00-27.569.jpg": {
+   "key": "vision-lib/assets/6a/6a6adea7214e70b497403f58dff8f96b48c12d2c9dab2891f2b65781752b8a6c/shot_019_00-00-27.569.webp",
+   "sha256": "6a6adea7214e70b497403f58dff8f96b48c12d2c9dab2891f2b65781752b8a6c",
+   "bytes": 161654,
+   "sourceSha256": "35585ebf31ef5f856277287c2f446bb66c12ee303ec03563a5f5e90189705834"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_020_00-00-28.253.webp": {
+   "key": "vision-lib/assets/4a/4a92a03c5e6ba19badb899fd1e8f6ba45b345818279ea1dbe779039f208d57cb/shot_020_00-00-28.253.webp",
+   "sha256": "4a92a03c5e6ba19badb899fd1e8f6ba45b345818279ea1dbe779039f208d57cb",
+   "bytes": 152608
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_020_00-00-28.253.jpg": {
+   "key": "vision-lib/assets/4a/4a92a03c5e6ba19badb899fd1e8f6ba45b345818279ea1dbe779039f208d57cb/shot_020_00-00-28.253.webp",
+   "sha256": "4a92a03c5e6ba19badb899fd1e8f6ba45b345818279ea1dbe779039f208d57cb",
+   "bytes": 152608,
+   "sourceSha256": "14305fcdc7f6257f1b45b21f8f6a7e261da0c772fc13922999e491d4d50abf93"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_021_00-00-29.056.webp": {
+   "key": "vision-lib/assets/88/8856ba4e99bd841968480e5fe73e195ef349a37749a56f7b2a8860f01e2ff8c6/shot_021_00-00-29.056.webp",
+   "sha256": "8856ba4e99bd841968480e5fe73e195ef349a37749a56f7b2a8860f01e2ff8c6",
+   "bytes": 147024
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_021_00-00-29.056.jpg": {
+   "key": "vision-lib/assets/88/8856ba4e99bd841968480e5fe73e195ef349a37749a56f7b2a8860f01e2ff8c6/shot_021_00-00-29.056.webp",
+   "sha256": "8856ba4e99bd841968480e5fe73e195ef349a37749a56f7b2a8860f01e2ff8c6",
+   "bytes": 147024,
+   "sourceSha256": "5f5a846a92c78a2774978f5c94f2f17d67df55f82a13d24768e3197d67de2d23"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_022_00-00-30.286.webp": {
+   "key": "vision-lib/assets/99/99c2c135e6edb8f33bd373714e6b0a5097a541d90269d947dd63de3ded702055/shot_022_00-00-30.286.webp",
+   "sha256": "99c2c135e6edb8f33bd373714e6b0a5097a541d90269d947dd63de3ded702055",
+   "bytes": 160336
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_022_00-00-30.286.jpg": {
+   "key": "vision-lib/assets/99/99c2c135e6edb8f33bd373714e6b0a5097a541d90269d947dd63de3ded702055/shot_022_00-00-30.286.webp",
+   "sha256": "99c2c135e6edb8f33bd373714e6b0a5097a541d90269d947dd63de3ded702055",
+   "bytes": 160336,
+   "sourceSha256": "9583a01bfed708078b5ae2424e0453d3b734c3153e4389eae5f6b54b1cd13e5b"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_023_00-00-31.384.webp": {
+   "key": "vision-lib/assets/4a/4a8c94ef5fd62cec291e1f456866d9f1c7b5a27d2f5e8d25fbcd09f1ac1fd4ee/shot_023_00-00-31.384.webp",
+   "sha256": "4a8c94ef5fd62cec291e1f456866d9f1c7b5a27d2f5e8d25fbcd09f1ac1fd4ee",
+   "bytes": 146690
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_023_00-00-31.384.jpg": {
+   "key": "vision-lib/assets/4a/4a8c94ef5fd62cec291e1f456866d9f1c7b5a27d2f5e8d25fbcd09f1ac1fd4ee/shot_023_00-00-31.384.webp",
+   "sha256": "4a8c94ef5fd62cec291e1f456866d9f1c7b5a27d2f5e8d25fbcd09f1ac1fd4ee",
+   "bytes": 146690,
+   "sourceSha256": "06b08b7b4ebe820332f45c0d599370d026a9a0ce16671ebc7baa9520eff0f8a3"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_024_00-00-32.062.webp": {
+   "key": "vision-lib/assets/4c/4c63433c80bd230880e31cff1d59416895b2769172db28de313314d0d23c01c9/shot_024_00-00-32.062.webp",
+   "sha256": "4c63433c80bd230880e31cff1d59416895b2769172db28de313314d0d23c01c9",
+   "bytes": 62572
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_024_00-00-32.062.jpg": {
+   "key": "vision-lib/assets/4c/4c63433c80bd230880e31cff1d59416895b2769172db28de313314d0d23c01c9/shot_024_00-00-32.062.webp",
+   "sha256": "4c63433c80bd230880e31cff1d59416895b2769172db28de313314d0d23c01c9",
+   "bytes": 62572,
+   "sourceSha256": "6aeaef7d597890a16886613ab8762d363fdb01ac2eac53c88d774e6d2f26fb2d"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_025_00-00-32.542.webp": {
+   "key": "vision-lib/assets/6f/6f1973b5cc330d9db5d27472238071855de4463627a202beba5f46c4106819fe/shot_025_00-00-32.542.webp",
+   "sha256": "6f1973b5cc330d9db5d27472238071855de4463627a202beba5f46c4106819fe",
+   "bytes": 117116
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_025_00-00-32.542.jpg": {
+   "key": "vision-lib/assets/6f/6f1973b5cc330d9db5d27472238071855de4463627a202beba5f46c4106819fe/shot_025_00-00-32.542.webp",
+   "sha256": "6f1973b5cc330d9db5d27472238071855de4463627a202beba5f46c4106819fe",
+   "bytes": 117116,
+   "sourceSha256": "6f3aa94252e116a1b156c2b82a6152506a6d0835d876ed7fe7005bf4b22b90b8"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_026_00-00-33.038.webp": {
+   "key": "vision-lib/assets/92/92bd2914f865f64819aec3364f7bcd62db9a2a2b358af0c8d3f78332d3ce2623/shot_026_00-00-33.038.webp",
+   "sha256": "92bd2914f865f64819aec3364f7bcd62db9a2a2b358af0c8d3f78332d3ce2623",
+   "bytes": 92932
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_026_00-00-33.038.jpg": {
+   "key": "vision-lib/assets/92/92bd2914f865f64819aec3364f7bcd62db9a2a2b358af0c8d3f78332d3ce2623/shot_026_00-00-33.038.webp",
+   "sha256": "92bd2914f865f64819aec3364f7bcd62db9a2a2b358af0c8d3f78332d3ce2623",
+   "bytes": 92932,
+   "sourceSha256": "ef845f3d6a0dbf83416eb54797c884be3de0661218634655a97456c1dcdd2405"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_027_00-00-33.910.webp": {
+   "key": "vision-lib/assets/ab/ab80d8130a01d76528d48ca58ed1a6c02bdb96c688bf0bcfd63ef041c1d10311/shot_027_00-00-33.910.webp",
+   "sha256": "ab80d8130a01d76528d48ca58ed1a6c02bdb96c688bf0bcfd63ef041c1d10311",
+   "bytes": 121038
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_027_00-00-33.910.jpg": {
+   "key": "vision-lib/assets/ab/ab80d8130a01d76528d48ca58ed1a6c02bdb96c688bf0bcfd63ef041c1d10311/shot_027_00-00-33.910.webp",
+   "sha256": "ab80d8130a01d76528d48ca58ed1a6c02bdb96c688bf0bcfd63ef041c1d10311",
+   "bytes": 121038,
+   "sourceSha256": "af5f8588029e9f8d54f7b3a48d85a6a3fc5496a4637113ad40b62609c58afbea"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_028_00-00-35.510.webp": {
+   "key": "vision-lib/assets/cc/ccb14029c8e1dabca6fc269891c4dcce9ed65cfe2bacf069add4b303144b4e2e/shot_028_00-00-35.510.webp",
+   "sha256": "ccb14029c8e1dabca6fc269891c4dcce9ed65cfe2bacf069add4b303144b4e2e",
+   "bytes": 147392
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_028_00-00-35.510.jpg": {
+   "key": "vision-lib/assets/cc/ccb14029c8e1dabca6fc269891c4dcce9ed65cfe2bacf069add4b303144b4e2e/shot_028_00-00-35.510.webp",
+   "sha256": "ccb14029c8e1dabca6fc269891c4dcce9ed65cfe2bacf069add4b303144b4e2e",
+   "bytes": 147392,
+   "sourceSha256": "03e827c8bc5df423d18ea3daec86fa2dd3c293b391fac93891540cb3fe1207f3"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_029_00-00-37.310.webp": {
+   "key": "vision-lib/assets/c2/c2594a78f507f5c89c4e6eb267ab977e57833a0a035a6e0b81a58d46d600f539/shot_029_00-00-37.310.webp",
+   "sha256": "c2594a78f507f5c89c4e6eb267ab977e57833a0a035a6e0b81a58d46d600f539",
+   "bytes": 135296
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_029_00-00-37.310.jpg": {
+   "key": "vision-lib/assets/c2/c2594a78f507f5c89c4e6eb267ab977e57833a0a035a6e0b81a58d46d600f539/shot_029_00-00-37.310.webp",
+   "sha256": "c2594a78f507f5c89c4e6eb267ab977e57833a0a035a6e0b81a58d46d600f539",
+   "bytes": 135296,
+   "sourceSha256": "2d7410d6674c175bfb839a25fe912a5a99f9008071d395fe31e3398388b2143e"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_030_00-00-39.470.webp": {
+   "key": "vision-lib/assets/86/8680076b35d1ee3d143dcd3fd5abd3e878f2a5631669be8ef044a9c94c1ea1f0/shot_030_00-00-39.470.webp",
+   "sha256": "8680076b35d1ee3d143dcd3fd5abd3e878f2a5631669be8ef044a9c94c1ea1f0",
+   "bytes": 138740
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_030_00-00-39.470.jpg": {
+   "key": "vision-lib/assets/86/8680076b35d1ee3d143dcd3fd5abd3e878f2a5631669be8ef044a9c94c1ea1f0/shot_030_00-00-39.470.webp",
+   "sha256": "8680076b35d1ee3d143dcd3fd5abd3e878f2a5631669be8ef044a9c94c1ea1f0",
+   "bytes": 138740,
+   "sourceSha256": "2eabd3cf957a5ee806285a3c67aa2f5dddbb2c23fddb7caeed8babc325de3d2e"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_031_00-00-41.430.webp": {
+   "key": "vision-lib/assets/9e/9e6d8b4e7a214475d5ea412d96562a93e18280d771cf082db9bd85b89b894ac0/shot_031_00-00-41.430.webp",
+   "sha256": "9e6d8b4e7a214475d5ea412d96562a93e18280d771cf082db9bd85b89b894ac0",
+   "bytes": 116446
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_031_00-00-41.430.jpg": {
+   "key": "vision-lib/assets/9e/9e6d8b4e7a214475d5ea412d96562a93e18280d771cf082db9bd85b89b894ac0/shot_031_00-00-41.430.webp",
+   "sha256": "9e6d8b4e7a214475d5ea412d96562a93e18280d771cf082db9bd85b89b894ac0",
+   "bytes": 116446,
+   "sourceSha256": "405b042c09ff6cf036b190a31b3bbab5cd4b9f5d4bc1fdb9b251e4424a02e7a6"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_032_00-00-43.147.webp": {
+   "key": "vision-lib/assets/3a/3a373ba9709d3086c1f3b9e2b8280d5538d863e3c98e66a18436800bf6cb6c26/shot_032_00-00-43.147.webp",
+   "sha256": "3a373ba9709d3086c1f3b9e2b8280d5538d863e3c98e66a18436800bf6cb6c26",
+   "bytes": 145454
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_032_00-00-43.147.jpg": {
+   "key": "vision-lib/assets/3a/3a373ba9709d3086c1f3b9e2b8280d5538d863e3c98e66a18436800bf6cb6c26/shot_032_00-00-43.147.webp",
+   "sha256": "3a373ba9709d3086c1f3b9e2b8280d5538d863e3c98e66a18436800bf6cb6c26",
+   "bytes": 145454,
+   "sourceSha256": "ba2ecfecdcaed8b3093384768bb7f75539e69c7a1910c505af2fc7b77471fcd6"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_033_00-00-44.590.webp": {
+   "key": "vision-lib/assets/1f/1ff5c6c9f6cbf64612b4c1392d0b06056c3852df05ee75452736d93a27852fe9/shot_033_00-00-44.590.webp",
+   "sha256": "1ff5c6c9f6cbf64612b4c1392d0b06056c3852df05ee75452736d93a27852fe9",
+   "bytes": 105562
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_033_00-00-44.590.jpg": {
+   "key": "vision-lib/assets/1f/1ff5c6c9f6cbf64612b4c1392d0b06056c3852df05ee75452736d93a27852fe9/shot_033_00-00-44.590.webp",
+   "sha256": "1ff5c6c9f6cbf64612b4c1392d0b06056c3852df05ee75452736d93a27852fe9",
+   "bytes": 105562,
+   "sourceSha256": "ec59a7e442f433ba6319aa5daa65196256bc53b9263a03243b35ca53bd6c8c9a"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_034_00-00-46.430.webp": {
+   "key": "vision-lib/assets/29/29025e80e65b48a71b0691dd1f7b8dfe6043254e34520f320f36959427440550/shot_034_00-00-46.430.webp",
+   "sha256": "29025e80e65b48a71b0691dd1f7b8dfe6043254e34520f320f36959427440550",
+   "bytes": 128822
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_034_00-00-46.430.jpg": {
+   "key": "vision-lib/assets/29/29025e80e65b48a71b0691dd1f7b8dfe6043254e34520f320f36959427440550/shot_034_00-00-46.430.webp",
+   "sha256": "29025e80e65b48a71b0691dd1f7b8dfe6043254e34520f320f36959427440550",
+   "bytes": 128822,
+   "sourceSha256": "4dfa4d65af007701c4b14ba8c833e182c14804e092bf44821ee90d91777064a3"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_035_00-00-48.511.webp": {
+   "key": "vision-lib/assets/c9/c97eed3043bbadc3dcf4b3ead5cb18e48ce73231d3b78dad93ab4557182ff7d6/shot_035_00-00-48.511.webp",
+   "sha256": "c97eed3043bbadc3dcf4b3ead5cb18e48ce73231d3b78dad93ab4557182ff7d6",
+   "bytes": 165278
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_035_00-00-48.511.jpg": {
+   "key": "vision-lib/assets/c9/c97eed3043bbadc3dcf4b3ead5cb18e48ce73231d3b78dad93ab4557182ff7d6/shot_035_00-00-48.511.webp",
+   "sha256": "c97eed3043bbadc3dcf4b3ead5cb18e48ce73231d3b78dad93ab4557182ff7d6",
+   "bytes": 165278,
+   "sourceSha256": "485b6cc5b9fe3e6293ee7657c6d435f711bc882f23a1cac7700a08a92c81fbe2"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_036_00-00-49.690.webp": {
+   "key": "vision-lib/assets/9a/9a8c8181add8e77fc823136459e4c6f166c2a18794f9a0c44582d2714a31ac6f/shot_036_00-00-49.690.webp",
+   "sha256": "9a8c8181add8e77fc823136459e4c6f166c2a18794f9a0c44582d2714a31ac6f",
+   "bytes": 161622
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_036_00-00-49.690.jpg": {
+   "key": "vision-lib/assets/9a/9a8c8181add8e77fc823136459e4c6f166c2a18794f9a0c44582d2714a31ac6f/shot_036_00-00-49.690.webp",
+   "sha256": "9a8c8181add8e77fc823136459e4c6f166c2a18794f9a0c44582d2714a31ac6f",
+   "bytes": 161622,
+   "sourceSha256": "a4ce9544fc9eba7a2510318b896dffcf3e18d5e4369da1ecc414ca6a5e6a5f9c"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_037_00-00-50.910.webp": {
+   "key": "vision-lib/assets/55/55682c3a83c242b2f408fa3fd1f236e0e45367f99f67342323e06a78d41fa83d/shot_037_00-00-50.910.webp",
+   "sha256": "55682c3a83c242b2f408fa3fd1f236e0e45367f99f67342323e06a78d41fa83d",
+   "bytes": 144708
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_037_00-00-50.910.jpg": {
+   "key": "vision-lib/assets/55/55682c3a83c242b2f408fa3fd1f236e0e45367f99f67342323e06a78d41fa83d/shot_037_00-00-50.910.webp",
+   "sha256": "55682c3a83c242b2f408fa3fd1f236e0e45367f99f67342323e06a78d41fa83d",
+   "bytes": 144708,
+   "sourceSha256": "a86636fde4d722cf36f9838f0a7abca1a3326d26ed3fa1a954224353f887e7b6"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_038_00-00-52.437.webp": {
+   "key": "vision-lib/assets/70/70cb962001d6b2adc7ef841c4b7ae1a9352d920cce35f85aebf04a894f048e7a/shot_038_00-00-52.437.webp",
+   "sha256": "70cb962001d6b2adc7ef841c4b7ae1a9352d920cce35f85aebf04a894f048e7a",
+   "bytes": 149370
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_038_00-00-52.437.jpg": {
+   "key": "vision-lib/assets/70/70cb962001d6b2adc7ef841c4b7ae1a9352d920cce35f85aebf04a894f048e7a/shot_038_00-00-52.437.webp",
+   "sha256": "70cb962001d6b2adc7ef841c4b7ae1a9352d920cce35f85aebf04a894f048e7a",
+   "bytes": 149370,
+   "sourceSha256": "196caddf49566ec267132b541621ef5eeea8978bc2f484fc751035bd9c95c5d5"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_039_00-00-53.493.webp": {
+   "key": "vision-lib/assets/19/190ca42570b8dde4b66456f811aa89e640437bc1803c7291001151d6089ef745/shot_039_00-00-53.493.webp",
+   "sha256": "190ca42570b8dde4b66456f811aa89e640437bc1803c7291001151d6089ef745",
+   "bytes": 99226
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_039_00-00-53.493.jpg": {
+   "key": "vision-lib/assets/19/190ca42570b8dde4b66456f811aa89e640437bc1803c7291001151d6089ef745/shot_039_00-00-53.493.webp",
+   "sha256": "190ca42570b8dde4b66456f811aa89e640437bc1803c7291001151d6089ef745",
+   "bytes": 99226,
+   "sourceSha256": "f169cd0160136d088ed6dcc91d7e539f3399b683f616aa297664fe15088e487f"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_040_00-00-54.159.webp": {
+   "key": "vision-lib/assets/24/24679136f88617f4a93380e48d83882e63b186a6b14cc6eccf61b948eef56b14/shot_040_00-00-54.159.webp",
+   "sha256": "24679136f88617f4a93380e48d83882e63b186a6b14cc6eccf61b948eef56b14",
+   "bytes": 81884
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_040_00-00-54.159.jpg": {
+   "key": "vision-lib/assets/24/24679136f88617f4a93380e48d83882e63b186a6b14cc6eccf61b948eef56b14/shot_040_00-00-54.159.webp",
+   "sha256": "24679136f88617f4a93380e48d83882e63b186a6b14cc6eccf61b948eef56b14",
+   "bytes": 81884,
+   "sourceSha256": "e76af5f264db0a9263ceb18bc8e937e3cbc7dfb839e83dcf501a356bafe41159"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_041_00-00-55.230.webp": {
+   "key": "vision-lib/assets/24/24937048265b6c9c8927eaf3629011e379bab0cd841d8679b65ab0eea88e7de3/shot_041_00-00-55.230.webp",
+   "sha256": "24937048265b6c9c8927eaf3629011e379bab0cd841d8679b65ab0eea88e7de3",
+   "bytes": 138716
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_041_00-00-55.230.jpg": {
+   "key": "vision-lib/assets/24/24937048265b6c9c8927eaf3629011e379bab0cd841d8679b65ab0eea88e7de3/shot_041_00-00-55.230.webp",
+   "sha256": "24937048265b6c9c8927eaf3629011e379bab0cd841d8679b65ab0eea88e7de3",
+   "bytes": 138716,
+   "sourceSha256": "7501afaeb3c2a1d9d9936218910654d7bd972fa3f8caa031daae000243f7c1d2"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_042_00-00-56.750.webp": {
+   "key": "vision-lib/assets/15/15885944eed28804872c90ae6dd446f567751149e7aec33aaa63f7d432af6635/shot_042_00-00-56.750.webp",
+   "sha256": "15885944eed28804872c90ae6dd446f567751149e7aec33aaa63f7d432af6635",
+   "bytes": 94144
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_042_00-00-56.750.jpg": {
+   "key": "vision-lib/assets/15/15885944eed28804872c90ae6dd446f567751149e7aec33aaa63f7d432af6635/shot_042_00-00-56.750.webp",
+   "sha256": "15885944eed28804872c90ae6dd446f567751149e7aec33aaa63f7d432af6635",
+   "bytes": 94144,
+   "sourceSha256": "800babef67ac4eca3614ec2836241a82e945de8b8ceba16f7b95746035a5df87"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_043_00-00-58.927.webp": {
+   "key": "vision-lib/assets/b3/b39f5d24d71435503e20569f0ed0bac025cd10ac7ac96ac1f554e2e684b73dde/shot_043_00-00-58.927.webp",
+   "sha256": "b39f5d24d71435503e20569f0ed0bac025cd10ac7ac96ac1f554e2e684b73dde",
+   "bytes": 20174
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_043_00-00-58.927.jpg": {
+   "key": "vision-lib/assets/b3/b39f5d24d71435503e20569f0ed0bac025cd10ac7ac96ac1f554e2e684b73dde/shot_043_00-00-58.927.webp",
+   "sha256": "b39f5d24d71435503e20569f0ed0bac025cd10ac7ac96ac1f554e2e684b73dde",
+   "bytes": 20174,
+   "sourceSha256": "473ab27e8e8619fc9948e94feb9a02bb3a859bb6f4ba2a31791b4ad636eb4dba"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_044_00-00-59.540.webp": {
+   "key": "vision-lib/assets/e5/e55dd2e0a9cef39f61dcc1df9958e1f85fb996ff5ebb5cd4b1646e7108eb913c/shot_044_00-00-59.540.webp",
+   "sha256": "e55dd2e0a9cef39f61dcc1df9958e1f85fb996ff5ebb5cd4b1646e7108eb913c",
+   "bytes": 45118
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/frames/shot_044_00-00-59.540.jpg": {
+   "key": "vision-lib/assets/e5/e55dd2e0a9cef39f61dcc1df9958e1f85fb996ff5ebb5cd4b1646e7108eb913c/shot_044_00-00-59.540.webp",
+   "sha256": "e55dd2e0a9cef39f61dcc1df9958e1f85fb996ff5ebb5cd4b1646e7108eb913c",
+   "bytes": 45118,
+   "sourceSha256": "49a8ff584f2f3cdeb0e75061b3b6f88aebe4e504e6180a985fcc0a19c3642767"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K01_00-01-000.webp": {
+   "key": "vision-lib/assets/af/afaedc2fa59ed40ef044097c22b560a6c2dc8f2b34ed647fa3540712848ccc30/K01_00-01-000.webp",
+   "sha256": "afaedc2fa59ed40ef044097c22b560a6c2dc8f2b34ed647fa3540712848ccc30",
+   "bytes": 227116
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K01_00-01-000.jpg": {
+   "key": "vision-lib/assets/af/afaedc2fa59ed40ef044097c22b560a6c2dc8f2b34ed647fa3540712848ccc30/K01_00-01-000.webp",
+   "sha256": "afaedc2fa59ed40ef044097c22b560a6c2dc8f2b34ed647fa3540712848ccc30",
+   "bytes": 227116,
+   "sourceSha256": "14b0636a1e2d989a46d9436ac913d012146ead99750d0b6ac1070630b2f8e8ec"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K02_00-04-500.webp": {
+   "key": "vision-lib/assets/cf/cf7c246aa04f66fff39d3c600abf8c44661d1d28ad197f246f421f6a8b8e0a3c/K02_00-04-500.webp",
+   "sha256": "cf7c246aa04f66fff39d3c600abf8c44661d1d28ad197f246f421f6a8b8e0a3c",
+   "bytes": 195396
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K02_00-04-500.jpg": {
+   "key": "vision-lib/assets/cf/cf7c246aa04f66fff39d3c600abf8c44661d1d28ad197f246f421f6a8b8e0a3c/K02_00-04-500.webp",
+   "sha256": "cf7c246aa04f66fff39d3c600abf8c44661d1d28ad197f246f421f6a8b8e0a3c",
+   "bytes": 195396,
+   "sourceSha256": "ad333a932f19aa50cb7f93e065d723a6fd26e36aca050158c8f3209afd300aba"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K03_00-07-000.webp": {
+   "key": "vision-lib/assets/4e/4e06c21813e1a679a8cf0a94da87844f6f25ef9a92f8e0932320da41f34a7a9f/K03_00-07-000.webp",
+   "sha256": "4e06c21813e1a679a8cf0a94da87844f6f25ef9a92f8e0932320da41f34a7a9f",
+   "bytes": 108268
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K03_00-07-000.jpg": {
+   "key": "vision-lib/assets/4e/4e06c21813e1a679a8cf0a94da87844f6f25ef9a92f8e0932320da41f34a7a9f/K03_00-07-000.webp",
+   "sha256": "4e06c21813e1a679a8cf0a94da87844f6f25ef9a92f8e0932320da41f34a7a9f",
+   "bytes": 108268,
+   "sourceSha256": "2adb80e130ba98d75a9cc0c770603e09471bd75582c095693bdd8372f349bb82"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K04_00-13-200.webp": {
+   "key": "vision-lib/assets/18/18801e67176522e3f2a8137d5ea5e231edc075f6196f041ceddff16b406caf60/K04_00-13-200.webp",
+   "sha256": "18801e67176522e3f2a8137d5ea5e231edc075f6196f041ceddff16b406caf60",
+   "bytes": 102134
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K04_00-13-200.jpg": {
+   "key": "vision-lib/assets/18/18801e67176522e3f2a8137d5ea5e231edc075f6196f041ceddff16b406caf60/K04_00-13-200.webp",
+   "sha256": "18801e67176522e3f2a8137d5ea5e231edc075f6196f041ceddff16b406caf60",
+   "bytes": 102134,
+   "sourceSha256": "ef92f607a816087f70419830be870189c22540690813f49a3f23b6a226cf657c"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K05_00-16-000.webp": {
+   "key": "vision-lib/assets/2a/2ab51657740a3632ac58440c5f5bbaf276925819dffc7ed790f22af461216b15/K05_00-16-000.webp",
+   "sha256": "2ab51657740a3632ac58440c5f5bbaf276925819dffc7ed790f22af461216b15",
+   "bytes": 140638
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K05_00-16-000.jpg": {
+   "key": "vision-lib/assets/2a/2ab51657740a3632ac58440c5f5bbaf276925819dffc7ed790f22af461216b15/K05_00-16-000.webp",
+   "sha256": "2ab51657740a3632ac58440c5f5bbaf276925819dffc7ed790f22af461216b15",
+   "bytes": 140638,
+   "sourceSha256": "c8bd4d5ef7d64f691c419cf06ae18a600c87e7188e6433c1d26697f679e97283"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K06_00-18-500.webp": {
+   "key": "vision-lib/assets/dd/dda59ba0af16c94bc937620f762b88b53a7c2cf1268725c7318bb832ee4ae07a/K06_00-18-500.webp",
+   "sha256": "dda59ba0af16c94bc937620f762b88b53a7c2cf1268725c7318bb832ee4ae07a",
+   "bytes": 196190
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K06_00-18-500.jpg": {
+   "key": "vision-lib/assets/dd/dda59ba0af16c94bc937620f762b88b53a7c2cf1268725c7318bb832ee4ae07a/K06_00-18-500.webp",
+   "sha256": "dda59ba0af16c94bc937620f762b88b53a7c2cf1268725c7318bb832ee4ae07a",
+   "bytes": 196190,
+   "sourceSha256": "a2f15cae91f81979aed47fffaa86b717fb8f5bd4347a37a78ad396eea322b2d6"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K07_00-21-000.webp": {
+   "key": "vision-lib/assets/72/720eb1cb87e0d7fc1258b3b7cd97b1716f0c02e8f0cbd4708e7cde76da191140/K07_00-21-000.webp",
+   "sha256": "720eb1cb87e0d7fc1258b3b7cd97b1716f0c02e8f0cbd4708e7cde76da191140",
+   "bytes": 233436
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K07_00-21-000.jpg": {
+   "key": "vision-lib/assets/72/720eb1cb87e0d7fc1258b3b7cd97b1716f0c02e8f0cbd4708e7cde76da191140/K07_00-21-000.webp",
+   "sha256": "720eb1cb87e0d7fc1258b3b7cd97b1716f0c02e8f0cbd4708e7cde76da191140",
+   "bytes": 233436,
+   "sourceSha256": "91926f63a3a4c1ed68f4c7b20a10b83d28d16f26c0f34f37f86e66983849bdec"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K08_00-24-600.webp": {
+   "key": "vision-lib/assets/d7/d73854e032482b919877ec3f7573c7fa7f27d200fae86eef1305d472ffa822a7/K08_00-24-600.webp",
+   "sha256": "d73854e032482b919877ec3f7573c7fa7f27d200fae86eef1305d472ffa822a7",
+   "bytes": 84846
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K08_00-24-600.jpg": {
+   "key": "vision-lib/assets/d7/d73854e032482b919877ec3f7573c7fa7f27d200fae86eef1305d472ffa822a7/K08_00-24-600.webp",
+   "sha256": "d73854e032482b919877ec3f7573c7fa7f27d200fae86eef1305d472ffa822a7",
+   "bytes": 84846,
+   "sourceSha256": "e2d784d0f625719d90a574902ad43193c5127b3b391ece501abe5e69345bf9fb"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K09_00-26-100.webp": {
+   "key": "vision-lib/assets/d2/d2c3da4c031583d3df17ba9c0d6c80362da764c76dc95409aa62689b34998797/K09_00-26-100.webp",
+   "sha256": "d2c3da4c031583d3df17ba9c0d6c80362da764c76dc95409aa62689b34998797",
+   "bytes": 112604
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K09_00-26-100.jpg": {
+   "key": "vision-lib/assets/d2/d2c3da4c031583d3df17ba9c0d6c80362da764c76dc95409aa62689b34998797/K09_00-26-100.webp",
+   "sha256": "d2c3da4c031583d3df17ba9c0d6c80362da764c76dc95409aa62689b34998797",
+   "bytes": 112604,
+   "sourceSha256": "f537e9a9c3c81b7224ad64529dc906ec03e62eb5625771109828afe48703f111"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K10_00-27-500.webp": {
+   "key": "vision-lib/assets/16/16d8ea83aa554b4d2f811a68a1850d9d9472e03916e70b79b0a5cdef82477912/K10_00-27-500.webp",
+   "sha256": "16d8ea83aa554b4d2f811a68a1850d9d9472e03916e70b79b0a5cdef82477912",
+   "bytes": 182242
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K10_00-27-500.jpg": {
+   "key": "vision-lib/assets/16/16d8ea83aa554b4d2f811a68a1850d9d9472e03916e70b79b0a5cdef82477912/K10_00-27-500.webp",
+   "sha256": "16d8ea83aa554b4d2f811a68a1850d9d9472e03916e70b79b0a5cdef82477912",
+   "bytes": 182242,
+   "sourceSha256": "3d15341d1960bf788b3fead9c24eafd9142732e6de8c0f20ed1035a37c627e01"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K11_00-30-500.webp": {
+   "key": "vision-lib/assets/fb/fb3085d0b73ac4d8b3889687f16f7e510ea1d4d264404dbaf98461ede06d350a/K11_00-30-500.webp",
+   "sha256": "fb3085d0b73ac4d8b3889687f16f7e510ea1d4d264404dbaf98461ede06d350a",
+   "bytes": 180264
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K11_00-30-500.jpg": {
+   "key": "vision-lib/assets/fb/fb3085d0b73ac4d8b3889687f16f7e510ea1d4d264404dbaf98461ede06d350a/K11_00-30-500.webp",
+   "sha256": "fb3085d0b73ac4d8b3889687f16f7e510ea1d4d264404dbaf98461ede06d350a",
+   "bytes": 180264,
+   "sourceSha256": "0904f986833155531db6cd55d98c8586cef57637c57a22a8de0e867ba7f5ef87"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K12_00-33-000.webp": {
+   "key": "vision-lib/assets/26/26673da61d84e07c36e32c2433fe7a324465005ec4fdcbaba9a6a04322c975ad/K12_00-33-000.webp",
+   "sha256": "26673da61d84e07c36e32c2433fe7a324465005ec4fdcbaba9a6a04322c975ad",
+   "bytes": 112242
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K12_00-33-000.jpg": {
+   "key": "vision-lib/assets/26/26673da61d84e07c36e32c2433fe7a324465005ec4fdcbaba9a6a04322c975ad/K12_00-33-000.webp",
+   "sha256": "26673da61d84e07c36e32c2433fe7a324465005ec4fdcbaba9a6a04322c975ad",
+   "bytes": 112242,
+   "sourceSha256": "a5d01ea48b2bab3c7dd35244a7fd927ebf43a3f5c442ce491971da3d8bf4899d"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K13_00-41-500.webp": {
+   "key": "vision-lib/assets/e7/e77bc03900bc5bd829bcb4de799af5ab04034b69d2e81d18273f53b76c10ba74/K13_00-41-500.webp",
+   "sha256": "e77bc03900bc5bd829bcb4de799af5ab04034b69d2e81d18273f53b76c10ba74",
+   "bytes": 127244
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K13_00-41-500.jpg": {
+   "key": "vision-lib/assets/e7/e77bc03900bc5bd829bcb4de799af5ab04034b69d2e81d18273f53b76c10ba74/K13_00-41-500.webp",
+   "sha256": "e77bc03900bc5bd829bcb4de799af5ab04034b69d2e81d18273f53b76c10ba74",
+   "bytes": 127244,
+   "sourceSha256": "d06aaac5ff81b661dd2a719a433e63ea32026b8f86b53159309dfc0df677667b"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K14_00-52-500.webp": {
+   "key": "vision-lib/assets/88/889c50792334d5fd7ff7554fd44b87ab67334c8e3112cbb8da8bec722dd8c41d/K14_00-52-500.webp",
+   "sha256": "889c50792334d5fd7ff7554fd44b87ab67334c8e3112cbb8da8bec722dd8c41d",
+   "bytes": 166020
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K14_00-52-500.jpg": {
+   "key": "vision-lib/assets/88/889c50792334d5fd7ff7554fd44b87ab67334c8e3112cbb8da8bec722dd8c41d/K14_00-52-500.webp",
+   "sha256": "889c50792334d5fd7ff7554fd44b87ab67334c8e3112cbb8da8bec722dd8c41d",
+   "bytes": 166020,
+   "sourceSha256": "71702627c6cdc99fadebcf273273ae4d2256bbdb5f4d4e7ea74243772b50fce2"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K15_00-55-000.webp": {
+   "key": "vision-lib/assets/a2/a22c554cc0a252872e27f7dd7b12dd5db71efe3e8dbc4a75e36f9993edfcd258/K15_00-55-000.webp",
+   "sha256": "a22c554cc0a252872e27f7dd7b12dd5db71efe3e8dbc4a75e36f9993edfcd258",
+   "bytes": 167982
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K15_00-55-000.jpg": {
+   "key": "vision-lib/assets/a2/a22c554cc0a252872e27f7dd7b12dd5db71efe3e8dbc4a75e36f9993edfcd258/K15_00-55-000.webp",
+   "sha256": "a22c554cc0a252872e27f7dd7b12dd5db71efe3e8dbc4a75e36f9993edfcd258",
+   "bytes": 167982,
+   "sourceSha256": "eb0a05402e69a44b0da8ad5336d5e422971b6e39b06e2661a4d1e4ef0082e476"
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K16_00-59-400.webp": {
+   "key": "vision-lib/assets/44/44d208ae889d6ae0b0b3b1418202332411971d8516020c60eda1b8b4bc6f00c9/K16_00-59-400.webp",
+   "sha256": "44d208ae889d6ae0b0b3b1418202332411971d8516020c60eda1b8b4bc6f00c9",
+   "bytes": 50196
+  },
+  "/static/motion-log/2026-10-05-02_nike_winter_solutions/assets/keyframes/K16_00-59-400.jpg": {
+   "key": "vision-lib/assets/44/44d208ae889d6ae0b0b3b1418202332411971d8516020c60eda1b8b4bc6f00c9/K16_00-59-400.webp",
+   "sha256": "44d208ae889d6ae0b0b3b1418202332411971d8516020c60eda1b8b4bc6f00c9",
+   "bytes": 50196,
+   "sourceSha256": "01888b0a6fadb8ba5d473fcc7d1dd9a72190a77d3dcc5aaff4b4b053d3b686e4"
   }
  }
 }
