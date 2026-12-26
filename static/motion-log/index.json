@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-05-03_wwf_up_in_smoke",
+    "title": "WWF — Up in Smoke",
+    "date": "2026-10-05",
+    "intro": "用真实烟雾在微缩世界里吞没卧室、动物、土地和森林，让化石燃料排放从抽象数据变成无法控制的物理灾难。",
+    "collectedAt": "2026-12-26T05:42:50.899159+00:00",
+    "collectionOrder": 152,
+    "brand": "WWF",
+    "creator": "NOMINT",
+    "duration": "01:42.187",
+    "spec": "3840×2160 / h264 / 24/1 fps",
+    "cover": "assets/keyframes/K04_00-24-500.jpg",
+    "embed": "https://player.vimeo.com/video/901694068?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-brand-films/",
+    "reportSource": "https://docs.google.com/document/d/1-SYVvsBTqJxfmj5pGBWCV3O4XhgH3-mX/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1-SYVvsBTqJxfmj5pGBWCV3O4XhgH3-mX",
+    "sha256": "d4f733e94fd470cc9a1fff2070b86aab1e9a36fb0a86adc91be2aee22e00e52c",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 15,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(15 张,按内容需要选取)"
+      },
+      {
+        "id": "section-22",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-23",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-29",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-30",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-31",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-32",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 20,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-05-02_nike_winter_solutions",
     "title": "Nike — Winter Solutions",
     "date": "2026-10-05",
