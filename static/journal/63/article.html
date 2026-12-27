@@ -1,0 +1,62 @@
+
+<header>
+<h1>Vol.63 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-27 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Appica UI 1.7.1 修了滚动后导航浮层开错位置的问题。PortalGL 把 Three.js 场景跟随到 HTML 元素上，渲染器和循环仍由项目负责。Shopify 则在黑五数据仪表板旁做了一套滑板游戏，两边共用同一场活动的视角。页面可以动得很远，但评审时先盯三件具体的事：菜单贴不贴触发器，数据有没有口径，换一个视图能不能回到原处。</p>
+<h2>● Products</h2>
+<h3>Appica UI 1.7.1</h3>
+<figure><img alt="Appica UI 官方示例的 Products 导航已展开，四个选项与浮层边界可见" decoding="async" height="736" loading="lazy" src="01.png" width="826"/><figcaption>Appica UI 官方示例的 Products 导航已展开，四个选项与浮层边界可见</figcaption></figure>
+<p class="mixed-script">12 月 25 日的 Appica UI 1.7.1 给 <code>NavigationMenuPositioner</code> 加了 <code>positionMethod</code>。固定页头的示例用 <code>fixed</code>，同时修正了滚动后挂到指定容器的浮层从下方滑入的问题。它是自由开源的 React 组件库，导航菜单基于 Base UI。前一天的 1.7.0 还加了可筛选的 Select 和带范围选中的 Listbox。</p>
+<p class="mixed-script">官方示例里已打开 Products，菜单四项和展开状态都能看到。真正容易漏的是把这套菜单放进已有滚动容器之后的行为。评审时把页面滚到一半再打开，顺手用键盘走到最后一项，能同时看出定位和裁切问题。</p>
+<p class="mixed-script">更新日志<a class="source-url" href="https://appica.dev/ui/changelog" rel="noopener noreferrer" target="_blank">https://appica.dev/ui/changelog</a> · Navigation Menu 示例<a class="source-url" href="https://appica.dev/ui/components/navigation-menu" rel="noopener noreferrer" target="_blank">https://appica.dev/ui/components/navigation-menu</a></p>
+<h3>ScrollCapture</h3>
+<figure><img alt="ScrollCapture 的时间线示例给网页录制安排重载、等待和滚动步骤" decoding="async" height="1054" loading="lazy" src="02.jpg" width="1878"/><figcaption>ScrollCapture 的时间线示例给网页录制安排重载、等待和滚动步骤</figcaption></figure>
+<p class="mixed-script">14islands 的 Mac 工具把加载、停留和滚动写成可重播的时间线，MCP 客户端也可以帮忙起草。免费版开放全部功能，导出带小水印。单机 US$79，五台 Mac 的 Studio pack US$299，均为一次性购买，含一年更新，已购版本可以继续用。</p>
+<p>做设计交接时，可以拿同一组停点录两轮，让修改前后对得上。页面含流媒体或一直运行的动效时，先拿十秒试录查掉帧，再把结果当验收证据。还没实测，先不下结论。</p>
+<p class="mixed-script">ScrollCapture 官网与价格<a class="source-url" href="https://scrollcapture.app/" rel="noopener noreferrer" target="_blank">https://scrollcapture.app/</a> · Codrops 工具介绍<a class="source-url" href="https://tympanus.net/codrops/discover/scrollcapture/" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/discover/scrollcapture/</a></p>
+<h2>● Resources</h2>
+<h3>PortalGL</h3>
+<figure><img alt="PortalGL 官网示例并排显示线框和红色占位，说明 3D 内容如何跟随 DOM" decoding="async" height="1200" loading="lazy" src="03.jpg" width="1600"/><figcaption>PortalGL 官网示例并排显示线框和红色占位，说明 3D 内容如何跟随 DOM</figcaption></figure>
+<p class="mixed-script">JOYCO 的 PortalGL 跟踪 DOM 元素，把 Canvas 内容在滚动时对齐到对应位置，同时处理尺寸变化、投影和裁切。核心包不依赖 React 或 Three.js，接 Three.js 的集成要求 r184 以上，仓库采用 ISC 许可。12 月 26 日它的演示站进入 Awwwards 提名。</p>
+<p class="mixed-script">它省掉的是算位和对齐，资源加载与降级还是页面自己的账。准备在商品卡上试时，可以拿一张先占位再加载的卡做窄屏测试，观察 Canvas 和实际可点击区域会不会错开。还没实测，先不下结论。</p>
+<p class="mixed-script">PortalGL 官网<a class="source-url" href="https://www.portalgl.com/" rel="noopener noreferrer" target="_blank">https://www.portalgl.com/</a> · 代码与许可<a class="source-url" href="https://github.com/joyco-studio/portalgl" rel="noopener noreferrer" target="_blank">https://github.com/joyco-studio/portalgl</a> · Awwwards 提名<a class="source-url" href="https://www.awwwards.com/sites/portalgl" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/portalgl</a></p>
+<h2>● Articles</h2>
+<h3>Clarifying random() Cache</h3>
+<figure><img alt="CSS-Tricks 示意三张卡片大小各异，每张卡的宽高各自共享一次取值" decoding="async" height="520" loading="lazy" src="04.jpg" width="1082"/><figcaption>CSS-Tricks 示意三张卡片大小各异，每张卡的宽高各自共享一次取值</figcaption></figure>
+<p class="mixed-script">Geoff Graham 把 CSS <code>random()</code> 的缓存讲成掷骰子。同一元素里的宽和高可以共用一次取值，各元素还能各自取值。要做看着有变化的缩略图，先规定哪些属性必须一起变。版本兼容和规范仍在变，正文栏尺寸、可点击区域和焦点位置先给确定值。</p>
+<p class="mixed-script">CSS-Tricks 原文<a class="source-url" href="https://css-tricks.com/css-random-cache/" rel="noopener noreferrer" target="_blank">https://css-tricks.com/css-random-cache/</a> · CSS Values 5 草案<a class="source-url" href="https://drafts.csswg.org/css-values-5/#random" rel="noopener noreferrer" target="_blank">https://drafts.csswg.org/css-values-5/#random</a></p>
+<h2>● Case Study</h2>
+<h3>Shopify Live Globe 2026</h3>
+<figure><img alt="Shopify Live Globe 在同一活动体验里并置销售数据与滑板场景" decoding="async" height="1200" loading="lazy" src="05.jpg" width="1600"/><figcaption>Shopify Live Globe 在同一活动体验里并置销售数据与滑板场景</figcaption></figure>
+<p class="mixed-script">Shopify Design 为 2026 黑五周末做实时销售仪表板，也做多人滑板游戏。12 月 26 日的 Awwwards 提名页把数据视图、游戏界面和二者的切换分别展示。封面上销售数字和游戏得分各有位置，读者能分清哪一组来自店铺活动，哪一组来自玩家操作。做活动数据页时，切换视图可以很热闹，数字单位和更新时间要随数字一起显出来。</p>
+<p class="mixed-script">Shopify 活动站<a class="source-url" href="https://bfcm.shopify.com/2026" rel="noopener noreferrer" target="_blank">https://bfcm.shopify.com/2026</a> · Awwwards 个案<a class="source-url" href="https://www.awwwards.com/sites/shopify-live-globe-2026" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/shopify-live-globe-2026</a></p>
+<h3>Recto / Verso</h3>
+<figure><img alt="Recto / Verso 使用黑白展厅画面、留白和杂志式大标题" decoding="async" height="1200" loading="lazy" src="06.jpg" width="1600"/><figcaption>Recto / Verso 使用黑白展厅画面、留白和杂志式大标题</figcaption></figure>
+<p class="mixed-script">Bohdan Ratiiev 做了一页关于普通物件的展览。你可以搅杯咖啡，可以从 24 个词里留三个。到了背面，页面才把你刚刚做过的事整理出来。过程里的小动作有了可回顾的结果，最适合借给填写或探索型页面的是这份记录感，最后一屏能用用户自己的选择说句话。</p>
+<p class="mixed-script">在线展览<a class="source-url" href="https://recto.bratiiev.com/" rel="noopener noreferrer" target="_blank">https://recto.bratiiev.com/</a> · Awwwards 项目页<a class="source-url" href="https://www.awwwards.com/sites/recto-verso" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/recto-verso</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Emotion Agency — Page Transitions</h3>
+<p class="mixed-script">视频：播放 16 秒页面转场<a class="source-url" href="https://tympanus.net/codrops/wp-content/uploads/2026/12/emotion-agency-transitions.mp4" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/wp-content/uploads/2026/12/emotion-agency-transitions.mp4</a></p>
+<p class="mixed-script">Emotion Agency 把官网的几个页面当作同一个可穿行的世界。片段从紫色水面上的环形光进入暗场，字还保持原来的排版。约第八秒，树和座椅被让到左半边，右边留给联系内容。再往后，作品卡收进环形陈列。转场改变的是观看位置，真正要阅读的内容仍在可辨认的平面上。制作方把链接、文字和可预渲染的案例留给 DOM，场景光线与移动交给 WebGL。</p>
+<p>做同类站前，可以用三张草图验收「首页 → 联系 → 返回」。先在桌面和手机上标出表单与焦点需要的区域，再移动镜头；最后把动画停掉，确认深链接打开就能读到目标内容。</p>
+<p class="mixed-script">Emotion Agency 制作拆解<a class="source-url" href="https://tympanus.net/codrops/2026/12/18/emotion-agency/" rel="noopener noreferrer" target="_blank">https://tympanus.net/codrops/2026/12/18/emotion-agency/</a> · 官网<a class="source-url" href="https://emotion-agency.com/" rel="noopener noreferrer" target="_blank">https://emotion-agency.com/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">Stash 首页和 API 的最新一期仍是 12 月 25 日的产品片年选。今天换三条已收录的片子回看，重点在如何交付不同渠道的视觉素材。Best of Stash 2026 — Product Films<a class="source-url" href="https://www.stashmedia.tv/best-of-stash-2026-product-films/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/best-of-stash-2026-product-films/</a></p>
+<ul>
+<li><strong>Nothing — Playground</strong>〔AI 产品发布片／2D × 3D〕。BUCK 把人物和自然的素材嵌进 Nothing 的图形层，严格的品牌结构容得下带质感的图像。做静帧套图时，可以先规定哪些容器能换内容，保留跨渠道识别的那几处边界。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/buck-launches-ai-playground-for-nothing/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/buck-launches-ai-playground-for-nothing/</a> · BUCK 项目页<a class="source-url" href="https://buck.co/work/nothing-playground" rel="noopener noreferrer" target="_blank">https://buck.co/work/nothing-playground</a></li>
+<li><strong>Xerjoff × Automobili Lamborghini</strong>〔联名宣传／CG〕。Nerdo 的系列包含三支香氛，亮色、光和金属材质把它们留在同一组。剪成三支独立短版时，可以给每支保留自己的识别色和同一套明暗节奏。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/fragrance-fantasy-nerdo-studio-drops-xerjoff-x-lamborghini-collaboration-film/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/fragrance-fantasy-nerdo-studio-drops-xerjoff-x-lamborghini-collaboration-film/</a> · Nerdo 作品集<a class="source-url" href="https://www.nerdo.tv/portfolio" rel="noopener noreferrer" target="_blank">https://www.nerdo.tv/portfolio</a></li>
+<li><strong>Precision in Motion</strong>〔RIMOWA 概念片／CG〕。Solve Studios 的自主练习用铝壳反光、织物和液体交代硬表面与外部环境的关系。实物页可提取一组相同机位、不同材料接触的静帧，让读者自己对比形变和反射。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/solve-studios-spec-up-precision-in-motion-for-rimowa/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/solve-studios-spec-up-precision-in-motion-for-rimowa/</a> · 原片页面<a class="source-url" href="https://vimeo.com/1181936712" rel="noopener noreferrer" target="_blank">https://vimeo.com/1181936712</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>固定页头和嵌套滚动区里，菜单展开、收起和焦点返回能否一起通过验收。</li>
+<li>同一个商品卡同时用 DOM 和 Canvas 表达时，图片延迟加载会不会推走热区。</li>
+<li>两种活动视图能否共享数据时间戳，直接访问案例或联系页时，入口动画是否允许跳过。</li>
+</ul>
+<h2>● 已覆盖 / 避免重复</h2>
+<ul>
+<li>本期覆盖 Appica UI、ScrollCapture、PortalGL、CSS 随机值缓存、Shopify Live Globe 与 Recto / Verso。主片是 Emotion Agency 的页面转场。</li>
+<li>Stash 本次回看 Nothing Playground、Xerjoff × Lamborghini 和 RIMOWA，分别曾在 7 月 26 日、8 月 29 日和 12 月 14 日收录。跳过前一期的 Revitalift、Xiaomi Love Story 和 Aston Martin Valen。</li>
+</ul>

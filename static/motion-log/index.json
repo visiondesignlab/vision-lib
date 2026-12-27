@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-05-04_circus_brand_identity",
+    "title": "Circus Social Club — CIRCUS",
+    "date": "2026-10-05",
+    "intro": "把私人俱乐部想象成一座会繁殖、孵化和表演的奇异花园，让‘一切皆可能’通过生物与器物的连续变形成立。",
+    "collectedAt": "2026-12-27T02:18:07.090775+00:00",
+    "collectionOrder": 153,
+    "brand": "Circus Social Club",
+    "creator": "TAVO Studio",
+    "duration": "01:24.885",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K04_00-19-000.jpg",
+    "embed": "https://player.vimeo.com/video/921322042?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-brand-films/",
+    "reportSource": "https://docs.google.com/document/d/15M8i-SAaMWM6hhPEhJB1qa_iuDy3VfrK/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "15M8i-SAaMWM6hhPEhJB1qa_iuDy3VfrK",
+    "sha256": "1e7afc4b680a63a9068fcf1f415c9e2fc6490856c39d3f729d67c086a0f766d7",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 15,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(15 张,按内容需要选取)"
+      },
+      {
+        "id": "section-22",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-23",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-29",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-30",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-31",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-32",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 38,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-05-03_wwf_up_in_smoke",
     "title": "WWF — Up in Smoke",
     "date": "2026-10-05",
