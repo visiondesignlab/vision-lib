@@ -9317,6 +9317,53 @@
    ],
    "updated_at": "2026-12-16T10:18:50+08:00",
    "published_at": "2026-12-16T10:18:50+08:00"
+  },
+  {
+   "id": "cms-df05eefdda9b430b",
+   "type": "graphic",
+   "title": "Oscar Health｜把字标里的 O 变成版式元素",
+   "category": "品牌视觉",
+   "status": "published",
+   "source": {
+    "platform": "BUCK",
+    "author": "BUCK",
+    "author_url": "https://buck.co/",
+    "url": "https://buck.co/work/oscar-health-brand-identity",
+    "date": "2026-12-28（X 分享日期）"
+   },
+   "media": {
+    "kind": "images",
+    "thumbnail": "/media/eagle-d883ef9c762fa442/link-67debd7e45255f05a75554f32db2bfe5219c8c94106eb87a80c7302059f64d20-67debd7e45.jpg",
+    "images": [
+     "/media/eagle-d883ef9c762fa442/link-67debd7e45255f05a75554f32db2bfe5219c8c94106eb87a80c7302059f64d20-67debd7e45.jpg",
+     "/media/eagle-d883ef9c762fa442/link-10194b72f3eb79cbe7a0c798513f22c67f6b9f38df948f7ef5bc5eef541916b9-10194b72f3.jpg",
+     "/media/eagle-d883ef9c762fa442/link-be4e36fa6b250950236642fa08e52324069676c436454c4da40404726f70a76c-be4e36fa6b.jpg"
+    ]
+   },
+   "added_at": "2026-12-28T10:26:45+08:00",
+   "subtitle": "BUCK 从小写字标中取出圆形的 O，让它在不同尺寸的版面上既能标记位置，也能成为主图形。",
+   "description": "深棕底上的奶油色字标保留了手绘笔画的细微起伏。把首字母 O 单独拿出来，缩小时可以放在信纸一角，放大后几乎占满整张海报。圆心的留白让它在不同尺度下仍然容易辨认。\n\n再看第三张图，心形、眼睛和听诊器沿用了标题字体的弧线和微微张开的笔端。把三张图放在一起，可以对照同一套笔画怎样从字标延伸到小尺寸图标。",
+   "brand": "Oscar Health",
+   "tags": [
+    "Oscar Health",
+    "BUCK",
+    "品牌识别",
+    "字标设计",
+    "图标设计",
+    "版式设计"
+   ],
+   "assets": [
+    {
+     "name": "@abduzeedo 的 X 原帖",
+     "url": "https://x.com/abduzeedo/status/2137242562872107407"
+    },
+    {
+     "name": "Jeff Sasso 的项目介绍",
+     "url": "https://abduzeedo.com/buck-unveils-oscar-health-brand-identity"
+    }
+   ],
+   "updated_at": "2026-12-28T10:26:45+08:00",
+   "published_at": "2026-12-28T10:26:45+08:00"
   }
  ]
 }

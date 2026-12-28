@@ -1,0 +1,60 @@
+
+<header>
+<h1>Vol.64 有点意思 A Little Something</h1>
+<p class="byline">Design Intelligence · 2026-12-28 · 产品设计 / 视觉设计 / 设计工程 / 前端实现</p>
+</header>
+<h2>● 今日主线判断</h2>
+<p class="mixed-script">Paraframe 0.5.26 让用户只接 Codex 就能开始设计，之前一版还加了只针对选区的实现提示。Lovable 允许构建时只读借用同工作区里有编辑权限的项目记忆。OpenAI 的工程拆解则讲到，回答还在生成时，用户已经移动过的滑杆应留在他选的位置。评审这些功能，可以先问清哪部分要借、哪部分要改，以及用户刚做的选择会怎么被保留。</p>
+<h2>● Products</h2>
+<h3>Paraframe 0.5.26</h3>
+<figure><img alt="Paraframe 的单个画板预览，左边是选择和批注工具，顶部可以切换画板" decoding="async" height="1380" loading="lazy" src="01.jpg" width="2560"/><figcaption>Paraframe 的单个画板预览，左边是选择和批注工具，顶部可以切换画板</figcaption></figure>
+<p class="mixed-script">Flux UI 团队做的 Paraframe 能把应用的真实页面带进画布。12 月 23 日的 0.5.26 把 Codex 移出 Labs，首次设置也可以只接 Codex。12 月 19 日的 Implement 会针对圈选区域复制一段给代码代理的提示。官方首页仍是候补名单，Mac 版要求 Apple silicon。条款写着试用按新增画板数计、没有时间上限，Pro 按席月付或年付，公开页未列价格和具体试用画板数。模型调用走自己连接的 Claude Code 或 Codex 账户。</p>
+<p>试用时最该看的，是提示能否说清同一组件的哪个实例该改。用一个同时出现在列表和详情的状态标签测试，比看十张新布局更容易发现误改。还没实测，先不下结论。</p>
+<p class="mixed-script">官网与候补名单<a class="source-url" href="https://paraframe.app/" rel="noopener noreferrer" target="_blank">https://paraframe.app/</a> · 版本更新<a class="source-url" href="https://paraframe.app/changelog" rel="noopener noreferrer" target="_blank">https://paraframe.app/changelog</a> · 试用及计费条款<a class="source-url" href="https://paraframe.app/terms" rel="noopener noreferrer" target="_blank">https://paraframe.app/terms</a></p>
+<h3>Lovable project memory</h3>
+<figure><img alt="Lovable 早期手动跨项目引用示例，在提示里明确指向另一项目" decoding="async" height="1234" loading="lazy" src="02.jpg" width="1846"/><figcaption>Lovable 早期手动跨项目引用示例，在提示里明确指向另一项目</figcaption></figure>
+<p class="mixed-script">Lovable 的 12 月 23 日更新说明写得很具体。构建时可以只读访问同一工作区内有编辑权限的其他项目记忆，并遵循跨项目分享设置。老入口还能用 <code>@</code> 明确指定项目，读取它的实现和素材。适合先试借用一条说得清来源的设计决定，例如表单里的错误提示文案。碰上新旧规则都存在的工作区，先看它会引用哪一版。还没实测，先不下结论。</p>
+<p class="mixed-script">12 月 23 日更新<a class="source-url" href="https://docs.lovable.dev/changelog#dec-23-2026" rel="noopener noreferrer" target="_blank">https://docs.lovable.dev/changelog#dec-23-2026</a> · 跨项目引用文档<a class="source-url" href="https://docs.lovable.dev/features/cross-project-referencing" rel="noopener noreferrer" target="_blank">https://docs.lovable.dev/features/cross-project-referencing</a></p>
+<h2>● Articles</h2>
+<h3>How we built Intelligent UI in ChatGPT</h3>
+<figure><img alt="OpenAI 的工程文章比较两张预制天气卡与一张并排的双城天气界面" decoding="async" height="692" loading="lazy" src="03.png" width="744"/><figcaption>OpenAI 的工程文章比较两张预制天气卡与一张并排的双城天气界面</figcaption></figure>
+<p class="mixed-script">同一条双城天气请求，旧示范把两张预制卡往下摞，新示范把两座城放进同一个比较界面。OpenAI 介绍的实现分为服务端编译、客户端运行时和各平台的原生渲染器。流式输出下一版界面时，运行时保留组件身份和本地状态。文章用滑杆说明这种细节，拖过的位置应该继续有效。给生成式表单做验收时，留一条用例给「内容还没写完，我已经开始填」，这时最容易看出焦点和输入会不会被覆盖。</p>
+<p class="mixed-script">OpenAI 工程拆解与交互示例<a class="source-url" href="https://openai.com/index/how-we-built-intelligent-ui/" rel="noopener noreferrer" target="_blank">https://openai.com/index/how-we-built-intelligent-ui/</a></p>
+<h2>● Design Trends</h2>
+<h3>Spellbook</h3>
+<figure><img alt="Spellbook 的符号草图以双菱形、沙漏和黑体字笔画推导出标志" decoding="async" height="1600" loading="lazy" src="04.jpg" width="2400"/><figcaption>Spellbook 的符号草图以双菱形、沙漏和黑体字笔画推导出标志</figcaption></figure>
+<p class="mixed-script">AREA 17 给合同工具 Spellbook 做的识别，从历史契约和黑体字里取形，符号里藏了沙漏。Sharp Type 合作的 Spellbook Scribe 负责有表现力的场合，Spellbook Sans 负责日常文字。品牌要进产品，有个能在海报上把话说重的字已经够用，合同段落、状态词和细小批注需要留给可长读的字。</p>
+<p class="mixed-script">The Brand Identity 制作访谈<a class="source-url" href="https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity" rel="noopener noreferrer" target="_blank">https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity</a> · Spellbook 官网<a class="source-url" href="https://spellbook.com/" rel="noopener noreferrer" target="_blank">https://spellbook.com/</a></p>
+<h2>● Case Study</h2>
+<h3>Noren</h3>
+<figure><img alt="Noren 首屏以红棕色、衬线字标和餐桌摄影引入餐厅" decoding="async" height="1200" loading="lazy" src="05.png" width="1600"/><figcaption>Noren 首屏以红棕色、衬线字标和餐桌摄影引入餐厅</figcaption></figure>
+<p class="mixed-script">Studio Olimpo 的餐厅网站在 12 月 27 日获 Awwwards 提名。Noren 借日本门帘的名字，把「欢迎进来」写成网页的开场，随后用固定章节串起餐厅、料理和菜单。食物照可以铺满，菜单入口得在手机上依然好找。开场动效与预约路径各自验收，后者少一次点击，比前者多一次揭幕更能帮到访客。</p>
+<p class="mixed-script">Awwwards 项目页<a class="source-url" href="https://www.awwwards.com/sites/noren" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/noren</a> · Noren 官网<a class="source-url" href="https://www.norensenigallia.com/" rel="noopener noreferrer" target="_blank">https://www.norensenigallia.com/</a></p>
+<h3>tile. [v 2.0]</h3>
+<figure><img alt="tile. 的网站把蓝白手绘纹样与干净的首屏导航、文案并置" decoding="async" height="1200" loading="lazy" src="06.png" width="1600"/><figcaption>tile. 的网站把蓝白手绘纹样与干净的首屏导航、文案并置</figcaption></figure>
+<p class="mixed-script">tile. 用葡萄牙瓷砖的蓝白图案做工作室首页，手绘纹样与品牌、网页、3D 的服务信息并排。旁边的实际案例用序号、项目名和交付类别组织，换一段内容也能快速看懂这一屏。装饰图可以放大到覆盖整个场景，文字和案例列表仍要有一套自己的网格，才不需要为每组插画重新排信息。</p>
+<p class="mixed-script">Awwwards 提名与制作元素<a class="source-url" href="https://www.awwwards.com/sites/tile-v-2-0" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/tile-v-2-0</a> · tile. 官网<a class="source-url" href="https://www.tile.pt/" rel="noopener noreferrer" target="_blank">https://www.tile.pt/</a></p>
+<h2>● 产品动态 3D/2D 视频</h2>
+<h3>Adam Perlis — Liquid-glass app carousel</h3>
+<p class="mixed-script">视频：播放应用轮播演示<a class="source-url" href="https://assets.awwwards.com/awards/element/2026/10/6adb87fece9f6214348315.mp4" rel="noopener noreferrer" target="_blank">https://assets.awwwards.com/awards/element/2026/10/6adb87fece9f6214348315.mp4</a></p>
+<p class="mixed-script">Adam Perlis 的作品集在 12 月 27 日获 Awwwards Site of the Day。约八秒的轮播片段里，白底几乎不动，Walkie 的点阵、Gaia 的明黄插画、B150 的浅灰字标依次进入中心。两侧仍露出邻项，滑过边缘时能看到轻微拉伸和折射。图标在中心停住才给足轮廓，名称与下方的前后控件让人知道自己到了哪一项。对一组风格各异的产品来说，动效主要负责交接视线，品牌辨认还是交给图标和标题。</p>
+<p>拿同类轮播做原型，先用三项静态内容走一遍键盘切换。确认选中项的名称、位置与焦点指向一致，再叠加折射，最后把动画关闭走同一遍。</p>
+<p class="mixed-script">Awwwards 作品与轮播单元<a class="source-url" href="https://www.awwwards.com/sites/adam-perlis" rel="noopener noreferrer" target="_blank">https://www.awwwards.com/sites/adam-perlis</a> · Adam Perlis 作品集<a class="source-url" href="https://adamperlis.com/" rel="noopener noreferrer" target="_blank">https://adamperlis.com/</a></p>
+<h2>● Stash 最新内容观察</h2>
+<p class="mixed-script">12 月 27 日更新了广告片年选。挑三条看制作约束怎样变成画面里的动作。Best of Stash 2026 — Advertising<a class="source-url" href="https://www.stashmedia.tv/best-of-stash-2026-advertising-2/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/best-of-stash-2026-advertising-2/</a></p>
+<ul>
+<li><strong>Xfinity — Rabbits</strong>〔定格动画／广告〕。Blinkink 的 Andy Biddle 和 Adeena Grubb 让兔子一家在同一个手工搭景里并行做不同的事，多个角色同镜时也一起实拍。多端功能片可以先画一张空间分区图，让每个区域只接住一种使用场景。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/andy-adena-breed-a-big-furry-family-for-xfinity-wifi/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/andy-adena-breed-a-big-furry-family-for-xfinity-wifi/</a> · Blinkink 项目页<a class="source-url" href="https://www.blinkink.co.uk/projects/xfinity" rel="noopener noreferrer" target="_blank">https://www.blinkink.co.uk/projects/xfinity</a></li>
+<li><strong>Dacia — Hipster Concept</strong>〔汽车概念片／CG〕。Mathematic 和 Quentin Deronzier 用巨大的机械臂衬出小车体量，机器人动作和照明跟同一节拍走。给小型硬件做展示时，可以先挑一个熟悉的尺寸参照，把比例说清再推近看细节。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/heavy-lifting-mathematic-and-quentin-deronzier-assemble-the-hipster-concept-for-dacia/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/heavy-lifting-mathematic-and-quentin-deronzier-assemble-the-hipster-concept-for-dacia/</a> · Mathematic 项目页<a class="source-url" href="https://mathematic.tv/work/dacia-hipster-concept/" rel="noopener noreferrer" target="_blank">https://mathematic.tv/work/dacia-hipster-concept/</a></li>
+<li><strong>Dyson — Clean + Wash Hygiene</strong>〔产品广告／CG 回看〕。Optical Arts 的多米诺段落在保留真实的倒落感时仍然能调整镜头的队形和编排。做官网几秒循环时，可以先锁定首尾的几次倒落，再把中间的模拟密度交给画面节奏。Stash 原文<a class="source-url" href="https://www.stashmedia.tv/optical-arts-drops-the-mops-like-dominos-for-dyson/" rel="noopener noreferrer" target="_blank">https://www.stashmedia.tv/optical-arts-drops-the-mops-like-dominos-for-dyson/</a> · Optical Arts 项目页<a class="source-url" href="https://opticalarts.studio/work/dyson-911" rel="noopener noreferrer" target="_blank">https://opticalarts.studio/work/dyson-911</a></li>
+</ul>
+<h2>● 明天继续盯什么</h2>
+<ul>
+<li>局部实现提示进入仓库后，能否准确指向实例、共享组件或样式变量。</li>
+<li>跨项目记忆引用多版规则时，产物里能否看清采用哪一版。</li>
+<li>流式界面追加字段、切换轮播，以及关闭动效之后，键盘焦点能否留在用户正在操作的位置。</li>
+</ul>
+<h2>● 已覆盖 / 避免重复</h2>
+<ul>
+<li>已记 Paraframe、Lovable 跨项目记忆、Intelligent UI、Spellbook、Noren 和 tile.。主片为 Adam Perlis 的应用轮播。</li>
+<li>Stash 新记 Xfinity《Rabbits》和 Dacia《Hipster Concept》，Dyson 为 10 月 24 日后回看。略过此前展开的 Mac mini、《Trails Will Blaze》和前两期产品片年选条目。</li>
+</ul>

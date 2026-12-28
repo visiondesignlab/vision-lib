@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-05-05_nothing_ear2_spec",
+    "title": "Nothing Ear (2) — 产品概念片",
+    "date": "2026-10-05",
+    "intro": "把 Nothing Ear (2) 的透明壳体、内部元件和红色标记拍成一套精密机械仪式，让‘看得见的结构’本身成为品牌卖点。",
+    "collectedAt": "2026-12-28T02:23:32.343966+00:00",
+    "collectionOrder": 154,
+    "brand": "Nothing Ear (2)",
+    "creator": "Futhark Studios",
+    "duration": "00:55.637",
+    "spec": "3840×2160 / h264 / 24/1 fps",
+    "cover": "assets/keyframes/K04_00-11-000.jpg",
+    "embed": "https://player.vimeo.com/video/942937654?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-passion-projects/",
+    "reportSource": "https://docs.google.com/document/d/1X0NPfMA-oh5FD6j8-VWXnHaPtUVaQoLr/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1X0NPfMA-oh5FD6j8-VWXnHaPtUVaQoLr",
+    "sha256": "1a3bf0e1584fdb6a7314a79934a88ed280c5004a1e6d347e7d71502f0af8ac09",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 15,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(15 张,按内容需要选取)"
+      },
+      {
+        "id": "section-22",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-23",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-29",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-30",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-31",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-32",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 31,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-05-04_circus_brand_identity",
     "title": "Circus Social Club — CIRCUS",
     "date": "2026-10-05",
