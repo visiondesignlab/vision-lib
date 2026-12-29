@@ -7,6 +7,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -128,19 +129,33 @@ def extract(html, mode, logos):
     else:
         raise ValueError(f'{mode}: Unexpected source columns')
     rows=[]
-    for i,tr in enumerate(table.select('tbody tr')[:LIMIT],1):
+    unranked = False
+    for i,tr in enumerate(table.select('tbody tr'),1):
+        if len(rows) == LIMIT:
+            break
         cells = tr.find_all('td',recursive=False)
         if len(cells) != len(headers):
             raise ValueError(f'{mode}: Row {i} does not match source columns')
-        if mode!='language' and cells[0].get_text(strip=True)!=str(i):
+        if mode == 'language':
+            # The current-model list ends with models outside the scored ranking.
+            # Check the whole tail so a missing score inside the ranking still fails.
+            score = cells[columns['score']].get_text(' ', strip=True)
+            if score in {'--', '—', '-'}:
+                unranked = True
+                continue
+            if unranked:
+                raise ValueError(f'{mode}: Row {i} follows an unranked model')
+        elif cells[0].get_text(strip=True)!=str(i):
             raise ValueError(f'{mode}: Source is not ordered by published rank')
         row = language_row(cells, columns) if mode=='language' else media_row(cells,mode)
+        if row['score'] is None or not math.isfinite(row['score']) or row['score'] < 0:
+            raise ValueError(f'{mode}: Invalid score at row {i}')
         logo_cell = columns.get('provider', columns['model']) if mode == 'language' else 2
         _, logo = logo_from(cells[logo_cell])
         if logo:
             logos[row['provider']] = logo
         rows.append(row)
-    if len(rows)<30 or len({r['model'] for r in rows})!=len(rows) or any(r['score'] is None for r in rows):
+    if len(rows)<30 or len({r['model'] for r in rows})!=len(rows):
         raise ValueError(f'{mode}: Incomplete or duplicate entries')
     if any(a['score']<b['score'] for a,b in zip(rows,rows[1:])):
         raise ValueError(f'{mode}: Scores do not follow source order')

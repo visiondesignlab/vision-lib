@@ -7,14 +7,14 @@ from unittest.mock import patch
 from scripts import update_model_ranking as ranking
 
 
-def language_table(legacy=False, missing_header=False, broken_provider=False):
+def language_table(legacy=False, missing_header=False, broken_provider=False, count=30):
     columns = ['模型', '上下文窗口', '开发商', 'Artificial Analysis Intelligence Index',
                '每任务成本 美元', '每任务耗时 分钟', '首个答案 Token（秒）', '进一步分析'] if legacy else [
                    '模型', 'Artificial Analysis Intelligence Index', '每任务成本 美元',
                    '每任务耗时 分钟', '首个答案 Token（秒）', '上下文窗口', '进一步分析']
     logo = '<img alt="Example logo" src="/img/logos/example.svg">' if not broken_provider else ''
     rows = []
-    for i in range(30):
+    for i in range(count):
         values = {'模型': ('' if legacy else logo) + f'Model {i} Max', '上下文窗口': '1M',
                   '开发商': logo + 'Example', 'Artificial Analysis Intelligence Index': str(100 - i),
                   '每任务成本 美元': '$2.50', '每任务耗时 分钟': '--' if i == 1 else '40.9',
@@ -70,6 +70,34 @@ class ModelRankingTests(unittest.TestCase):
         for html in [language_table().replace('Model 1 Max', 'Model 0 Max'),
                      language_table().replace('<td>99</td>', '<td>101</td>')]:
             with self.assertRaises(ValueError):
+                ranking.extract(html, 'language', {})
+
+    def test_language_limit_applies_to_ranked_models_only(self):
+        for legacy in (True, False):
+            with self.subTest(legacy=legacy):
+                html = language_table(legacy, count=55)
+                self.assertEqual(len(ranking.extract(html, 'language', {})), 50)
+                for score in range(46, 58):
+                    html = html.replace(f'<td>{score}</td>', '<td>--</td>')
+                rows = ranking.extract(html, 'language', {})
+                self.assertEqual(len(rows), 43)
+                self.assertEqual(rows[-1]['score'], 58)
+                self.assertEqual(rows[-1]['model'], 'Model 42 Max')
+
+    def test_unranked_tail_cannot_hide_a_gap_or_a_short_ranking(self):
+        html = language_table(count=51)
+        for score in range(51, 58):
+            html = html.replace(f'<td>{score}</td>', '<td>--</td>')
+        # The next scored model is beyond the old 50-row slice.
+        with self.assertRaisesRegex(ValueError, 'unranked'):
+            ranking.extract(html, 'language', {})
+        with self.assertRaises(ValueError):
+            ranking.extract(language_table().replace('<td>71</td>', '<td>--</td>'), 'language', {})
+
+    def test_blank_and_malformed_indices_are_not_unranked_markers(self):
+        for invalid in ('', 'NaN', 'inf', '-1', 'unknown'):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                html = language_table(count=31).replace('<td>70</td>', f'<td>{invalid}</td>')
                 ranking.extract(html, 'language', {})
 
     def test_failed_board_preserves_existing_snapshot_and_date(self):
