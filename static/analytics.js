@@ -20,7 +20,7 @@
     if(!routes.has(path))return '';
     const query=new URLSearchParams(location.search);let k,v;
     if(path==='/'){k='tab';v=query.get(k);if(!['video','showcase','graphic','brand_skill','skill_repo'].includes(v))v='video';}
-    if(path==='/assets/brand'){k='section';v=query.get(k);if(!/^(brand-guidelines|company-intro|visual-assets|product-assets|font-packages|product-ui)$/.test(v||''))v='';}
+    if(path==='/assets/brand'){k='section';v=query.get(k);if(!/^(brand-guidelines|company-intro|visual-assets|product-assets|font-packages)$/.test(v||''))v='';}
     if(path==='/journal'){k='vol';v=query.get(k);if(!/^\d{1,4}$/.test(v||''))v='';}
     if(path==='/motion-log'){k='id';v=query.get(k);if(!/^\d{4}-\d{2}-\d{2}-[\w-]{1,120}$/.test(v||''))v='';}
     return path+(v?'?'+k+'='+encodeURIComponent(v):'');

@@ -2,6 +2,25 @@
 (() => {
   const config = window.VISION_CONFIG || {};
   const base = (config.basePath || '').replace(/\/$/, '');
+  const designToolsUrl = new URL(base + '/tools/', location.origin).href;
+  function productUIRedirect(value) {
+    const url = new URL(value);
+    if (!designToolsUrl || url.origin !== location.origin ||
+        routePath(url.pathname) !== '/assets/brand' || url.searchParams.get('section') !== 'product-ui') return '';
+    const target = new URL('product-ui.html', designToolsUrl), params = url.searchParams;
+    const valid = (key, choices, fallback) => choices.includes(params.get(key)) ? params.get(key) : fallback;
+    target.searchParams.set('locale', valid('locale', ['zh-Hans', 'en', 'ja'], 'zh-Hans'));
+    // The old default was raw; the new workbench defaults to a clean mockup.
+    target.searchParams.set('export', valid('export', ['raw', 'shadow', 'clean'], 'raw'));
+    target.searchParams.set('scale', valid('scale', ['1', '2', '3'], '3'));
+    const shot = params.get('shot');
+    if (shot && /^P\d{3}\.[a-z]+$/.test(shot)) target.searchParams.set('shot', shot);
+    if (params.get('q')) target.searchParams.set('q', params.get('q'));
+    target.searchParams.set('device', 'iphone-air');
+    target.searchParams.set('view', 'portrait');
+    target.searchParams.set('color', 'space-black');
+    return target.href;
+  }
   function assetURL(value, relativeTo = location.href) {
     if (typeof value !== 'string' || !window.VISION_ASSETS) return value;
     try {
@@ -125,5 +144,5 @@
     video.removeAttribute('src');
     video.load();
   }
-  window.VisionSite = Object.freeze({path, assetURL, assetRedirect, routePath, icon, emptyState, readJSON, readText, videoPlayer, releaseVideo, staticMode: config.staticMode === true});
+  window.VisionSite = Object.freeze({path, assetURL, assetRedirect, routePath, designToolsUrl, productUIRedirect, icon, emptyState, readJSON, readText, videoPlayer, releaseVideo, staticMode: config.staticMode === true});
 })();

@@ -133,13 +133,13 @@ class HostIntegrationTests(unittest.TestCase):
         self.addCleanup(fixture.doCleanups)
         archive = fixture.archive()
         (self.root / 'catalog/design-tools-release.json').write_text(json.dumps(fixture.pin))
-        (self.root / 'static/assets/product-ui.js').write_text('old product ui')
+        (self.root / 'static/assets/host-tool.js').write_text('host tool')
         with patch.object(release, 'cached_archive', return_value=archive):
             report = self.build()
         self.assertEqual(report['designTools']['version'], 'v1')
         self.assertEqual((self.output / 'tools/index.html').read_text(), fixture.files['index.html'])
         self.assertEqual((self.output / 'tools/assets/product-ui/catalog.json').read_text(), '{}')
-        self.assertEqual((self.output / 'static/assets/product-ui.js').read_text(), 'old product ui')
+        self.assertEqual((self.output / 'static/assets/host-tool.js').read_text(), 'host tool')
         shell = (self.output / 'index.html').read_text()
         for route in release.RESERVED:
             self.assertEqual((self.output / 'tools' / route / 'index.html').read_text(), shell)

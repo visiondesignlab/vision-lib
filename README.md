@@ -85,7 +85,7 @@ python3 server.py --host 127.0.0.1 --port 8787          # 只用 Python 标准�
 
 侧栏「资产 → 品牌资产」，地址 `/assets/brand`。界面沿用平台的字体、灰阶、药丸按钮、导航和卡片样式；分类由 URL 参数 `section` 保存，可直接打开、刷新和前后导航。
 
-2026-11-04 从本机 `http://localhost:5174/` 对应的 `Vision Design Platform/public/brand-assets` 导入已有内容：品牌规范 PDF 1 份、单 Logo 3 组、组合 Logo 24 组、App Logo 2 组、MiSans 字重 10 个，共 70 个文件。产品素材、产品界面保留源站的空分类状态；品牌 Skill 统一使用「资产」分组下的现有入口。
+2026-11-04 从本机 `http://localhost:5174/` 对应的 `Vision Design Platform/public/brand-assets` 导入已有内容：品牌规范 PDF 1 份、单 Logo 3 组、组合 Logo 24 组、App Logo 2 组、MiSans 字重 10 个，共 70 个文件。产品素材保留源站的空分类状态；品牌 Skill 统一使用「资产」分组下的现有入口。
 
 - 品牌规范支持完整 PDF 预览、版本信息和下载；视觉资产支持分类、搜索、平铺/列表以及 SVG、PNG、PDF 原文件下载。
 - 图片大图使用平台详情弹窗，支持左右切换、放大/缩小、拖拽和适应窗口；切换图片后恢复初始视图。
@@ -96,13 +96,11 @@ python3 server.py --host 127.0.0.1 --port 8787          # 只用 Python 标准�
 - 文件存放于 `static/assets/viaim/files/`，采用安全文件名服务，下载保留源文件名。`provenance.json` 记录来源相对路径、大小和 SHA-256，70 个文件导入时均已校验一致。
 - 这是本次内容的本地副本，运行不依赖 5174 端口；源站之后的更新需另行同步。
 
-### 产品界面截图下载
+### 独立设计工具工作台
 
-「品牌资产 → 产品界面」位于 `/assets/brand?section=product-ui`。语言、导出样式、倍率、当前图片与搜索条件保存在 URL，可直接分享与刷新。选择状态保留于当前页面会话，切换语言沿用所选页面，ZIP 固定使用开始下载时的设置。
+产品界面的浏览、Mockup 与导出已从主站代码移除，由独立工作台承接。两个项目独立维护源码与素材清单，工作台发布包挂载在 `/tools/`，仅使用普通链接互访，不嵌入 iframe。
 
-素材从已核验的 Capture V6 本地 Demo 选择性移植，来源提交 `bbd2b3a16dd0aa621bdaa0292571b26df01bd576`，不是新批次重新截图。`static/assets/viaim/product-ui/catalog.json` 是页面、语言、尺寸、SHA-256 与 Figma mockup 几何的唯一清单；只复制原始截图、设备外框与独立阴影，不依赖原项目目录，也不复制私有路径。原生 @3x 下载直接读取原 PNG；其他倍率与 mockup 在浏览器 Canvas 生成，四周保留原 Demo 的 8pt 安全区。
-
-界面复用 Lab 的按钮、菜单、搜索、选择框及品牌大图预览。`product-ui.js` 负责交互，`product-ui-export.js` 负责输出，ZIP 使用已有本地 JSZip。`tests/browser_product_ui.py` 在临时 CMS 和 Pages 子目录预览中验证真实下载字节、像素、透明边缘、ZIP、路由和移动布局。
+「设计工具 ↗」打开 `/tools/`。旧 `/assets/brand?section=product-ui` 精确跳转至 `/tools/product-ui.html`，保留有效的截图、语言、样式、倍率与搜索条件，并固定原 iPhone Air 竖屏机型。上线顺序、参数映射和 OSS 隔离见 [迁移交接](docs/design-tools-migration.md)。
 
 ## 内容管理平台（CMS）
 

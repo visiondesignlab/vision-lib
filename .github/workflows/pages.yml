@@ -35,7 +35,7 @@ jobs:
         run: |
           python scripts/check_public_credentials.py
           python -m unittest discover -s tests -p 'test_*.py'
-          node --test tests/playground_contract.mjs tests/service_origins.mjs tests/content_reads.mjs
+          node --test tests/playground_contract.mjs tests/service_origins.mjs tests/content_reads.mjs tests/site_links.mjs
       - name: Check desktop and mobile routes in Chromium
         run: |
           python -m pip install playwright
@@ -47,7 +47,6 @@ jobs:
           python tests/browser_cloud_admin.py
           python tests/browser_design_files.py
           python tests/browser_playground.py
-          python tests/browser_product_ui.py
       - name: Build public site
         env:
           VISION_INTAKE_URL: ${{ vars.VISION_INTAKE_URL }}

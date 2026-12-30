@@ -814,6 +814,11 @@ function render() {
   closeMenu();
   if (navOpen) setMobileNav(false, false);
   const u = new URL(location.href), p = routePath(u.pathname);
+  if (p === '/assets/brand' && u.searchParams.get('section') === 'product-ui') {
+    const destination = window.VisionSite.productUIRedirect(u);
+    if (destination) { location.replace(destination); return; }
+    return nav('/assets/brand?section=brand-guidelines', true);
+  }
   app.classList.toggle("cms-view", isCMSRoute());
   document.title = isCMSRoute() ? "内容管理 · Vision Lab" : isGuideRoute() ? "使用说明 · Vision Lab" : "Vision Lab";
   if (!isCMSRoute()) cmsView?.deactivate();
