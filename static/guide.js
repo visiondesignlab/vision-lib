@@ -16,7 +16,7 @@ export function readNavigation() {
     else if (node.matches('a[data-tab]') && node.dataset.tab !== 'guide') {
       // Only the link label belongs in the heading, not badges such as "new".
       const title = [...node.childNodes].filter(child => child.nodeType === Node.TEXT_NODE).map(child => child.textContent).join('').trim();
-      groups.at(-1)?.items.push({id:node.dataset.tab,title,href:node.getAttribute('href')});
+      groups.at(-1)?.items.push({id:node.dataset.tab,title,href:node.getAttribute('href'),external:node.hasAttribute('data-external')});
     }
   }
   return groups.filter(group => group.items.length);
@@ -28,10 +28,10 @@ export function renderGuide({content, types, cases, targets, casesLoaded}) {
   const groups = readNavigation();
   const count = type => cases.filter(item => item.type === type).length;
   element.innerHTML = `<header class="head"><h1>使用说明</h1><span class="sub">浏览内容、管理创作，使用团队工具与资产。</span></header>
-    <div class="guide-intro"><p>从左侧选择栏目，内容会在当前页面打开。手机端可通过顶部菜单切换。</p><span class="muted">${casesLoaded ? `当前可浏览 ${cases.length} 条已发布内容` : '浏览、工具与资产的使用指南'}</span></div>
+    <div class="guide-intro"><p>从左侧选择栏目；带 ↗ 的入口在新标签页打开。手机端可通过顶部菜单切换。</p><span class="muted">${casesLoaded ? `当前可浏览 ${cases.length} 条已发布内容` : '浏览、工具与资产的使用指南'}</span></div>
     ${groups.map(group => `<section class="guide-group" aria-label="${esc(group.name)}"><h2>${esc(group.name)}</h2><div class="guide-items">${group.items.map(item => {
       const help = content[item.id] || {}, steps = staticMode && help.publicSteps ? help.publicSteps : help.steps || [];
-      return `<article class="guide-item" data-guide="${esc(item.id)}"><div class="guide-item-heading"><h3><a href="${esc(item.href)}" data-link>${esc(item.title)}<span aria-hidden="true">${icon('external')}</span></a></h3>${types[item.id] && casesLoaded ? `<span class="guide-count">${count(item.id)} 条已发布</span>` : ''}</div>
+      return `<article class="guide-item" data-guide="${esc(item.id)}"><div class="guide-item-heading"><h3><a href="${esc(item.href)}" ${item.external ? 'target="_blank" rel="noopener"' : 'data-link'}>${esc(item.title)}<span aria-hidden="true">${icon('external')}</span></a></h3>${types[item.id] && casesLoaded ? `<span class="guide-count">${count(item.id)} 条已发布</span>` : ''}</div>
         <p class="guide-summary">${esc(types[item.id]?.sub || help.summary || `进入${item.title}查看当前功能。`)}</p>
         ${steps.length ? `<ol>${steps.map(step=>`<li>${esc(step)}</li>`).join('')}</ol>` : ''}
         ${help.note ? `<p class="guide-note">${esc(help.note)}</p>` : ''}

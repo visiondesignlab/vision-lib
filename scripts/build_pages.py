@@ -14,6 +14,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from media_delivery import excluded_backups
+from scripts.design_tools_release import install as install_design_tools
 from scripts.pages_motion_images import optimize_motion_images
 from scripts.pages_journal_images import optimize_journal_images
 from asset_storage import AssetStorage, eligible
@@ -232,6 +233,9 @@ def build(output, base, prepare_assets=False, preview_oss=False):
     # Legacy bookmarks use the same shell; the router canonicalizes to /guide.
     manual = output / 'static/README.html'
     manual.write_text(shell)
+    design_tools = install_design_tools(ROOT, output / 'tools') if not prepare_assets else None
+    if not prepare_assets and 'data-tab="design-tools"' in shell and design_tools is None:
+        raise ValueError('Design tools navigation requires a pinned, verified release')
     (output / '.nojekyll').touch()
     assert_clean(output.rglob('*'), local_secrets(ROOT))
     total = sum(p.stat().st_size for p in output.rglob('*') if p.is_file())
@@ -241,7 +245,7 @@ def build(output, base, prepare_assets=False, preview_oss=False):
               'motionImages': motion_images, 'journalImages': journal_images,
               'assetStorage': 'oss' if storage.enabled and not prepare_assets else 'local',
               'assetPaths': len(storage.entries) if storage.enabled else 0,
-              'preparationOnly': prepare_assets}
+              'preparationOnly': prepare_assets, 'designTools': design_tools}
     (output / 'build-info.json').write_text(json.dumps(report, indent=2))
     print(json.dumps(report))
     return report

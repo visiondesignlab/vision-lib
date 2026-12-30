@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Vision Lab web server (stdlib only).  python3 server.py [--port 8787] [--host 0.0.0.0]"""
 import argparse, hmac, json, mimetypes, os, re, sys, traceback
+from pathlib import Path
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs, unquote
 import store
@@ -166,6 +167,25 @@ class H(BaseHTTPRequestHandler):
             q = parse_qs(u.query)
             if p.startswith("/api/"):
                 return self.api(method, p, q)
+            # Optional verified release preview; host tool routes remain in the SPA.
+            tools_root = os.environ.get("VISION_DESIGN_TOOLS_DIR", "")
+            if tools_root and method == "GET" and p == "/tools":
+                self.send_response(308)
+                self.send_header("Location", "/tools/" + ("?" + u.query if u.query else ""))
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+                return
+            if tools_root and method == "GET" and p.startswith("/tools/"):
+                from scripts.design_tools_release import RESERVED
+                relative = p[len("/tools/"):]
+                if relative.split("/")[0] not in RESERVED:
+                    base = Path(tools_root).resolve()
+                    target = (base / (relative or "index.html")).resolve()
+                    if not target.is_relative_to(base):
+                        return self.send_json({"error": "bad path"}, 400)
+                    if target.is_dir():
+                        target = target / "index.html"
+                    return self.send_file(str(target), head)
             # The existing public manual is an intentional symlink outside static.
             if p == "/static/README.md" and method == "GET":
                 return self.send_file(os.path.join(store.ROOT, "README.md"), head)

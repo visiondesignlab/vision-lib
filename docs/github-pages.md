@@ -77,3 +77,22 @@ Pages 构建把本地样式按原有顺序合成 `static/site.css`，并保留�
 应用只需 `im:message:send_as_bot` 权限，并加入目标群。仓库 Actions Secrets 只保存 `FEISHU_APP_ID`、`FEISHU_APP_SECRET` 和 `FEISHU_CHAT_IDS`；当前群列表仅保留「个个都是美工」。凭据不进入仓库、静态构建或日志。2026-12-03 用户确认主动从「上市 aura mate」移除机器人，已停止向该群推送；不得自动重新加群、补发或持续报告其成员资格错误。
 
 通知只发送到 `FEISHU_CHAT_IDS` 当前配置的目标群并记录结果；发送失败会将通知任务标为失败供排查。应用发送使用工作流、目标群和卡片内容共同生成的 UUID，超时仅以相同 UUID 重试一次（飞书去重窗口为 1 小时）；重跑后发布结果改变时会产生新的 UUID。结果仍不明时必须回读群消息后处理；超过 1 小时重跑工作流也应先回读，避免重复。日志记录成功消息 ID，核验须确认发送者为「Vision Lab Bot」应用。
+
+## 独立设计工具发布包
+
+`/tools/` 挂载 `visiondesignlab/viaim-icons-ui` 独立维护的静态产物；主站只保留「设计工具 ↗」普通链接，工作台通过「设计平台 ↗」返回主站。两个项目不合并源码、不使用 iframe。现有 `/tools/ai-nav`、`/tools/ai-models`、`/tools/image-slicer`、`/tools/playground` 继续由主站提供。
+
+`catalog/design-tools-release.json` 固定 `version`、完整 `sourceCommit`、Release ZIP `url` 和 `sha256`；禁止 `latest` 下载地址。`null` 仅用于尚未接入产物时，不能发布带有工具入口但缺少产物的版本。ZIP 根的 `release.json` 必须与版本和提交一致，并声明 `basePath: "/tools/"`、`siteUrl: "https://design.viaim.cn/tools/"`、`assetPrefix: "design-tools/product-ui/"`。
+
+构建通过 `scripts/design_tools_release.py` 下载和验证 ZIP，缓存位于忽略的 `output/design-tools-cache/`。解压拒绝越界、符号链接、重复文件及主站目录覆盖；仅允许工作台约定的顶层文件和目录。安装在主站 OSS 改写及路由生成之后，避免修改独立素材清单。`build-info.json.designTools` 记录来源、版本、提交及校验和。回滚时将固定配置恢复到已验收版本，重新构建发布。
+
+本地启动前将发布包安装到一个新目录：
+
+```sh
+python3 scripts/design_tools_release.py --output output/design-tools-preview
+VISION_DESIGN_TOOLS_DIR="$PWD/output/design-tools-preview" python3 server.py --host 127.0.0.1 --port 8787
+```
+
+本地预览只读已安装文件，不在请求中下载。更新版本时使用新目录，不覆盖旧缓存。独立截图继续直连 `viaim-design` 的 `design-tools/product-ui/`，不写入主站 `catalog/oss-assets.json`，也不清理历史 `vision-lib/assets/` 对象；同域部署无需新增 DNS 或 CORS 来源。
+
+迁移分两次发布：第一阶段挂载工作台和互链，保留原「产品界面」全部功能；Icon System 会话完成线上验收并明确放行后，第二阶段才发布旧入口移除和旧链接参数兼容跳转。

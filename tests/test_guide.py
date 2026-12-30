@@ -33,6 +33,15 @@ class GuideTests(unittest.TestCase):
                 self.assertTrue(content[key].get('steps'), 'New functionality needs usage steps')
         self.assertEqual(set(nav), set(content), 'Remove instructions for retired navigation')
 
+    def test_design_tools_is_an_ordinary_external_document_link(self):
+        nav = Navigation((ROOT / 'static/index.html').read_text()).entries
+        link = nav['design-tools']
+        self.assertEqual(link['href'], '/tools/')
+        self.assertEqual(link['target'], '_blank')
+        self.assertIn('data-external', link)
+        self.assertNotIn('data-link', link)
+        self.assertNotIn('data-nav', link)
+
     def test_legacy_help_is_the_shared_shell(self):
         self.assertEqual((ROOT / 'static/README.html').read_text(), (ROOT / 'static/index.html').read_text())
 
