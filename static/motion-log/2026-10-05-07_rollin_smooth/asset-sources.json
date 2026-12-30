@@ -1,0 +1,366 @@
+[
+  {
+    "sourcePath": "../contact_sheets/07_rollin_smooth_selected_keyframes.jpg",
+    "localPath": "assets/contact_sheets/07_rollin_smooth_selected_keyframes.jpg",
+    "driveFileId": "1YO80vKdKosNN--TpPjYI_yloLKpXEg4G",
+    "size": 1648832,
+    "sha256": "57c5d0a7826e582be506a70d29b13175726c7149ec5263a2a88b1c40f8185a05"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K01_00-01-000.jpg",
+    "localPath": "assets/keyframes/K01_00-01-000.jpg",
+    "driveFileId": "14oV1BYvmw8vYMQ9_wk5XtInhdidz4dk0",
+    "size": 188331,
+    "sha256": "ef8ff0a24f1ead739c4fcb44041848c25963cf9f2c829272fb3ad3ec15f391a8"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K02_00-08-000.jpg",
+    "localPath": "assets/keyframes/K02_00-08-000.jpg",
+    "driveFileId": "1f71FstGgORF8a_2WFZfldRr_7dOzYano",
+    "size": 363929,
+    "sha256": "beefc57c3367e9859c8a2519382aefea6ca8b913ee330b1a2806e77c89608556"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K03_00-10-500.jpg",
+    "localPath": "assets/keyframes/K03_00-10-500.jpg",
+    "driveFileId": "15ZnNjns5rpnI41efYDdycczVlVmAgaEp",
+    "size": 193782,
+    "sha256": "8a3584c64a6bff21a82e17af2bb2be74ab41e1cae780c061aee02cea826b02fe"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K04_00-12-500.jpg",
+    "localPath": "assets/keyframes/K04_00-12-500.jpg",
+    "driveFileId": "1E4PLH11n0vr0-3fg7uhInnrsRzRpBnDB",
+    "size": 116869,
+    "sha256": "3fd89ea0187dc93db4dde18e94a9314935794a849fb67d80c630e3471f7cc65c"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K05_00-15-500.jpg",
+    "localPath": "assets/keyframes/K05_00-15-500.jpg",
+    "driveFileId": "1-mFpwwd3X4CegexLbbT35E8Ms05XOYjG",
+    "size": 125725,
+    "sha256": "4d4ef9a6d3fa48562c98c7630dbe8a71e320ace85f8b8394d9236390482013ed"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K06_00-19-800.jpg",
+    "localPath": "assets/keyframes/K06_00-19-800.jpg",
+    "driveFileId": "1tmIqKkUMKRmrjiV6SKOVkov9NZoma0xM",
+    "size": 328979,
+    "sha256": "f6f86297cebeadb70c549e25434ccfe169e6b6a7ce6ec7e19d5d321be631e8ab"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K07_00-22-000.jpg",
+    "localPath": "assets/keyframes/K07_00-22-000.jpg",
+    "driveFileId": "1jYYs5MhwfvP2oSP_7fQ3QX-EO5ZqsRJe",
+    "size": 131074,
+    "sha256": "3b373612a9bd1f00b6ad12511c1babddfc008435571ca3e996cc6286c0adc195"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K08_00-31-500.jpg",
+    "localPath": "assets/keyframes/K08_00-31-500.jpg",
+    "driveFileId": "15ZQnDo9OilQ_r2zBecuENtRwIjoj3i1Q",
+    "size": 173517,
+    "sha256": "51271013c52aee0e2cef72bac25fae1b6b89f1c267b17e3682200b42935f2c81"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K09_00-33-000.jpg",
+    "localPath": "assets/keyframes/K09_00-33-000.jpg",
+    "driveFileId": "1L1m9aay_t786DjhDFJKHDGt3YsIHa8Cn",
+    "size": 225013,
+    "sha256": "077f69141a94ed5d5160c0c82dd5dfc1cbda7d1e0fddf723061f541f75d39377"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K10_00-37-500.jpg",
+    "localPath": "assets/keyframes/K10_00-37-500.jpg",
+    "driveFileId": "1LhioYRN63GzQxeACqK07iARkopjaF75d",
+    "size": 348565,
+    "sha256": "4dffe523043dab307be8592fed825c6da57aa21c0b2ed500850c6240920a2d4d"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K11_00-41-000.jpg",
+    "localPath": "assets/keyframes/K11_00-41-000.jpg",
+    "driveFileId": "1Qvz45iy-A0g7KXqqiAb0aDnFD9fH563x",
+    "size": 235115,
+    "sha256": "abf097456089c3e5140babe2115b7de825ed12c3763c0257df3a13b3ed6f6037"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K12_00-44-000.jpg",
+    "localPath": "assets/keyframes/K12_00-44-000.jpg",
+    "driveFileId": "1KGR-01Zu6YCwoViMw3SiKIay-KPq_b1S",
+    "size": 255310,
+    "sha256": "7b084fe3ebb7cfff97ee95a3a9685ca3b12688648cb211aba4b1a32159cf624a"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K13_00-47-000.jpg",
+    "localPath": "assets/keyframes/K13_00-47-000.jpg",
+    "driveFileId": "1a3JgktejPFsk-F94pP5P-QCbXcpjpJRZ",
+    "size": 177551,
+    "sha256": "91d2b29cabbb23b42ce11b532bb5505987273a6a17fc9fffcaf4020a8f4d660b"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K14_00-50-500.jpg",
+    "localPath": "assets/keyframes/K14_00-50-500.jpg",
+    "driveFileId": "1W0h7vkPVPxt940IqZjSwECAzecx4Dh6k",
+    "size": 120665,
+    "sha256": "c1250199e17f8904dbf62233dfa260f1653f0f26985fad47b8a7df0a61d31450"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K15_00-53-500.jpg",
+    "localPath": "assets/keyframes/K15_00-53-500.jpg",
+    "driveFileId": "1HoxdXKO7EjOOsf4dWktDKovvO4sdYKxM",
+    "size": 343725,
+    "sha256": "1e2650a20bc5745276b88ef625c89cd508309f1559aa2ee1ecb4ed92af0f010e"
+  },
+  {
+    "sourcePath": "../keyframes/07_rollin_smooth/K16_00-59-000.jpg",
+    "localPath": "assets/keyframes/K16_00-59-000.jpg",
+    "driveFileId": "1zIz6TzITCi5w0-2BbtjJTWTzErwaizgz",
+    "size": 379824,
+    "sha256": "8e1b2ad136c3e94570c834e783d648f75e9c88eb9fc5085dff8a7c5d0c589f06"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_001_00-00-00.213.jpg",
+    "localPath": "assets/frames/shot_001_00-00-00.213.jpg",
+    "driveFileId": "1FmQnMOJCWbrPvhNJfqbxKd0z416uvMXJ",
+    "size": 250210,
+    "sha256": "39ab7f08dc8a34726071024a8929d5cd5222d057db914d20cf91f36072291d8a"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_002_00-00-01.110.jpg",
+    "localPath": "assets/frames/shot_002_00-00-01.110.jpg",
+    "driveFileId": "1fdiAtNowv_KpuuKB8Mq2WG_J-_XCs91R",
+    "size": 170776,
+    "sha256": "bcfb7d02bacdb7883d48ec8a7710c9f96f7ebf72a96817b82b4bfb11d1b6987b"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_003_00-00-03.070.jpg",
+    "localPath": "assets/frames/shot_003_00-00-03.070.jpg",
+    "driveFileId": "1vhiMlztNxIUo_auDIVpwjQOw1oKWe0SP",
+    "size": 369113,
+    "sha256": "1df7810e7c344d5a8866c9e54b447fbe85e03ea9b3a1132940f83d91115c4942"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_004_00-00-08.110.jpg",
+    "localPath": "assets/frames/shot_004_00-00-08.110.jpg",
+    "driveFileId": "1zeJRJL8ctKcwHBWwpHpslIW6liwHBv8W",
+    "size": 340692,
+    "sha256": "834405f6942105447d3734dfbd5191ecde444734c49846b18bbf5dd813c44a65"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_005_00-00-10.222.jpg",
+    "localPath": "assets/frames/shot_005_00-00-10.222.jpg",
+    "driveFileId": "1NeBSAn8xy_NNX9rWRoOHsYdn6hbrC3j2",
+    "size": 137300,
+    "sha256": "41bea282c3447e9695511706f3ed4ed84a04887fbb87358a1e9e70cbc732d655"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_006_00-00-11.037.jpg",
+    "localPath": "assets/frames/shot_006_00-00-11.037.jpg",
+    "driveFileId": "1YrgsKNACx0ma9p2OrYMI_mL2Te5GrOR2",
+    "size": 181787,
+    "sha256": "63c4e4fbff5fd564927bc970055540b18f3b19732bf8880033c0a6224d5d8d27"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_007_00-00-12.351.jpg",
+    "localPath": "assets/frames/shot_007_00-00-12.351.jpg",
+    "driveFileId": "1VTJaqhRZMqhuMzL-pc2gQTChNs5FVk4e",
+    "size": 97775,
+    "sha256": "1faef3861eeceb1953439c18fa2c4c6df245af0cf35e2c3c069f1afc3ba4eac3"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_008_00-00-13.409.jpg",
+    "localPath": "assets/frames/shot_008_00-00-13.409.jpg",
+    "driveFileId": "1tf9jhj2XteR9k1WAG3tkiBcWtCL9xH6M",
+    "size": 97006,
+    "sha256": "3a3fec1454c0e0ba1acbb0146c1c12f06a060ab0f44371ecbabbdf7d8ea8a75b"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_009_00-00-14.336.jpg",
+    "localPath": "assets/frames/shot_009_00-00-14.336.jpg",
+    "driveFileId": "19k9EXLQjbyBtNEQJ3J_jGHG8U41eqfkg",
+    "size": 159371,
+    "sha256": "0116d25d9b0344179d9beb4b26f41398050eb174583fb9fef966857e0c50fdb0"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_010_00-00-15.384.jpg",
+    "localPath": "assets/frames/shot_010_00-00-15.384.jpg",
+    "driveFileId": "1LzUwj6cp519U5OPK0hS9xqtkSbQSjIj0",
+    "size": 116310,
+    "sha256": "4cfeaeda07243199a90eab0f9a3e1ff8c95b9368e3b7990478523eb1ac108850"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_011_00-00-16.430.jpg",
+    "localPath": "assets/frames/shot_011_00-00-16.430.jpg",
+    "driveFileId": "1VLa_TrbSie_yUpifQsjFPVoz-fLdHt4Q",
+    "size": 124410,
+    "sha256": "8a9a0114615a18c18d0f8df904ede5d5342152ef0d6bfa5e4555bb3e4a575ce2"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_012_00-00-18.190.jpg",
+    "localPath": "assets/frames/shot_012_00-00-18.190.jpg",
+    "driveFileId": "1NMwHantwUYeZt1JvnFSRSaT23lKY7Kku",
+    "size": 89172,
+    "sha256": "e426302677126f33cddce53878c9117cd0f44777aef94806ed34c3aeb968714b"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_013_00-00-19.830.jpg",
+    "localPath": "assets/frames/shot_013_00-00-19.830.jpg",
+    "driveFileId": "1P4WwPcIrltxVQREBV0DIrEnm4936ctgw",
+    "size": 299435,
+    "sha256": "a8cdbea3879f67eb8c7980259a6d6f6671c9ef7e42e6b2495d2793945df130ab"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_014_00-00-21.790.jpg",
+    "localPath": "assets/frames/shot_014_00-00-21.790.jpg",
+    "driveFileId": "1AUb-fC-rQrTarYSQuRVOLsgEnQRQjYT4",
+    "size": 112465,
+    "sha256": "ac151a81f449b603dea997617ba30ebe132d71398b7612f26b8c0ae29b6ac477"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_015_00-00-27.550.jpg",
+    "localPath": "assets/frames/shot_015_00-00-27.550.jpg",
+    "driveFileId": "1ld20a5pfUSAdqEv9JJGvV2KFouGmAUPV",
+    "size": 131846,
+    "sha256": "1888419463dc7f156737125a9c98ca62ec262b02de617a9a013ffe2107b8c93f"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_016_00-00-31.366.jpg",
+    "localPath": "assets/frames/shot_016_00-00-31.366.jpg",
+    "driveFileId": "1hvH465KVymd7A6x1UhqeDVNfIw16L-LD",
+    "size": 154735,
+    "sha256": "0795236649c0e9030eacc0f01438816109491a440e97aebff37be81836437fa0"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_017_00-00-32.710.jpg",
+    "localPath": "assets/frames/shot_017_00-00-32.710.jpg",
+    "driveFileId": "1wyEaLuZM4yf9ZsjmzRVZxbZr1_FfgHRk",
+    "size": 207980,
+    "sha256": "aad445c471d414449beed8be85e24b3a20cc3aa7ad098808f57de641b023bed7"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_018_00-00-34.830.jpg",
+    "localPath": "assets/frames/shot_018_00-00-34.830.jpg",
+    "driveFileId": "1j0O4anY5IgTh5FIRgoJW7pUHHpPWEdU6",
+    "size": 364360,
+    "sha256": "84de1baac5e0bccc579935c20e9e710346706252492ce8b3e6b5b54d854905d5"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_019_00-00-37.350.jpg",
+    "localPath": "assets/frames/shot_019_00-00-37.350.jpg",
+    "driveFileId": "1VVRpPb_z_S7S8YmlPBfVarUAjy_5yfOH",
+    "size": 320555,
+    "sha256": "6419a7a39094fcc21f2e4ea6c60d69b9137abd6f204a86dc3699aef751ee584e"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_020_00-00-40.830.jpg",
+    "localPath": "assets/frames/shot_020_00-00-40.830.jpg",
+    "driveFileId": "1-c_IiW1hbY_j2Io3PbegQV-tX-wwjFIG",
+    "size": 211915,
+    "sha256": "97db6fa22799b59ec3c49d5a674707065f9d7fde83904ed881d882407170c8c4"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_021_00-00-42.452.jpg",
+    "localPath": "assets/frames/shot_021_00-00-42.452.jpg",
+    "driveFileId": "1c_sqoMWemS1kT5_YVNlQ2j_O8FZLTwj4",
+    "size": 281925,
+    "sha256": "315b09293d8385f9ae0b3064cbf99c9fb3b7142fdfa3c951ee83db6204db7ed8"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_022_00-00-43.867.jpg",
+    "localPath": "assets/frames/shot_022_00-00-43.867.jpg",
+    "driveFileId": "1n-zaFv3W4Uo6gd7SYKG9hafcVZwyKc8d",
+    "size": 224669,
+    "sha256": "6f20b5c33e20c40a55c51855bb855403912ae6ffa5a04d9b1f9340070c522886"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_023_00-00-45.216.jpg",
+    "localPath": "assets/frames/shot_023_00-00-45.216.jpg",
+    "driveFileId": "1RhHezTxw8hM2D4deVqRt3dE0qdbC6RrZ",
+    "size": 212812,
+    "sha256": "ad6bb36aa8dfdbea475012ae2a85237b0163d20058f3ffb312060dbc967c54ca"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_024_00-00-46.310.jpg",
+    "localPath": "assets/frames/shot_024_00-00-46.310.jpg",
+    "driveFileId": "16s5c4bSue2OWsFuiqC2xQ4i2eUmQKEWf",
+    "size": 183489,
+    "sha256": "328b20dcbb49bcc84d42af0fa4c775b7ca6bba73cec3233dac0ec0f9d79dcc88"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_025_00-00-47.078.jpg",
+    "localPath": "assets/frames/shot_025_00-00-47.078.jpg",
+    "driveFileId": "1e3pp8j7K0VpvYCibnBvgi7etcnnuOqHQ",
+    "size": 155475,
+    "sha256": "f6f78f5ef5a5e083d906544540884454f7897762e48ccb0c74854e3783078a44"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_026_00-00-47.950.jpg",
+    "localPath": "assets/frames/shot_026_00-00-47.950.jpg",
+    "driveFileId": "1RNXk6atyXchVUrYJY0lXRvl2qbTF7vdv",
+    "size": 102854,
+    "sha256": "4ca5d9aa57de06b132c8acd329807b34e913c75fa8cba6eb7db866f26cfbb867"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_027_00-00-49.763.jpg",
+    "localPath": "assets/frames/shot_027_00-00-49.763.jpg",
+    "driveFileId": "19eiQRy3-r_ueh5-oaqA46QrtgffYhcWV",
+    "size": 133482,
+    "sha256": "906cf42ad6aba372729391ce5acd6a7cb59a4304ea9b90e287714ed490200a2e"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_028_00-00-50.586.jpg",
+    "localPath": "assets/frames/shot_028_00-00-50.586.jpg",
+    "driveFileId": "1C_Hbzmi9KsWJAljFlNJnao0jsrSaW_0D",
+    "size": 106705,
+    "sha256": "67fb4e204f81ce0490ac3ac42250ad456f86f7ff10f5c7417f26e157b1c67a2d"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_029_00-00-51.554.jpg",
+    "localPath": "assets/frames/shot_029_00-00-51.554.jpg",
+    "driveFileId": "1Q5mNF-G6hrEAPpEUPVY1gmc5U0eV2vQw",
+    "size": 232730,
+    "sha256": "0c46c2662f8e7d200d7f1c0d1535c789b4cd4fcd32d6704c5ce49d50cfc5450a"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_030_00-00-52.152.jpg",
+    "localPath": "assets/frames/shot_030_00-00-52.152.jpg",
+    "driveFileId": "1x-Dq4EKwaAn3q1VC93dTqVcrtYKOM5NJ",
+    "size": 138003,
+    "sha256": "e2bc3c520feb30f3476c2061a731f3a9c416d66b8d9ae928945719418ba17a6f"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_031_00-00-52.582.jpg",
+    "localPath": "assets/frames/shot_031_00-00-52.582.jpg",
+    "driveFileId": "1H8BU5ZCp9me3KZSSlArPLAZXbE7oKFXV",
+    "size": 169837,
+    "sha256": "081c1695c058d6654e567c105f4f0e00f2bc9204b4123ca8b6331552346576ed"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_032_00-00-53.430.jpg",
+    "localPath": "assets/frames/shot_032_00-00-53.430.jpg",
+    "driveFileId": "1d44zbX_Gu2_qq1lZYb8MVB69Fbh2EOHV",
+    "size": 307158,
+    "sha256": "7789c25e0208b8eed3d6c222e7435cdf04e11bbc352558ece20f6fdfaa5f6f39"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_033_00-00-55.790.jpg",
+    "localPath": "assets/frames/shot_033_00-00-55.790.jpg",
+    "driveFileId": "1zINTMZXpOfWQfaRUY4RkUrZ5niprZWbi",
+    "size": 350225,
+    "sha256": "c6869c102e5a8ebcc9ddddcbdd0ec02703e4cbf83d72f8aff2dcefddd300c367"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_034_00-00-57.908.jpg",
+    "localPath": "assets/frames/shot_034_00-00-57.908.jpg",
+    "driveFileId": "1PwbGZoK1xQUA1Jzl5hEC0hg4UFw71o69",
+    "size": 12463,
+    "sha256": "182b4d579ed999d75712176d97239e3b9ab959dc93313872d227d95d884c615f"
+  },
+  {
+    "sourcePath": "../frames/07_165_04DIVISION_ROLLIN_943018806/shot_035_00-00-58.830.jpg",
+    "localPath": "assets/frames/shot_035_00-00-58.830.jpg",
+    "driveFileId": "1CZRT076aWZk1qUw9kVC95b4lZSCbb1EC",
+    "size": 336946,
+    "sha256": "42e5d0cea82fa192a326c3009e1d4191d653555c53306bfacb157077ea0ec1d3"
+  }
+]

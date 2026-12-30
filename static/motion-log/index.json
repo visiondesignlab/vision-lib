@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-05-07_rollin_smooth",
+    "title": "ROLLiN’ Insurance — Smooth",
+    "date": "2026-10-05",
+    "intro": "让一次手机投保报价把凌乱房间炸成粉彩宇宙，以一分钟不间断的角色变形证明保险品牌也能拥有失控而流畅的个性。",
+    "collectedAt": "2026-12-30T02:17:08.423116+00:00",
+    "collectionOrder": 156,
+    "brand": "ROLLiN' Insurance",
+    "creator": "Division / Mathematic / Bear Meets Eagle On Fire",
+    "duration": "01:00.053",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K04_00-12-500.jpg",
+    "embed": "https://player.vimeo.com/video/943018806?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-characters/",
+    "reportSource": "https://docs.google.com/document/d/1UwRAA5AdhZC_60WsoE3vV7moRqU8mGP1/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1UwRAA5AdhZC_60WsoE3vV7moRqU8mGP1",
+    "sha256": "ab0acd8f3eb2eef2382fc88ba6f6a118d3100379676ceab01d8aa92616272ceb",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 16,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(16 张,按内容需要选取)"
+      },
+      {
+        "id": "section-23",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-24",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-30",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-31",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-32",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-33",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 35,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-05-06_hay_recycled_color_crates",
     "title": "HAY Recycled Color Crates — 再生收纳箱概念片",
     "date": "2026-10-05",
