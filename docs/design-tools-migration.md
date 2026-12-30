@@ -19,7 +19,7 @@
 | --- | --- |
 | `section=product-ui` | 只在主站 `/assets/brand`（含末尾斜杠或 Pages basePath）匹配，目的路径改为 `product-ui.html` |
 | `locale` | 同名，`zh-Hans` / `en` / `ja`；缺省或无效用 `zh-Hans` |
-| `export` | 同名，`raw` / `shadow` / `clean`；缺省或无效用 `raw`，保留旧站默认行为（新站默认是 `clean`） |
+| `export` | 同名，`raw` / `shadow` / `clean`；缺省或无效用 `clean`（机模 · 无阴影），与工具站当前默认一致；显式样式保持原值 |
 | `scale` | 同名，`1` / `2` / `3`；缺省或无效用 `3` |
 | `shot` | 同名，保留 `P074.now` 等页面编号；新站验证是否存在，不存在时回退默认页面 |
 | `q` | 同名，保留搜索词并通过 URLSearchParams 编码 |
@@ -45,4 +45,4 @@
 4. 公网回读确认旧入口、帮助和运行依赖已移除，旧链接确实到达 `/tools/product-ui.html`。历史 OSS 对象继续保留，不执行远端清理。
 5. 如需回滚移除，恢复第一阶段已验证版本；工具站更新或回滚通过固定 Release 配置完成。
 
-自动回归：`node --test tests/site_links.mjs` 覆盖匹配范围、参数组合、basePath 和旧默认值；`tests/test_pages.py` 覆盖旧目录不进入构建；`tests/test_design_tools_release.py` 保护固定产物、独立资源和主站原工具路由。共享交互仍通过 `tests/browser_routes.py` 的隔离数据回归。
+自动回归：`node --test tests/site_links.mjs` 覆盖匹配范围、参数组合、basePath 和当前默认值；`tests/test_pages.py` 覆盖旧目录不进入构建；`tests/test_design_tools_release.py` 保护固定产物、独立资源和主站原工具路由。共享交互仍通过 `tests/browser_routes.py` 的隔离数据回归。

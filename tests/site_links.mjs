@@ -47,11 +47,11 @@ test('legacy screenshot settings survive with the original Air device and no unr
   }
 });
 
-test('missing or invalid settings preserve the old raw @3x Chinese default', () => {
+test('missing or invalid settings use the clean mockup @3x Chinese default', () => {
   const runtime = site();
   for (const suffix of ['', '&export=invalid&locale=invalid&scale=4&shot=../invalid']) {
     const actual = new URL(runtime.productUIRedirect('https://design.viaim.cn/assets/brand?section=product-ui' + suffix));
-    assert.deepEqual(Object.fromEntries(actual.searchParams), {locale:'zh-Hans',export:'raw',scale:'3',
+    assert.deepEqual(Object.fromEntries(actual.searchParams), {locale:'zh-Hans',export:'clean',scale:'3',
       device:'iphone-air',view:'portrait',color:'space-black'});
   }
 });

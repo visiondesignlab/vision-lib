@@ -10,8 +10,8 @@
     const target = new URL('product-ui.html', designToolsUrl), params = url.searchParams;
     const valid = (key, choices, fallback) => choices.includes(params.get(key)) ? params.get(key) : fallback;
     target.searchParams.set('locale', valid('locale', ['zh-Hans', 'en', 'ja'], 'zh-Hans'));
-    // The old default was raw; the new workbench defaults to a clean mockup.
-    target.searchParams.set('export', valid('export', ['raw', 'shadow', 'clean'], 'raw'));
+    // Use the current clean mockup default while preserving explicit export styles.
+    target.searchParams.set('export', valid('export', ['raw', 'shadow', 'clean'], 'clean'));
     target.searchParams.set('scale', valid('scale', ['1', '2', '3'], '3'));
     const shot = params.get('shot');
     if (shot && /^P\d{3}\.[a-z]+$/.test(shot)) target.searchParams.set('shot', shot);
