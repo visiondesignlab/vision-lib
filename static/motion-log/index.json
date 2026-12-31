@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-05-08_bbc_things_we_love",
+    "title": "BBC — Things We Love",
+    "date": "2026-10-05",
+    "intro": "把真实观众对 BBC 节目的喜爱交给六组黏土动物表演，让口述中的细小癖好成为公共媒体最可信的品牌资产。",
+    "collectedAt": "2026-12-31T02:17:49.565262+00:00",
+    "collectionOrder": 157,
+    "brand": "BBC",
+    "creator": "Aardman",
+    "duration": "03:00.053",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K02_00-15-000.jpg",
+    "embed": "https://player.vimeo.com/video/943018974?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-characters/",
+    "reportSource": "https://docs.google.com/document/d/1mVYZBnC1TtdHehy3edAVBbkFXlObx0Wb/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1mVYZBnC1TtdHehy3edAVBbkFXlObx0Wb",
+    "sha256": "af0d7ad43808e3cbd5f4408f9649f0a53b23232957e912b26ab298bd002371f2",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 15,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(15 张,按内容需要选取)"
+      },
+      {
+        "id": "section-22",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-23",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-29",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-30",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-31",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-32",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 13,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-05-07_rollin_smooth",
     "title": "ROLLiN’ Insurance — Smooth",
     "date": "2026-10-05",

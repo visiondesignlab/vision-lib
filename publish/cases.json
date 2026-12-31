@@ -9364,6 +9364,77 @@
    ],
    "updated_at": "2026-12-28T10:26:45+08:00",
    "published_at": "2026-12-28T10:26:45+08:00"
+  },
+  {
+   "id": "cms-977537c1be7447da",
+   "type": "showcase",
+   "title": "ConvergeAi｜用一次新店开业串起四款 AI 产品",
+   "category": "AI",
+   "status": "published",
+   "source": {
+    "platform": "小红书",
+    "author": "Tree",
+    "author_url": "https://www.xiaohongshu.com/user/profile/5fbb7e8a0000000001009cab",
+    "url": "https://www.xiaohongshu.com/explore/6b10250600000000290264b0",
+    "date": "2026-12-02 22:02（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/eagle-a0c8edf511408289/1F0FDE8B-B42D-412B-94CA-4DEC7B2ED2F0-168e023285.jpg",
+    "video": "/media/eagle-a0c8edf511408289/1F0FDE8B-B42D-412B-94CA-4DEC7B2ED2F0-168e023285.mp4",
+    "specs": {
+     "resolution": "1280×720",
+     "duration_s": 127.8
+    }
+   },
+   "added_at": "2026-12-31T10:21:32+08:00",
+   "brand": "ConvergeAi",
+   "subtitle": "从整理品牌素材到搭建上线页面，一次开店任务串联 Covey、Enter、Framia 和 Combos。",
+   "description": "Tree 分享了 ConvergeAi 的四款产品联动发布片。团队先在对话里提出开店需求，随后查看海报、确认设计，再把素材带进建站和推广环节。影片用鼠标点击和对话回复衔接操作，把不同产品如何共用同一份业务资料讲清楚。",
+   "tags": [
+    "ConvergeAi",
+    "AI 产品",
+    "产品演示",
+    "界面动效",
+    "团队协作"
+   ],
+   "updated_at": "2026-12-31T10:21:32+08:00",
+   "published_at": "2026-12-31T10:21:32+08:00"
+  },
+  {
+   "id": "cms-6984910c82004043",
+   "type": "graphic",
+   "title": "听见中国｜用汉字拼出九种民族乐器",
+   "category": "字体设计",
+   "status": "published",
+   "source": {
+    "platform": "小红书",
+    "author": "GOGOAI",
+    "author_url": "https://www.xiaohongshu.com/user/profile/63d1500a00000000260123a1",
+    "url": "https://www.xiaohongshu.com/explore/6b27483f000000000901d828",
+    "date": "2026-12-20 11:15（北京时间）"
+   },
+   "media": {
+    "kind": "video",
+    "thumbnail": "/media/eagle-d075ca09fa813ab1/A21F35F1-E837-410A-BA96-3FB22359720A-e45e8d55a0.jpg",
+    "video": "/media/eagle-d075ca09fa813ab1/A21F35F1-E837-410A-BA96-3FB22359720A-e45e8d55a0.mp4",
+    "specs": {
+     "resolution": "720×960",
+     "duration_s": 62.1
+    }
+   },
+   "added_at": "2026-12-31T10:21:32+08:00",
+   "subtitle": "GOGOAI 与 TIAN-GE 田各把字形变成鼓面、笛管和琴弦。",
+   "description": "在《听，汉字有声音。》里，GOGOAI 与 TIAN-GE 田各用汉字排出九种民族乐器。鼓身用粗重的红字撑满，笛管把一行字拉得细长，琴弦则由几列小字并排组成。黑衣演奏者的手势给出了乐器的尺度，也让人看清字形怎样贴合轮廓。",
+   "tags": [
+    "听见中国",
+    "汉字设计",
+    "创意排版",
+    "民乐",
+    "数字艺术"
+   ],
+   "updated_at": "2026-12-31T10:21:32+08:00",
+   "published_at": "2026-12-31T10:21:32+08:00"
   }
  ]
 }

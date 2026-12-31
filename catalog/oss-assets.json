@@ -95737,6 +95737,349 @@
    "sha256": "183dc2e6309cf28e8737102c62a00df6c925bfdda0374c05e83a44577b5850e7",
    "bytes": 244456,
    "sourceSha256": "8e1b2ad136c3e94570c834e783d648f75e9c88eb9fc5085dff8a7c5d0c589f06"
+  },
+  "/media/eagle-a0c8edf511408289/1F0FDE8B-B42D-412B-94CA-4DEC7B2ED2F0-168e023285.jpg": {
+   "key": "vision-lib/assets/ae/aec56e2dd64228f44ceded5e012010a46932f6f98f3c422547e4e5e53a769854/1F0FDE8B-B42D-412B-94CA-4DEC7B2ED2F0-168e023285.jpg",
+   "sha256": "aec56e2dd64228f44ceded5e012010a46932f6f98f3c422547e4e5e53a769854",
+   "bytes": 17267,
+   "sourceSha256": "aec56e2dd64228f44ceded5e012010a46932f6f98f3c422547e4e5e53a769854"
+  },
+  "/media/eagle-a0c8edf511408289/1F0FDE8B-B42D-412B-94CA-4DEC7B2ED2F0-168e023285.mp4": {
+   "key": "vision-lib/assets/16/168e0232851b70b199b2c48dc3ae45a79525d82f561a772ed53dff1d323b6b84/1F0FDE8B-B42D-412B-94CA-4DEC7B2ED2F0-168e023285.mp4",
+   "sha256": "168e0232851b70b199b2c48dc3ae45a79525d82f561a772ed53dff1d323b6b84",
+   "bytes": 22660710,
+   "sourceSha256": "168e0232851b70b199b2c48dc3ae45a79525d82f561a772ed53dff1d323b6b84"
+  },
+  "/media/eagle-d075ca09fa813ab1/A21F35F1-E837-410A-BA96-3FB22359720A-e45e8d55a0.jpg": {
+   "key": "vision-lib/assets/e9/e95dc6454fab8f346b66dc0f3d65ff92e4734bac3fe5ad188bf05173426d1b29/A21F35F1-E837-410A-BA96-3FB22359720A-e45e8d55a0.jpg",
+   "sha256": "e95dc6454fab8f346b66dc0f3d65ff92e4734bac3fe5ad188bf05173426d1b29",
+   "bytes": 95588,
+   "sourceSha256": "e95dc6454fab8f346b66dc0f3d65ff92e4734bac3fe5ad188bf05173426d1b29"
+  },
+  "/media/eagle-d075ca09fa813ab1/A21F35F1-E837-410A-BA96-3FB22359720A-e45e8d55a0.mp4": {
+   "key": "vision-lib/assets/e4/e45e8d55a0a2850c988b7521e7c7286107581d05de276e6e5b933ffdda2bfba2/A21F35F1-E837-410A-BA96-3FB22359720A-e45e8d55a0.mp4",
+   "sha256": "e45e8d55a0a2850c988b7521e7c7286107581d05de276e6e5b933ffdda2bfba2",
+   "bytes": 3540677,
+   "sourceSha256": "e45e8d55a0a2850c988b7521e7c7286107581d05de276e6e5b933ffdda2bfba2"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/contact_sheets/08_bbc_things_we_love_selected_keyframes.webp": {
+   "key": "vision-lib/assets/57/57b09da2c80dce3ab7a6eb5648d676d10d6e7531a5ec81f79629dd65497d5f0a/08_bbc_things_we_love_selected_keyframes.webp",
+   "sha256": "57b09da2c80dce3ab7a6eb5648d676d10d6e7531a5ec81f79629dd65497d5f0a",
+   "bytes": 512404
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/contact_sheets/08_bbc_things_we_love_selected_keyframes.jpg": {
+   "key": "vision-lib/assets/57/57b09da2c80dce3ab7a6eb5648d676d10d6e7531a5ec81f79629dd65497d5f0a/08_bbc_things_we_love_selected_keyframes.webp",
+   "sha256": "57b09da2c80dce3ab7a6eb5648d676d10d6e7531a5ec81f79629dd65497d5f0a",
+   "bytes": 512404,
+   "sourceSha256": "563cbf7acb00d37d8a393ae73c40ccf3454c2400c4074e08fd1c5dc6d941379f"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_001_00-00-00.550.webp": {
+   "key": "vision-lib/assets/40/401bcd52c72fbcc6f7622b8186f758f6cdcebc6703b237a6f6443744fac94177/shot_001_00-00-00.550.webp",
+   "sha256": "401bcd52c72fbcc6f7622b8186f758f6cdcebc6703b237a6f6443744fac94177",
+   "bytes": 113918
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_001_00-00-00.550.jpg": {
+   "key": "vision-lib/assets/40/401bcd52c72fbcc6f7622b8186f758f6cdcebc6703b237a6f6443744fac94177/shot_001_00-00-00.550.webp",
+   "sha256": "401bcd52c72fbcc6f7622b8186f758f6cdcebc6703b237a6f6443744fac94177",
+   "bytes": 113918,
+   "sourceSha256": "8a6a570c14e3033190a120e38f29b9310b19294b7cdabe3c250860d41447738e"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_002_00-00-28.430.webp": {
+   "key": "vision-lib/assets/7f/7f04b3184097891516e47cf090c9414a4df40943616f37ff5e55a2c73e1e9ca9/shot_002_00-00-28.430.webp",
+   "sha256": "7f04b3184097891516e47cf090c9414a4df40943616f37ff5e55a2c73e1e9ca9",
+   "bytes": 8254
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_002_00-00-28.430.jpg": {
+   "key": "vision-lib/assets/7f/7f04b3184097891516e47cf090c9414a4df40943616f37ff5e55a2c73e1e9ca9/shot_002_00-00-28.430.webp",
+   "sha256": "7f04b3184097891516e47cf090c9414a4df40943616f37ff5e55a2c73e1e9ca9",
+   "bytes": 8254,
+   "sourceSha256": "2a916fbaccd5162c6a0aa818e4742baef582b6ee61d6f2b3a05b70e65e8e08f8"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_003_00-00-30.550.webp": {
+   "key": "vision-lib/assets/6c/6ca928e43b25ce7e60f46201223370273acf181680310642ea139a6371790fc3/shot_003_00-00-30.550.webp",
+   "sha256": "6ca928e43b25ce7e60f46201223370273acf181680310642ea139a6371790fc3",
+   "bytes": 178272
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_003_00-00-30.550.jpg": {
+   "key": "vision-lib/assets/6c/6ca928e43b25ce7e60f46201223370273acf181680310642ea139a6371790fc3/shot_003_00-00-30.550.webp",
+   "sha256": "6ca928e43b25ce7e60f46201223370273acf181680310642ea139a6371790fc3",
+   "bytes": 178272,
+   "sourceSha256": "5b0d609ca26c2740cfa7d8f8e7894534ebff181623cbc29a57c1e7c5a2bccd6a"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_004_00-00-58.430.webp": {
+   "key": "vision-lib/assets/73/739ed9167b0442490af2e39a6203d9d70adcbc177035b6e3bff616f07f8f1541/shot_004_00-00-58.430.webp",
+   "sha256": "739ed9167b0442490af2e39a6203d9d70adcbc177035b6e3bff616f07f8f1541",
+   "bytes": 8318
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_004_00-00-58.430.jpg": {
+   "key": "vision-lib/assets/73/739ed9167b0442490af2e39a6203d9d70adcbc177035b6e3bff616f07f8f1541/shot_004_00-00-58.430.webp",
+   "sha256": "739ed9167b0442490af2e39a6203d9d70adcbc177035b6e3bff616f07f8f1541",
+   "bytes": 8318,
+   "sourceSha256": "4248bdc42ce203a5fcb4bd550e369ff777a92e55e6eb97a6ab7b223c6387c275"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_005_00-01-00.550.webp": {
+   "key": "vision-lib/assets/dd/dd2bc95690428371ae4b484097506ee4d3dc22d2e46edbd4ac9ad5c20299fe44/shot_005_00-01-00.550.webp",
+   "sha256": "dd2bc95690428371ae4b484097506ee4d3dc22d2e46edbd4ac9ad5c20299fe44",
+   "bytes": 121742
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_005_00-01-00.550.jpg": {
+   "key": "vision-lib/assets/dd/dd2bc95690428371ae4b484097506ee4d3dc22d2e46edbd4ac9ad5c20299fe44/shot_005_00-01-00.550.webp",
+   "sha256": "dd2bc95690428371ae4b484097506ee4d3dc22d2e46edbd4ac9ad5c20299fe44",
+   "bytes": 121742,
+   "sourceSha256": "977f4b951845a97ea78261430adf809139225bbc9a57e7eec875ea5882388bf8"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_006_00-01-28.230.webp": {
+   "key": "vision-lib/assets/e0/e0906e9dce20a049e675662e75870016179b485bb06ac6f83ff9e13516217c0e/shot_006_00-01-28.230.webp",
+   "sha256": "e0906e9dce20a049e675662e75870016179b485bb06ac6f83ff9e13516217c0e",
+   "bytes": 8338
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_006_00-01-28.230.jpg": {
+   "key": "vision-lib/assets/e0/e0906e9dce20a049e675662e75870016179b485bb06ac6f83ff9e13516217c0e/shot_006_00-01-28.230.webp",
+   "sha256": "e0906e9dce20a049e675662e75870016179b485bb06ac6f83ff9e13516217c0e",
+   "bytes": 8338,
+   "sourceSha256": "eb2c696a44ba171ca04ef141e7103121b8f3d44d6056faf8544cc07c24ac249c"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_007_00-01-30.550.webp": {
+   "key": "vision-lib/assets/8b/8b336cb703c3fdbed502d265eba26cecae55aaeff5cb279e3cac8bfc373da6a4/shot_007_00-01-30.550.webp",
+   "sha256": "8b336cb703c3fdbed502d265eba26cecae55aaeff5cb279e3cac8bfc373da6a4",
+   "bytes": 86298
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_007_00-01-30.550.jpg": {
+   "key": "vision-lib/assets/8b/8b336cb703c3fdbed502d265eba26cecae55aaeff5cb279e3cac8bfc373da6a4/shot_007_00-01-30.550.webp",
+   "sha256": "8b336cb703c3fdbed502d265eba26cecae55aaeff5cb279e3cac8bfc373da6a4",
+   "bytes": 86298,
+   "sourceSha256": "be4ca5c8327c05dc95749e08284acc78ba5d166deb3a2a982d8ecafba224e0f2"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_008_00-01-58.550.webp": {
+   "key": "vision-lib/assets/f0/f0c89fa3ab6fdec9c4fe1369647d306e2b97c74574b877eb5bad74b049de91b1/shot_008_00-01-58.550.webp",
+   "sha256": "f0c89fa3ab6fdec9c4fe1369647d306e2b97c74574b877eb5bad74b049de91b1",
+   "bytes": 7838
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_008_00-01-58.550.jpg": {
+   "key": "vision-lib/assets/f0/f0c89fa3ab6fdec9c4fe1369647d306e2b97c74574b877eb5bad74b049de91b1/shot_008_00-01-58.550.webp",
+   "sha256": "f0c89fa3ab6fdec9c4fe1369647d306e2b97c74574b877eb5bad74b049de91b1",
+   "bytes": 7838,
+   "sourceSha256": "0cb4bd5823baba19c30f2280533b9fec825e56d01d31fdd95097960560e00f59"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_009_00-02-00.550.webp": {
+   "key": "vision-lib/assets/da/dab5f95ab080890255ee36552255475db5d450b288bc95ae1653cbde467a5352/shot_009_00-02-00.550.webp",
+   "sha256": "dab5f95ab080890255ee36552255475db5d450b288bc95ae1653cbde467a5352",
+   "bytes": 135394
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_009_00-02-00.550.jpg": {
+   "key": "vision-lib/assets/da/dab5f95ab080890255ee36552255475db5d450b288bc95ae1653cbde467a5352/shot_009_00-02-00.550.webp",
+   "sha256": "dab5f95ab080890255ee36552255475db5d450b288bc95ae1653cbde467a5352",
+   "bytes": 135394,
+   "sourceSha256": "f1f230b7a3f3889d5c5d6e33cd0d46dc3f3282f66f9046c83ddef081ea072307"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_010_00-02-28.550.webp": {
+   "key": "vision-lib/assets/a4/a4e45e7b52d31869059f84fcb792f327c27ffeb6aaccb85066ddd83a826313e0/shot_010_00-02-28.550.webp",
+   "sha256": "a4e45e7b52d31869059f84fcb792f327c27ffeb6aaccb85066ddd83a826313e0",
+   "bytes": 8528
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_010_00-02-28.550.jpg": {
+   "key": "vision-lib/assets/a4/a4e45e7b52d31869059f84fcb792f327c27ffeb6aaccb85066ddd83a826313e0/shot_010_00-02-28.550.webp",
+   "sha256": "a4e45e7b52d31869059f84fcb792f327c27ffeb6aaccb85066ddd83a826313e0",
+   "bytes": 8528,
+   "sourceSha256": "23acc28a586c1ddb5b83accafb2275fb7513a432d51b7dbc8b05c8812b0a2089"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_011_00-02-30.550.webp": {
+   "key": "vision-lib/assets/89/898cd42aa045e9bbd9a2673621e57bc863ed8755331722a924f3016738b587ff/shot_011_00-02-30.550.webp",
+   "sha256": "898cd42aa045e9bbd9a2673621e57bc863ed8755331722a924f3016738b587ff",
+   "bytes": 213758
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_011_00-02-30.550.jpg": {
+   "key": "vision-lib/assets/89/898cd42aa045e9bbd9a2673621e57bc863ed8755331722a924f3016738b587ff/shot_011_00-02-30.550.webp",
+   "sha256": "898cd42aa045e9bbd9a2673621e57bc863ed8755331722a924f3016738b587ff",
+   "bytes": 213758,
+   "sourceSha256": "2fb472cd1d1cc36f8341b1057b321ca4363119e22bcf388467282b18d54ad77d"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_012_00-02-42.310.webp": {
+   "key": "vision-lib/assets/62/62417138c6fa16ad5c1e1d4e417a76214aa97f97e6b6a4cd4544e084a6626779/shot_012_00-02-42.310.webp",
+   "sha256": "62417138c6fa16ad5c1e1d4e417a76214aa97f97e6b6a4cd4544e084a6626779",
+   "bytes": 208794
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_012_00-02-42.310.jpg": {
+   "key": "vision-lib/assets/62/62417138c6fa16ad5c1e1d4e417a76214aa97f97e6b6a4cd4544e084a6626779/shot_012_00-02-42.310.webp",
+   "sha256": "62417138c6fa16ad5c1e1d4e417a76214aa97f97e6b6a4cd4544e084a6626779",
+   "bytes": 208794,
+   "sourceSha256": "49e51268ec60be81457514cae4ca2794347dd87b9e2609740430a34bbf7a3273"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_013_00-02-58.550.webp": {
+   "key": "vision-lib/assets/7e/7eed6f3dedba1defd3bbcebd1388b5b5bfa2602e6652144dc06286b07e5871c3/shot_013_00-02-58.550.webp",
+   "sha256": "7eed6f3dedba1defd3bbcebd1388b5b5bfa2602e6652144dc06286b07e5871c3",
+   "bytes": 8508
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/frames/shot_013_00-02-58.550.jpg": {
+   "key": "vision-lib/assets/7e/7eed6f3dedba1defd3bbcebd1388b5b5bfa2602e6652144dc06286b07e5871c3/shot_013_00-02-58.550.webp",
+   "sha256": "7eed6f3dedba1defd3bbcebd1388b5b5bfa2602e6652144dc06286b07e5871c3",
+   "bytes": 8508,
+   "sourceSha256": "cac3ebcd4bb03c65fa562a930342b2850c5ab9170eaedcef7c7fd8788315f70c"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K01_00-02-000.webp": {
+   "key": "vision-lib/assets/21/21ae17cf6d4369b3dbaf1a3b56055f07b9136be606751a15e3932d4d6d34cb4c/K01_00-02-000.webp",
+   "sha256": "21ae17cf6d4369b3dbaf1a3b56055f07b9136be606751a15e3932d4d6d34cb4c",
+   "bytes": 127672
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K01_00-02-000.jpg": {
+   "key": "vision-lib/assets/21/21ae17cf6d4369b3dbaf1a3b56055f07b9136be606751a15e3932d4d6d34cb4c/K01_00-02-000.webp",
+   "sha256": "21ae17cf6d4369b3dbaf1a3b56055f07b9136be606751a15e3932d4d6d34cb4c",
+   "bytes": 127672,
+   "sourceSha256": "fad0111854361ef17141d1ff7fbe3359cc5f957a0bccaebdf705f7c63f5c0932"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K02_00-15-000.webp": {
+   "key": "vision-lib/assets/c5/c577949989af542c859a32cf05ce6e57d3083955a870c2b3b6523a3a8669b290/K02_00-15-000.webp",
+   "sha256": "c577949989af542c859a32cf05ce6e57d3083955a870c2b3b6523a3a8669b290",
+   "bytes": 125444
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K02_00-15-000.jpg": {
+   "key": "vision-lib/assets/c5/c577949989af542c859a32cf05ce6e57d3083955a870c2b3b6523a3a8669b290/K02_00-15-000.webp",
+   "sha256": "c577949989af542c859a32cf05ce6e57d3083955a870c2b3b6523a3a8669b290",
+   "bytes": 125444,
+   "sourceSha256": "623f5316e57e79391cf4b5a35d7e8205a9bc6ecd2bf819149f7089d35e650d6a"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K03_00-29-000.webp": {
+   "key": "vision-lib/assets/a8/a893f7532ffbdf7e17794f3ce6702f25d0609c5a854eeeb1c5dc7a1ef114b78c/K03_00-29-000.webp",
+   "sha256": "a893f7532ffbdf7e17794f3ce6702f25d0609c5a854eeeb1c5dc7a1ef114b78c",
+   "bytes": 8396
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K03_00-29-000.jpg": {
+   "key": "vision-lib/assets/a8/a893f7532ffbdf7e17794f3ce6702f25d0609c5a854eeeb1c5dc7a1ef114b78c/K03_00-29-000.webp",
+   "sha256": "a893f7532ffbdf7e17794f3ce6702f25d0609c5a854eeeb1c5dc7a1ef114b78c",
+   "bytes": 8396,
+   "sourceSha256": "3936784bf976f0f0b0b948f29d5788c9e87435f5a6f25166a49749c9df4a49cc"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K04_00-32-000.webp": {
+   "key": "vision-lib/assets/c9/c9eb843edb2a24c3f2f451b5da83d8d6859aaca18539d97700747d1c7222aaa0/K04_00-32-000.webp",
+   "sha256": "c9eb843edb2a24c3f2f451b5da83d8d6859aaca18539d97700747d1c7222aaa0",
+   "bytes": 195032
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K04_00-32-000.jpg": {
+   "key": "vision-lib/assets/c9/c9eb843edb2a24c3f2f451b5da83d8d6859aaca18539d97700747d1c7222aaa0/K04_00-32-000.webp",
+   "sha256": "c9eb843edb2a24c3f2f451b5da83d8d6859aaca18539d97700747d1c7222aaa0",
+   "bytes": 195032,
+   "sourceSha256": "4fddb90c3d83a597ad4c0573443aec29f55eff25b19b651bc4ad07804193e09e"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K05_00-45-000.webp": {
+   "key": "vision-lib/assets/5e/5ebd067ad54f22cbc2526ad20f2834aa475a2447ec8ad459ea74db925f5d0fc3/K05_00-45-000.webp",
+   "sha256": "5ebd067ad54f22cbc2526ad20f2834aa475a2447ec8ad459ea74db925f5d0fc3",
+   "bytes": 200110
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K05_00-45-000.jpg": {
+   "key": "vision-lib/assets/5e/5ebd067ad54f22cbc2526ad20f2834aa475a2447ec8ad459ea74db925f5d0fc3/K05_00-45-000.webp",
+   "sha256": "5ebd067ad54f22cbc2526ad20f2834aa475a2447ec8ad459ea74db925f5d0fc3",
+   "bytes": 200110,
+   "sourceSha256": "f77835f4abae8489406848e85f3e27e19d5a753a4f941e11ca831f6d42272588"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K06_00-59-000.webp": {
+   "key": "vision-lib/assets/eb/eb067b3d10595ade2fcdb5f182e15305aca9cfa3f6d433845f60a6e922f8f1ab/K06_00-59-000.webp",
+   "sha256": "eb067b3d10595ade2fcdb5f182e15305aca9cfa3f6d433845f60a6e922f8f1ab",
+   "bytes": 8450
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K06_00-59-000.jpg": {
+   "key": "vision-lib/assets/eb/eb067b3d10595ade2fcdb5f182e15305aca9cfa3f6d433845f60a6e922f8f1ab/K06_00-59-000.webp",
+   "sha256": "eb067b3d10595ade2fcdb5f182e15305aca9cfa3f6d433845f60a6e922f8f1ab",
+   "bytes": 8450,
+   "sourceSha256": "04d6b8b860d676b973a192918ccebcabd2dfaecb1fbd0cc3947cfd72acf0f8bb"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K07_01-02-000.webp": {
+   "key": "vision-lib/assets/0f/0ff44676d7d8ff34389437e2b81657d322734a1da16038f3a901b646e856e9a0/K07_01-02-000.webp",
+   "sha256": "0ff44676d7d8ff34389437e2b81657d322734a1da16038f3a901b646e856e9a0",
+   "bytes": 135480
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K07_01-02-000.jpg": {
+   "key": "vision-lib/assets/0f/0ff44676d7d8ff34389437e2b81657d322734a1da16038f3a901b646e856e9a0/K07_01-02-000.webp",
+   "sha256": "0ff44676d7d8ff34389437e2b81657d322734a1da16038f3a901b646e856e9a0",
+   "bytes": 135480,
+   "sourceSha256": "98c1fdb54f7546691ab6f1643f74b96e24342bd4b5945fd6af4feabef3b0e1ab"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K08_01-15-000.webp": {
+   "key": "vision-lib/assets/72/7294ccd237134b1d24efbe8acd074be8996e8ca589479109b17c0097d2e34c76/K08_01-15-000.webp",
+   "sha256": "7294ccd237134b1d24efbe8acd074be8996e8ca589479109b17c0097d2e34c76",
+   "bytes": 133896
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K08_01-15-000.jpg": {
+   "key": "vision-lib/assets/72/7294ccd237134b1d24efbe8acd074be8996e8ca589479109b17c0097d2e34c76/K08_01-15-000.webp",
+   "sha256": "7294ccd237134b1d24efbe8acd074be8996e8ca589479109b17c0097d2e34c76",
+   "bytes": 133896,
+   "sourceSha256": "b194d8f838b827dc3cea5eedf864493d9f0626c9e495a67ecd13a9179464c467"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K09_01-32-000.webp": {
+   "key": "vision-lib/assets/6d/6dffc8cc11ebc8f12bc91086166c8397a2852669eb9615afaf5db80a8706ef86/K09_01-32-000.webp",
+   "sha256": "6dffc8cc11ebc8f12bc91086166c8397a2852669eb9615afaf5db80a8706ef86",
+   "bytes": 98910
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K09_01-32-000.jpg": {
+   "key": "vision-lib/assets/6d/6dffc8cc11ebc8f12bc91086166c8397a2852669eb9615afaf5db80a8706ef86/K09_01-32-000.webp",
+   "sha256": "6dffc8cc11ebc8f12bc91086166c8397a2852669eb9615afaf5db80a8706ef86",
+   "bytes": 98910,
+   "sourceSha256": "553d6fd19a07114990d01db72fd276ae65dd0ea2674d001ec37029ffe6edb207"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K10_01-46-000.webp": {
+   "key": "vision-lib/assets/cc/cc6be390d4a88bc86102cd534443068aa1cd677beab130aec0b90a3e06e3e475/K10_01-46-000.webp",
+   "sha256": "cc6be390d4a88bc86102cd534443068aa1cd677beab130aec0b90a3e06e3e475",
+   "bytes": 97964
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K10_01-46-000.jpg": {
+   "key": "vision-lib/assets/cc/cc6be390d4a88bc86102cd534443068aa1cd677beab130aec0b90a3e06e3e475/K10_01-46-000.webp",
+   "sha256": "cc6be390d4a88bc86102cd534443068aa1cd677beab130aec0b90a3e06e3e475",
+   "bytes": 97964,
+   "sourceSha256": "1cf0f13c3b80eeaca7083b43bff1f61bc676ac7f870e4605d772a80b84833578"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K11_02-02-000.webp": {
+   "key": "vision-lib/assets/af/af984b996b81315da80c94a80af46f11ff7dd66ad4849a2ac060bfa92a8d5888/K11_02-02-000.webp",
+   "sha256": "af984b996b81315da80c94a80af46f11ff7dd66ad4849a2ac060bfa92a8d5888",
+   "bytes": 153048
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K11_02-02-000.jpg": {
+   "key": "vision-lib/assets/af/af984b996b81315da80c94a80af46f11ff7dd66ad4849a2ac060bfa92a8d5888/K11_02-02-000.webp",
+   "sha256": "af984b996b81315da80c94a80af46f11ff7dd66ad4849a2ac060bfa92a8d5888",
+   "bytes": 153048,
+   "sourceSha256": "5f2609677a681d16b58a867e545a76b97aaa5888d4d6bb949cd0c455003227f8"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K12_02-17-000.webp": {
+   "key": "vision-lib/assets/4c/4c783eba0a07c512598c3841281dce3f26b25b8840dd3794579ebc8ab189d4d3/K12_02-17-000.webp",
+   "sha256": "4c783eba0a07c512598c3841281dce3f26b25b8840dd3794579ebc8ab189d4d3",
+   "bytes": 152672
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K12_02-17-000.jpg": {
+   "key": "vision-lib/assets/4c/4c783eba0a07c512598c3841281dce3f26b25b8840dd3794579ebc8ab189d4d3/K12_02-17-000.webp",
+   "sha256": "4c783eba0a07c512598c3841281dce3f26b25b8840dd3794579ebc8ab189d4d3",
+   "bytes": 152672,
+   "sourceSha256": "c1ea73d33250304f3d91184795ac6fd4e56b990c6af16c5870a1a5c7253b974d"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K13_02-32-000.webp": {
+   "key": "vision-lib/assets/cc/cc57b2aa1a8212ab2aee85e4a706103e2c41f95cc3a3bb8b10984085b4a7a9ef/K13_02-32-000.webp",
+   "sha256": "cc57b2aa1a8212ab2aee85e4a706103e2c41f95cc3a3bb8b10984085b4a7a9ef",
+   "bytes": 230558
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K13_02-32-000.jpg": {
+   "key": "vision-lib/assets/cc/cc57b2aa1a8212ab2aee85e4a706103e2c41f95cc3a3bb8b10984085b4a7a9ef/K13_02-32-000.webp",
+   "sha256": "cc57b2aa1a8212ab2aee85e4a706103e2c41f95cc3a3bb8b10984085b4a7a9ef",
+   "bytes": 230558,
+   "sourceSha256": "71dc9f6cf25bf368e7a24def596139e303817b8bc1663d0d8752407848fb0e6b"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K14_02-46-000.webp": {
+   "key": "vision-lib/assets/84/84f63e834ef47336f915dd9164938dec6653c0d06964a7cebdbbf585a1fbb62c/K14_02-46-000.webp",
+   "sha256": "84f63e834ef47336f915dd9164938dec6653c0d06964a7cebdbbf585a1fbb62c",
+   "bytes": 230134
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K14_02-46-000.jpg": {
+   "key": "vision-lib/assets/84/84f63e834ef47336f915dd9164938dec6653c0d06964a7cebdbbf585a1fbb62c/K14_02-46-000.webp",
+   "sha256": "84f63e834ef47336f915dd9164938dec6653c0d06964a7cebdbbf585a1fbb62c",
+   "bytes": 230134,
+   "sourceSha256": "862ca9a8cb10ec578970878398039901d347d3e4e4bb8c496bb3b68f6fa6c990"
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K15_02-59-000.webp": {
+   "key": "vision-lib/assets/64/646dc51a04b52913ccc41310e0bca939206458b3490b4b10cfb2de046baf8043/K15_02-59-000.webp",
+   "sha256": "646dc51a04b52913ccc41310e0bca939206458b3490b4b10cfb2de046baf8043",
+   "bytes": 8432
+  },
+  "/static/motion-log/2026-10-05-08_bbc_things_we_love/assets/keyframes/K15_02-59-000.jpg": {
+   "key": "vision-lib/assets/64/646dc51a04b52913ccc41310e0bca939206458b3490b4b10cfb2de046baf8043/K15_02-59-000.webp",
+   "sha256": "646dc51a04b52913ccc41310e0bca939206458b3490b4b10cfb2de046baf8043",
+   "bytes": 8432,
+   "sourceSha256": "61c10c2d863e210be6f220cf41cc9a783604af5f7c4f549ade129e806fd68874"
   }
  }
 }
