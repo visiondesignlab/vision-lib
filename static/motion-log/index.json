@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-10-05-09_blenders_dream_summer",
+    "title": "Blenders — Dream Summer",
+    "date": "2026-10-05",
+    "intro": "用透明镜框、镜片反射和荧光色队列构成一场三十秒产品舞蹈，让太阳镜始终是夏日能量的视觉中心。",
+    "collectedAt": "2027-01-01T02:20:21.378406+00:00",
+    "collectionOrder": 158,
+    "brand": "Blenders Eyewear",
+    "creator": "JVG",
+    "duration": "00:31.765",
+    "spec": "1920×1080 / h264 / 25/1 fps",
+    "cover": "assets/keyframes/K02_00-08-500.jpg",
+    "embed": "https://player.vimeo.com/video/1028488484?badge=0&autopause=0&player_id=0&app_id=58479",
+    "sourcePage": "https://www.stashmedia.tv/best-of-stash-2024-3d-style/",
+    "reportSource": "https://docs.google.com/document/d/1ERi41QBPtqqGl1TgAbivAhZzprXHQKJm/edit?usp=drivesdk&ouid=104407135428793491680&rtpof=true&sd=true",
+    "reportFileId": "1ERi41QBPtqqGl1TgAbivAhZzprXHQKJm",
+    "sha256": "7d972215b659796409e35e4c2a854a2d95750e15b20253b68bc14f6f5270533c",
+    "missingAttachments": 0,
+    "missingImages": 0,
+    "keyframeCount": 13,
+    "toc": [
+      {
+        "id": "section-1",
+        "title": "一句话创意命题"
+      },
+      {
+        "id": "section-2",
+        "title": "基本信息"
+      },
+      {
+        "id": "section-4",
+        "title": "整条片子的故事传递"
+      },
+      {
+        "id": "section-5",
+        "title": "逐镜头/叙事节拍时间轴"
+      },
+      {
+        "id": "section-6",
+        "title": "关键画面(13 张,按内容需要选取)"
+      },
+      {
+        "id": "section-20",
+        "title": "表达手法拆解"
+      },
+      {
+        "id": "section-21",
+        "title": "音乐与声音设计"
+      },
+      {
+        "id": "section-27",
+        "title": "品牌/产品卖点的植入方式"
+      },
+      {
+        "id": "section-28",
+        "title": "可复用方法、观察边界与改进建议"
+      },
+      {
+        "id": "section-29",
+        "title": "全片逐帧与镜头索引"
+      },
+      {
+        "id": "section-30",
+        "title": "权利与使用说明"
+      }
+    ],
+    "representativeFrameCount": 12,
+    "externalAttachments": 6
+  },
+  {
     "id": "2026-10-05-08_bbc_things_we_love",
     "title": "BBC — Things We Love",
     "date": "2026-10-05",

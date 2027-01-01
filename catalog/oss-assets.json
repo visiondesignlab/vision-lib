@@ -96080,6 +96080,292 @@
    "sha256": "646dc51a04b52913ccc41310e0bca939206458b3490b4b10cfb2de046baf8043",
    "bytes": 8432,
    "sourceSha256": "61c10c2d863e210be6f220cf41cc9a783604af5f7c4f549ade129e806fd68874"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/contact_sheets/09_blenders_dream_summer_selected_keyframes.webp": {
+   "key": "vision-lib/assets/7c/7c1c31166c280b2e0e8d833cb9b603f632d3ce6397f3993bfb2b554465917dad/09_blenders_dream_summer_selected_keyframes.webp",
+   "sha256": "7c1c31166c280b2e0e8d833cb9b603f632d3ce6397f3993bfb2b554465917dad",
+   "bytes": 508930
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/contact_sheets/09_blenders_dream_summer_selected_keyframes.jpg": {
+   "key": "vision-lib/assets/7c/7c1c31166c280b2e0e8d833cb9b603f632d3ce6397f3993bfb2b554465917dad/09_blenders_dream_summer_selected_keyframes.webp",
+   "sha256": "7c1c31166c280b2e0e8d833cb9b603f632d3ce6397f3993bfb2b554465917dad",
+   "bytes": 508930,
+   "sourceSha256": "9495a1dda68d0b46912f3d781ef96eb4b0667a75874bcbdf142e4f9f846cc795"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_001_00-00-00.550.webp": {
+   "key": "vision-lib/assets/35/3557ff5bfa117f0f47261fb66b607f9533e3dea902c2ba538147272b9e3e2051/shot_001_00-00-00.550.webp",
+   "sha256": "3557ff5bfa117f0f47261fb66b607f9533e3dea902c2ba538147272b9e3e2051",
+   "bytes": 41174
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_001_00-00-00.550.jpg": {
+   "key": "vision-lib/assets/35/3557ff5bfa117f0f47261fb66b607f9533e3dea902c2ba538147272b9e3e2051/shot_001_00-00-00.550.webp",
+   "sha256": "3557ff5bfa117f0f47261fb66b607f9533e3dea902c2ba538147272b9e3e2051",
+   "bytes": 41174,
+   "sourceSha256": "fb58c373194c6ab724f2f993ad2d180ba134f3e5933ec4c1d76b6c02990c9006"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_002_00-00-08.670.webp": {
+   "key": "vision-lib/assets/a9/a991bd3948fc02f320364cd21b2f268c747c25bd7d8314e66ee639bf2bb41d43/shot_002_00-00-08.670.webp",
+   "sha256": "a991bd3948fc02f320364cd21b2f268c747c25bd7d8314e66ee639bf2bb41d43",
+   "bytes": 109116
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_002_00-00-08.670.jpg": {
+   "key": "vision-lib/assets/a9/a991bd3948fc02f320364cd21b2f268c747c25bd7d8314e66ee639bf2bb41d43/shot_002_00-00-08.670.webp",
+   "sha256": "a991bd3948fc02f320364cd21b2f268c747c25bd7d8314e66ee639bf2bb41d43",
+   "bytes": 109116,
+   "sourceSha256": "ee8e8af65386ee2c1a84324548514fa6e3ddfb4eeb1198983f4f10058264cd69"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_003_00-00-10.206.webp": {
+   "key": "vision-lib/assets/f9/f9da8c05a1cdd67b5c7ab2be1e5332553bd45dcbaa77f3e3f436793cd4890245/shot_003_00-00-10.206.webp",
+   "sha256": "f9da8c05a1cdd67b5c7ab2be1e5332553bd45dcbaa77f3e3f436793cd4890245",
+   "bytes": 139578
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_003_00-00-10.206.jpg": {
+   "key": "vision-lib/assets/f9/f9da8c05a1cdd67b5c7ab2be1e5332553bd45dcbaa77f3e3f436793cd4890245/shot_003_00-00-10.206.webp",
+   "sha256": "f9da8c05a1cdd67b5c7ab2be1e5332553bd45dcbaa77f3e3f436793cd4890245",
+   "bytes": 139578,
+   "sourceSha256": "abcb5e0d00b69e06b0c7da38bcc1f0943ba762282a0fb76fb13730530fa9651a"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_004_00-00-11.426.webp": {
+   "key": "vision-lib/assets/54/54f7fb21ee7943756ac020fa501d63f1bb6ae80e1e86c038a85047dde80765b9/shot_004_00-00-11.426.webp",
+   "sha256": "54f7fb21ee7943756ac020fa501d63f1bb6ae80e1e86c038a85047dde80765b9",
+   "bytes": 147318
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_004_00-00-11.426.jpg": {
+   "key": "vision-lib/assets/54/54f7fb21ee7943756ac020fa501d63f1bb6ae80e1e86c038a85047dde80765b9/shot_004_00-00-11.426.webp",
+   "sha256": "54f7fb21ee7943756ac020fa501d63f1bb6ae80e1e86c038a85047dde80765b9",
+   "bytes": 147318,
+   "sourceSha256": "e4defb478a8aa1ddd0dc404d4ee92ea28d7c8ce72679bf9965e105214cbb4c1d"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_005_00-00-12.670.webp": {
+   "key": "vision-lib/assets/78/7824dc396be43ab4e53692e544371e1b2850f2ce701a5b4a877bc9939f1d7b87/shot_005_00-00-12.670.webp",
+   "sha256": "7824dc396be43ab4e53692e544371e1b2850f2ce701a5b4a877bc9939f1d7b87",
+   "bytes": 162596
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_005_00-00-12.670.jpg": {
+   "key": "vision-lib/assets/78/7824dc396be43ab4e53692e544371e1b2850f2ce701a5b4a877bc9939f1d7b87/shot_005_00-00-12.670.webp",
+   "sha256": "7824dc396be43ab4e53692e544371e1b2850f2ce701a5b4a877bc9939f1d7b87",
+   "bytes": 162596,
+   "sourceSha256": "7fdffc062ce0facab758036d8dacd144cf5a2908d889da03d636686730706732"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_006_00-00-14.747.webp": {
+   "key": "vision-lib/assets/ea/ea928b9d10fab16eef7ba30a27246fba85c514ff7f6dc5ca7503cd5b7f0e19eb/shot_006_00-00-14.747.webp",
+   "sha256": "ea928b9d10fab16eef7ba30a27246fba85c514ff7f6dc5ca7503cd5b7f0e19eb",
+   "bytes": 200596
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_006_00-00-14.747.jpg": {
+   "key": "vision-lib/assets/ea/ea928b9d10fab16eef7ba30a27246fba85c514ff7f6dc5ca7503cd5b7f0e19eb/shot_006_00-00-14.747.webp",
+   "sha256": "ea928b9d10fab16eef7ba30a27246fba85c514ff7f6dc5ca7503cd5b7f0e19eb",
+   "bytes": 200596,
+   "sourceSha256": "fd9fffd9b823a11ed3b3c676c297f45bec9b1f2f3cf9ba3975fce94982a7a12b"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_007_00-00-16.190.webp": {
+   "key": "vision-lib/assets/7b/7b2cdaaa26ba1eb97bc3f2a2428228d5cca562df3a6b6054aea6f423855eebdd/shot_007_00-00-16.190.webp",
+   "sha256": "7b2cdaaa26ba1eb97bc3f2a2428228d5cca562df3a6b6054aea6f423855eebdd",
+   "bytes": 106284
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_007_00-00-16.190.jpg": {
+   "key": "vision-lib/assets/7b/7b2cdaaa26ba1eb97bc3f2a2428228d5cca562df3a6b6054aea6f423855eebdd/shot_007_00-00-16.190.webp",
+   "sha256": "7b2cdaaa26ba1eb97bc3f2a2428228d5cca562df3a6b6054aea6f423855eebdd",
+   "bytes": 106284,
+   "sourceSha256": "64c236d6582d32f7a3b0df907d1da865052ef7814052690539f2a8be59df95ee"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_008_00-00-17.670.webp": {
+   "key": "vision-lib/assets/2f/2fc3f55647c05912170d17a2f6b5f01f6a0844d15e7133d368444e8e9a168ffe/shot_008_00-00-17.670.webp",
+   "sha256": "2fc3f55647c05912170d17a2f6b5f01f6a0844d15e7133d368444e8e9a168ffe",
+   "bytes": 94260
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_008_00-00-17.670.jpg": {
+   "key": "vision-lib/assets/2f/2fc3f55647c05912170d17a2f6b5f01f6a0844d15e7133d368444e8e9a168ffe/shot_008_00-00-17.670.webp",
+   "sha256": "2fc3f55647c05912170d17a2f6b5f01f6a0844d15e7133d368444e8e9a168ffe",
+   "bytes": 94260,
+   "sourceSha256": "d58e613a85256742fc9fb0dcf6faea0231500257c6e2c34268bf41e28ea6e14d"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_009_00-00-19.252.webp": {
+   "key": "vision-lib/assets/38/38b0df2d43e6f4c56c9cd20830a7e9def205f0202b4a8cf26ef11a105c6715d0/shot_009_00-00-19.252.webp",
+   "sha256": "38b0df2d43e6f4c56c9cd20830a7e9def205f0202b4a8cf26ef11a105c6715d0",
+   "bytes": 166462
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_009_00-00-19.252.jpg": {
+   "key": "vision-lib/assets/38/38b0df2d43e6f4c56c9cd20830a7e9def205f0202b4a8cf26ef11a105c6715d0/shot_009_00-00-19.252.webp",
+   "sha256": "38b0df2d43e6f4c56c9cd20830a7e9def205f0202b4a8cf26ef11a105c6715d0",
+   "bytes": 166462,
+   "sourceSha256": "1069401eacd479dd17bb67d4c645136a10aa5cf88be824fccc73c1a494b151a8"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_010_00-00-20.667.webp": {
+   "key": "vision-lib/assets/d8/d8f6e731c9f20693653b5be14f79e339dfba4e9455fc839aef03671d9eb6c152/shot_010_00-00-20.667.webp",
+   "sha256": "d8f6e731c9f20693653b5be14f79e339dfba4e9455fc839aef03671d9eb6c152",
+   "bytes": 233832
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_010_00-00-20.667.jpg": {
+   "key": "vision-lib/assets/d8/d8f6e731c9f20693653b5be14f79e339dfba4e9455fc839aef03671d9eb6c152/shot_010_00-00-20.667.webp",
+   "sha256": "d8f6e731c9f20693653b5be14f79e339dfba4e9455fc839aef03671d9eb6c152",
+   "bytes": 233832,
+   "sourceSha256": "645abf154061e45030937d0bf63c2af265592190241d85a68ea3f8f4de5f58c5"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_011_00-00-22.110.webp": {
+   "key": "vision-lib/assets/a0/a050337b6e94cc211c81e042984ce6a1628f9d1fbb29d0cc006443d9a12f03b5/shot_011_00-00-22.110.webp",
+   "sha256": "a050337b6e94cc211c81e042984ce6a1628f9d1fbb29d0cc006443d9a12f03b5",
+   "bytes": 297658
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_011_00-00-22.110.jpg": {
+   "key": "vision-lib/assets/a0/a050337b6e94cc211c81e042984ce6a1628f9d1fbb29d0cc006443d9a12f03b5/shot_011_00-00-22.110.webp",
+   "sha256": "a050337b6e94cc211c81e042984ce6a1628f9d1fbb29d0cc006443d9a12f03b5",
+   "bytes": 297658,
+   "sourceSha256": "32d26a4f85688db572d90cb35d9396f562cb4b0038b9db1411ad89edd839d9cb"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_012_00-00-24.710.webp": {
+   "key": "vision-lib/assets/15/152d543793f7cd97ef8f750c43348cc88122a1bc85d523e339d0e684b0d310a2/shot_012_00-00-24.710.webp",
+   "sha256": "152d543793f7cd97ef8f750c43348cc88122a1bc85d523e339d0e684b0d310a2",
+   "bytes": 77382
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/frames/shot_012_00-00-24.710.jpg": {
+   "key": "vision-lib/assets/15/152d543793f7cd97ef8f750c43348cc88122a1bc85d523e339d0e684b0d310a2/shot_012_00-00-24.710.webp",
+   "sha256": "152d543793f7cd97ef8f750c43348cc88122a1bc85d523e339d0e684b0d310a2",
+   "bytes": 77382,
+   "sourceSha256": "035144ad9a0929369b90ceead0cfc46f194f758c332596684549d5c0e60954fc"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K01_00-01-000.webp": {
+   "key": "vision-lib/assets/e6/e62352cf800edaf9e27d95d7520ccab0beba4332ff6471b79af88d9024a7b629/K01_00-01-000.webp",
+   "sha256": "e62352cf800edaf9e27d95d7520ccab0beba4332ff6471b79af88d9024a7b629",
+   "bytes": 45582
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K01_00-01-000.jpg": {
+   "key": "vision-lib/assets/e6/e62352cf800edaf9e27d95d7520ccab0beba4332ff6471b79af88d9024a7b629/K01_00-01-000.webp",
+   "sha256": "e62352cf800edaf9e27d95d7520ccab0beba4332ff6471b79af88d9024a7b629",
+   "bytes": 45582,
+   "sourceSha256": "4ac266f7ad71bf6449071f62d18c8a07da18e8d4282e3dc5472a36a157bf2ef3"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K02_00-08-500.webp": {
+   "key": "vision-lib/assets/d4/d461790f6dd41ce51c4fe3e8a2b0b6c85862612d9a7e4de4ace4a27ed48cf77d/K02_00-08-500.webp",
+   "sha256": "d461790f6dd41ce51c4fe3e8a2b0b6c85862612d9a7e4de4ace4a27ed48cf77d",
+   "bytes": 118298
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K02_00-08-500.jpg": {
+   "key": "vision-lib/assets/d4/d461790f6dd41ce51c4fe3e8a2b0b6c85862612d9a7e4de4ace4a27ed48cf77d/K02_00-08-500.webp",
+   "sha256": "d461790f6dd41ce51c4fe3e8a2b0b6c85862612d9a7e4de4ace4a27ed48cf77d",
+   "bytes": 118298,
+   "sourceSha256": "b34f6e569507e04ea4ebd196a967744dd08578c7441e9eb21f076f3a5e4a7729"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K03_00-10-300.webp": {
+   "key": "vision-lib/assets/82/82da337a5865e0eaffd4131cc5846536fdb9ad7c0dd5bf86867f836e6eac5f7f/K03_00-10-300.webp",
+   "sha256": "82da337a5865e0eaffd4131cc5846536fdb9ad7c0dd5bf86867f836e6eac5f7f",
+   "bytes": 150428
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K03_00-10-300.jpg": {
+   "key": "vision-lib/assets/82/82da337a5865e0eaffd4131cc5846536fdb9ad7c0dd5bf86867f836e6eac5f7f/K03_00-10-300.webp",
+   "sha256": "82da337a5865e0eaffd4131cc5846536fdb9ad7c0dd5bf86867f836e6eac5f7f",
+   "bytes": 150428,
+   "sourceSha256": "80c9cdcb782d88973cfc2da9324e577cff3e8081cd5f36010f57c7433d193f7f"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K04_00-11-600.webp": {
+   "key": "vision-lib/assets/8e/8eb49abef09c01eb863848738628b10faae71f368c14ee12f4ba8153a027b40d/K04_00-11-600.webp",
+   "sha256": "8eb49abef09c01eb863848738628b10faae71f368c14ee12f4ba8153a027b40d",
+   "bytes": 213766
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K04_00-11-600.jpg": {
+   "key": "vision-lib/assets/8e/8eb49abef09c01eb863848738628b10faae71f368c14ee12f4ba8153a027b40d/K04_00-11-600.webp",
+   "sha256": "8eb49abef09c01eb863848738628b10faae71f368c14ee12f4ba8153a027b40d",
+   "bytes": 213766,
+   "sourceSha256": "beadba60534bb7a462eb61299492b968fa80b13abf320ee5dfbabd397dc90a9d"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K05_00-13-000.webp": {
+   "key": "vision-lib/assets/d2/d25be9ccef1e8f0a584424c30257416b409e17b99da270e7fefb2e7e49f27c94/K05_00-13-000.webp",
+   "sha256": "d25be9ccef1e8f0a584424c30257416b409e17b99da270e7fefb2e7e49f27c94",
+   "bytes": 166300
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K05_00-13-000.jpg": {
+   "key": "vision-lib/assets/d2/d25be9ccef1e8f0a584424c30257416b409e17b99da270e7fefb2e7e49f27c94/K05_00-13-000.webp",
+   "sha256": "d25be9ccef1e8f0a584424c30257416b409e17b99da270e7fefb2e7e49f27c94",
+   "bytes": 166300,
+   "sourceSha256": "101f0722d4137847665022408b171482246df44c802d189509465edae9922e43"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K06_00-15-000.webp": {
+   "key": "vision-lib/assets/9a/9a0c4b0676956a5de729cc28fe41f6991d8b4b6b090110479eff190d574aef3e/K06_00-15-000.webp",
+   "sha256": "9a0c4b0676956a5de729cc28fe41f6991d8b4b6b090110479eff190d574aef3e",
+   "bytes": 235236
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K06_00-15-000.jpg": {
+   "key": "vision-lib/assets/9a/9a0c4b0676956a5de729cc28fe41f6991d8b4b6b090110479eff190d574aef3e/K06_00-15-000.webp",
+   "sha256": "9a0c4b0676956a5de729cc28fe41f6991d8b4b6b090110479eff190d574aef3e",
+   "bytes": 235236,
+   "sourceSha256": "7ffba6fe2af0635fbb6b3e9a00ccd7931891bb3a0c1e0ee5f5dd3e5e57f108c1"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K07_00-16-500.webp": {
+   "key": "vision-lib/assets/42/4237cdbf98a7b2f8fd5377ba45e43084a58bb026efca9888e1e45c840a266dc7/K07_00-16-500.webp",
+   "sha256": "4237cdbf98a7b2f8fd5377ba45e43084a58bb026efca9888e1e45c840a266dc7",
+   "bytes": 118002
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K07_00-16-500.jpg": {
+   "key": "vision-lib/assets/42/4237cdbf98a7b2f8fd5377ba45e43084a58bb026efca9888e1e45c840a266dc7/K07_00-16-500.webp",
+   "sha256": "4237cdbf98a7b2f8fd5377ba45e43084a58bb026efca9888e1e45c840a266dc7",
+   "bytes": 118002,
+   "sourceSha256": "d3738137e604e2412b805400e6a63eff9469d52bbaed2c4359f0c20cace7bee3"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K08_00-18-000.webp": {
+   "key": "vision-lib/assets/0f/0f9d9d410ff1015c05c6d221e148402c98bd167a24ab272220d711f9461c7e64/K08_00-18-000.webp",
+   "sha256": "0f9d9d410ff1015c05c6d221e148402c98bd167a24ab272220d711f9461c7e64",
+   "bytes": 107674
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K08_00-18-000.jpg": {
+   "key": "vision-lib/assets/0f/0f9d9d410ff1015c05c6d221e148402c98bd167a24ab272220d711f9461c7e64/K08_00-18-000.webp",
+   "sha256": "0f9d9d410ff1015c05c6d221e148402c98bd167a24ab272220d711f9461c7e64",
+   "bytes": 107674,
+   "sourceSha256": "229944534bfc210b4f3162307e53b7c4c18c25ac30a7874234c933aedff4cf63"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K09_00-19-500.webp": {
+   "key": "vision-lib/assets/ab/ab40d3d153f42f5a1dbebdbef5793cfeb2f19ca471cb823c999e26684fe44c57/K09_00-19-500.webp",
+   "sha256": "ab40d3d153f42f5a1dbebdbef5793cfeb2f19ca471cb823c999e26684fe44c57",
+   "bytes": 188616
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K09_00-19-500.jpg": {
+   "key": "vision-lib/assets/ab/ab40d3d153f42f5a1dbebdbef5793cfeb2f19ca471cb823c999e26684fe44c57/K09_00-19-500.webp",
+   "sha256": "ab40d3d153f42f5a1dbebdbef5793cfeb2f19ca471cb823c999e26684fe44c57",
+   "bytes": 188616,
+   "sourceSha256": "a1b10c1d7964b4f8513f03f9bec77c7c394f77c8a55833e704a7a57c6da96709"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K10_00-21-000.webp": {
+   "key": "vision-lib/assets/7d/7d931b32c9ca5777fe50fdcbb8ad6864068b486ff9dd7b76dd3fe0e76c01e9b9/K10_00-21-000.webp",
+   "sha256": "7d931b32c9ca5777fe50fdcbb8ad6864068b486ff9dd7b76dd3fe0e76c01e9b9",
+   "bytes": 206470
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K10_00-21-000.jpg": {
+   "key": "vision-lib/assets/7d/7d931b32c9ca5777fe50fdcbb8ad6864068b486ff9dd7b76dd3fe0e76c01e9b9/K10_00-21-000.webp",
+   "sha256": "7d931b32c9ca5777fe50fdcbb8ad6864068b486ff9dd7b76dd3fe0e76c01e9b9",
+   "bytes": 206470,
+   "sourceSha256": "c9d02f097e1231c8b5a5a5ba7809f6aba1df16ae4995d76756a018c52272b4f0"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K11_00-23-000.webp": {
+   "key": "vision-lib/assets/29/2974cb8abfd132f0eaec5d06742b479086f8229be6f8f93ec008b2b8018b3d31/K11_00-23-000.webp",
+   "sha256": "2974cb8abfd132f0eaec5d06742b479086f8229be6f8f93ec008b2b8018b3d31",
+   "bytes": 334154
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K11_00-23-000.jpg": {
+   "key": "vision-lib/assets/29/2974cb8abfd132f0eaec5d06742b479086f8229be6f8f93ec008b2b8018b3d31/K11_00-23-000.webp",
+   "sha256": "2974cb8abfd132f0eaec5d06742b479086f8229be6f8f93ec008b2b8018b3d31",
+   "bytes": 334154,
+   "sourceSha256": "22628d65e6eaecb34b76a273da828286787e3b90c2aed14374b54e8ee50be4c2"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K12_00-25-000.webp": {
+   "key": "vision-lib/assets/05/05e4789b035c2a0389887728ff18ba5efec6877d63db999191aa5a2f02955928/K12_00-25-000.webp",
+   "sha256": "05e4789b035c2a0389887728ff18ba5efec6877d63db999191aa5a2f02955928",
+   "bytes": 88684
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K12_00-25-000.jpg": {
+   "key": "vision-lib/assets/05/05e4789b035c2a0389887728ff18ba5efec6877d63db999191aa5a2f02955928/K12_00-25-000.webp",
+   "sha256": "05e4789b035c2a0389887728ff18ba5efec6877d63db999191aa5a2f02955928",
+   "bytes": 88684,
+   "sourceSha256": "d1b8fc1b19a1273c2996e7f7cde91fdecb195a0e9a5e5165cfe306296249d4bd"
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K13_00-29-000.webp": {
+   "key": "vision-lib/assets/0d/0daa92e1fbe591b5425e604e8de662e4aa715446cc8a25191b44672d5ff121ba/K13_00-29-000.webp",
+   "sha256": "0daa92e1fbe591b5425e604e8de662e4aa715446cc8a25191b44672d5ff121ba",
+   "bytes": 11088
+  },
+  "/static/motion-log/2026-10-05-09_blenders_dream_summer/assets/keyframes/K13_00-29-000.jpg": {
+   "key": "vision-lib/assets/0d/0daa92e1fbe591b5425e604e8de662e4aa715446cc8a25191b44672d5ff121ba/K13_00-29-000.webp",
+   "sha256": "0daa92e1fbe591b5425e604e8de662e4aa715446cc8a25191b44672d5ff121ba",
+   "bytes": 11088,
+   "sourceSha256": "b8ec7d97f2cf0f2f23eaee5cbcd0613d100c20383d0d7aa7078780660fcc9530"
   }
  }
 }
